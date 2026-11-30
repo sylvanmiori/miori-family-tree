@@ -197,3 +197,4 @@ dialog#lightbox::backdrop{background:rgba(0,0,0,.8)}
 .chapter.dark .mark.verified{background:var(--parch);color:var(--navy2)}
 .chapter.dark .srcref,.chapter.dark .srcref a{color:#a9b3c4}
 .chapter.dark .credits{color:#d8cfbd}
+.bar:not(.solid) .back{background:rgba(20,18,15,.55);padding:.35rem .8rem;border-radius:999px}
