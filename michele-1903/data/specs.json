@@ -1,0 +1,214 @@
+{
+ "ship": "SS La Bretagne",
+ "note": "Where sources disagree, both values are given. C-numbers are listed in data/sources.json.",
+ "specs": [
+  {
+   "label": "Owner and line",
+   "value": "Compagnie Générale Transatlantique (CGT), known in English as the French Line",
+   "sources": [
+    "C1",
+    "C18"
+   ]
+  },
+  {
+   "label": "Named for",
+   "value": "Brittany (in French, Bretagne), a region of France",
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "label": "Builder",
+   "value": "Ateliers et Chantiers de Saint-Nazaire Penhoët, Saint-Nazaire, France (CGT's own shipyard)",
+   "sources": [
+    "C1",
+    "C3",
+    "C22"
+   ]
+  },
+  {
+   "label": "Sister ships",
+   "value": "La Champagne, La Bourgogne and La Gascogne, ordered together in 1885 for the Le Havre to New York route",
+   "sources": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "label": "Launched",
+   "value": "9 September 1885",
+   "sources": [
+    "C1",
+    "C3",
+    "C5"
+   ]
+  },
+  {
+   "label": "Maiden voyage",
+   "value": "Le Havre to New York, departing 14 August 1886 and arriving 22 August 1886",
+   "sources": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "label": "Gross tonnage",
+   "value": "7,112 GRT",
+   "alternate": "6,756 tons (GG Archives and other reference listings)",
+   "sources": [
+    "C1",
+    "C4",
+    "C3",
+    "C22"
+   ]
+  },
+  {
+   "label": "Length",
+   "value": "150.99 m (495 ft 4 in) between perpendiculars",
+   "alternate": "508 ft overall (GG Archives)",
+   "sources": [
+    "C1",
+    "C3"
+   ]
+  },
+  {
+   "label": "Beam (width)",
+   "value": "15.78 m (51 ft 9 in)",
+   "sources": [
+    "C1",
+    "C3"
+   ]
+  },
+  {
+   "label": "Hull",
+   "value": "Steel, with eleven bulkheads making twelve watertight compartments; decks planked with Canadian elm and teak",
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "label": "Propulsion as built",
+   "value": "Two triple-expansion steam engines driving a single screw propeller",
+   "alternate": "GG Archives says compound engines as built, triple expansion from 1895; Wikipedia and the Titanic Inquiry Project say triple expansion as built, quadruple expansion from 1895",
+   "sources": [
+    "C1",
+    "C4",
+    "C3"
+   ]
+  },
+  {
+   "label": "Speed",
+   "value": "About 17 knots (31 km/h)",
+   "sources": [
+    "C1",
+    "C3",
+    "C4"
+   ]
+  },
+  {
+   "label": "Funnels and masts as built",
+   "value": "2 funnels and 4 masts with a barquentine sailing rig",
+   "sources": [
+    "C1",
+    "C4"
+   ]
+  },
+  {
+   "label": "Passengers as built",
+   "value": "390 first class, 65 second class, 600 third class (steerage)",
+   "alternate": "402 first, 60 second, 598 third (GG Archives)",
+   "sources": [
+    "C1",
+    "C4",
+    "C3"
+   ]
+  },
+  {
+   "label": "Cost",
+   "value": "$1,700,000, not counting $75,000 of decorations",
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "label": "Usual crossing time",
+   "value": "About eight days, Le Havre to New York, with one round trip a month in her early years",
+   "sources": [
+    "C2"
+   ]
+  }
+ ],
+ "refit1895": {
+  "dates": "25 March to 28 December 1895, at Saint-Nazaire (per one secondary source)",
+  "changes": [
+   "New boilers and quadruple-expansion engines replaced the original machinery",
+   "Two of the four masts were removed, and the barquentine rig was replaced with two pole masts",
+   "The funnels were raised (made taller)",
+   "Third-class (steerage) capacity grew from 600 to about 1,500 passengers"
+  ],
+  "why": "The success of new engines on CGT's La Normandie in 1894 led the company to upgrade several older liners.",
+  "sources": [
+   "C1",
+   "C2",
+   "C5",
+   "C22"
+  ],
+  "relevanceToMichele": "Michele's 1903 crossing came after the refit, so he would have seen the two-masted ship in the hero photograph, not the four-masted ship of 1886 to 1895 (historical inference)."
+ },
+ "route": {
+  "value": "Le Havre to New York, the CGT's main route since 1864",
+  "sources": [
+   "C18",
+   "C1"
+  ]
+ },
+ "notableMoments": [
+  {
+   "year": 1886,
+   "text": "On her third crossing, in October 1886, she carried the French delegation traveling with Auguste Bartholdi to the dedication of the Statue of Liberty.",
+   "sources": [
+    "C2"
+   ]
+  },
+  {
+   "year": 1891,
+   "text": "The composer Pyotr Ilyich Tchaikovsky sailed on her to New York for his only visit to the United States.",
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "year": 1898,
+   "text": "Her crew rescued the captain and ten crewmen of the dismasted British bark Bothnia and reported the rescue by carrier pigeon.",
+   "sources": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "year": 1899,
+   "text": "The liner Barbarossa rammed her at her New York pier, tearing a 25-foot hole below the waterline.",
+   "sources": [
+    "C1"
+   ]
+  },
+  {
+   "year": 1902,
+   "text": "About 30 first-cabin passengers formed a vegetarian club on board, which they called La Société des Legumineux.",
+   "sources": [
+    "C1"
+   ]
+  }
+ ],
+ "fate": {
+  "value": "Sold in 1912 to the Compagnie de Navigation Sud-Atlantique for France to South America service. Used as a hospital ship in World War I, renamed Bretagne II (1916) and Alesia (1919). Sold for scrap in 1923; in December 1923 her tow line parted and she ran aground and was lost off the island of Texel, Netherlands.",
+  "alternate": "GG Archives says she was scrapped in Italy in 1923.",
+  "sources": [
+   "C1",
+   "C2",
+   "C3"
+  ]
+ }
+}

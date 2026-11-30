@@ -1,0 +1,218 @@
+{
+ "note": "Kid-friendly stories. Sensitive details are left out on purpose.",
+ "stories": [
+  {
+   "id": "miori-mountain-town-to-texas",
+   "title": "From a mountain town to Texas",
+   "side": "miori",
+   "people": [
+    "michele",
+    "angela-dallabona",
+    "james-louis",
+    "victorina"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "James Louis Miori was born in 1899 in Mori, a small town in the mountains of Trentino. Back then it belonged to Austria, and today it is part of Italy. He was baptized Giacomo Giovanni, and Giacomo is Italian for James. (S25)",
+    "His dad, Michele, crossed the ocean and landed at Ellis Island in February 1903 on a French steamship called La Bretagne. By 1910 the family was together, farming in Victoria County, Texas. (S29, S26)",
+    "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. (S19, S28)"
+   ],
+   "sources": [
+    "S25",
+    "S29",
+    "S26",
+    "S19",
+    "S28"
+   ],
+   "link": "michele-1903/"
+  },
+  {
+   "id": "sylvan-vampire",
+   "title": "Great-Great-Grandpa Sylvan, the blood-drive vampire",
+   "side": "miori",
+   "people": [
+    "sylvan"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "Sylvan Miori served in the Navy in World War II, played football at Texas A&I, coached in Wharton and ran his own business for more than 30 years. (S2)",
+    "In 1995 he started TAPS, Teens are People Savers, a student blood drive that collected more than 26,000 pints. To make it fun, he dressed up as a vampire and told people, \"I vant your blood!\" (S2)"
+   ],
+   "quote": {
+    "text": "I vant your blood!",
+    "cite": "Sylvan's TAPS vampire, as told in his obituary (S2)"
+   },
+   "sources": [
+    "S2"
+   ]
+  },
+  {
+   "id": "coach-ej",
+   "title": "Coach E.J. and \"Your Feet's Too Big\"",
+   "side": "swindler",
+   "people": [
+    "ej-swindler",
+    "marilyn-dulin"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "E.J. Swindler was a star football player in San Antonio. He went to college on a football scholarship and was named to the 1951 All-Texas College Defensive Team. In 1952 he married Marilyn Dulin, whom everyone called Honey. (S34, S35)",
+    "E.J. coached football and track and taught art at Boling, El Campo, Clear Creek and Clear Lake high schools. The Clear Lake track meet was renamed for him, and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. He helped build churches for Navajo communities and loved singing a funny old song called \"Your Feet's Too Big.\" (S34)"
+   ],
+   "sources": [
+    "S34",
+    "S35"
+   ]
+  },
+  {
+   "id": "littlefield-cattle-king",
+   "title": "George W. Littlefield, the cattle king",
+   "side": "swindler",
+   "people": [
+    "george-w-littlefield",
+    "milly-littlefield"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "George Washington Littlefield was the brother of Milly Littlefield, the kids' 4x-great-grandmother. He fought in the Civil War with Terry's Texas Rangers and was wounded in 1863. (S70, S71)",
+    "Afterward he became a cattle baron with big ranches, started a bank in Austin, owned the Driskill Hotel and gave generously to the University of Texas. The town of Littlefield, Texas is named for him, and Milly's grandson George Littlefield Cole was named for him too. (S71, S66)"
+   ],
+   "sources": [
+    "S70",
+    "S71",
+    "S66"
+   ]
+  },
+  {
+   "id": "arthur-rudwick-ireland",
+   "title": "Arthur Rudwick, the carpenter from Ireland",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "Arthur Rudwick was born in Ireland in 1869. He married Juanita Outterside in Galveston in 1897 and worked as a carpenter in San Antonio. Their daughter Edwina was Coach E.J.'s mom. (S55, S113, S49)",
+    "Arthur died in 1915 after a fall at work. Juanita, whom the family called \"Ne Ne,\" lived to be 95. (S113, S50)"
+   ],
+   "sources": [
+    "S49",
+    "S50",
+    "S55",
+    "S113"
+   ]
+  },
+  {
+   "id": "ella-census-mystery",
+   "title": "The mystery of Ella's father",
+   "side": "swindler",
+   "people": [
+    "grace-ella-carter",
+    "martha-wornell",
+    "carter-unknown"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "Family trees said Ella Swindler's father was John Hardin. But real records tell a different story. In the 1860 census, baby Ella is listed next to her mother, Martha, who was 22 and still using her maiden name, Wornell. (S117)",
+    "By 1870 Martha had married John Hardin, and Ella used his name. When Ella married in 1876, the record calls her Ella Carter, and a later record gives her father's last name as Carter. So John Hardin was her stepdad, and her real dad was a Carter whose first name nobody has found yet. Maybe you can solve it! (S118, S111, S110)"
+   ],
+   "sources": [
+    "S110",
+    "S111",
+    "S117",
+    "S118"
+   ]
+  },
+  {
+   "id": "nick-million-pines",
+   "title": "Great-Grandpa Nick's million pine trees",
+   "side": "patterson",
+   "people": [
+    "nick-patterson",
+    "cora-bauer"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "Nick Patterson, Mom's grandpa, grew up in Chilton County, Alabama. He was an Army lieutenant in Korea and later started Patterson Service Center in Selma. He brought the one-man chainsaw to Central Alabama in 1956 and planted a million pine trees! (S76, S77)",
+    "His wife Cora was a telephone operator. Together they cared for foster children and hosted an exchange student from Switzerland. (S78)"
+   ],
+   "sources": [
+    "S76",
+    "S77",
+    "S78"
+   ]
+  },
+  {
+   "id": "germantown-bauers",
+   "title": "The Bauers, German farmers in Alabama",
+   "side": "patterson",
+   "people": [
+    "frederick-a-bauer",
+    "adolph-boesswetter",
+    "ida-john",
+    "cora-bauer"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)"
+   ],
+   "sources": [
+    "S90",
+    "S92",
+    "S93",
+    "S94",
+    "S103",
+    "S78"
+   ]
+  },
+  {
+   "id": "wear-kings-mountain",
+   "title": "Samuel Wear, a 14-year-old soldier",
+   "side": "patterson",
+   "people": [
+    "samuel-wear",
+    "pleasant-wear"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "A historical marker says Samuel Wear was only 14 when he fought at the Battle of Kings Mountain in 1780, during the Revolutionary War. Later he helped settle Clay, Alabama. (S97)",
+    "His son Pleasant Wear had a very big family. His gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren! (S96)"
+   ],
+   "sources": [
+    "S96",
+    "S97"
+   ]
+  },
+  {
+   "id": "gates-diligent",
+   "title": "Stephen Gates and the ship Diligent",
+   "side": "patterson",
+   "people": [
+    "stephen-gates-sr"
+   ],
+   "confidence": "unproven",
+   "paragraphs": [
+    "Stephen Gates sailed from England on the Diligent and reached Boston on 10 August 1638. Old records say he once lost his job as town constable after quarreling with his neighbors. We still need records to prove every step from him down to Sarah Gates Bauer. (S101)"
+   ],
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "thomas-mystery",
+   "title": "A mystery for you to solve: the Thomas family",
+   "side": "thomas",
+   "people": [
+    "rebecca-thomas"
+   ],
+   "confidence": "unknown",
+   "paragraphs": [
+    "We haven't found Grandma Rebecca's Thomas family yet. Her parents' names and hometown are the key that will open this whole side of the tree."
+   ],
+   "sources": [
+    "S0"
+   ]
+  }
+ ]
+}

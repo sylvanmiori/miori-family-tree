@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0f17">
+<title>Steven Miori's Family Tree</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b0f17'/%3E%3Cpath d='M32 52V30M32 36l-10-10M32 32l10-10M32 42l-14-6M32 40l14-8' stroke='%23e8b86d' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="Home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56V30M32 38L20 26M32 33l12-12M32 46l-15-7M32 43l15-9" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="20" cy="24" r="5"/><circle cx="45" cy="19" r="5"/><circle cx="15" cy="38" r="4"/><circle cx="48" cy="33" r="4"/><circle cx="32" cy="24" r="4"/></svg>
+    <span>Miori Family Tree</span>
+  </a>
+  <button class="navtoggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">&#9776;</button>
+  <nav id="nav" class="nav">
+    <a href="#/tree">Tree</a>
+    <a href="#/people">People</a>
+    <a href="#/timeline">Timeline</a>
+    <a href="#/map">Map</a>
+    <a href="#/stories">Stories</a>
+    <a href="#/related">How We're Related</a>
+    <a href="#/play">Play</a>
+    <a href="#/sources">Sources</a>
+    <a class="nav-exhibit" href="michele-1903/">1903 Exhibit</a>
+  </nav>
+  <button class="searchbtn" id="openSearch" aria-label="Search (press /)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+</header>
+
+<main id="main" tabindex="-1"><div class="loading">Loading the family...</div></main>
+
+<div id="search" class="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="search-box">
+    <input id="searchInput" type="search" placeholder="Search people, places, stories, sources..." autocomplete="off" aria-label="Search">
+    <div id="searchResults" class="search-results" role="listbox"></div>
+    <p class="search-hint">Press <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<footer class="footer">
+  <p>Steven Miori's Family Tree. Research by the Miori family. Every person is tagged by how sure we are:
+    <span class="badge confirmed">Confirmed</span> <span class="badge probable">Probable</span> <span class="badge unproven">Unproven</span></p>
+  <p class="muted small">Unproven links come from other people's trees or family stories and still need records. Corrections welcome.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<script src="assets/js/places.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

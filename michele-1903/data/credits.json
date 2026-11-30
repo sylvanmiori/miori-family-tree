@@ -1,0 +1,669 @@
+{
+ "note": "Every image is a genuine archival photograph or print, except one clearly flagged modern photo. None shows Michele Miori or his exact voyage. Originals are stored outside the site at /home/box/agent-data/shared/family-history/artifacts/archival-originals/.",
+ "images": [
+  {
+   "id": "la-bretagne-1900-1915",
+   "role": "hero",
+   "section": "hero",
+   "title": "S.S. La Bretagne (cataloged by LOC as \"S.S. De Bretagne [sic]\")",
+   "date": "between 1900 and 1915 (the ship sailed for CGT until 1912)",
+   "creator": "Detroit Publishing Co.",
+   "caption": "La Bretagne under way after her 1895 refit, with two funnels and two pole masts. This is the ship's appearance in the years Michele crossed, but the photograph does not show his voyage. Detroit Publishing Co., between 1900 and 1915. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_La_Bretagne,_1900%E2%80%931915.jpg",
+   "archiveUrl": "https://hdl.loc.gov/loc.pnp/det.4a15377",
+   "archiveId": "LC-D4-21749",
+   "license": "Public domain (Library of Congress: no known restrictions; Detroit Publishing Co. glass negative)",
+   "licenseUrl": "https://hdl.loc.gov/loc.pnp/det.4a15377",
+   "originalPixels": [
+    4623,
+    3587
+   ],
+   "aspectRatio": 1.2888,
+   "files": [
+    {
+     "width": 3600,
+     "height": 2793,
+     "jpg": "images/la-bretagne-1900-1915-3600.jpg",
+     "webp": "images/la-bretagne-1900-1915-3600.webp",
+     "kb_jpg": 510,
+     "kb_webp": 197
+    },
+    {
+     "width": 2400,
+     "height": 1862,
+     "jpg": "images/la-bretagne-1900-1915-2400.jpg",
+     "webp": "images/la-bretagne-1900-1915-2400.webp",
+     "kb_jpg": 244,
+     "kb_webp": 112
+    },
+    {
+     "width": 1200,
+     "height": 931,
+     "jpg": "images/la-bretagne-1900-1915-1200.jpg",
+     "webp": "images/la-bretagne-1900-1915-1200.webp",
+     "kb_jpg": 74,
+     "kb_webp": 40
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "la-bretagne-1890-1895",
+   "role": "before-refit",
+   "section": "ship",
+   "title": "S.S. La Bretagne",
+   "date": "between 1890 and 1895",
+   "creator": "John S. Johnston, photographer; Detroit Publishing Co., publisher",
+   "caption": "Before the refit: La Bretagne with her original four masts and sailing rig, photographed between 1890 and 1895. In 1895 two masts were removed, the funnels were raised, and new engines were fitted. John S. Johnston for Detroit Publishing Co. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_La_Bretagne,_1890%E2%80%931895.jpg",
+   "archiveUrl": "https://hdl.loc.gov/loc.pnp/det.4a15883",
+   "archiveId": "LC-D4-22340",
+   "license": "Public domain (Library of Congress: no known restrictions)",
+   "licenseUrl": "https://hdl.loc.gov/loc.pnp/det.4a15883",
+   "originalPixels": [
+    8931,
+    6639
+   ],
+   "aspectRatio": 1.3452,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1784,
+     "jpg": "images/la-bretagne-1890-1895-2400.jpg",
+     "webp": "images/la-bretagne-1890-1895-2400.webp",
+     "kb_jpg": 368,
+     "kb_webp": 162
+    },
+    {
+     "width": 1200,
+     "height": 892,
+     "jpg": "images/la-bretagne-1890-1895-1200.jpg",
+     "webp": "images/la-bretagne-1890-1895-1200.webp",
+     "kb_jpg": 101,
+     "kb_webp": 52
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "la-bretagne-cgt-postcard",
+   "role": "after-refit-postcard",
+   "section": "ship",
+   "title": "La Bretagne, official Compagnie Générale Transatlantique postcard",
+   "date": "about 1895 to 1912 (after the refit, before the 1912 sale)",
+   "creator": "Compagnie Générale Transatlantique",
+   "caption": "An official French Line postcard of La Bretagne in her two-masted, post-1895 form. Low-resolution source (450 pixels wide); best used small. Compagnie Générale Transatlantique, about 1895 to 1912.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:LaBretagne-02.jpg",
+   "archiveUrl": "http://www.simplonpc.co.uk/CGT_PCs_03.html#anchor797198",
+   "license": "Public domain (per Wikimedia Commons)",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:LaBretagne-02.jpg",
+   "originalPixels": [
+    450,
+    294
+   ],
+   "aspectRatio": 1.5306,
+   "files": [
+    {
+     "width": 450,
+     "height": 294,
+     "jpg": "images/la-bretagne-cgt-postcard-450.jpg",
+     "webp": "images/la-bretagne-cgt-postcard-450.webp",
+     "kb_jpg": 43,
+     "kb_webp": 39
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "le-havre-harbor-entrance",
+   "role": "context",
+   "section": "road-to-le-havre",
+   "title": "Entrance to harbor, Havre, France",
+   "date": "between 1890 and 1900",
+   "creator": "Photoglob Zürich / Detroit Publishing Co. (Photochrom Print Collection)",
+   "caption": "The entrance to the harbor at Le Havre, the French port where the CGT's New York liners departed. A color photochrom print from the 1890s. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_harbor,_Havre,_France-LCCN2001698400.jpg",
+   "archiveUrl": "https://lccn.loc.gov/2001698400",
+   "license": "Public domain (Library of Congress: no known restrictions)",
+   "licenseUrl": "https://lccn.loc.gov/2001698400",
+   "originalPixels": [
+    3440,
+    2592
+   ],
+   "aspectRatio": 1.3272,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1808,
+     "jpg": "images/le-havre-harbor-entrance-2400.jpg",
+     "webp": "images/le-havre-harbor-entrance-2400.webp",
+     "kb_jpg": 563,
+     "kb_webp": 300
+    },
+    {
+     "width": 1200,
+     "height": 904,
+     "jpg": "images/le-havre-harbor-entrance-1200.jpg",
+     "webp": "images/le-havre-harbor-entrance-1200.webp",
+     "kb_jpg": 152,
+     "kb_webp": 89
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "la-bourgogne-le-havre",
+   "role": "context",
+   "section": "road-to-le-havre",
+   "title": "Le Havre. Entrée du steamer transatlantique La Bourgogne",
+   "date": "about 1890 to 1900",
+   "creator": "Photoglob Zürich (photochrom); digital copy by Flickr user trialsanderrors",
+   "caption": "La Bourgogne, one of La Bretagne's three sister ships, entering the port of Le Havre in the 1890s. It shows the kind of liner and harbor Michele would have known, not his own ship or departure. Photochrom by Photoglob Zürich, from the Library of Congress Photochrom Prints Collection.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transatlantic_steamer_La_Bourgogne_entering_the_port_of_Le_Havre,_France,_ca._1895_(2745486966).jpg",
+   "archiveUrl": "https://www.loc.gov/pictures/collection/pgz/",
+   "license": "CC BY 2.0 (Wikimedia Commons file, credit trialsanderrors); the underlying 1890s photochrom is public domain",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "attribution": "trialsanderrors, CC BY 2.0, via Wikimedia Commons",
+   "originalPixels": [
+    3208,
+    2332
+   ],
+   "aspectRatio": 1.3756,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1745,
+     "jpg": "images/la-bourgogne-le-havre-2400.jpg",
+     "webp": "images/la-bourgogne-le-havre-2400.webp",
+     "kb_jpg": 626,
+     "kb_webp": 377
+    },
+    {
+     "width": 1200,
+     "height": 872,
+     "jpg": "images/la-bourgogne-le-havre-1200.jpg",
+     "webp": "images/la-bourgogne-le-havre-1200.webp",
+     "kb_jpg": 181,
+     "kb_webp": 125
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "lake-loppio-mori-railway",
+   "role": "context",
+   "section": "mori",
+   "title": "Lake Loppio, Garda Lake, Italy",
+   "date": "about 1890 to 1900",
+   "creator": "Photoglob Zürich (photochrom); Library of Congress",
+   "caption": "Lake Loppio, just west of the town of Mori, with a train of the narrow-gauge Mori-Arco-Riva railway (opened 1891). This is the countryside Michele's family knew, photographed in the 1890s. Photochrom by Photoglob Zürich. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Loppio_Garda_Lake_of_Italy.jpg",
+   "archiveUrl": "https://hdl.loc.gov/loc.pnp/ppmsc.06473",
+   "archiveId": "LC-DIG-ppmsc-06473",
+   "license": "CC0 (Wikimedia Commons, via Europeana); an 1890s photochrom, public domain",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "originalPixels": [
+    3314,
+    2428
+   ],
+   "aspectRatio": 1.3649,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1758,
+     "jpg": "images/lake-loppio-mori-railway-2400.jpg",
+     "webp": "images/lake-loppio-mori-railway-2400.webp",
+     "kb_jpg": 941,
+     "kb_webp": 726
+    },
+    {
+     "width": 1200,
+     "height": 879,
+     "jpg": "images/lake-loppio-mori-railway-1200.jpg",
+     "webp": "images/lake-loppio-mori-railway-1200.webp",
+     "kb_jpg": 294,
+     "kb_webp": 266
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "santo-stefano-mori-modern",
+   "role": "modern-context",
+   "section": "mori",
+   "title": "Mori (Italy): front of the church of Santo Stefano",
+   "date": "28 March 2010 (modern photograph)",
+   "creator": "Matteo Ianeselli",
+   "caption": "A modern photograph (2010) of Santo Stefano, the parish church of Mori. The Miori baptisms in this story were recorded in this parish. Not a historical photograph. Photo: Matteo Ianeselli, CC BY-SA 3.0.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mori-Santo_Stefano-front.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "attribution": "Matteo Ianeselli, CC BY-SA 3.0, via Wikimedia Commons",
+   "flag": "Modern photograph, not archival. Use only if clearly labeled as present-day; omit if the page must be archival-only.",
+   "originalPixels": [
+    2207,
+    3426
+   ],
+   "aspectRatio": 0.6442,
+   "files": [
+    {
+     "width": 2207,
+     "height": 3426,
+     "jpg": "images/santo-stefano-mori-modern-2207.jpg",
+     "webp": "images/santo-stefano-mori-modern-2207.webp",
+     "kb_jpg": 1200,
+     "kb_webp": 745
+    },
+    {
+     "width": 1200,
+     "height": 1863,
+     "jpg": "images/santo-stefano-mori-modern-1200.jpg",
+     "webp": "images/santo-stefano-mori-modern-1200.webp",
+     "kb_jpg": 408,
+     "kb_webp": 307
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "steerage-stieglitz-1907",
+   "role": "context",
+   "section": "crossing",
+   "title": "The Steerage",
+   "date": "1907 (this print 1915)",
+   "creator": "Alfred Stieglitz",
+   "caption": "Alfred Stieglitz's famous photograph of steerage passengers aboard the liner Kaiser Wilhelm II, taken in 1907 on an eastbound voyage from New York. A different ship and year from Michele's crossing, it shows the crowded lower decks where most emigrants traveled. The Metropolitan Museum of Art.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Steerage_MET_DP217541.jpg",
+   "archiveUrl": "https://www.metmuseum.org/art/collection/search/269281",
+   "archiveId": "Met accession 49.55.13 (photogravure; Alfred Stieglitz Collection, 1949)",
+   "license": "CC0 (The Metropolitan Museum of Art Open Access)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "verifyNote": "The Kaiser Wilhelm II and eastbound direction come from the photograph's well-known history (Wikipedia: The Steerage). The Met object page is the source listed on the Commons file page.",
+   "originalPixels": [
+    2673,
+    3803
+   ],
+   "aspectRatio": 0.7029,
+   "files": [
+    {
+     "width": 2400,
+     "height": 3415,
+     "jpg": "images/steerage-stieglitz-1907-2400.jpg",
+     "webp": "images/steerage-stieglitz-1907-2400.webp",
+     "kb_jpg": 869,
+     "kb_webp": 353
+    },
+    {
+     "width": 1200,
+     "height": 1707,
+     "jpg": "images/steerage-stieglitz-1907-1200.jpg",
+     "webp": "images/steerage-stieglitz-1907-1200.webp",
+     "kb_jpg": 223,
+     "kb_webp": 89
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "steerage-deck-bain",
+   "role": "context",
+   "section": "crossing",
+   "title": "Immigrants on deck of \"Fried. der Grosse\" in steerage",
+   "date": "between 1907 and 1921",
+   "creator": "Bain News Service (George Grantham Bain Collection)",
+   "caption": "Steerage passengers on the open deck of the North German Lloyd liner Friedrich der Grosse, photographed between 1907 and 1921. A different ship and a few years later than Michele's crossing. Bain News Service. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immigrants_on_deck_of_%22Fried._der_Grosse%22_in_steerage_LCCN2001704435.jpg",
+   "archiveUrl": "https://lccn.loc.gov/2001704435",
+   "license": "Public domain (Library of Congress: no known restrictions, Bain collection)",
+   "licenseUrl": "https://lccn.loc.gov/2001704435",
+   "originalPixels": [
+    1536,
+    982
+   ],
+   "aspectRatio": 1.5642,
+   "files": [
+    {
+     "width": 1536,
+     "height": 982,
+     "jpg": "images/steerage-deck-bain-1536.jpg",
+     "webp": "images/steerage-deck-bain-1536.webp",
+     "kb_jpg": 172,
+     "kb_webp": 69
+    },
+    {
+     "width": 1200,
+     "height": 767,
+     "jpg": "images/steerage-deck-bain-1200.jpg",
+     "webp": "images/steerage-deck-bain-1200.webp",
+     "kb_jpg": 109,
+     "kb_webp": 51
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "welcome-land-of-freedom-1887",
+   "role": "context",
+   "section": "arrival",
+   "title": "New York: Welcome to the land of freedom. An ocean steamer passing the Statue of Liberty: scene on the steerage deck",
+   "date": "2 July 1887 (published)",
+   "creator": "Staff artist, Frank Leslie's Illustrated Newspaper",
+   "caption": "A wood engraving, not a photograph: steerage passengers on the deck of the steamer Germanic crowd the rail as they pass the Statue of Liberty. Frank Leslie's Illustrated Newspaper, 2 July 1887, sixteen years before Michele's arrival. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Welcome_to_the_land_of_freedom_51996u.jpg",
+   "archiveUrl": "https://www.loc.gov/pictures/item/97502086/",
+   "archiveId": "ppmsca.51996",
+   "license": "Public domain (published 1887)",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Welcome_to_the_land_of_freedom_51996u.jpg",
+   "originalPixels": [
+    8652,
+    6414
+   ],
+   "aspectRatio": 1.3489,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1779,
+     "jpg": "images/welcome-land-of-freedom-1887-2400.jpg",
+     "webp": "images/welcome-land-of-freedom-1887-2400.webp",
+     "kb_jpg": 873,
+     "kb_webp": 706
+    },
+    {
+     "width": 1200,
+     "height": 890,
+     "jpg": "images/welcome-land-of-freedom-1887-1200.jpg",
+     "webp": "images/welcome-land-of-freedom-1887-1200.webp",
+     "kb_jpg": 200,
+     "kb_webp": 137
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "statue-of-liberty-1900",
+   "role": "context",
+   "section": "arrival",
+   "title": "Statue of Liberty, N.Y. Harbor",
+   "date": "about 1900",
+   "creator": "Unknown photographer (Library of Congress)",
+   "caption": "The Statue of Liberty in New York Harbor, about 1900. Arriving steerage passengers passed it on the way in. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_N.Y._Harbor_LCCN2002716185.jpg",
+   "archiveUrl": "https://lccn.loc.gov/2002716185",
+   "license": "Public domain (Library of Congress: no known restrictions)",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_N.Y._Harbor_LCCN2002716185.jpg",
+   "originalPixels": [
+    1131,
+    1536
+   ],
+   "aspectRatio": 0.7363,
+   "files": [
+    {
+     "width": 1131,
+     "height": 1536,
+     "jpg": "images/statue-of-liberty-1900-1131.jpg",
+     "webp": "images/statue-of-liberty-1900-1131.webp",
+     "kb_jpg": 164,
+     "kb_webp": 53
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "ellis-island-1903",
+   "role": "context",
+   "section": "arrival",
+   "title": "Ellis Island, New York Harbor",
+   "date": "about 1903 (copyright 1903)",
+   "creator": "Unknown photographer (Library of Congress)",
+   "caption": "Ellis Island seen across New York Harbor about 1903, the year Michele arrived. The main building had opened in 1900 after a fire destroyed the first station in 1897. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ellis_Island,_New_York_Harbor_LCCN2004680468.jpg",
+   "archiveUrl": "https://www.loc.gov/item/2004680468/",
+   "license": "Public domain (Library of Congress: no known restrictions on publication)",
+   "licenseUrl": "https://www.loc.gov/item/2004680468/",
+   "originalPixels": [
+    1536,
+    953
+   ],
+   "aspectRatio": 1.6118,
+   "files": [
+    {
+     "width": 1536,
+     "height": 953,
+     "jpg": "images/ellis-island-1903-1536.jpg",
+     "webp": "images/ellis-island-1903-1536.webp",
+     "kb_jpg": 185,
+     "kb_webp": 85
+    },
+    {
+     "width": 1200,
+     "height": 745,
+     "jpg": "images/ellis-island-1903-1200.jpg",
+     "webp": "images/ellis-island-1903-1200.webp",
+     "kb_jpg": 114,
+     "kb_webp": 59
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "ellis-island-1905",
+   "role": "context",
+   "section": "arrival",
+   "title": "Ellis Island's Immigrant Landing Station",
+   "date": "24 February 1905",
+   "creator": "A. Coeffler",
+   "caption": "The immigrant landing station on Ellis Island, 24 February 1905, two years after Michele passed through. Photograph by A. Coeffler. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ellis_Island_in_1905.jpg",
+   "archiveUrl": "https://hdl.loc.gov/loc.pnp/cph.3a38144",
+   "archiveId": "LC-DIG-cph-3a38144",
+   "license": "Public domain in the US (PD-US, per Wikimedia Commons)",
+   "processing": "Commons copy has the watermarked border cropped from the source image.",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ellis_Island_in_1905.jpg",
+   "originalPixels": [
+    1505,
+    1171
+   ],
+   "aspectRatio": 1.2852,
+   "files": [
+    {
+     "width": 1505,
+     "height": 1171,
+     "jpg": "images/ellis-island-1905-1505.jpg",
+     "webp": "images/ellis-island-1905-1505.webp",
+     "kb_jpg": 171,
+     "kb_webp": 77
+    },
+    {
+     "width": 1200,
+     "height": 934,
+     "jpg": "images/ellis-island-1905-1200.jpg",
+     "webp": "images/ellis-island-1905-1200.webp",
+     "kb_jpg": 121,
+     "kb_webp": 58
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "landing-at-ellis-island-1902",
+   "role": "context",
+   "section": "arrival",
+   "title": "Landing at Ellis Island",
+   "date": "1902 (published)",
+   "creator": "Unknown photographer; published in Quarantine Sketches (The Maltine Company, 1902), p. 25",
+   "caption": "Immigrants walk up the boardwalk from the barge that carried them from the steamship docks to Ellis Island. The large building behind is the new hospital. Published 1902. Library of Congress.",
+   "sourceUrl": "https://www.loc.gov/item/97501086/",
+   "archiveUrl": "https://www.loc.gov/item/97501086/",
+   "license": "Public domain (published in the United States before 1931)",
+   "licenseUrl": "https://www.loc.gov/item/97501086/",
+   "downloadedFrom": "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a14000/3a14900/3a14957v.jpg",
+   "originalPixels": [
+    1280,
+    1024
+   ],
+   "aspectRatio": 1.25,
+   "files": [
+    {
+     "width": 1280,
+     "height": 1024,
+     "jpg": "images/landing-at-ellis-island-1902-1280.jpg",
+     "webp": "images/landing-at-ellis-island-1902-1280.webp",
+     "kb_jpg": 276,
+     "kb_webp": 314
+    },
+    {
+     "width": 1200,
+     "height": 960,
+     "jpg": "images/landing-at-ellis-island-1902-1200.jpg",
+     "webp": "images/landing-at-ellis-island-1902-1200.webp",
+     "kb_jpg": 279,
+     "kb_webp": 244
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "immigrants-just-arrived-1904",
+   "role": "context",
+   "section": "arrival",
+   "title": "Immigrants just arrived from foreign countries, Immigrant Building, Ellis Island, New York Harbor",
+   "date": "1904 (copyright)",
+   "creator": "Underwood & Underwood",
+   "caption": "Newly arrived immigrants fill the inspection hall at Ellis Island. One half of a stereograph card, Underwood & Underwood, 1904. Library of Congress.",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immigrants_just_arrived_from_Foreign_Countries-Immigrant_Building,_Ellis_Island,_New_York_Harbor_LCCN97501095.jpg",
+   "archiveUrl": "https://www.loc.gov/item/97501095/",
+   "license": "Public domain (Library of Congress: no known restrictions on publication)",
+   "licenseUrl": "https://www.loc.gov/item/97501095/",
+   "originalPixels": [
+    1028,
+    1280
+   ],
+   "aspectRatio": 0.8031,
+   "files": [
+    {
+     "width": 1028,
+     "height": 1280,
+     "jpg": "images/immigrants-just-arrived-1904-1028.jpg",
+     "webp": "images/immigrants-just-arrived-1904-1028.webp",
+     "kb_jpg": 140,
+     "kb_webp": 115
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "registration-room-1905",
+   "role": "context",
+   "section": "arrival",
+   "title": "Registration Room, Ellis Island, N.Y. City",
+   "date": "1905",
+   "creator": "The Rotograph Co. (Sol-Art Prints), postcard",
+   "caption": "The Registration Room (Registry Room) at Ellis Island, on a 1905 postcard. Immigrants waited here for their primary inspection. The Rotograph Co. Library of Congress.",
+   "sourceUrl": "https://www.loc.gov/item/2025672261/",
+   "archiveUrl": "https://www.loc.gov/item/2025672261/",
+   "license": "Public domain (Library of Congress: no known restrictions on publication)",
+   "licenseUrl": "https://www.loc.gov/item/2025672261/",
+   "downloadedFrom": "https://tile.loc.gov/storage-services/master/pnp/pcrd/1a10000/1a10000/1a10500/1a10593u.tif",
+   "originalPixels": [
+    3336,
+    2197
+   ],
+   "aspectRatio": 1.5184,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1581,
+     "jpg": "images/registration-room-1905-2400.jpg",
+     "webp": "images/registration-room-1905-2400.webp",
+     "kb_jpg": 728,
+     "kb_webp": 531
+    },
+    {
+     "width": 1200,
+     "height": 790,
+     "jpg": "images/registration-room-1905-1200.jpg",
+     "webp": "images/registration-room-1905-1200.webp",
+     "kb_jpg": 193,
+     "kb_webp": 148
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "hine-italian-family-ferry-1905",
+   "role": "context",
+   "section": "onward",
+   "title": "[Italian immigrant family on ferry, leaving Ellis Island]",
+   "date": "1905",
+   "creator": "Lewis Wickes Hine",
+   "caption": "An Italian immigrant family on the ferry leaving Ellis Island, photographed by Lewis Hine in 1905. This family is not the Mioris. Library of Congress. Cropped from a copy negative to show the photograph.",
+   "sourceUrl": "https://www.loc.gov/item/2022653374/",
+   "archiveUrl": "https://www.loc.gov/item/2022653374/",
+   "license": "Public domain (published in the United States before 1931); photographer died 1940, work published by the U.S. Office of War Information collection",
+   "licenseUrl": "https://www.loc.gov/item/2022653374/",
+   "downloadedFrom": "https://tile.loc.gov/storage-services/master/pnp/fsa/8e11000/8e11200/8e11208u.tif",
+   "processing": "Converted from a 16-bit grayscale TIFF and cropped to the print area of the copy negative.",
+   "originalPixels": [
+    3378,
+    2427
+   ],
+   "aspectRatio": 1.3918,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1724,
+     "jpg": "images/hine-italian-family-ferry-1905-2400.jpg",
+     "webp": "images/hine-italian-family-ferry-1905-2400.webp",
+     "kb_jpg": 652,
+     "kb_webp": 416
+    },
+    {
+     "width": 1200,
+     "height": 862,
+     "jpg": "images/hine-italian-family-ferry-1905-1200.jpg",
+     "webp": "images/hine-italian-family-ferry-1905-1200.webp",
+     "kb_jpg": 189,
+     "kb_webp": 126
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "hine-italians-railroad-waiting-room-1905",
+   "role": "context",
+   "section": "onward",
+   "title": "Group of Italians in the railroad waiting room, Ellis Island",
+   "date": "1905",
+   "creator": "Lewis Wickes Hine",
+   "caption": "Italian immigrants with their luggage in the railroad waiting room at Ellis Island, 1905, waiting for trains to points across the country. Mounted print with Hine's typed caption. Lewis W. Hine. New York Public Library. Low-resolution source (607 pixels wide).",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Group_of_Italians_in_the_railroad_waiting_room,_Ellis_Island_by_Lewis_Hine_(1905,_NYPL_212054)_(mounted_with_caption).jpg",
+   "archiveUrl": "https://digitalcollections.nypl.org/items/510d47d9-4e7c-a3d9-e040-e00a18064a99",
+   "license": "Public domain (NYPL Digital Collections; per Wikimedia Commons)",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Group_of_Italians_in_the_railroad_waiting_room,_Ellis_Island_by_Lewis_Hine_(1905,_NYPL_212054)_(mounted_with_caption).jpg",
+   "originalPixels": [
+    607,
+    760
+   ],
+   "aspectRatio": 0.7987,
+   "files": [
+    {
+     "width": 607,
+     "height": 760,
+     "jpg": "images/hine-italians-railroad-waiting-room-1905-607.jpg",
+     "webp": "images/hine-italians-railroad-waiting-room-1905-607.webp",
+     "kb_jpg": 86,
+     "kb_webp": 66
+    }
+   ],
+   "showsMicheleOrHisVoyage": false
+  }
+ ],
+ "gaps": [
+  "Pre- and post-1895 photos of La Bretagne: FOUND. Genuine Library of Congress Detroit Publishing glass negatives exist for both (1890-1895 with four masts; 1900-1915 with two). The CGT postcard is a small 450-pixel copy.",
+  "No photograph of Michele Miori is known to the family research file.",
+  "Michele's original manifest page image has not been viewed or downloaded (FamilySearch login needed). No placeholder image is supplied; the page should show an 'awaiting the original' panel.",
+  "No archival (pre-1915) photograph of the town of Mori itself was found with a clear reuse license. The closest is the 1890s photochrom of Lake Loppio in the comune of Mori. A modern photo of Santo Stefano church is included and flagged.",
+  "No historical photo of the rail journey from Trentino to Le Havre was found; the route is shown on the map as a reconstruction.",
+  "No 1903-era photograph of Victoria, Texas was gathered in this pass."
+ ]
+}

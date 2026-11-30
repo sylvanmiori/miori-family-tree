@@ -1,0 +1,4009 @@
+{
+ "title": "Steven Miori's Family Tree",
+ "generated": "2026-11-30",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses.",
+ "confidenceKey": {
+  "confirmed": "Real records agree on it.",
+  "probable": "One good record or a gravestone says so, and nothing disagrees.",
+  "unproven": "From a family tree someone else made; still needs a record.",
+  "unknown": "Not found yet."
+ },
+ "fanChart": {
+  "center": {
+   "label": "Gibson, Pearson, Jamesyn and Ellisyn",
+   "ids": [
+    "gibson",
+    "pearson",
+    "jamesyn",
+    "ellisyn"
+   ],
+   "ahnentafel": 1
+  },
+  "numbering": "Ahnentafel numbers counted from the four kids as #1: Steven is 2, Emmalie is 3, a person's father is 2n and mother is 2n+1.",
+  "quarters": {
+   "miori": "Dad's father's side (Louis, #4)",
+   "swindler": "Dad's mother's side (Michelle, #5)",
+   "patterson": "Mom's father's side (Jim, #6)",
+   "thomas": "Mom's mother's side (Rebecca, #7)"
+  },
+  "lines": {
+   "miori": "Miori (Italy, Trentino)",
+   "magnia": "Magnia and Chiodini (Italy to Victoria, Texas)",
+   "brown": "Brown",
+   "thornhill": "Thornhill and Clay",
+   "swindler": "Swindler, Andre and Carter/Wornell (Louisiana and Texas)",
+   "rudwick": "Rudwick (Ireland) and Outterside/Michau (Galveston)",
+   "dulin": "Dulin and Evans",
+   "cole": "Cole, Harral and Littlefield",
+   "patterson": "Patterson, Taylor and Wear",
+   "mitchell": "Mitchell, Lenoir and Latham",
+   "bauer": "Bauer (Germany) and Gates",
+   "boesswetter": "Boesswetter and John (Germany)",
+   "thomas": "Thomas (not found yet)"
+  },
+  "unknownSlots": [
+   {
+    "ahnentafel": 14,
+    "generation": 4,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 15,
+    "generation": 4,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   },
+   {
+    "ahnentafel": 28,
+    "generation": 5,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 29,
+    "generation": 5,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   },
+   {
+    "ahnentafel": 30,
+    "generation": 5,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 31,
+    "generation": 5,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   },
+   {
+    "ahnentafel": 56,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 57,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   },
+   {
+    "ahnentafel": 58,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 59,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   },
+   {
+    "ahnentafel": 60,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 61,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   },
+   {
+    "ahnentafel": 62,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "M"
+   },
+   {
+    "ahnentafel": 63,
+    "generation": 6,
+    "side": "thomas",
+    "label": "Not found yet",
+    "sex": "F"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "ellisyn",
+   "name": "Ellisyn Emma Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": {
+    "date": "2020-10-15",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "steven",
+   "motherId": "emmalie",
+   "generation": 1,
+   "ahnentafel": 1,
+   "relationToKids": "one of the kids",
+   "side": "kids",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "The youngest of the four Miori kids.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1"
+   ]
+  },
+  {
+   "id": "gibson",
+   "name": "Gibson Steven Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": {
+    "date": "2012-01-18",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "steven",
+   "motherId": "emmalie",
+   "generation": 1,
+   "ahnentafel": 1,
+   "relationToKids": "one of the kids",
+   "side": "kids",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "The oldest of the four Miori kids.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1"
+   ]
+  },
+  {
+   "id": "jamesyn",
+   "name": "Jamesyn Joy Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": {
+    "date": "2016-10-11",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "steven",
+   "motherId": "emmalie",
+   "generation": 1,
+   "ahnentafel": 1,
+   "relationToKids": "one of the kids",
+   "side": "kids",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "Her middle name, Joy, is Mom's middle name too.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1"
+   ]
+  },
+  {
+   "id": "pearson",
+   "name": "Pearson Louis Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": {
+    "date": "2014-04-21",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "steven",
+   "motherId": "emmalie",
+   "generation": 1,
+   "ahnentafel": 1,
+   "relationToKids": "one of the kids",
+   "side": "kids",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "His middle name, Louis, runs through the Miori family: Grandpa Louis and Great-Grandpa Sylvan Louis.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1"
+   ]
+  },
+  {
+   "id": "steven",
+   "name": "Steven Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": {
+    "date": "1985",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "louis",
+   "motherId": "michelle",
+   "generation": 2,
+   "ahnentafel": 2,
+   "relationToKids": "parent",
+   "side": "parents",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "Dad. Married Emmalie Joy Patterson on 29 March 2008. Named in his grandfather Sylvan's 2014 obituary.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "emmalie",
+   "name": "Emmalie Joy (Patterson) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "jim-patterson",
+   "motherId": "rebecca-thomas",
+   "generation": 2,
+   "ahnentafel": 3,
+   "relationToKids": "parent",
+   "side": "parents",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mom. Daughter of Jim and Rebecca Patterson, with roots in Alabama. Named in her grandparents Nick and Cora Patterson's obituaries.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1",
+    "S76",
+    "S78",
+    "S81"
+   ]
+  },
+  {
+   "id": "louis",
+   "name": "Louis Edgar Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": {
+    "date": "1958-01-23",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "sylvan",
+   "motherId": "betty-brown",
+   "generation": 3,
+   "ahnentafel": 4,
+   "relationToKids": "grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Grandpa Louis, son of Sylvan Miori and Betty Brown. His sister is Marsha Miori Breeden Petter.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1",
+    "S2",
+    "S11"
+   ]
+  },
+  {
+   "id": "michelle",
+   "name": "Michelle Gay (Swindler) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": {
+    "date": "1960-07-09",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "ej-swindler",
+   "motherId": "marilyn-dulin",
+   "generation": 3,
+   "ahnentafel": 5,
+   "relationToKids": "grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Grandma Michelle, daughter of Coach E.J. Swindler and Marilyn \"Honey\" Dulin.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S1",
+    "S34",
+    "S35"
+   ]
+  },
+  {
+   "id": "jim-patterson",
+   "name": "James Garland \"Jim\" Patterson Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1954-08-03",
+    "place": null
+   },
+   "death": {
+    "date": "2014-03-06",
+    "place": "Houston, Harris Co., Texas",
+    "note": "Death day conflict: 3 Mar (two obituary copies) vs 6 Mar (Find a Grave and FamilySearch tree); 6 Mar favored."
+   },
+   "fatherId": "nick-patterson",
+   "motherId": "cora-bauer",
+   "generation": 3,
+   "ahnentafel": 6,
+   "relationToKids": "grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mom's dad. Buried at Klein Memorial Park, Tomball, Texas. His stone reads \"Jehovah Jireh, Genesis 22:14.\"",
+   "notes": null,
+   "sources": [
+    "S76",
+    "S77",
+    "S78",
+    "S79",
+    "S80",
+    "S81",
+    "S129"
+   ]
+  },
+  {
+   "id": "rebecca-thomas",
+   "name": "Rebecca (Thomas) Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 3,
+   "ahnentafel": 7,
+   "relationToKids": "grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "Mom's mom, from Alabama. Her parents are the family's biggest mystery so far: nothing about the Thomas side has turned up in public records yet.",
+   "notes": null,
+   "sources": [
+    "S0",
+    "S78"
+   ]
+  },
+  {
+   "id": "sylvan",
+   "name": "Sylvan Louis Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1927-08-13",
+    "place": "Victoria, Texas"
+   },
+   "death": {
+    "date": "2014-07-29",
+    "place": "Wharton, Texas"
+   },
+   "fatherId": "james-louis",
+   "motherId": "victorina",
+   "generation": 4,
+   "ahnentafel": 8,
+   "relationToKids": "great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I (1949). He coached at Wharton, ran S.L. Miori Co. from 1959 to 1993, and started the TAPS teen blood drive in 1995, sometimes dressed as a vampire. Buried at Resurrection Catholic Cemetery, Victoria.",
+   "notes": null,
+   "sources": [
+    "S2",
+    "S4",
+    "S10",
+    "S20"
+   ]
+  },
+  {
+   "id": "betty-brown",
+   "name": "Betty Seward (Brown) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1929-10-01",
+    "place": "Wharton Co., Texas"
+   },
+   "death": {
+    "date": "2019-04-10",
+    "place": "Wharton, Texas",
+    "note": "WikiTree says 2018; Find a Grave and the family tree say 2019 (favored)."
+   },
+   "fatherId": "john-edgar-brown",
+   "motherId": "pauline-thornhill",
+   "generation": 4,
+   "ahnentafel": 9,
+   "relationToKids": "great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Married Sylvan Miori on 18 June 1953 at Holy Family Catholic Church in Wharton. Mother of Louis and Marsha.",
+   "notes": null,
+   "sources": [
+    "S2",
+    "S11",
+    "S21"
+   ]
+  },
+  {
+   "id": "ej-swindler",
+   "name": "Edgar Joseph \"E.J.\" Swindler Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1929-07-26",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "2023-03-03",
+    "place": null
+   },
+   "fatherId": "edgar-swindler-sr",
+   "motherId": "edwina-rudwick",
+   "generation": 4,
+   "ahnentafel": 10,
+   "relationToKids": "great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. He coached football and track and taught art for decades; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big.\"",
+   "notes": null,
+   "sources": [
+    "S34",
+    "S37",
+    "S38"
+   ]
+  },
+  {
+   "id": "marilyn-dulin",
+   "name": "Marilyn (Dulin) Swindler",
+   "knownAs": "Honey",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1933-01-30",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "2009-01-02",
+    "place": "College Station, Texas"
+   },
+   "fatherId": "robert-dacosta-dulin",
+   "motherId": "mildred-cole",
+   "generation": 4,
+   "ahnentafel": 11,
+   "relationToKids": "great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Called \"Honey.\" A teacher and school counselor who taught ladies' Sunday School for more than 40 years. Married E.J. Swindler in San Antonio in 1952. Buried at Oakwood Cemetery, Huntsville.",
+   "notes": null,
+   "sources": [
+    "S34",
+    "S35",
+    "S36",
+    "S105",
+    "S106"
+   ]
+  },
+  {
+   "id": "nick-patterson",
+   "name": "James Garland \"Nick\" Patterson Sr.",
+   "knownAs": "Nick",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1931-07-03",
+    "place": "Stanton, Chilton Co., Alabama"
+   },
+   "death": {
+    "date": "2017-10-30",
+    "place": "Tuscaloosa, Alabama"
+   },
+   "fatherId": "william-ernest-patterson",
+   "motherId": "margaret-mitchell",
+   "generation": 4,
+   "ahnentafel": 12,
+   "relationToKids": "great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Army lieutenant over an anti-aircraft artillery battery in Korea. He founded Patterson Service Center in Selma in 1956, brought the one-man chainsaw to Central Alabama, and planted a million pine trees. Buried at Germantown Cemetery, Thach, Alabama.",
+   "notes": null,
+   "sources": [
+    "S76",
+    "S77",
+    "S78",
+    "S129"
+   ]
+  },
+  {
+   "id": "cora-bauer",
+   "name": "Cora Belle (Bauer) Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1930-08-18",
+    "place": "near Ardmore, Limestone Co., Alabama"
+   },
+   "death": {
+    "date": "2024-11-29",
+    "place": "Tuscaloosa, Alabama",
+    "note": "FamilySearch tree says 30 Nov; obituary (favored) says 29 Nov."
+   },
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": 13,
+   "relationToKids": "great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A Bell Telephone operator in Selma. She and Nick married on 2 October 1953 at Central Baptist Church, Selma, fostered children and hosted a Swiss exchange student.",
+   "notes": null,
+   "sources": [
+    "S78",
+    "S79",
+    "S102"
+   ]
+  },
+  {
+   "id": "james-louis",
+   "name": "James Louis Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1899-07-14",
+    "place": "Mori (Santo Stefano parish), Trentino, Austria-Hungary",
+    "note": "Baptized Giacomo Giovanni Miori. Birth date confirmed; birthplace probable (baptism index)."
+   },
+   "death": {
+    "date": "1973-12-20",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "michele",
+   "motherId": "angela-dallabona",
+   "generation": 5,
+   "ahnentafel": 16,
+   "relationToKids": "great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He was in Victoria, Texas by the 1910 census, married Victorina Magnia on 23 November 1917, and farmed and ranched. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": null,
+   "sources": [
+    "S5",
+    "S13",
+    "S22",
+    "S25",
+    "S26",
+    "S28",
+    "S2"
+   ]
+  },
+  {
+   "id": "victorina",
+   "name": "Victorina (Magnia) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1898-08-08",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1945-04-03",
+    "place": null
+   },
+   "fatherId": "santino-magnia",
+   "motherId": "pauline-chiodini",
+   "generation": 5,
+   "ahnentafel": 17,
+   "relationToKids": "great-great-grandparent",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Born in Texas to Italian parents. She and her sister Rosie married two Miori brothers, James and Joe. Mother of seven, including Sylvan.",
+   "notes": null,
+   "sources": [
+    "S4",
+    "S6",
+    "S18",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "john-edgar-brown",
+   "name": "John Edgar Brown",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1902",
+    "place": "",
+    "note": "Ancestry tree says 1903; FamilySearch tree says 1902."
+   },
+   "death": {
+    "date": "1970",
+    "place": null
+   },
+   "fatherId": "john-w-brown",
+   "motherId": "mary-mcmahon",
+   "generation": 5,
+   "ahnentafel": 18,
+   "relationToKids": "great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Betty Brown's father. Dates come from family trees only so far.",
+   "notes": null,
+   "sources": [
+    "S1",
+    "FST"
+   ]
+  },
+  {
+   "id": "pauline-thornhill",
+   "name": "Pauline Mary (Thornhill) Brown",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1899",
+    "place": "",
+    "note": "Ancestry tree says 1900."
+   },
+   "death": {
+    "date": "1979",
+    "place": null
+   },
+   "fatherId": "william-george-thornhill",
+   "motherId": "tassie-clay",
+   "generation": 5,
+   "ahnentafel": 19,
+   "relationToKids": "great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Betty Brown's mother. Dates come from family trees only so far.",
+   "notes": null,
+   "sources": [
+    "S1",
+    "FST"
+   ]
+  },
+  {
+   "id": "edgar-swindler-sr",
+   "name": "Edgar Joseph Swindler Sr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1900-07-01",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "1954-09-18",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "james-merrill-swindler",
+   "motherId": "grace-ella-carter",
+   "generation": 5,
+   "ahnentafel": 20,
+   "relationToKids": "great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A teacher. The 1910 census shows him at age 9 in James Merrill and Ella Swindler's home, which settled who his parents were. Buried at Mission Burial Park, San Antonio.",
+   "notes": null,
+   "sources": [
+    "S37",
+    "S109",
+    "S130",
+    "S131"
+   ]
+  },
+  {
+   "id": "edwina-rudwick",
+   "name": "Edwina Bessie (Rudwick) Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1904-05-26",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "1973-10-29",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "arthur-rudwick",
+   "motherId": "juanita-outterside",
+   "generation": 5,
+   "ahnentafel": 21,
+   "relationToKids": "great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Daughter of an Irish-born carpenter. Married Edgar Swindler on 8 August 1923 in Bexar County.",
+   "notes": null,
+   "sources": [
+    "S38",
+    "S132",
+    "S41"
+   ]
+  },
+  {
+   "id": "robert-dacosta-dulin",
+   "name": "Robert DaCosta \"Costa\" Dulin",
+   "knownAs": "Costa",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1890-07-21",
+    "place": "Minden, Rusk Co., Texas"
+   },
+   "death": {
+    "date": "1956-07-13",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "robert-duff-dulin",
+   "motherId": "jessie-evans",
+   "generation": 5,
+   "ahnentafel": 22,
+   "relationToKids": "great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Marilyn's father, named on her 1933 birth certificate. Married Mildred Cole in Calhoun County in 1915.",
+   "notes": null,
+   "sources": [
+    "S57",
+    "S104",
+    "S106"
+   ]
+  },
+  {
+   "id": "mildred-cole",
+   "name": "Mildred Elizabeth (Cole) Dulin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1896-10-28",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1975-12-17",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "seth-emmett-cole",
+   "motherId": "georgia-harral",
+   "generation": 5,
+   "ahnentafel": 23,
+   "relationToKids": "great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Her brother George Littlefield Cole was named for the family's famous Littlefield relatives. Buried at Glendale Cemetery, Goliad.",
+   "notes": null,
+   "sources": [
+    "S58",
+    "S66",
+    "S106"
+   ]
+  },
+  {
+   "id": "william-ernest-patterson",
+   "name": "William Ernest Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1896-10-05",
+    "place": null
+   },
+   "death": {
+    "date": "1986-06-24",
+    "place": null,
+    "note": "Nick's obituary copy says 23 Jun 1986."
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": 24,
+   "relationToKids": "great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Nick Patterson's father. Married in 1919. Buried at Alpine Baptist Church Cemetery.",
+   "notes": null,
+   "sources": [
+    "S76",
+    "S77",
+    "S82"
+   ]
+  },
+  {
+   "id": "margaret-mitchell",
+   "name": "Margaret Altha (Mitchell) Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1902-10-06",
+    "place": "Stanton, Chilton Co., Alabama"
+   },
+   "death": {
+    "date": "1985-06-16",
+    "place": null
+   },
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": 25,
+   "relationToKids": "great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Nick Patterson's mother, from Stanton in Chilton County.",
+   "notes": null,
+   "sources": [
+    "S76",
+    "S77",
+    "S83"
+   ]
+  },
+  {
+   "id": "fredrick-aron-bauer",
+   "name": "Fredrick Aron Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1886-11-21",
+    "place": null
+   },
+   "death": {
+    "date": "1939-04-28",
+    "place": "Limestone Co., Alabama"
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": 26,
+   "relationToKids": "great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III. Buried at Germantown Cemetery.",
+   "notes": null,
+   "sources": [
+    "S78",
+    "S88",
+    "S102",
+    "S126"
+   ]
+  },
+  {
+   "id": "emma-boesswetter",
+   "name": "Emma M. (Boesswetter) Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1895-07-19",
+    "place": "Limestone Co., Alabama"
+   },
+   "death": {
+    "date": "1979-11-24",
+    "place": null
+   },
+   "fatherId": "adolph-boesswetter",
+   "motherId": "ida-john",
+   "generation": 5,
+   "ahnentafel": 27,
+   "relationToKids": "great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Mother of eight children, including Cora. Buried at Germantown Cemetery.",
+   "notes": null,
+   "sources": [
+    "S89",
+    "S94"
+   ]
+  },
+  {
+   "id": "michele",
+   "name": "Michele Giovanni Maria \"Mike\" Miori",
+   "knownAs": "Mike",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1862-12-09",
+    "place": "Mori (Santo Stefano parish), Trentino, Austrian Empire",
+    "note": "Baptized 10 Dec 1862; some records give 10 Dec as the birth date."
+   },
+   "death": {
+    "date": "1940-12-06",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "giacomo-miori",
+   "motherId": "vittoria-manzana",
+   "generation": 6,
+   "ahnentafel": 32,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. A Michel Miori of Mori, age 41, landed at Ellis Island on 10 February 1903 aboard La Bretagne from Le Havre. By 1910 the family was farming in Victoria County, Texas. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": null,
+   "sources": [
+    "S7",
+    "S14",
+    "S25",
+    "S26",
+    "S29",
+    "S31",
+    "S32"
+   ]
+  },
+  {
+   "id": "angela-dallabona",
+   "name": "Angela (Angelina) (Dallabona) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1861-06-03",
+    "place": "Austria (Trentino)"
+   },
+   "death": {
+    "date": "1949-07-21",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 33,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Married Michele Miori in 1885 and raised their family in Mori before joining him in Texas. Her own baptism has not been identified yet.",
+   "notes": null,
+   "sources": [
+    "S8",
+    "S17",
+    "S26"
+   ]
+  },
+  {
+   "id": "santino-magnia",
+   "name": "Santino Magnia",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1850-11-01",
+    "place": "Italy"
+   },
+   "death": {
+    "date": "1935-11-04",
+    "place": null
+   },
+   "fatherId": "pavolo-magnia",
+   "motherId": "maria-maddalena-colombo",
+   "generation": 6,
+   "ahnentafel": 34,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Italian immigrant to Victoria County by about 1885 to 1888. Father of Victorina and Rosie, who married the Miori brothers.",
+   "notes": null,
+   "sources": [
+    "S12",
+    "S18",
+    "S19"
+   ]
+  },
+  {
+   "id": "pauline-chiodini",
+   "name": "Pauline Mary (Chiodini) Magnia",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1866-09-18",
+    "place": "Italy"
+   },
+   "death": {
+    "date": "1944-06-25",
+    "place": null
+   },
+   "fatherId": "angelo-chiodini",
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 35,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Victorina's mother, born in Italy.",
+   "notes": null,
+   "sources": [
+    "S12",
+    "S18",
+    "S19"
+   ]
+  },
+  {
+   "id": "john-w-brown",
+   "name": "John W. Brown",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1869",
+    "place": null
+   },
+   "death": {
+    "date": "1903",
+    "place": null
+   },
+   "fatherId": "henry-h-brown",
+   "motherId": "cynthia-travis",
+   "generation": 6,
+   "ahnentafel": 36,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree; not yet checked against records.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "mary-mcmahon",
+   "name": "Mary Elizabeth (McMahon) Brown",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1874",
+    "place": null
+   },
+   "death": {
+    "date": "1956",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 37,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree; not yet checked against records.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "william-george-thornhill",
+   "name": "William George Thornhill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1862",
+    "place": null
+   },
+   "death": {
+    "date": "1939",
+    "place": null
+   },
+   "fatherId": "samuel-fisher-thornhill",
+   "motherId": "eliza-lydia-felder",
+   "generation": 6,
+   "ahnentafel": 38,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the family trees; not yet checked against records.",
+   "notes": null,
+   "sources": [
+    "S1",
+    "FST"
+   ]
+  },
+  {
+   "id": "tassie-clay",
+   "name": "Tassie Elizabeth (Clay) Thornhill",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1868",
+    "place": null
+   },
+   "death": {
+    "date": "1946",
+    "place": null
+   },
+   "fatherId": "tacitus-thomas-clay",
+   "motherId": "elizabeth-seward",
+   "generation": 6,
+   "ahnentafel": 39,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the family trees; not yet checked against records.",
+   "notes": null,
+   "sources": [
+    "S1",
+    "FST"
+   ]
+  },
+  {
+   "id": "james-merrill-swindler",
+   "name": "James Merrill Swindler",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1852",
+    "place": "Pointe Coupee Parish, Louisiana",
+    "note": "Find a Grave gives 31 Mar 1853; the 1860 census and FamilySearch tree favor 1852."
+   },
+   "death": {
+    "date": "1930-11-26",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": 40,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Grew up in a French-speaking Louisiana family, then moved to Texas. Married Ella Carter in DeWitt County on 26 October 1876 and raised eleven children. Buried at St. Mary's Catholic Cemetery, San Antonio.",
+   "notes": null,
+   "sources": [
+    "S39",
+    "S42",
+    "S44",
+    "S111",
+    "S115",
+    "S130",
+    "S131"
+   ]
+  },
+  {
+   "id": "grace-ella-carter",
+   "name": "Grace Ella (Carter) Swindler",
+   "knownAs": "Ella",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1860-01-06",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1929-11-15",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "carter-unknown",
+   "motherId": "martha-wornell",
+   "generation": 6,
+   "ahnentafel": 41,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Called Ella. As a baby she appears in the 1860 census beside her young mother Martha Wornell; by 1870 she lived with Martha and her stepfather John Hardin. She married James Merrill Swindler in 1876 as Ella Carter. Buried at St. Mary's Catholic Cemetery, San Antonio.",
+   "notes": "Maiden name Carter is probable; her father's first name is unknown.",
+   "sources": [
+    "S40",
+    "S44",
+    "S110",
+    "S111",
+    "S117",
+    "S118"
+   ]
+  },
+  {
+   "id": "arthur-rudwick",
+   "name": "Arthur Rudwick",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1869-04-11",
+    "place": "Ireland",
+    "note": "Find a Grave says Clough, County Antrim (unproven)."
+   },
+   "death": {
+    "date": "1915-05-21",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "john-rudwick",
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 42,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "An Irish-born carpenter. He married Juanita Outterside in Galveston on 13 April 1897 and lived in San Antonio.",
+   "notes": null,
+   "sources": [
+    "S49",
+    "S55",
+    "S113",
+    "S114"
+   ]
+  },
+  {
+   "id": "juanita-outterside",
+   "name": "Wanetta (Juanita) Orleana (Outterside) Rudwick",
+   "knownAs": "Ne Ne",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1879-02-14",
+    "place": "Galveston Co., Texas"
+   },
+   "death": {
+    "date": "1974-11-21",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "edward-outterside",
+   "motherId": "carrie-michau",
+   "generation": 6,
+   "ahnentafel": 43,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Called \"Ne Ne.\" She lived to 95.",
+   "notes": null,
+   "sources": [
+    "S50",
+    "S55"
+   ]
+  },
+  {
+   "id": "robert-duff-dulin",
+   "name": "Dr. Robert Duff Dulin",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1859-10-23",
+    "place": "Rusk Co., Texas"
+   },
+   "death": {
+    "date": "1904-11-17",
+    "place": "Olivia, Calhoun Co., Texas"
+   },
+   "fatherId": "daniel-dulin",
+   "motherId": "dorcas-mccall",
+   "generation": 6,
+   "ahnentafel": 44,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "A country doctor. Buried at Olivia Cemetery.",
+   "notes": null,
+   "sources": [
+    "S57",
+    "S60",
+    "S64",
+    "S104"
+   ]
+  },
+  {
+   "id": "jessie-evans",
+   "name": "Jessie Mattie (Evans) Dulin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1863",
+    "place": null
+   },
+   "death": {
+    "date": "1946",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 45,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Buried at Gruver Cemetery, Hansford County, Texas.",
+   "notes": null,
+   "sources": [
+    "S57",
+    "S61",
+    "S104"
+   ]
+  },
+  {
+   "id": "seth-emmett-cole",
+   "name": "Seth Emmett Cole",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1864-11-16",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1944-04-14",
+    "place": "Goliad, Texas"
+   },
+   "fatherId": "seth-singleton-cole",
+   "motherId": "hulda-simmons",
+   "generation": 6,
+   "ahnentafel": 46,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Father of six, including Mildred and George Littlefield Cole. Buried at Glendale Cemetery, Goliad.",
+   "notes": null,
+   "sources": [
+    "S66"
+   ]
+  },
+  {
+   "id": "georgia-harral",
+   "name": "Georgia (Harral) Cole",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1872-10-18",
+    "place": "Gonzales Co., Texas"
+   },
+   "death": {
+    "date": "1930-07-18",
+    "place": "Goliad, Texas"
+   },
+   "fatherId": "theophilus-harral",
+   "motherId": "milly-littlefield",
+   "generation": 6,
+   "ahnentafel": 47,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Niece of the cattleman George W. Littlefield.",
+   "notes": null,
+   "sources": [
+    "S67",
+    "S69",
+    "S71"
+   ]
+  },
+  {
+   "id": "james-frank-patterson",
+   "name": "James Frank Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1868-04-22",
+    "place": "Jefferson Co., Alabama"
+   },
+   "death": {
+    "date": "1962-09-06",
+    "place": "Denham Springs, Louisiana"
+   },
+   "fatherId": "w-patterson",
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 48,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Married Lillie Alice Taylor on 5 August 1891 in Jefferson County, Alabama. Buried at Plantersville Christian Cemetery.",
+   "notes": null,
+   "sources": [
+    "S84",
+    "S124",
+    "S128",
+    "S134"
+   ]
+  },
+  {
+   "id": "lillie-alice-taylor",
+   "name": "Lillie Alice (Taylor) Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1874-07-27",
+    "place": "Jefferson Co., Alabama",
+    "note": "Death index age suggests 1873."
+   },
+   "death": {
+    "date": "1943-07-11",
+    "place": "Plantersville, Alabama"
+   },
+   "fatherId": "w-m-taylor",
+   "motherId": "lucinda-wear",
+   "generation": 6,
+   "ahnentafel": 49,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of a minister, Rev. W. M. Taylor.",
+   "notes": null,
+   "sources": [
+    "S85",
+    "S124",
+    "S134"
+   ]
+  },
+  {
+   "id": "james-h-mitchell",
+   "name": "James H. Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1855-02-25",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1919-03-01",
+    "place": "Stanton, Chilton Co., Alabama"
+   },
+   "fatherId": "william-thomas-mitchell",
+   "motherId": "martha-gandy",
+   "generation": 6,
+   "ahnentafel": 50,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A farmer at Stanton. Buried at Ebenezer Baptist Church Cemetery.",
+   "notes": null,
+   "sources": [
+    "S86",
+    "S123"
+   ]
+  },
+  {
+   "id": "lula-lenoir",
+   "name": "Lula Rivers (Lenoir) Mitchell",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1865",
+    "place": "Alabama",
+    "note": "Death index age suggests about 1867-68."
+   },
+   "death": {
+    "date": "1932-03-21",
+    "place": "Stanton, Alabama"
+   },
+   "fatherId": "tom-lenoir",
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": 51,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Second wife of James H. Mitchell.",
+   "notes": null,
+   "sources": [
+    "S87",
+    "S125"
+   ]
+  },
+  {
+   "id": "frederick-a-bauer",
+   "name": "Frederick A. Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1848-04-13",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1903-04-30",
+    "place": "Limestone Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 52,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. His German hometown is still unknown.",
+   "notes": null,
+   "sources": [
+    "S88",
+    "S90"
+   ]
+  },
+  {
+   "id": "sarah-elizabeth-gates",
+   "name": "Sarah Elizabeth (Gates) Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1857-05-15",
+    "place": "Kosciusko Co., Indiana"
+   },
+   "death": {
+    "date": "1907-01-11",
+    "place": null
+   },
+   "fatherId": "merrill-gates",
+   "motherId": "rachel-hunt",
+   "generation": 6,
+   "ahnentafel": 53,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Buried at Germantown Cemetery.",
+   "notes": null,
+   "sources": [
+    "S91",
+    "S101",
+    "S126"
+   ]
+  },
+  {
+   "id": "adolph-boesswetter",
+   "name": "Adolph Boesswetter",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1858-05-09",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1940-10-17",
+    "place": "Athens, Alabama"
+   },
+   "fatherId": "karl-august-boeswetter",
+   "motherId": "augusta-hircheis",
+   "generation": 6,
+   "ahnentafel": 54,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Born in Germany. Married Ida John in Manhattan, New York, on 30 July 1883, then settled in Alabama.",
+   "notes": null,
+   "sources": [
+    "S92",
+    "S94"
+   ]
+  },
+  {
+   "id": "ida-john",
+   "name": "Ida (John) Boesswetter",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1860-01-21",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1929-01-22",
+    "place": "Athens, Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 55,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Born in Germany; married Adolph in New York City.",
+   "notes": null,
+   "sources": [
+    "S93",
+    "S94"
+   ]
+  },
+  {
+   "id": "giacomo-miori",
+   "name": "Giacomo Melchiorre Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "antonio-miori",
+   "motherId": "maria-ferrari",
+   "generation": 7,
+   "ahnentafel": 64,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Michele's father, named on Michele's 1862 baptism in Mori. He and Vittoria baptized at least 13 children at Santo Stefano between 1849 and 1872.",
+   "notes": null,
+   "sources": [
+    "S25",
+    "S32"
+   ]
+  },
+  {
+   "id": "vittoria-manzana",
+   "name": "Caterina Vittoria (Manzana) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1826-12-20",
+    "place": "Mori (Santo Stefano parish), Trentino"
+   },
+   "death": null,
+   "fatherId": "giuseppe-manzana",
+   "motherId": "lucia-benedetti",
+   "generation": 7,
+   "ahnentafel": 65,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Michele's mother, called Vittoria. Baptized the day after she was born.",
+   "notes": null,
+   "sources": [
+    "S25",
+    "S32"
+   ]
+  },
+  {
+   "id": "pavolo-magnia",
+   "name": "Pavolo Magnia",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1810",
+    "place": null
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 68,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "maria-maddalena-colombo",
+   "name": "Maria Maddalena (Colombo) Magnia",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1811",
+    "place": null
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 69,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "angelo-chiodini",
+   "name": "Angelo Chiodini",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1831",
+    "place": null
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 70,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "henry-h-brown",
+   "name": "Henry H. Brown",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1847",
+    "place": null
+   },
+   "death": {
+    "date": "1918",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 72,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "cynthia-travis",
+   "name": "Cynthia (Travis) Brown",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 73,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "samuel-fisher-thornhill",
+   "name": "Samuel Fisher Thornhill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 76,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "eliza-lydia-felder",
+   "name": "Eliza Lydia (Felder) Thornhill",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 77,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "tacitus-thomas-clay",
+   "name": "Tacitus Thomas Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 78,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "elizabeth-seward",
+   "name": "Elizabeth (Seward) Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 79,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From the FamilySearch family tree only. Betty Brown's middle name, Seward, may echo her.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "james-dorsey-swindler",
+   "name": "James Dorsey \"J. D.\" Swindler",
+   "knownAs": "J. D.",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1819",
+    "place": null,
+    "note": "Age 45 in the 1860 census."
+   },
+   "death": {
+    "date": "1868-12-27",
+    "place": "False River, Louisiana",
+    "note": "Death date from a compiled tree (unproven)."
+   },
+   "fatherId": "dorsey-swindler",
+   "motherId": "elizabeth-mahiers",
+   "generation": 7,
+   "ahnentafel": 80,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "A carpenter in Pointe Coupee Parish, Louisiana. The 1860 census lists him with Coralie and eight children, including Meril, age 8.",
+   "notes": null,
+   "sources": [
+    "S41",
+    "S42"
+   ]
+  },
+  {
+   "id": "marie-coralie-andre",
+   "name": "Marie Coralie (Andre) Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1823-07",
+    "place": null
+   },
+   "death": {
+    "date": "1867-11-24",
+    "place": "Lakeland, Louisiana",
+    "note": "Dates from a compiled tree (unproven)."
+   },
+   "fatherId": "jacques-andre",
+   "motherId": "elise-bergeron",
+   "generation": 7,
+   "ahnentafel": 81,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "From a Louisiana French family. Age 36 in the 1860 census.",
+   "notes": null,
+   "sources": [
+    "S41",
+    "S42"
+   ]
+  },
+  {
+   "id": "carter-unknown",
+   "name": "___ Carter",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 82,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Ella's father. Her death certificate gives only his surname, Carter. A Granville Carter has been suggested, but nothing proves it.",
+   "notes": "First name unknown.",
+   "sources": [
+    "S110",
+    "S111",
+    "S41"
+   ]
+  },
+  {
+   "id": "martha-wornell",
+   "name": "Martha Isabelle (Wornell) Hardin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1840-07-16",
+    "place": null
+   },
+   "death": {
+    "date": "1908-01-30",
+    "place": "Uvalde, Texas"
+   },
+   "fatherId": "william-richard-wornell",
+   "motherId": "judith-middleton",
+   "generation": 7,
+   "ahnentafel": 83,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Ella's mother. In 1860 she was 22 and living in her father's and sister's household in Navarro County. She later married John Hardin and is buried at Uvalde Cemetery.",
+   "notes": null,
+   "sources": [
+    "S46",
+    "S110",
+    "S117",
+    "S118",
+    "S120"
+   ]
+  },
+  {
+   "id": "john-rudwick",
+   "name": "John Rudwick",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 84,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Arthur's father, born in Ireland, per Arthur's death certificate.",
+   "notes": null,
+   "sources": [
+    "S113"
+   ]
+  },
+  {
+   "id": "edward-outterside",
+   "name": "Edward S. Outterside",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1847",
+    "place": null
+   },
+   "death": {
+    "date": "1891-10-20",
+    "place": null
+   },
+   "fatherId": "william-t-outterside",
+   "motherId": "anna-vabel",
+   "generation": 7,
+   "ahnentafel": 86,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Buried at Lakeview Cemetery, Galveston.",
+   "notes": null,
+   "sources": [
+    "S50",
+    "S51"
+   ]
+  },
+  {
+   "id": "carrie-michau",
+   "name": "Carrie A. (Michau) Outterside Deats",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1855-09",
+    "place": "Florida"
+   },
+   "death": {
+    "date": "1928-03",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "manasseh-michau",
+   "motherId": "louisiana-newsom",
+   "generation": 7,
+   "ahnentafel": 87,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Her gravestone reads \"Auntie.\"",
+   "notes": null,
+   "sources": [
+    "S52",
+    "S55"
+   ]
+  },
+  {
+   "id": "daniel-dulin",
+   "name": "Daniel Dulin",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1823",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1887",
+    "place": "Miller Co., Arkansas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 88,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "His government headstone marks Confederate service in Co. H, 19th Texas Infantry. His link to Dr. Robert Duff Dulin is not proven.",
+   "notes": null,
+   "sources": [
+    "S60",
+    "S62",
+    "S64"
+   ]
+  },
+  {
+   "id": "dorcas-mccall",
+   "name": "Dorcas Ann (McCall) Dulin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 89,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From Find a Grave links only.",
+   "notes": null,
+   "sources": [
+    "S63",
+    "S64"
+   ]
+  },
+  {
+   "id": "seth-singleton-cole",
+   "name": "Seth Singleton Cole",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1833-05-03",
+    "place": "St. Landry Parish, Louisiana"
+   },
+   "death": {
+    "date": "1908-09-20",
+    "place": "Olivia, Calhoun Co., Texas"
+   },
+   "fatherId": "absalom-cole",
+   "motherId": "polly-bilbo",
+   "generation": 7,
+   "ahnentafel": 92,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "His grave is marked as a veteran's.",
+   "notes": null,
+   "sources": [
+    "S68",
+    "S72"
+   ]
+  },
+  {
+   "id": "hulda-simmons",
+   "name": "Hulda E. (Simmons) Cole",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1835",
+    "place": null
+   },
+   "death": {
+    "date": "1917",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 93,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Married Seth Singleton Cole in 1856.",
+   "notes": null,
+   "sources": [
+    "S68"
+   ]
+  },
+  {
+   "id": "theophilus-harral",
+   "name": "Theophilus Eugene \"Theo\" Harral Sr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1837",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1880-12",
+    "place": "Gonzales Co., Texas"
+   },
+   "fatherId": "whitfield-harral",
+   "motherId": "louisa-hotchkiss",
+   "generation": 7,
+   "ahnentafel": 94,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Married Milly Littlefield on 9 July 1858 in Gonzales County. His grave is marked as a veteran's.",
+   "notes": null,
+   "sources": [
+    "S69"
+   ]
+  },
+  {
+   "id": "milly-littlefield",
+   "name": "Martha Mildred \"Milly\" (Littlefield) Harral",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1844-02-08",
+    "place": "Panola Co., Mississippi"
+   },
+   "death": {
+    "date": "1919-02-18",
+    "place": "Gonzales, Texas"
+   },
+   "fatherId": "fleming-littlefield",
+   "motherId": "mildred-satterwhite",
+   "generation": 7,
+   "ahnentafel": 95,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Mother of 11 and sister of the cattleman George W. Littlefield.",
+   "notes": null,
+   "sources": [
+    "S69",
+    "S70",
+    "S71"
+   ]
+  },
+  {
+   "id": "w-patterson",
+   "name": "W. Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 96,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "James Frank Patterson's father, known only by initials. Two index entries give \"W J\" and \"W. F.\"",
+   "notes": null,
+   "sources": [
+    "S128",
+    "S134"
+   ]
+  },
+  {
+   "id": "w-m-taylor",
+   "name": "Rev. W. M. Taylor",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1840-03-07",
+    "place": null
+   },
+   "death": {
+    "date": "1899-04-12",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 98,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "A minister, buried at Marvins Chapel Cemetery, Pinson, Alabama.",
+   "notes": null,
+   "sources": [
+    "S95",
+    "S124"
+   ]
+  },
+  {
+   "id": "lucinda-wear",
+   "name": "Lucinda (Wear) Taylor",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1842-03-22",
+    "place": null
+   },
+   "death": {
+    "date": "1910-10-01",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": 99,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Buried at Marvins Chapel Cemetery.",
+   "notes": null,
+   "sources": [
+    "S95",
+    "S96",
+    "S124"
+   ]
+  },
+  {
+   "id": "william-thomas-mitchell",
+   "name": "William Thomas Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 100,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Named as James H. Mitchell's father in his death index.",
+   "notes": null,
+   "sources": [
+    "S123",
+    "S135"
+   ]
+  },
+  {
+   "id": "martha-gandy",
+   "name": "Martha (Gandy) Mitchell",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 101,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Named as James H. Mitchell's mother (\"Marthy Gandy\") in his death index.",
+   "notes": null,
+   "sources": [
+    "S123"
+   ]
+  },
+  {
+   "id": "tom-lenoir",
+   "name": "William Thomas \"Tom\" Lenoir",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1835",
+    "place": null
+   },
+   "death": {
+    "date": "1871-01",
+    "place": "Chilton Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 102,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Married Rebecca Latham on 19 December 1861 in Bibb County. Buried at Pilgrim Rest Church Cemetery, Maplesville.",
+   "notes": null,
+   "sources": [
+    "S100",
+    "S125"
+   ]
+  },
+  {
+   "id": "rebecca-latham",
+   "name": "Rebecca (Latham) Lenoir Ross Weaver",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1835",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": {
+    "date": "1893",
+    "place": "Chilton Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 103,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Married three times. The name Latham still turns up in the family today.",
+   "notes": null,
+   "sources": [
+    "S100",
+    "S125"
+   ]
+  },
+  {
+   "id": "merrill-gates",
+   "name": "Merrill Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1821-01-10",
+    "place": "Union Co., Ohio"
+   },
+   "death": {
+    "date": "1890-01-30",
+    "place": null
+   },
+   "fatherId": "simon-gates-sr",
+   "motherId": "catherine-moulton",
+   "generation": 7,
+   "ahnentafel": 106,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Moved from Ohio to Indiana and later to Limestone County, Alabama. Buried at Ardmore.",
+   "notes": null,
+   "sources": [
+    "S101",
+    "S127"
+   ]
+  },
+  {
+   "id": "rachel-hunt",
+   "name": "Rachel (Hunt) Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1829",
+    "place": null
+   },
+   "death": {
+    "date": "1857",
+    "place": "Kosciusko Co., Indiana"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 107,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Mother of Sarah Elizabeth Gates.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "karl-august-boeswetter",
+   "name": "Karl August Boeswetter",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 108,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named on WikiTree with no source.",
+   "notes": null,
+   "sources": [
+    "S94"
+   ]
+  },
+  {
+   "id": "augusta-hircheis",
+   "name": "Augusta (Hircheis) Boeswetter",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 109,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named on WikiTree with no source.",
+   "notes": null,
+   "sources": [
+    "S94"
+   ]
+  },
+  {
+   "id": "antonio-miori",
+   "name": "Antonio Miori",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 128,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as Giacomo's father in the FamilySearch tree; not yet checked.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "maria-ferrari",
+   "name": "Maria (Ferrari) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 129,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as Giacomo's mother in the FamilySearch tree; not yet checked.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "giuseppe-manzana",
+   "name": "Giuseppe Manzana",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 130,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Named as Vittoria's father on her indexed 1826 baptism.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "lucia-benedetti",
+   "name": "Lucia (Benedetti) Manzana",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 131,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Named as Vittoria's mother on her indexed 1826 baptism.",
+   "notes": null,
+   "sources": [
+    "FST"
+   ]
+  },
+  {
+   "id": "dorsey-swindler",
+   "name": "Dorsey P. Swindler",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1790",
+    "place": "Pennsylvania"
+   },
+   "death": {
+    "date": "1828-02-04",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 160,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From a compiled family tree. Married in Pointe Coupee Parish in 1815.",
+   "notes": null,
+   "sources": [
+    "S41"
+   ]
+  },
+  {
+   "id": "elizabeth-mahiers",
+   "name": "Elizabeth (Mahiers) Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1791-04-22",
+    "place": "Baton Rouge (then Spanish West Florida)"
+   },
+   "death": {
+    "date": "1881-03-04",
+    "place": "Baton Rouge, Louisiana"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 161,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From a compiled family tree.",
+   "notes": null,
+   "sources": [
+    "S41",
+    "S1"
+   ]
+  },
+  {
+   "id": "jacques-andre",
+   "name": "Jacques Andre",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1796-12-05",
+    "place": null
+   },
+   "death": {
+    "date": "1831-02-03",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 162,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From a compiled family tree; Louisiana French Creole roots.",
+   "notes": null,
+   "sources": [
+    "S41",
+    "S1"
+   ]
+  },
+  {
+   "id": "elise-bergeron",
+   "name": "Elise (Bergeron) Andre",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1798-11",
+    "place": null
+   },
+   "death": {
+    "date": "1865-02-11",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 163,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From a compiled family tree.",
+   "notes": null,
+   "sources": [
+    "S41",
+    "S1"
+   ]
+  },
+  {
+   "id": "william-richard-wornell",
+   "name": "William Richard Wornell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1789-02-15",
+    "place": "Crab Orchard, Kentucky"
+   },
+   "death": {
+    "date": "1865-12-08",
+    "place": "Hillsboro, Hill Co., Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 166,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "His grave carries a War of 1812 inscription and a Citizen of the Republic of Texas marker.",
+   "notes": null,
+   "sources": [
+    "S47",
+    "S41"
+   ]
+  },
+  {
+   "id": "judith-middleton",
+   "name": "Judith (Middleton) Wornell",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1800",
+    "place": null
+   },
+   "death": {
+    "date": "1855",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 167,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Married William Richard Wornell on 7 May 1818 in Maury County, Tennessee.",
+   "notes": null,
+   "sources": [
+    "S47",
+    "S41"
+   ]
+  },
+  {
+   "id": "william-t-outterside",
+   "name": "William T. Outterside",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1820",
+    "place": "Pennsylvania"
+   },
+   "death": {
+    "date": "1870-11-22",
+    "place": "Galveston, Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 172,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "A tinsmith in Galveston. A newspaper item calls him a Mexican War veteran and a Confederate cavalryman.",
+   "notes": null,
+   "sources": [
+    "S54",
+    "S55",
+    "S56"
+   ]
+  },
+  {
+   "id": "anna-vabel",
+   "name": "Anna (Vabel) Outterside",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1824",
+    "place": null
+   },
+   "death": {
+    "date": "1898",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 173,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Married William T. Outterside in Galveston on 12 June 1847.",
+   "notes": null,
+   "sources": [
+    "S51",
+    "S54",
+    "S55"
+   ]
+  },
+  {
+   "id": "manasseh-michau",
+   "name": "Rev. Manasseh M. Michau",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1823-06-02",
+    "place": "Sumter Co., South Carolina"
+   },
+   "death": {
+    "date": "1900-06-26",
+    "place": "Galveston, Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 174,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "A minister buried at Lakeview Cemetery, Galveston.",
+   "notes": null,
+   "sources": [
+    "S53"
+   ]
+  },
+  {
+   "id": "louisiana-newsom",
+   "name": "Louisiana Floyd (Newsom) Michau",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1865",
+    "place": "Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 175,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Married Manasseh Michau in 1846 in Tallahassee, Florida.",
+   "notes": null,
+   "sources": [
+    "S52",
+    "S53"
+   ]
+  },
+  {
+   "id": "absalom-cole",
+   "name": "Absalom Benjamin \"Abs\" Cole",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1786",
+    "place": null
+   },
+   "death": {
+    "date": "1859",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 184,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From Find a Grave and WikiTree.",
+   "notes": null,
+   "sources": [
+    "S68",
+    "S72"
+   ]
+  },
+  {
+   "id": "polly-bilbo",
+   "name": "Mary Ann \"Polly\" (Bilbo) Cole",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1790",
+    "place": null
+   },
+   "death": {
+    "date": "1873",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 185,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Her family tree reaches French Huguenot refugees in Virginia.",
+   "notes": null,
+   "sources": [
+    "S68",
+    "S72"
+   ]
+  },
+  {
+   "id": "whitfield-harral",
+   "name": "Whitfield Harral",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1818",
+    "place": "Georgia"
+   },
+   "death": {
+    "date": "1901",
+    "place": "Houston, Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 188,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From Find a Grave and WikiTree.",
+   "notes": null,
+   "sources": [
+    "S69",
+    "S72"
+   ]
+  },
+  {
+   "id": "louisa-hotchkiss",
+   "name": "Louisa Graham (Hotchkiss) Harral",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1816",
+    "place": null
+   },
+   "death": {
+    "date": "1854",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 189,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From Find a Grave and WikiTree.",
+   "notes": null,
+   "sources": [
+    "S69",
+    "S72"
+   ]
+  },
+  {
+   "id": "fleming-littlefield",
+   "name": "Fleming Littlefield",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1811",
+    "place": null
+   },
+   "death": {
+    "date": "1853",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 190,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He married Mildred, a widow whose family objected, and in 1850 they moved from Mississippi to a plantation near Belmont, Gonzales County, Texas. Father of George W. Littlefield.",
+   "notes": null,
+   "sources": [
+    "S70",
+    "S71"
+   ]
+  },
+  {
+   "id": "mildred-satterwhite",
+   "name": "Mildred Terrell (Satterwhite) White Littlefield",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1812",
+    "place": null
+   },
+   "death": {
+    "date": "1880",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 191,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Mother of Milly and of George W. Littlefield.",
+   "notes": null,
+   "sources": [
+    "S70",
+    "S71"
+   ]
+  },
+  {
+   "id": "pleasant-wear",
+   "name": "Pleasant D. Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1810-10-20",
+    "place": "Sevier Co., Tennessee"
+   },
+   "death": {
+    "date": "1894-02-27",
+    "place": null
+   },
+   "fatherId": "samuel-wear",
+   "motherId": "sarah-bean",
+   "generation": 8,
+   "ahnentafel": 198,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "His gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren. Buried in the Wear Family Cemetery, Clay, Alabama.",
+   "notes": null,
+   "sources": [
+    "S96"
+   ]
+  },
+  {
+   "id": "rebecca-taylor-wear",
+   "name": "Rebecca (Taylor) Wear",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1813-05-18",
+    "place": null
+   },
+   "death": {
+    "date": "1897-07-03",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 199,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Married Pleasant Wear in 1832.",
+   "notes": null,
+   "sources": [
+    "S96"
+   ]
+  },
+  {
+   "id": "simon-gates-sr",
+   "name": "Simon Robbins Gates Sr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1762",
+    "place": "Stow, Massachusetts"
+   },
+   "death": {
+    "date": "1828",
+    "place": "Union Co., Ohio"
+   },
+   "fatherId": "nathaniel-gates-1712",
+   "motherId": "hannah-robbins",
+   "generation": 8,
+   "ahnentafel": 212,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Probably Merrill Gates's father; the records do not settle it yet.",
+   "notes": null,
+   "sources": [
+    "S101",
+    "S127"
+   ]
+  },
+  {
+   "id": "catherine-moulton",
+   "name": "Catherine (Moulton) Munger Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1781",
+    "place": "Brimfield, Massachusetts"
+   },
+   "death": {
+    "date": "1853",
+    "place": "Kosciusko Co., Indiana"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 213,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Married Simon Gates on 5 February 1820 in Clark County, Ohio.",
+   "notes": null,
+   "sources": [
+    "S101",
+    "S127"
+   ]
+  },
+  {
+   "id": "samuel-wear",
+   "name": "Samuel Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1766-05-25",
+    "place": null,
+    "note": "Birthplace conflict: Bucks Co., Pennsylvania vs Tennessee."
+   },
+   "death": {
+    "date": "1852-03-15",
+    "place": "Clay, Jefferson Co., Alabama"
+   },
+   "fatherId": "john-carrell-wear",
+   "motherId": "nancy-moore",
+   "generation": 9,
+   "ahnentafel": 396,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "A Revolutionary War soldier in the North Carolina militia under Col. John Sevier. A historical marker says he fought at the Battle of Kings Mountain at age 14 and was among the first settlers of Clay, Alabama. A recognized DAR ancestor.",
+   "notes": null,
+   "sources": [
+    "S97"
+   ]
+  },
+  {
+   "id": "sarah-bean",
+   "name": "Sarah \"Sallie\" (Bean) Wear",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1770",
+    "place": null
+   },
+   "death": {
+    "date": "1811",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 397,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Married Samuel Wear on 16 March 1789 in Greene County, Tennessee.",
+   "notes": null,
+   "sources": [
+    "S97"
+   ]
+  },
+  {
+   "id": "nathaniel-gates-1712",
+   "name": "Nathaniel Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1712",
+    "place": "Stow, Massachusetts"
+   },
+   "death": {
+    "date": "1774",
+    "place": "Sharon, Connecticut"
+   },
+   "fatherId": "nathaniel-gates-1675",
+   "motherId": "mary-gibson",
+   "generation": 9,
+   "ahnentafel": 424,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "hannah-robbins",
+   "name": "Hannah (Robbins) Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 425,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "john-carrell-wear",
+   "name": "John Carrell Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1741-01-17",
+    "place": "Bucks Co., Pennsylvania"
+   },
+   "death": {
+    "date": "1835-01-23",
+    "place": "Sevier Co., Tennessee"
+   },
+   "fatherId": "robert-wear",
+   "motherId": "rebecca-carrell",
+   "generation": 10,
+   "ahnentafel": 792,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Find a Grave says he served in the North Carolina militia at the siege of Yorktown.",
+   "notes": null,
+   "sources": [
+    "S98",
+    "S99"
+   ]
+  },
+  {
+   "id": "nancy-moore",
+   "name": "Nancy (Moore) Wear",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1744",
+    "place": null
+   },
+   "death": {
+    "date": "1800",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 793,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From Find a Grave and WikiTree.",
+   "notes": null,
+   "sources": [
+    "S99"
+   ]
+  },
+  {
+   "id": "nathaniel-gates-1675",
+   "name": "Nathaniel Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1675",
+    "place": "Marlborough, Massachusetts"
+   },
+   "death": {
+    "date": "1731",
+    "place": "Stow, Massachusetts"
+   },
+   "fatherId": "stephen-gates-jr",
+   "motherId": "sarah-woodward",
+   "generation": 10,
+   "ahnentafel": 848,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "mary-gibson",
+   "name": "Mary (Gibson) Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 849,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "robert-wear",
+   "name": "Robert Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1715",
+    "place": "County Antrim, Ireland"
+   },
+   "death": {
+    "date": "1790",
+    "place": "Sevier Co., Tennessee"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1584,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Came as a toddler with Scots-Irish settlers to Boston and grew up in Londonderry, New Hampshire, before moving to Pennsylvania and then the Tennessee frontier (Fort Wear).",
+   "notes": null,
+   "sources": [
+    "S98"
+   ]
+  },
+  {
+   "id": "rebecca-carrell",
+   "name": "Rebecca (Carrell) Wear",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1725-05-25",
+    "place": "Bucks Co., Pennsylvania"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1585,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Married Robert Wear in 1742.",
+   "notes": null,
+   "sources": [
+    "S98"
+   ]
+  },
+  {
+   "id": "stephen-gates-jr",
+   "name": "Stephen Gates Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1634",
+    "place": "Hingham, England"
+   },
+   "death": {
+    "date": "1707",
+    "place": "Stow, Massachusetts"
+   },
+   "fatherId": "stephen-gates-sr",
+   "motherId": "ann-neave",
+   "generation": 11,
+   "ahnentafel": 1696,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Came to New England as a child with his parents in 1638.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "sarah-woodward",
+   "name": "Sarah (Woodward) Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1697,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "stephen-gates-sr",
+   "name": "Stephen Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1597-12-26",
+    "place": "Coney Weston, Suffolk, England",
+    "note": "Baptism date."
+   },
+   "death": {
+    "date": "1662",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": "eustace-gates",
+   "motherId": "rose-wright",
+   "generation": 12,
+   "ahnentafel": 3392,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Sailed on the ship Diligent from Hingham, England, and reached Boston on 10 August 1638. Old records say he lost his constable's staff after quarreling with neighbors. The immigrant is well documented in print; the chain of generations down to Merrill Gates is not yet proven.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "ann-neave",
+   "name": "Ann (Neave) Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3393,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Wife of Stephen Gates; came with him in 1638.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "eustace-gates",
+   "name": "Eustace Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1570",
+    "place": null
+   },
+   "death": {
+    "date": "1626",
+    "place": "Coney Weston, Suffolk, England"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6784,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "rose-wright",
+   "name": "Rose (Wright) Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6785,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "From WikiTree.",
+   "notes": null,
+   "sources": [
+    "S101"
+   ]
+  },
+  {
+   "id": "george-w-littlefield",
+   "name": "Maj. George Washington Littlefield",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1842",
+    "place": null
+   },
+   "death": {
+    "date": "1920",
+    "place": null
+   },
+   "fatherId": "fleming-littlefield",
+   "motherId": "mildred-satterwhite",
+   "generation": null,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Milly Littlefield's brother, so he is the kids' 4x-great-granduncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him.",
+   "notes": null,
+   "sources": [
+    "S71"
+   ]
+  },
+  {
+   "id": "john-hardin",
+   "name": "John Hardin",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1836-10",
+    "place": "Ohio"
+   },
+   "death": {
+    "date": "1910",
+    "place": null,
+    "note": "1910 or later."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": null,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Ella's stepfather, not a blood ancestor. A Confederate soldier in the 15th Texas Cavalry who lost an arm.",
+   "notes": null,
+   "sources": [
+    "S45",
+    "S118",
+    "S133"
+   ]
+  }
+ ]
+}

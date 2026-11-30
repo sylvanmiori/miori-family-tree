@@ -1,0 +1,469 @@
+{
+ "note": "Coordinates from Wikipedia (English or Italian) article coordinates. Approximate town-center points, not exact addresses. No living family home addresses are included.",
+ "michele1903Route": {
+  "order": [
+   "mori",
+   "rovereto",
+   "trento",
+   "innsbruck",
+   "basel",
+   "paris",
+   "le-havre",
+   "ellis-island"
+  ],
+  "legs": [
+   {
+    "from": "mori",
+    "to": "rovereto",
+    "mode": "road or local rail",
+    "status": "inference"
+   },
+   {
+    "from": "rovereto",
+    "to": "innsbruck",
+    "mode": "rail (Brenner Railway, opened 1867)",
+    "status": "inference",
+    "via": "trento"
+   },
+   {
+    "from": "innsbruck",
+    "to": "basel",
+    "mode": "rail (Arlberg Railway, opened 1884, then Switzerland)",
+    "status": "inference"
+   },
+   {
+    "from": "basel",
+    "to": "paris",
+    "mode": "rail",
+    "status": "inference"
+   },
+   {
+    "from": "paris",
+    "to": "le-havre",
+    "mode": "rail",
+    "status": "inference"
+   },
+   {
+    "from": "le-havre",
+    "to": "ellis-island",
+    "mode": "steamship La Bretagne (CGT)",
+    "status": "verified-index",
+    "source": "S29"
+   }
+  ],
+  "caveat": "Only the sea leg (Le Havre to New York) is documented for Michele, and only by an index record. The land route is a reconstruction of a common path for Trentino emigrants bound for Le Havre (C10, C13, C19); we do not know which trains he took."
+ },
+ "places": [
+  {
+   "id": "mori",
+   "name": "Mori, Trentino (then Tyrol, Austria; now Italy)",
+   "lat": 45.8513,
+   "lon": 10.9817,
+   "group": "miori",
+   "coordSource": "https://it.wikipedia.org/wiki/Mori_(Italia)",
+   "note": "Michele, Angela, James Louis and Giacomo and Vittoria Miori were baptized at the parish of Santo Stefano here."
+  },
+  {
+   "id": "rovereto",
+   "name": "Rovereto, Trentino",
+   "lat": 45.8833,
+   "lon": 11.0342,
+   "group": "route",
+   "coordSource": "https://it.wikipedia.org/wiki/Rovereto"
+  },
+  {
+   "id": "trento",
+   "name": "Trento, Trentino",
+   "lat": 46.0667,
+   "lon": 11.1167,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Trento"
+  },
+  {
+   "id": "verona",
+   "name": "Verona, Italy",
+   "lat": 45.4386,
+   "lon": 10.9928,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Verona"
+  },
+  {
+   "id": "innsbruck",
+   "name": "Innsbruck, Austria",
+   "lat": 47.2683,
+   "lon": 11.3933,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Innsbruck"
+  },
+  {
+   "id": "basel",
+   "name": "Basel, Switzerland",
+   "lat": 47.5581,
+   "lon": 7.5878,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Basel"
+  },
+  {
+   "id": "paris",
+   "name": "Paris, France",
+   "lat": 48.8567,
+   "lon": 2.3522,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Paris"
+  },
+  {
+   "id": "le-havre",
+   "name": "Le Havre, France",
+   "lat": 49.49,
+   "lon": 0.1,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Le_Havre",
+   "note": "Michele sailed from here on La Bretagne (index record S29)."
+  },
+  {
+   "id": "saint-nazaire",
+   "name": "Saint-Nazaire, France (where La Bretagne was built)",
+   "lat": 47.2736,
+   "lon": -2.2139,
+   "group": "ship",
+   "coordSource": "https://en.wikipedia.org/wiki/Saint-Nazaire",
+   "note": "La Bretagne was built and launched here in 1885."
+  },
+  {
+   "id": "texel",
+   "name": "Texel, Netherlands (where Alesia, ex-La Bretagne, was lost in 1923)",
+   "lat": 53.05,
+   "lon": 4.8,
+   "group": "ship",
+   "coordSource": "https://en.wikipedia.org/wiki/Texel",
+   "note": "Alesia (the former La Bretagne) ran aground here in December 1923 while under tow."
+  },
+  {
+   "id": "ellis-island",
+   "name": "Ellis Island, New York Harbor",
+   "lat": 40.6994,
+   "lon": -74.0397,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Ellis_Island",
+   "note": "Michel Miori landed here on 10 February 1903 (index record S29)."
+  },
+  {
+   "id": "genoa",
+   "name": "Genoa, Italy",
+   "lat": 44.4072,
+   "lon": 8.9339,
+   "group": "route",
+   "coordSource": "https://en.wikipedia.org/wiki/Genoa",
+   "note": "A Michele Miori of Mori, age 44, arrived at New York from Genoa in 1906 (S30); it may be a second trip or another man."
+  },
+  {
+   "id": "victoria-tx",
+   "name": "Victoria, Texas",
+   "lat": 28.8169,
+   "lon": -96.9933,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/Victoria%2C_Texas",
+   "note": "The Miori family was here by the 1910 census; Michele, Angela and James Louis are buried at Catholic Cemetery #2."
+  },
+  {
+   "id": "wharton-tx",
+   "name": "Wharton, Texas",
+   "lat": 29.3117,
+   "lon": -96.1028,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/Wharton%2C_Texas",
+   "note": "Sylvan and Betty Miori married here in 1953; Sylvan coached and ran his business here."
+  },
+  {
+   "id": "houston",
+   "name": "Houston, Texas",
+   "lat": 29.7567,
+   "lon": -95.3653,
+   "group": "family",
+   "coordSource": "https://en.wikipedia.org/wiki/Houston"
+  },
+  {
+   "id": "tomball",
+   "name": "Tomball, Texas",
+   "lat": 30.0972,
+   "lon": -95.6161,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Tomball%2C_Texas"
+  },
+  {
+   "id": "san-antonio",
+   "name": "San Antonio, Texas",
+   "lat": 29.425,
+   "lon": -98.4939,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/San_Antonio"
+  },
+  {
+   "id": "galveston",
+   "name": "Galveston, Texas",
+   "lat": 29.3014,
+   "lon": -94.795,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Galveston%2C_Texas"
+  },
+  {
+   "id": "new-roads",
+   "name": "New Roads, Pointe Coupee Parish, Louisiana",
+   "lat": 30.6958,
+   "lon": -91.4539,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/New_Roads%2C_Louisiana"
+  },
+  {
+   "id": "baton-rouge",
+   "name": "Baton Rouge, Louisiana",
+   "lat": 30.4475,
+   "lon": -91.1786,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Baton_Rouge%2C_Louisiana"
+  },
+  {
+   "id": "cuero",
+   "name": "Cuero, DeWitt County, Texas",
+   "lat": 29.0936,
+   "lon": -97.2911,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Cuero%2C_Texas"
+  },
+  {
+   "id": "corsicana",
+   "name": "Corsicana, Navarro County, Texas",
+   "lat": 32.0981,
+   "lon": -96.4861,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Corsicana%2C_Texas"
+  },
+  {
+   "id": "uvalde",
+   "name": "Uvalde, Texas",
+   "lat": 29.2153,
+   "lon": -99.7781,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Uvalde%2C_Texas"
+  },
+  {
+   "id": "hillsboro",
+   "name": "Hillsboro, Hill County, Texas",
+   "lat": 32.0067,
+   "lon": -97.1244,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Hillsboro%2C_Texas"
+  },
+  {
+   "id": "minden-tx",
+   "name": "Minden, Rusk County, Texas",
+   "lat": 32.0136,
+   "lon": -94.7075,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Minden%2C_Texas"
+  },
+  {
+   "id": "olivia-tx",
+   "name": "Olivia, Calhoun County, Texas",
+   "lat": 28.6386,
+   "lon": -96.4556,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Olivia%2C_Texas"
+  },
+  {
+   "id": "gruver",
+   "name": "Gruver, Hansford County, Texas",
+   "lat": 36.2628,
+   "lon": -101.4056,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Gruver%2C_Texas"
+  },
+  {
+   "id": "goliad",
+   "name": "Goliad, Texas",
+   "lat": 28.6667,
+   "lon": -97.4,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Goliad%2C_Texas"
+  },
+  {
+   "id": "gonzales",
+   "name": "Gonzales, Texas",
+   "lat": 29.5033,
+   "lon": -97.4478,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Gonzales%2C_Texas"
+  },
+  {
+   "id": "huntsville-tx",
+   "name": "Huntsville, Texas",
+   "lat": 30.7222,
+   "lon": -95.5533,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Huntsville%2C_Texas"
+  },
+  {
+   "id": "college-station",
+   "name": "College Station, Texas",
+   "lat": 30.6014,
+   "lon": -96.3144,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/College_Station%2C_Texas"
+  },
+  {
+   "id": "littlefield-tx",
+   "name": "Littlefield, Texas (named for George W. Littlefield)",
+   "lat": 33.9172,
+   "lon": -102.325,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Littlefield%2C_Texas",
+   "note": "Named for George W. Littlefield, brother of the kids' 4x-great-grandmother Milly."
+  },
+  {
+   "id": "selma",
+   "name": "Selma, Alabama",
+   "lat": 32.4164,
+   "lon": -87.0247,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Selma%2C_Alabama"
+  },
+  {
+   "id": "stanton-al",
+   "name": "Stanton, Chilton County, Alabama",
+   "lat": 32.7356,
+   "lon": -86.8994,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Stanton%2C_Alabama"
+  },
+  {
+   "id": "maplesville",
+   "name": "Maplesville, Alabama",
+   "lat": 32.7819,
+   "lon": -86.8755,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Maplesville%2C_Alabama"
+  },
+  {
+   "id": "plantersville",
+   "name": "Plantersville, Alabama",
+   "lat": 32.6567,
+   "lon": -86.9244,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Plantersville%2C_Alabama"
+  },
+  {
+   "id": "denham-springs",
+   "name": "Denham Springs, Louisiana",
+   "lat": 30.4797,
+   "lon": -90.9542,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Denham_Springs%2C_Louisiana"
+  },
+  {
+   "id": "pinson",
+   "name": "Pinson, Jefferson County, Alabama",
+   "lat": 33.6861,
+   "lon": -86.6817,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Pinson%2C_Alabama"
+  },
+  {
+   "id": "clay-al",
+   "name": "Clay, Jefferson County, Alabama",
+   "lat": 33.7097,
+   "lon": -86.62,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Clay%2C_Alabama"
+  },
+  {
+   "id": "kings-mountain",
+   "name": "Kings Mountain battlefield, South Carolina",
+   "lat": 35.1425,
+   "lon": -81.3806,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Battle_of_Kings_Mountain",
+   "note": "Samuel Wear fought here at age 14, per a historical marker."
+  },
+  {
+   "id": "ardmore-al",
+   "name": "Ardmore, Limestone County, Alabama",
+   "lat": 34.9847,
+   "lon": -86.8372,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Ardmore%2C_Alabama"
+  },
+  {
+   "id": "athens-al",
+   "name": "Athens, Limestone County, Alabama",
+   "lat": 34.7597,
+   "lon": -86.9064,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Athens%2C_Alabama"
+  },
+  {
+   "id": "tuscaloosa",
+   "name": "Tuscaloosa, Alabama",
+   "lat": 33.2764,
+   "lon": -87.4694,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Tuscaloosa%2C_Alabama"
+  },
+  {
+   "id": "warsaw-in",
+   "name": "Warsaw, Kosciusko County, Indiana",
+   "lat": 41.2572,
+   "lon": -85.8469,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Warsaw%2C_Indiana"
+  },
+  {
+   "id": "marysville-oh",
+   "name": "Marysville, Union County, Ohio",
+   "lat": 40.2422,
+   "lon": -83.3736,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Marysville%2C_Ohio"
+  },
+  {
+   "id": "stow-ma",
+   "name": "Stow, Massachusetts",
+   "lat": 42.4369,
+   "lon": -71.5061,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Stow%2C_Massachusetts"
+  },
+  {
+   "id": "boston",
+   "name": "Boston, Massachusetts (Stephen Gates arrived 1638)",
+   "lat": 42.3603,
+   "lon": -71.0578,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Boston",
+   "note": "Stephen Gates arrived here on the Diligent in 1638."
+  },
+  {
+   "id": "hingham-norfolk",
+   "name": "Hingham, Norfolk, England",
+   "lat": 52.5791,
+   "lon": 0.9828,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Hingham%2C_Norfolk"
+  },
+  {
+   "id": "coney-weston",
+   "name": "Coney Weston, Suffolk, England",
+   "lat": 52.367,
+   "lon": 0.867,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Coney_Weston"
+  },
+  {
+   "id": "manhattan",
+   "name": "Manhattan, New York City",
+   "lat": 40.7127,
+   "lon": -74.0059,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Manhattan"
+  }
+ ]
+}

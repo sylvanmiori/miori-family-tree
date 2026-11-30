@@ -1,0 +1,1661 @@
+{
+ "note": "S-numbers match the family research file (sources.md). C-numbers are historical-context sources used for the Michele Miori 1903 exhibit. FST is the user-contributed FamilySearch tree as read on 2026-11-29.",
+ "sources": [
+  {
+   "id": "S0",
+   "type": "family research",
+   "kind": "family-provided",
+   "title": "Steven Miori, oral interview, 2026-11-29 onward.",
+   "detail": "Steven Miori, oral interview, 2026-11-29 onward.",
+   "urls": []
+  },
+  {
+   "id": "S1",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "Steven Miori's Ancestry.com \"Miori Family Tree\", horizontal view screenshot, 2026-11-29 (artifacts/ancestry-tree-screenshot-2026-11-29.png). Compiled tree, not a primary...",
+   "detail": "Steven Miori's Ancestry.com \"Miori Family Tree\", horizontal view screenshot, 2026-11-29 (artifacts/ancestry-tree-screenshot-2026-11-29.png). Compiled tree, not a primary record. Blurred names = unaccepted Ancestry hints.",
+   "urls": []
+  },
+  {
+   "id": "S2",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "\"Sylvan Louis Miori\" obituary, Victoria Advocate, published 5 Aug 2014.",
+   "detail": "\"Sylvan Louis Miori\" obituary, Victoria Advocate, published 5 Aug 2014. https://victoriaadvocate.com/2014/08/05/sylvan-louis-miori-2/ (same text also at Matagorda Co. USGenWeb obits: https://www.usgenwebsites.org/TXMatagorda/obits/obits_m7.htm)",
+   "urls": [
+    "https://victoriaadvocate.com/2014/08/05/sylvan-louis-miori-2/",
+    "https://www.usgenwebsites.org/TXMatagorda/obits/obits_m7.htm"
+   ]
+  },
+  {
+   "id": "S3",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "\"Genevieve Lee Miori Hall\" obituary, Victoria Advocate, published 2 Sep 2012.",
+   "detail": "\"Genevieve Lee Miori Hall\" obituary, Victoria Advocate, published 2 Sep 2012. https://victoriaadvocate.com/2012/09/02/genevieve-lee-miori-hall/",
+   "urls": [
+    "https://victoriaadvocate.com/2012/09/02/genevieve-lee-miori-hall/"
+   ]
+  },
+  {
+   "id": "S4",
+   "type": "family research",
+   "kind": "record",
+   "title": "Victoria County, Texas, Births 1927 (transcribed index), USGenWeb Archives, contributed by Gina Heffernan, 2000: \"Miori, Sylvan Louis 8-13-1927 M Vetorina Magnia J. L. Miori\".",
+   "detail": "Victoria County, Texas, Births 1927 (transcribed index), USGenWeb Archives, contributed by Gina Heffernan, 2000: \"Miori, Sylvan Louis 8-13-1927 M Vetorina Magnia J. L. Miori\". http://files.usgwarchives.net/tx/victoria/vitals/births/1927/victob27.txt (seen via search snippet; file timed out on direct fetch 2026-11-29)",
+   "urls": [
+    "http://files.usgwarchives.net/tx/victoria/vitals/births/1927/victob27.txt"
+   ]
+  },
+  {
+   "id": "S5",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 53148631, James Louis Miori (14 Jul 1899 - 20 Dec 1973), Catholic Cemetery #2, Victoria, TX, plot 1-4-4; has headstone photo; links spouses Victorenia...",
+   "detail": "Find a Grave memorial 53148631, James Louis Miori (14 Jul 1899 - 20 Dec 1973), Catholic Cemetery #2, Victoria, TX, plot 1-4-4; has headstone photo; links spouses Victorenia Magnia Miori and Irene Albrecht Miori and 6 children. https://www.findagrave.com/memorial/53148631/james-louis-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/53148631/james-louis-miori"
+   ]
+  },
+  {
+   "id": "S6",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 53148634, Victorenia Magnia Miori (8 Aug 1898 - 3 Apr 1945), Catholic Cemetery #2, plot 1-4-5; headstone photo.",
+   "detail": "Find a Grave memorial 53148634, Victorenia Magnia Miori (8 Aug 1898 - 3 Apr 1945), Catholic Cemetery #2, plot 1-4-5; headstone photo. https://www.findagrave.com/memorial/53148634/victorenia-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/53148634/victorenia-miori"
+   ]
+  },
+  {
+   "id": "S7",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 53148633, Michael \"Mike\" Miori (10 Dec 1862 - 6 Dec 1940, d. Victoria), Catholic Cemetery #2, plot 1-4-10; spouse Angela Dallabona Miori (m. 1885).",
+   "detail": "Find a Grave memorial 53148633, Michael \"Mike\" Miori (10 Dec 1862 - 6 Dec 1940, d. Victoria), Catholic Cemetery #2, plot 1-4-10; spouse Angela Dallabona Miori (m. 1885). https://www.findagrave.com/memorial/53148633/michael-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/53148633/michael-miori"
+   ]
+  },
+  {
+   "id": "S8",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Find a Grave memorial 53148630, Angela Dallabona Miori (3 Jun 1861 Austria - 21 Jul 1949), Catholic Cemetery #2, plot 1-4-11; \"source: obituary\".",
+   "detail": "Find a Grave memorial 53148630, Angela Dallabona Miori (3 Jun 1861 Austria - 21 Jul 1949), Catholic Cemetery #2, plot 1-4-11; \"source: obituary\". https://www.findagrave.com/memorial/53148630/angela-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/53148630/angela-miori"
+   ]
+  },
+  {
+   "id": "S9",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 53148632, Mary Virginia Miori (28 Oct 1929 - 2 Nov 1929, Victoria), Catholic Cemetery #2, plot 1-4-6; parents James Louis and Victorenia.",
+   "detail": "Find a Grave memorial 53148632, Mary Virginia Miori (28 Oct 1929 - 2 Nov 1929, Victoria), Catholic Cemetery #2, plot 1-4-6; parents James Louis and Victorenia. https://www.findagrave.com/memorial/53148632/mary_virginia-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/53148632/mary_virginia-miori"
+   ]
+  },
+  {
+   "id": "S10",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 133645860, Sylvan Louis Miori (13 Aug 1927 Victoria - 29 Jul 2014 Wharton), Resurrection Catholic Cemetery, Victoria.",
+   "detail": "Find a Grave memorial 133645860, Sylvan Louis Miori (13 Aug 1927 Victoria - 29 Jul 2014 Wharton), Resurrection Catholic Cemetery, Victoria. https://www.findagrave.com/memorial/133645860/sylvan-louis-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/133645860/sylvan-louis-miori"
+   ]
+  },
+  {
+   "id": "S11",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 206237009, Betty Brown Miori (1 Oct 1929 Wharton Co. - 10 Apr 2019 Wharton), Resurrection Catholic Cemetery, Victoria; \"Mother of two children, Marsha...",
+   "detail": "Find a Grave memorial 206237009, Betty Brown Miori (1 Oct 1929 Wharton Co. - 10 Apr 2019 Wharton), Resurrection Catholic Cemetery, Victoria; \"Mother of two children, Marsha Miori Breeden Petter and Louis E. Miori\". https://www.findagrave.com/memorial/206237009/betty-miori",
+   "urls": [
+    "https://www.findagrave.com/memorial/206237009/betty-miori"
+   ]
+  },
+  {
+   "id": "S12",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave search results, surname Miori near Victoria, TX (4 pages, viewed 2026-11-29): Joe Miori 15 Mar 1886 - 3 Jun 1963 (plot 10-5-2); Rosie Miori 23 Oct 1888 - 1 Jul...",
+   "detail": "Find a Grave search results, surname Miori near Victoria, TX (4 pages, viewed 2026-11-29): Joe Miori 15 Mar 1886 - 3 Jun 1963 (plot 10-5-2); Rosie Miori 23 Oct 1888 - 1 Jul 1947 (10-5-1); Irene Albrecht Miori 5 Apr 1895 - 5 Jan 1992 (Forest Park Westheimer, Houston); James Michel Miori 7 Aug 1918 - 6 Sep 1982 (Resurrection B-13-2); Reynold S Miori 10 Nov 1920 - 6 May 1986 (B-9-65); Clara Miori Berkman 1925-2019. Also Santino Magnia 1 Nov 1850 - 4 Nov 1935 (plot 10-11-8) and Pauline Magnia 18 Sep 1866 - 25 Jun 1944 (10-11-9). https://www.findagrave.com/memorial/search?lastname=Miori&location=Victoria%2C+Victoria+County%2C+Texas%2C+United+States+of+America and https://www.findagrave.com/memorial/search?lastname=Magnia&location=Victoria%2C+Victoria+County%2C+Texas%2C+United+States+of+America",
+   "urls": [
+    "https://www.findagrave.com/memorial/search?lastname=Miori&location=Victoria%2C+Victoria+County%2C+Texas%2C+United+States+of+America",
+    "https://www.findagrave.com/memorial/search?lastname=Magnia&location=Victoria%2C+Victoria+County%2C+Texas%2C+United+States+of+America"
+   ]
+  },
+  {
+   "id": "S13",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree profile James Louis Miori (Miori-13), compiled, last edited 2018. Cites FamilySearch: 1910 US census, Michael Miori household, JP1 Victoria Co., ED 173 sheet 2A family...",
+   "detail": "WikiTree profile James Louis Miori (Miori-13), compiled, last edited 2018. Cites FamilySearch: 1910 US census, Michael Miori household, JP1 Victoria Co., ED 173 sheet 2A family 19 (ark 1:1:M234-8QW); 1940 census J L Miori household, ED 235-6 sheet 8A family 129 (ark 1:1:K4QW-ZC9); Texas Death Index (ark 1:1:JKMV-MYF); SSDI (ark 1:1:JYY7-QPP). https://www.wikitree.com/wiki/Miori-13",
+   "urls": [
+    "https://www.wikitree.com/wiki/Miori-13"
+   ]
+  },
+  {
+   "id": "S14",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree profile Michael Miori (Miori-31). Cites FamilySearch: Trento diocese baptism, Michele Giovanni Maria Miori, 10 Dec 1862, Santo Stefano, Mori (ark 1:1:XVRL-QF8, FHL...",
+   "detail": "WikiTree profile Michael Miori (Miori-31). Cites FamilySearch: Trento diocese baptism, Michele Giovanni Maria Miori, 10 Dec 1862, Santo Stefano, Mori (ark 1:1:XVRL-QF8, FHL film 1,329,942); \"New York Passenger Arrival Lists (Ellis Island)\", Michel Miori, 1903 (ark 1:1:JFPD-GMC); Texas Deaths, Mike Miori, 6 Dec 1940, cert. 57960 (ark 1:1:K39S-27P); 1940 census Mike Miori, ED 235-6 sheet 8A family 130 (ark 1:1:K4QW-ZC4). https://www.wikitree.com/wiki/Miori-31",
+   "urls": [
+    "https://www.wikitree.com/wiki/Miori-31"
+   ]
+  },
+  {
+   "id": "S15",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree profile Giacomo Giovanni Miori (Miori-34), b. 14 Jul 1899 Santo Stefano, Mori; cites Trento diocese baptism, father Michele Miori, baptized 16 Jul 1899 (ark...",
+   "detail": "WikiTree profile Giacomo Giovanni Miori (Miori-34), b. 14 Jul 1899 Santo Stefano, Mori; cites Trento diocese baptism, father Michele Miori, baptized 16 Jul 1899 (ark 1:1:XVRP-MQC). Appears to be an unmerged duplicate of Miori-13. https://www.wikitree.com/wiki/Miori-34",
+   "urls": [
+    "https://www.wikitree.com/wiki/Miori-34"
+   ]
+  },
+  {
+   "id": "S16",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree sibling profiles: Giuseppe Giacomo \"Joe\" Miori (Miori-3 and duplicate Miori-33; cites baptism ark 1:1:XVRG-Z8T, Ellis Island \"Giuseppe Miori, 1910\" ark 1:1:JJD1-6M8,...",
+   "detail": "WikiTree sibling profiles: Giuseppe Giacomo \"Joe\" Miori (Miori-3 and duplicate Miori-33; cites baptism ark 1:1:XVRG-Z8T, Ellis Island \"Giuseppe Miori, 1910\" ark 1:1:JJD1-6M8, Texas death cert. 38805 naming father Michael, ark 1:1:KSBX-L9L); Mary (Miori) Rossi (Miori-32; Texas death cert. 39442, 29 Dec 1920, father Mike Miori, ark 1:1:K36M-VYD); Giovanni Silvio (Miori-36); Agnese Rosalia (Miori-37); hub list https://www.wikitree.com/genealogy/MIORI . https://www.wikitree.com/wiki/Miori-3 , https://www.wikitree.com/wiki/Miori-32",
+   "urls": [
+    "https://www.wikitree.com/genealogy/MIORI",
+    "https://www.wikitree.com/wiki/Miori-3",
+    "https://www.wikitree.com/wiki/Miori-32"
+   ]
+  },
+  {
+   "id": "S17",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree profile Angelina \"Angela\" (Dallabona) Miori (Dallabona-1).",
+   "detail": "WikiTree profile Angelina \"Angela\" (Dallabona) Miori (Dallabona-1). https://www.wikitree.com/wiki/Dallabona-1",
+   "urls": [
+    "https://www.wikitree.com/wiki/Dallabona-1"
+   ]
+  },
+  {
+   "id": "S18",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree profile Victorina (Magnia) Miori (Magnia-6), b. 8 Aug 1898 Texas. Cites 1900 US census, \"Victorina Magna\" in household of \"Santin Magna\", JP1 Victoria Co., ED 85 sheet...",
+   "detail": "WikiTree profile Victorina (Magnia) Miori (Magnia-6), b. 8 Aug 1898 Texas. Cites 1900 US census, \"Victorina Magna\" in household of \"Santin Magna\", JP1 Victoria Co., ED 85 sheet 22A family 387 (ark 1:1:M35J-Z5D); 1910 census Santino Magnia, ED 173 sheet 3B family 58 (ark 1:1:M234-GXM). https://www.wikitree.com/wiki/Magnia-6",
+   "urls": [
+    "https://www.wikitree.com/wiki/Magnia-6"
+   ]
+  },
+  {
+   "id": "S19",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree Magnia family: Rosie (Magnia) Miori (Magnia-2, b. 23 Oct 1888 Texas, wife of Joe Miori; Texas death cert. 28275); Santino Magnia (Magnia-3); Mary (Magnia) Rossi...",
+   "detail": "WikiTree Magnia family: Rosie (Magnia) Miori (Magnia-2, b. 23 Oct 1888 Texas, wife of Joe Miori; Texas death cert. 28275); Santino Magnia (Magnia-3); Mary (Magnia) Rossi (Magnia-4, b. 1891 Victoria Co., wife of Edward P. Rossi; death cert. 4538 names father Santino Magnia); Theresa (Magnia) Sisti (Magnia-5, b. 1885 Italy; death cert. 47228 names father Santino Magnia). https://www.wikitree.com/wiki/Magnia-2 , https://www.wikitree.com/wiki/Magnia-3 , https://www.wikitree.com/wiki/Magnia-4 , https://www.wikitree.com/wiki/Magnia-5",
+   "urls": [
+    "https://www.wikitree.com/wiki/Magnia-2",
+    "https://www.wikitree.com/wiki/Magnia-3",
+    "https://www.wikitree.com/wiki/Magnia-4",
+    "https://www.wikitree.com/wiki/Magnia-5"
+   ]
+  },
+  {
+   "id": "S20",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree children of James Louis Miori: James Michael (Miori-14; Texas birth cert. 38018, 7 Jul 1918, ark 1:1:X22G-XBD); Reynold Samuel (Miori-15; birth cert. 63760, 10 Nov...",
+   "detail": "WikiTree children of James Louis Miori: James Michael (Miori-14; Texas birth cert. 38018, 7 Jul 1918, ark 1:1:X22G-XBD); Reynold Samuel (Miori-15; birth cert. 63760, 10 Nov 1920; m. Coleen Blackwell 9 Jan 1971); Sylvan Louis (Miori-16; birth cert. 57364, 13 Aug 1927, ark 1:1:VH89-RJD; 1940 census line 9 family 129); Genevieve Lee (Miori-17); Clara (Miori-18). https://www.wikitree.com/wiki/Miori-14 (and -15, -16, -17, -18)",
+   "urls": [
+    "https://www.wikitree.com/wiki/Miori-14"
+   ]
+  },
+  {
+   "id": "S21",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree profile Betty Seward (Brown) Miori (Miori-20). Cites \"Texas, County Marriage Records, 1837-1965\", Sylvan Louis Miori and Betty Seward Brown, 18 Jun 1953, Wharton Co....",
+   "detail": "WikiTree profile Betty Seward (Brown) Miori (Miori-20). Cites \"Texas, County Marriage Records, 1837-1965\", Sylvan Louis Miori and Betty Seward Brown, 18 Jun 1953, Wharton Co. (ark 1:1:K61V-XC4, FHL film 4,395,698). https://www.wikitree.com/wiki/Miori-20",
+   "urls": [
+    "https://www.wikitree.com/wiki/Miori-20"
+   ]
+  },
+  {
+   "id": "S22",
+   "type": "family research",
+   "kind": "record",
+   "title": "SSDI transcription at locateancestors.com: JAMES MIORI, SSN issued TX (466-), b. 14 Jul 1899, d. Dec 1973, last residence 77901 Victoria; JAMES MIORI b. 7 Aug 1918 d. Sep 1982;...",
+   "detail": "SSDI transcription at locateancestors.com: JAMES MIORI, SSN issued TX (466-), b. 14 Jul 1899, d. Dec 1973, last residence 77901 Victoria; JAMES MIORI b. 7 Aug 1918 d. Sep 1982; REYNOLD MIORI b. 10 Nov 1920 d. May 1986. https://www.locateancestors.com/miori/",
+   "urls": [
+    "https://www.locateancestors.com/miori/"
+   ]
+  },
+  {
+   "id": "S23",
+   "type": "family research",
+   "kind": "record",
+   "title": "Clara Miori Berkman death notice, b. 11 Jul 1925, d. 21 Dec 2019 Victoria (Rosewood Funeral Home).",
+   "detail": "Clara Miori Berkman death notice, b. 11 Jul 1925, d. 21 Dec 2019 Victoria (Rosewood Funeral Home). https://obituariesonthenet.com/index.php?abc=B&pg=397090&st=TX ; https://www.mcadamsfuneralflorist.com/Obituaries/Clara-Miori-Berkman",
+   "urls": [
+    "https://obituariesonthenet.com/index.php?abc=B&pg=397090&st=TX",
+    "https://www.mcadamsfuneralflorist.com/Obituaries/Clara-Miori-Berkman"
+   ]
+  },
+  {
+   "id": "S24",
+   "type": "family research",
+   "kind": "record",
+   "title": "Valentine J. Belfiglio, \"Italians,\" Handbook of Texas Online (TSHA).",
+   "detail": "Valentine J. Belfiglio, \"Italians,\" Handbook of Texas Online (TSHA). https://www.tshaonline.org/handbook/entries/italians",
+   "urls": [
+    "https://www.tshaonline.org/handbook/entries/italians"
+   ]
+  },
+  {
+   "id": "S25",
+   "type": "family research",
+   "kind": "record",
+   "title": "Nati in Trentino (1815-1923), free index of Trentino parish baptism registers, Provincia autonoma di Trento.",
+   "detail": "Nati in Trentino (1815-1923), free index of Trentino parish baptism registers, Provincia autonoma di Trento. https://www.natitrentino.mondotrentino.net/ . Queried directly 2026-11-29; CSV exports saved in sources/natitrentino_*.csv. Key rows (all parish \"Mori - S. Stefano\", comune Mori): Giacomo Giovanni Miori, b. 14/07/1899, father Michele, mother Angela Dallabona; siblings with same parents: Giuseppe Giacomo Maria 15/03/1886, Maria Vittoria Anna 12/09/1887 (mother written \"Dalla Bona\"), Giovanni Davide Giacomo 02/03/1892, Silvio Antonio Maria 24/09/1893, Luigi Giacomo 25/10/1895, Giovanni Silvio 13/02/1898, Agnese Rosalia 02/10/1901. Michele Giovanni Maria Miori b. 09/12/1862, father Giacomo, mother Vittoria Manzana; 12 other children of Giacomo Miori and Vittoria Manzana 1849-1872.",
+   "urls": [
+    "https://www.natitrentino.mondotrentino.net/"
+   ]
+  },
+  {
+   "id": "S26",
+   "type": "family research",
+   "kind": "record",
+   "title": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household.",
+   "detail": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household. https://www.familysearch.org/ark:/61903/1:1:M234-8QW (Angelina ...M234-8Q4; James ...M234-8QH). Joe Miori household sheet 4A: https://www.familysearch.org/ark:/61903/1:1:M234-GX4",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M234-8QW",
+    "https://www.familysearch.org/ark:/61903/1:1:M234-GX4"
+   ]
+  },
+  {
+   "id": "S27",
+   "type": "family research",
+   "kind": "record",
+   "title": "United States Census, 1930, Precinct 1, Victoria Co., TX, sheet 9B line 79 (NARA T626 film 2405), indexed \"Muori\": Jim L household.",
+   "detail": "United States Census, 1930, Precinct 1, Victoria Co., TX, sheet 9B line 79 (NARA T626 film 2405), indexed \"Muori\": Jim L household. https://www.familysearch.org/ark:/61903/1:1:H22J-QT2 ; Mike Muori household https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:H22J-QT2",
+    "https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z"
+   ]
+  },
+  {
+   "id": "S28",
+   "type": "family research",
+   "kind": "record",
+   "title": "Texas County Marriage Records: Jim Miori & Victoria Magnia, 23 Nov 1917, Victoria Co.",
+   "detail": "Texas County Marriage Records: Jim Miori & Victoria Magnia, 23 Nov 1917, Victoria Co. https://www.familysearch.org/ark:/61903/1:1:Q2ZY-G2BG",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q2ZY-G2BG"
+   ]
+  },
+  {
+   "id": "S29",
+   "type": "family research",
+   "kind": "record",
+   "title": "NY Passenger Arrival Lists (Ellis Island): Michel Miori, 10 Feb 1903, La Bretagne from Havre, age 41, married, residence Mori, \"Austria, Italian\".",
+   "detail": "NY Passenger Arrival Lists (Ellis Island): Michel Miori, 10 Feb 1903, La Bretagne from Havre, age 41, married, residence Mori, \"Austria, Italian\". https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC"
+   ]
+  },
+  {
+   "id": "S30",
+   "type": "family research",
+   "kind": "record",
+   "title": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori (age fits less well; possibly return trip or other man).",
+   "detail": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori (age fits less well; possibly return trip or other man). https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM"
+   ]
+  },
+  {
+   "id": "S31",
+   "type": "family research",
+   "kind": "record",
+   "title": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\".",
+   "detail": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\". https://www.familysearch.org/ark:/61903/1:1:K39S-27P",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K39S-27P"
+   ]
+  },
+  {
+   "id": "S32",
+   "type": "family research",
+   "kind": "record",
+   "title": "Baptism of Michele Giovanni Maria Miori, b. 9 Dec 1862, bapt. 10 Dec 1862, Santo Stefano, Mori; father Giacomo Melchiorre Miori, mother Vittoria Manzana; p.158. Italia, Trento,...",
+   "detail": "Baptism of Michele Giovanni Maria Miori, b. 9 Dec 1862, bapt. 10 Dec 1862, Santo Stefano, Mori; father Giacomo Melchiorre Miori, mother Vittoria Manzana; p.158. Italia, Trento, Diocesi di Trento, Registri Parrocchiali 1548-1937. https://www.familysearch.org/ark:/61903/1:1:XVRL-QF8 (attached in FS tree to GL9S-K6R, likely duplicate of GQFC-P35).",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XVRL-QF8"
+   ]
+  },
+  {
+   "id": "S33",
+   "type": "family research",
+   "kind": "record",
+   "title": "Steven's FamilySearch person: PJJG-1SY",
+   "detail": "Steven's FamilySearch person: PJJG-1SY https://www.familysearch.org/en/tree/person/details/PJJG-1SY (no parents attached).",
+   "urls": [
+    "https://www.familysearch.org/en/tree/person/details/PJJG-1SY"
+   ]
+  },
+  {
+   "id": "S34",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "\"E.J. Swindler\" (Edgar Joseph Swindler Jr., 26 Jul 1929 - 3 Mar 2023) obituary, Allen Dave Funeral Homes. Names parents Edgar Joseph and Edwina Swindler; wife Marilyn Dulin (m....",
+   "detail": "\"E.J. Swindler\" (Edgar Joseph Swindler Jr., 26 Jul 1929 - 3 Mar 2023) obituary, Allen Dave Funeral Homes. Names parents Edgar Joseph and Edwina Swindler; wife Marilyn Dulin (m. San Antonio 1952); daughter \"Michelle Miori and husband Louis\". https://www.allendave.com/obituaries/ej-swindler (also https://www.allendave.com/obituary/edgar-swindler)",
+   "urls": [
+    "https://www.allendave.com/obituaries/ej-swindler",
+    "https://www.allendave.com/obituary/edgar-swindler"
+   ]
+  },
+  {
+   "id": "S35",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "\"Marilyn Swindler\" obituary, The Huntsville Item, published 6 Jan 2009. b. 30 Jan 1933 San Antonio \"to parents S.E. and Mildred Dulin\"; d. 2 Jan 2009 College Station; names...",
+   "detail": "\"Marilyn Swindler\" obituary, The Huntsville Item, published 6 Jan 2009. b. 30 Jan 1933 San Antonio \"to parents S.E. and Mildred Dulin\"; d. 2 Jan 2009 College Station; names daughter \"Michelle Miori and husband Louis\"; pallbearers include grandson Steven Miori. https://obituaries.itemonline.com/obituary/marilyn-swindler-741866562 ; https://www.itemonline.com/obituaries/marilyn-swindler/article_4be1eee7-0e67-57ad-82eb-1985fdea446d.html",
+   "urls": [
+    "https://obituaries.itemonline.com/obituary/marilyn-swindler-741866562",
+    "https://www.itemonline.com/obituaries/marilyn-swindler/article_4be1eee7-0e67-57ad-82eb-1985fdea446d.html"
+   ]
+  },
+  {
+   "id": "S36",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 55632231, Marilyn Dulin Swindler (30 Jan 1933 - 2 Jan 2009), Oakwood Cemetery (Mayes Addition), Huntsville, Walker Co., TX; parents linked as Robert...",
+   "detail": "Find a Grave memorial 55632231, Marilyn Dulin Swindler (30 Jan 1933 - 2 Jan 2009), Oakwood Cemetery (Mayes Addition), Huntsville, Walker Co., TX; parents linked as Robert Dacosta Dulin and Mildred Elizabeth Cole Dulin; manager is a first cousin (David Holford). https://www.findagrave.com/memorial/55632231/marilyn-swindler",
+   "urls": [
+    "https://www.findagrave.com/memorial/55632231/marilyn-swindler"
+   ]
+  },
+  {
+   "id": "S37",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 124263495, Edgar Joseph Swindler Sr. (1 Jul 1900 - 18 Sep 1954, San Antonio), Mission Burial Park South, Sec 9A Lot 351 Sp 2. Bio abstracts Texas death...",
+   "detail": "Find a Grave memorial 124263495, Edgar Joseph Swindler Sr. (1 Jul 1900 - 18 Sep 1954, San Antonio), Mission Burial Park South, Sec 9A Lot 351 Sp 2. Bio abstracts Texas death cert. 42672: father \"James A Swindler\", mother \"Mary Ellen Fortner\", informant Edwina B Swindler; children Dorothy May Swindler Tidwell, Gerald Swindler, Edgar Joseph Jr. Links parents James Merrill Swindler + Grace Ella Hardin Swindler. https://www.findagrave.com/memorial/124263495/edgar-joseph-swindler",
+   "urls": [
+    "https://www.findagrave.com/memorial/124263495/edgar-joseph-swindler"
+   ]
+  },
+  {
+   "id": "S38",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 124263358, Edwina Besse Rudwick Swindler (26 May 1904 - 29 Oct 1973, San Antonio), Mission Burial Park South, Sec 9A Lot 351 Sp 1. Bio abstracts Texas...",
+   "detail": "Find a Grave memorial 124263358, Edwina Besse Rudwick Swindler (26 May 1904 - 29 Oct 1973, San Antonio), Mission Burial Park South, Sec 9A Lot 351 Sp 1. Bio abstracts Texas death certificate: father Arthur Rudwick, mother \"Juanita O Ou??side\", informant Gerald A Swindler (son). https://www.findagrave.com/memorial/124263358/edwina-besse-swindler",
+   "urls": [
+    "https://www.findagrave.com/memorial/124263358/edwina-besse-swindler"
+   ]
+  },
+  {
+   "id": "S39",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 96713957, James Merrill Swindler (31 Mar 1853 Pointe Coupee Parish, LA - 26 Nov 1930 Bexar Co., TX), Saint Mary's Catholic Cemetery, San Antonio, Plot 51...",
+   "detail": "Find a Grave memorial 96713957, James Merrill Swindler (31 Mar 1853 Pointe Coupee Parish, LA - 26 Nov 1930 Bexar Co., TX), Saint Mary's Catholic Cemetery, San Antonio, Plot 51 St. Mark; spouse Grace Ella Hardin (m. 1876); 11 children listed incl. Edgar Joseph Sr. https://www.findagrave.com/memorial/96713957/james-merrill-swindler",
+   "urls": [
+    "https://www.findagrave.com/memorial/96713957/james-merrill-swindler"
+   ]
+  },
+  {
+   "id": "S40",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 96714870, Grace Ella Hardin Swindler (6 Jan 1860 DeWitt Co. - 15 Nov 1929 San Antonio), Saint Mary's Catholic Cemetery, Plot 51; parents linked John...",
+   "detail": "Find a Grave memorial 96714870, Grace Ella Hardin Swindler (6 Jan 1860 DeWitt Co. - 15 Nov 1929 San Antonio), Saint Mary's Catholic Cemetery, Plot 51; parents linked John Hardin (1836-1910) + Martha Wornell Hardin; half-sibling Virginia Alice Hardin Boyd. https://www.findagrave.com/memorial/96714870/grace-ella-swindler",
+   "urls": [
+    "https://www.findagrave.com/memorial/96714870/grace-ella-swindler"
+   ]
+  },
+  {
+   "id": "S41",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "Hayden & Allied Families online database (TNG; compiled, based on \"Family Genealogy Database, James H. Wichman, 2002\" plus Ancestry census/death-cert citations). Compiled tree,...",
+   "detail": "Hayden & Allied Families online database (TNG; compiled, based on \"Family Genealogy Database, James H. Wichman, 2002\" plus Ancestry census/death-cert citations). Compiled tree, hints only. Pages used: Edgar Joseph Swindler https://hayden.org/genealogy/getperson.php?personID=I36090730875&tree=tree1 ; pedigree https://hayden.org/genealogy/pedigree.php?personID=I36090730875&tree=tree1&generations=8&display=textonly ; James Dorsey Swindler (with 1850/1860 census notes) https://www.hayden.org/genealogy/getperson.php?personID=I36090731369&tree=tree1 ; family F2015 https://hayden.org/genealogy/familygroup.php?familyID=F2015&tree=tree1 ; family F1425 (Dorsey P. Swindler + Elizabeth Mahiers) http://hayden.org/genealogy/familygroup.php?familyID=F1425&tree=tree1 ; \"Nancy Ella Carter\" https://www.hayden.org/genealogy/getperson.php?personID=I36090730308&tree=tree1 ; Martha Isabelle Wornell https://www.hayden.org/genealogy/getperson.php?personID=I36090730876&tree=tree1 ; Juanita Orleana Outerside https://www.hayden.org/genealogy/getperson.php?personID=I36090730023&tree=tree1",
+   "urls": [
+    "https://hayden.org/genealogy/getperson.php?personID=I36090730875&tree=tree1",
+    "https://hayden.org/genealogy/pedigree.php?personID=I36090730875&tree=tree1&generations=8&display=textonly",
+    "https://www.hayden.org/genealogy/getperson.php?personID=I36090731369&tree=tree1",
+    "https://hayden.org/genealogy/familygroup.php?familyID=F2015&tree=tree1",
+    "http://hayden.org/genealogy/familygroup.php?familyID=F1425&tree=tree1",
+    "https://www.hayden.org/genealogy/getperson.php?personID=I36090730308&tree=tree1",
+    "https://www.hayden.org/genealogy/getperson.php?personID=I36090730876&tree=tree1",
+    "https://www.hayden.org/genealogy/getperson.php?personID=I36090730023&tree=tree1"
+   ]
+  },
+  {
+   "id": "S42",
+   "type": "family research",
+   "kind": "record",
+   "title": "1860 US census, Pointe Coupee Parish, LA (NARA M653 roll 414), page 22 of USGenWeb transcription (enumerated 11 Jun 1860, Waterloo PO, sheet 766; transcribed by Cynthia Mayeux...",
+   "detail": "1860 US census, Pointe Coupee Parish, LA (NARA M653 roll 414), page 22 of USGenWeb transcription (enumerated 11 Jun 1860, Waterloo PO, sheet 766; transcribed by Cynthia Mayeux 2001): dwelling 221/family 251 Swindler, J. D. 45 M carpenter; Coralie 36; Eugene 18; Josephine 16; Bernard 13; Alexandre 11; Meril 8; Hermince 5; Celia 3; Alida 1; all b. Louisiana. https://web.archive.org/web/2020/http://files.usgwarchives.net/la/pointecoupee/census/1860/pg00022.txt (copy: sources/usgenweb_1860_pointecoupee_p22_swindler.txt)",
+   "urls": [
+    "https://web.archive.org/web/2020/http://files.usgwarchives.net/la/pointecoupee/census/1860/pg00022.txt"
+   ]
+  },
+  {
+   "id": "S43",
+   "type": "family research",
+   "kind": "record",
+   "title": "1810 US census, Pointe Coupee, USGenWeb transcription: heads of household John Swindler, Joseph Andre, Pierre Bergeron (counts only).",
+   "detail": "1810 US census, Pointe Coupee, USGenWeb transcription: heads of household John Swindler, Joseph Andre, Pierre Bergeron (counts only). https://web.archive.org/web/2022/http://files.usgwarchives.net/la/pointecoupee/census/1810poin.txt",
+   "urls": [
+    "https://web.archive.org/web/2022/http://files.usgwarchives.net/la/pointecoupee/census/1810poin.txt"
+   ]
+  },
+  {
+   "id": "S44",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree: James Merrill Swindler (Swindler-184, no parents attached; sources only Find a Grave; links FamilySearch L7GN-3NK); Grace Ella (Hardin) Swindler (Hardin-5135; m. 26...",
+   "detail": "WikiTree: James Merrill Swindler (Swindler-184, no parents attached; sources only Find a Grave; links FamilySearch L7GN-3NK); Grace Ella (Hardin) Swindler (Hardin-5135; m. 26 Oct 1876 DeWitt Co.; FS L44S-PXN), parents Hardin-4676 + Wornell-234; ancestors pulled via api.wikitree.com getAncestors 2026-11-29 (copy: sources/wikitree_hardin-5135_ancestors_2026-11-29.txt). https://www.wikitree.com/wiki/Swindler-184 ; https://www.wikitree.com/wiki/Hardin-5135",
+   "urls": [
+    "https://www.wikitree.com/wiki/Swindler-184",
+    "https://www.wikitree.com/wiki/Hardin-5135"
+   ]
+  },
+  {
+   "id": "S45",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 216488914, John Hardin (Oct 1836 Ohio - 1910 Uvalde Co.), burial unknown; Veteran; \"15th Cavalry Regiment Texas - report on battle fought 1 Sep 1864 at...",
+   "detail": "Find a Grave memorial 216488914, John Hardin (Oct 1836 Ohio - 1910 Uvalde Co.), burial unknown; Veteran; \"15th Cavalry Regiment Texas - report on battle fought 1 Sep 1864 at Jonesboro, GA. Lost an arm in the war.\" Spouse Leah Louisa Lansford (m. 1858); children Grace Ella, Virginia Alice, Alvin Crockett, Walter Green. https://www.findagrave.com/memorial/216488914/john-hardin",
+   "urls": [
+    "https://www.findagrave.com/memorial/216488914/john-hardin"
+   ]
+  },
+  {
+   "id": "S46",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 67306340, Martha Wornell Hardin (16 Jul 1840 - 30 Jan 1908), Uvalde Cemetery; parents William Richard Wornell + Judith Middleton Wornell; children Grace...",
+   "detail": "Find a Grave memorial 67306340, Martha Wornell Hardin (16 Jul 1840 - 30 Jan 1908), Uvalde Cemetery; parents William Richard Wornell + Judith Middleton Wornell; children Grace Ella, Alvin Crockett, Madeline \"Lena\" Hardin Fortner, Walter Green. https://www.findagrave.com/memorial/67306340/martha-hardin",
+   "urls": [
+    "https://www.findagrave.com/memorial/67306340/martha-hardin"
+   ]
+  },
+  {
+   "id": "S47",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 39933176, William Richard Wornell (15 Feb 1789 Crab Orchard, Lincoln Co., KY - 8 Dec 1865 Hillsboro, Hill Co., TX), Hickey Cemetery; inscription \"US Army...",
+   "detail": "Find a Grave memorial 39933176, William Richard Wornell (15 Feb 1789 Crab Orchard, Lincoln Co., KY - 8 Dec 1865 Hillsboro, Hill Co., TX), Hickey Cemetery; inscription \"US Army War of 1812\"; bronze marker \"Citizen of the Republic of Texas 1836-1846\"; wife Judith Middleton (1800-1855); 10 children listed. https://www.findagrave.com/memorial/39933176/william-richard-wornell",
+   "urls": [
+    "https://www.findagrave.com/memorial/39933176/william-richard-wornell"
+   ]
+  },
+  {
+   "id": "S48",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 29354414, Leah Louisa Lansford Hardin (13 Nov 1838 - 7 Apr 1903), Kansas Cemetery, Delaware Co., OK; spouse John Hardin (m. 1858); child Virginia Alice...",
+   "detail": "Find a Grave memorial 29354414, Leah Louisa Lansford Hardin (13 Nov 1838 - 7 Apr 1903), Kansas Cemetery, Delaware Co., OK; spouse John Hardin (m. 1858); child Virginia Alice Hardin Boyd. https://www.findagrave.com/memorial/29354414/leah-louisa-hardin",
+   "urls": [
+    "https://www.findagrave.com/memorial/29354414/leah-louisa-hardin"
+   ]
+  },
+  {
+   "id": "S49",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 18270660, Arthur Rudwick (11 Apr 1869 Clough, County Antrim, Ireland - 21 May 1915 San Antonio), Mission Burial Park South, Sec 5 Oakview Garden;...",
+   "detail": "Find a Grave memorial 18270660, Arthur Rudwick (11 Apr 1869 Clough, County Antrim, Ireland - 21 May 1915 San Antonio), Mission Burial Park South, Sec 5 Oakview Garden; inscription \"Dad\"; children Eugene Arthur, Lurella Corie Hay, Thomas Wallan, Edwina Besse Swindler. https://www.findagrave.com/memorial/18270660/arthur-rudwick",
+   "urls": [
+    "https://www.findagrave.com/memorial/18270660/arthur-rudwick"
+   ]
+  },
+  {
+   "id": "S50",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 18270661, Wanetta Orleana Outterside Rudwick (14 Feb 1879 Galveston Co. - 21 Nov 1974 San Antonio), Mission Burial Park South; inscription \"Ne Ne\";...",
+   "detail": "Find a Grave memorial 18270661, Wanetta Orleana Outterside Rudwick (14 Feb 1879 Galveston Co. - 21 Nov 1974 San Antonio), Mission Burial Park South; inscription \"Ne Ne\"; parents Edward S Outterside + Carrie A. Micheau Deats. https://www.findagrave.com/memorial/18270661/wanetta-orleana-rudwick",
+   "urls": [
+    "https://www.findagrave.com/memorial/18270661/wanetta-orleana-rudwick"
+   ]
+  },
+  {
+   "id": "S51",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 132259858, Edward S Outterside (1847 - 20 Oct 1891), Lakeview Cemetery, Galveston; \"Cemetery Records moved from Laredo Tx 3-4-1892\"; parents William T...",
+   "detail": "Find a Grave memorial 132259858, Edward S Outterside (1847 - 20 Oct 1891), Lakeview Cemetery, Galveston; \"Cemetery Records moved from Laredo Tx 3-4-1892\"; parents William T Outterside + Anne Vabel; spouse Carrie A. Micheau (m. 1875). https://www.findagrave.com/memorial/132259858/edward-s-outterside",
+   "urls": [
+    "https://www.findagrave.com/memorial/132259858/edward-s-outterside"
+   ]
+  },
+  {
+   "id": "S52",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 18270662, Carrie A. Micheau Deats (Sep 1855 Florida - 4 Mar 1928 San Antonio, burial date), Mission Burial Park South; bio: father M. M. Micheau, mother...",
+   "detail": "Find a Grave memorial 18270662, Carrie A. Micheau Deats (Sep 1855 Florida - 4 Mar 1928 San Antonio, burial date), Mission Burial Park South; bio: father M. M. Micheau, mother Louisiana Floyd Newsome; spouses Edward S Outterside (m. 1875), Wallen Sparkman Deats (m. 1892); inscription \"Auntie\". https://www.findagrave.com/memorial/18270662/carrie-a-deats",
+   "urls": [
+    "https://www.findagrave.com/memorial/18270662/carrie-a-deats"
+   ]
+  },
+  {
+   "id": "S53",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 307774578, Rev Manasseh M. Michau (2 Jun 1823 Sumter Co., SC - 26 Jun 1900 Galveston), Lakeview Cemetery; m. Louisiana Floyd Newsom 1846 Tallahassee, FL;...",
+   "detail": "Find a Grave memorial 307774578, Rev Manasseh M. Michau (2 Jun 1823 Sumter Co., SC - 26 Jun 1900 Galveston), Lakeview Cemetery; m. Louisiana Floyd Newsom 1846 Tallahassee, FL; father linked CPT Jacob Frances Michau (1785-1826). https://www.findagrave.com/memorial/307774578/manasseh-m-michau",
+   "urls": [
+    "https://www.findagrave.com/memorial/307774578/manasseh-m-michau"
+   ]
+  },
+  {
+   "id": "S54",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 126282084, William T Outterside (1820 - 22 Nov 1870), Old City Cemetery, Galveston; \"Mexican War & Second Texas Cavalry, CSA (The Galveston Daily News,...",
+   "detail": "Find a Grave memorial 126282084, William T Outterside (1820 - 22 Nov 1870), Old City Cemetery, Galveston; \"Mexican War & Second Texas Cavalry, CSA (The Galveston Daily News, June 7, 1888)\"; wife Anne Vabel; sons Edward S, Thomas Ralph, Andrew Jackson, George W. https://www.findagrave.com/memorial/126282084/william-t-outterside",
+   "urls": [
+    "https://www.findagrave.com/memorial/126282084/william-t-outterside"
+   ]
+  },
+  {
+   "id": "S55",
+   "type": "family research",
+   "kind": "record",
+   "title": "Galveston County TXGenWeb Marriage Index \"O\": OUTTERSIDE JUANITA O x RUDWICK ARTHUR 1897-04-13 book N p.157; OUTTERSIDE WM. T x VABEL ANNA 1847-06-12 book A p.93; OUTTERSIDE...",
+   "detail": "Galveston County TXGenWeb Marriage Index \"O\": OUTTERSIDE JUANITA O x RUDWICK ARTHUR 1897-04-13 book N p.157; OUTTERSIDE WM. T x VABEL ANNA 1847-06-12 book A p.93; OUTTERSIDE CARRIE A MRS x DEATS WALLEN 1892-12-17 book K p.449. https://www.txgalveston.nmarchives.com/marriage/marriage-o.htm (copy: sources/galveston_marriage_index_outterside.txt)",
+   "urls": [
+    "https://www.txgalveston.nmarchives.com/marriage/marriage-o.htm"
+   ]
+  },
+  {
+   "id": "S56",
+   "type": "family research",
+   "kind": "record",
+   "title": "1870 US census, Galveston Ward 3 (M593 roll 1586 p. 269, dwelling 599/639): Wm. Outterside, 51, tin plate worker, b. Pennsylvania (abstract in William J. Hill Texas Artisans...",
+   "detail": "1870 US census, Galveston Ward 3 (M593 roll 1586 p. 269, dwelling 599/639): Wm. Outterside, 51, tin plate worker, b. Pennsylvania (abstract in William J. Hill Texas Artisans and Artists Archive, MFAH). https://texasartisans.mfah.org/digital/collection/p15939coll9/id/28747/",
+   "urls": [
+    "https://texasartisans.mfah.org/digital/collection/p15939coll9/id/28747/"
+   ]
+  },
+  {
+   "id": "S57",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 137626433, Robert Dacosta Dulin (21 Jul 1890 Minden, Rusk Co. - 13 Jul 1956 San Antonio), unmarked grave, Gruver Cemetery, Hansford Co.; note: his Texas...",
+   "detail": "Find a Grave memorial 137626433, Robert Dacosta Dulin (21 Jul 1890 Minden, Rusk Co. - 13 Jul 1956 San Antonio), unmarked grave, Gruver Cemetery, Hansford Co.; note: his Texas death certificate gives Gruver burial; family in Hansford Co. in 1930 census; mother Jessie Mattie Evans \"who married Dr Robert Duff Dulin\". https://www.findagrave.com/memorial/137626433/robert-dacosta-dulin",
+   "urls": [
+    "https://www.findagrave.com/memorial/137626433/robert-dacosta-dulin"
+   ]
+  },
+  {
+   "id": "S58",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 80828471, Mildred Elizabeth Cole Dulin (28 Oct 1896 Texas - 17 Dec 1975 Victoria, TX), Glendale Cemetery, Goliad, Range D Blk 5 Lot 2 Site 11; \"Spouse:...",
+   "detail": "Find a Grave memorial 80828471, Mildred Elizabeth Cole Dulin (28 Oct 1896 Texas - 17 Dec 1975 Victoria, TX), Glendale Cemetery, Goliad, Range D Blk 5 Lot 2 Site 11; \"Spouse: Robert Dacorta Dulin. Marriage: Sep. 1, 1915 in Calhoun County, Texas\"; parents Seth Emmett Cole + Georgia Harral Cole; children Seth Emmett \"Gus\", James Robert, Marilyn. https://www.findagrave.com/memorial/80828471/mildred-elizabeth-dulin",
+   "urls": [
+    "https://www.findagrave.com/memorial/80828471/mildred-elizabeth-dulin"
+   ]
+  },
+  {
+   "id": "S59",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 101263010, Seth Emmett \"Gus\" Dulin (3 Sep 1916 - 17 Aug 1997), Oakwood Cemetery, Refugio; mother Mildred Elizabeth Cole Dulin; siblings James Robert, Marilyn.",
+   "detail": "Find a Grave memorial 101263010, Seth Emmett \"Gus\" Dulin (3 Sep 1916 - 17 Aug 1997), Oakwood Cemetery, Refugio; mother Mildred Elizabeth Cole Dulin; siblings James Robert, Marilyn. https://www.findagrave.com/memorial/101263010/seth-emmett-dulin",
+   "urls": [
+    "https://www.findagrave.com/memorial/101263010/seth-emmett-dulin"
+   ]
+  },
+  {
+   "id": "S60",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 51519975, Dr Robert Duff Dulin (1859 Rusk Co. - 1904 Olivia, Calhoun Co.), Olivia Cemetery; father Daniel Dulin; spouse Jessie Evans Dulin; children...",
+   "detail": "Find a Grave memorial 51519975, Dr Robert Duff Dulin (1859 Rusk Co. - 1904 Olivia, Calhoun Co.), Olivia Cemetery; father Daniel Dulin; spouse Jessie Evans Dulin; children Blondell Oma, Robert Dacosta. https://www.findagrave.com/memorial/51519975/robert-duff-dulin",
+   "urls": [
+    "https://www.findagrave.com/memorial/51519975/robert-duff-dulin"
+   ]
+  },
+  {
+   "id": "S61",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 44435249, Jessie Evans Dulin (1863-1946), Gruver Cemetery, Hansford Co.; spouse Dr Robert Duff Dulin.",
+   "detail": "Find a Grave memorial 44435249, Jessie Evans Dulin (1863-1946), Gruver Cemetery, Hansford Co.; spouse Dr Robert Duff Dulin. https://www.findagrave.com/memorial/44435249/jessie-dulin",
+   "urls": [
+    "https://www.findagrave.com/memorial/44435249/jessie-dulin"
+   ]
+  },
+  {
+   "id": "S62",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 154013419, Daniel Dulin (1823 SC - 1887 Miller Co., AR), Pine Grove Cumberland Presbyterian Cemetery, Pinehill, Rusk Co.; headstone \"CO H 19 TEXAS INF...",
+   "detail": "Find a Grave memorial 154013419, Daniel Dulin (1823 SC - 1887 Miller Co., AR), Pine Grove Cumberland Presbyterian Cemetery, Pinehill, Rusk Co.; headstone \"CO H 19 TEXAS INF CONFEDERATE STATES ARMY\"; children incl. Dr Robert Duff Dulin. https://www.findagrave.com/memorial/154013419/daniel-dulin",
+   "urls": [
+    "https://www.findagrave.com/memorial/154013419/daniel-dulin"
+   ]
+  },
+  {
+   "id": "S63",
+   "type": "family research",
+   "kind": "record",
+   "title": "Kay Nichols, \"DULIN IN RUSK CO TX,\" Genealogy.com Dulin forum, 11 Oct 2001: John J. Dulin b. Carroll Co., GA 20 Oct 1849, eldest son of Daniel and Dorcas (McCall) Dulin.",
+   "detail": "Kay Nichols, \"DULIN IN RUSK CO TX,\" Genealogy.com Dulin forum, 11 Oct 2001: John J. Dulin b. Carroll Co., GA 20 Oct 1849, eldest son of Daniel and Dorcas (McCall) Dulin. https://www.genealogy.com/forum/surnames/topics/dulin/282/",
+   "urls": [
+    "https://www.genealogy.com/forum/surnames/topics/dulin/282/"
+   ]
+  },
+  {
+   "id": "S64",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "Ancestry public \"Genealogy Records\" index (compiled from member trees): Robert Dacosta Dulin b. 21 Jul 1890 Minden, Rusk; d. 13 Jul 1956 San Antonio; parents Robert Duff Dulin...",
+   "detail": "Ancestry public \"Genealogy Records\" index (compiled from member trees): Robert Dacosta Dulin b. 21 Jul 1890 Minden, Rusk; d. 13 Jul 1956 San Antonio; parents Robert Duff Dulin + Jessie Mattie Evans. Robert Duff Dulin b. 23 Oct 1859 JP7 Rusk Co.; d. 17 Nov 1904 Olivia; parents Daniel Dulin + Dorcas Ann McCall. https://www.ancestry.com/genealogy/records/results?firstName=robert&lastName=dulin",
+   "urls": [
+    "https://www.ancestry.com/genealogy/records/results?firstName=robert&lastName=dulin"
+   ]
+  },
+  {
+   "id": "S65",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree Robert Dacosta Dulin (Dulin-318), no parents attached (checked via API 2026-11-29).",
+   "detail": "WikiTree Robert Dacosta Dulin (Dulin-318), no parents attached (checked via API 2026-11-29). https://www.wikitree.com/wiki/Dulin-318",
+   "urls": [
+    "https://www.wikitree.com/wiki/Dulin-318"
+   ]
+  },
+  {
+   "id": "S66",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 76746138, Seth Emmett Cole (16 Nov 1864 Texas - 14 Apr 1944 Goliad), Glendale Cemetery, Goliad; parents Seth Singleton Cole + Hulda E. Simmons; spouse...",
+   "detail": "Find a Grave memorial 76746138, Seth Emmett Cole (16 Nov 1864 Texas - 14 Apr 1944 Goliad), Glendale Cemetery, Goliad; parents Seth Singleton Cole + Hulda E. Simmons; spouse Georgia Harral; children incl. Mildred Elizabeth Cole Dulin, George Littlefield Cole. https://www.findagrave.com/memorial/76746138/seth-emmett-cole",
+   "urls": [
+    "https://www.findagrave.com/memorial/76746138/seth-emmett-cole"
+   ]
+  },
+  {
+   "id": "S67",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 80827890, Georgia Harral Cole (18 Oct 1872 Gonzales Co. - 18 Jul 1930 Goliad), Glendale Cemetery; parents Theophilus Eugene Harral Sr + Martha Mildred...",
+   "detail": "Find a Grave memorial 80827890, Georgia Harral Cole (18 Oct 1872 Gonzales Co. - 18 Jul 1930 Goliad), Glendale Cemetery; parents Theophilus Eugene Harral Sr + Martha Mildred \"Milly\" Littlefield Harral; sister Sarah Elisabeth Harral Duggan. https://www.findagrave.com/memorial/80827890/georgia-cole",
+   "urls": [
+    "https://www.findagrave.com/memorial/80827890/georgia-cole"
+   ]
+  },
+  {
+   "id": "S68",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 72168971, Seth Singleton Cole (3 May 1833 - 20 Sep 1908 Olivia), Red Bluff Cemetery, Vanderbilt, Jackson Co.; Veteran; stone \"FATHER\"; children Emma 1862,...",
+   "detail": "Find a Grave memorial 72168971, Seth Singleton Cole (3 May 1833 - 20 Sep 1908 Olivia), Red Bluff Cemetery, Vanderbilt, Jackson Co.; Veteran; stone \"FATHER\"; children Emma 1862, Seth E. 1864, Dewitt 1870, Lola 1874, John 1876, Jacob L. 1878, Ira 1880; parents Absalom Benjamin Cole + Mary Ann \"Polly\" Bilbo; spouse Hulda E. Simmons (m. 1856). https://www.findagrave.com/memorial/72168971/seth-singleton-cole",
+   "urls": [
+    "https://www.findagrave.com/memorial/72168971/seth-singleton-cole"
+   ]
+  },
+  {
+   "id": "S69",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 20484886, Theophilus Eugene \"Theo\" Harral Sr. (1837 TN - Dec 1880 Gonzales Co.), Gonzales Masonic Cemetery Lot 138 sp 8; Veteran; son of Whitfield Harral...",
+   "detail": "Find a Grave memorial 20484886, Theophilus Eugene \"Theo\" Harral Sr. (1837 TN - Dec 1880 Gonzales Co.), Gonzales Masonic Cemetery Lot 138 sp 8; Veteran; son of Whitfield Harral + Louisa Graham Hotchkiss; m. Martha Mildred Littlefield 9 Jul 1858 Gonzales Co.; children incl. Georgia [Harral] Cole and Sarah Elizabeth [Harral] Duggan. https://www.findagrave.com/memorial/20484886/theophilus-eugene-harral",
+   "urls": [
+    "https://www.findagrave.com/memorial/20484886/theophilus-eugene-harral"
+   ]
+  },
+  {
+   "id": "S70",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 20484961, Martha Mildred \"Milly\" Littlefield Harral (8 Feb 1844 Panola Co., MS - 18 Feb 1919 Gonzales), Gonzales Masonic Cemetery; father Fleming...",
+   "detail": "Find a Grave memorial 20484961, Martha Mildred \"Milly\" Littlefield Harral (8 Feb 1844 Panola Co., MS - 18 Feb 1919 Gonzales), Gonzales Masonic Cemetery; father Fleming Littlefield, mother Mildred Terrell Satterwhite White Littlefield; brother George Washington Littlefield (1842-1920). https://www.findagrave.com/memorial/20484961/martha-mildred-harral",
+   "urls": [
+    "https://www.findagrave.com/memorial/20484961/martha-mildred-harral"
+   ]
+  },
+  {
+   "id": "S71",
+   "type": "family research",
+   "kind": "record",
+   "title": "David B. Gracy, \"Littlefield, George Washington,\" Handbook of Texas Online (TSHA), rev. 1995: son of Fleming and Mildred Terrell (Satterwhite) White Littlefield, b. Panola Co.,...",
+   "detail": "David B. Gracy, \"Littlefield, George Washington,\" Handbook of Texas Online (TSHA), rev. 1995: son of Fleming and Mildred Terrell (Satterwhite) White Littlefield, b. Panola Co., MS 21 Jun 1842; family moved to Texas 1850, plantation near Belmont, Gonzales Co.; Fleming d. 1853; Terry's Texas Rangers; UT regent; \"Arthur Pope Duggan (husband of niece Sallie Elisabeth Harral)\". https://www.tshaonline.org/handbook/entries/littlefield-george-washington",
+   "urls": [
+    "https://www.tshaonline.org/handbook/entries/littlefield-george-washington"
+   ]
+  },
+  {
+   "id": "S72",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree Mildred Elizabeth (Cole) Dulin (Cole-21840) ancestors, api.wikitree.com getAncestors depth 10, 212 profiles, pulled 2026-11-29 (copy:...",
+   "detail": "WikiTree Mildred Elizabeth (Cole) Dulin (Cole-21840) ancestors, api.wikitree.com getAncestors depth 10, 212 profiles, pulled 2026-11-29 (copy: sources/wikitree_cole-21840_ancestors_2026-11-29.txt); Seth Singleton Cole (Cole-5398) bio cites only Find a Grave and a private family collection. Compiled tree, hints only. https://www.wikitree.com/wiki/Cole-21840 ; https://www.wikitree.com/wiki/Cole-5398",
+   "urls": [
+    "https://www.wikitree.com/wiki/Cole-21840",
+    "https://www.wikitree.com/wiki/Cole-5398"
+   ]
+  },
+  {
+   "id": "S73",
+   "type": "family research",
+   "kind": "record",
+   "title": "W. T. Block, \"Jefferson County's Role During the Texas Revolution\" (Beaumont Enterprise 1974/1984),",
+   "detail": "W. T. Block, \"Jefferson County's Role During the Texas Revolution\" (Beaumont Enterprise 1974/1984), http://wtblock.org/texas1.htm ; and W. T. Block, A History of Jefferson County, Texas, ch. V (TXGenWeb), https://www.txgenwebcounties.org/jefferson/Jefferson_County_Information/County_History_Book/Jefferson_County_History/Chapter05.htm : John Cole and David Cole settled east of the Neches 1828; John Cole named 1835 to pick the seat of justice; David Cole and James Cole of Old Jefferson in Logan's company at San Jacinto.",
+   "urls": [
+    "http://wtblock.org/texas1.htm",
+    "https://www.txgenwebcounties.org/jefferson/Jefferson_County_Information/County_History_Book/Jefferson_County_History/Chapter05.htm"
+   ]
+  },
+  {
+   "id": "S74",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "spiers.net \"Genealogy Data Page 3631\": Costa Dulin, spouse Mildred Elizabeth Cole (1896-1975), her parents Seth Emmett Cole + Georgia Harral. Compiled.",
+   "detail": "spiers.net \"Genealogy Data Page 3631\": Costa Dulin, spouse Mildred Elizabeth Cole (1896-1975), her parents Seth Emmett Cole + Georgia Harral. Compiled. http://www.spiers.net/mstree/ef_3630.htm",
+   "urls": [
+    "http://www.spiers.net/mstree/ef_3630.htm"
+   ]
+  },
+  {
+   "id": "S75",
+   "type": "family research",
+   "kind": "record",
+   "title": "Roberta Dulin Stewart, The Dulin Family in America (Ann Arbor, 1961), full text at Internet Archive. Searched 2026-11-29 for Daniel/Dorcas/McCall/Rusk/Robert Duff/Costa: no...",
+   "detail": "Roberta Dulin Stewart, The Dulin Family in America (Ann Arbor, 1961), full text at Internet Archive. Searched 2026-11-29 for Daniel/Dorcas/McCall/Rusk/Robert Duff/Costa: no match for this Rusk Co. TX line (negative search). https://archive.org/stream/dulinfamilyiname00stew/dulinfamilyiname00stew_djvu.txt",
+   "urls": [
+    "https://archive.org/stream/dulinfamilyiname00stew/dulinfamilyiname00stew_djvu.txt"
+   ]
+  },
+  {
+   "id": "S76",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Obituary, James Garland \"Nick\" Patterson, The News Courier (Athens, AL), published 1 Nov 2017.",
+   "detail": "Obituary, James Garland \"Nick\" Patterson, The News Courier (Athens, AL), published 1 Nov 2017. https://obituaries.enewscourier.com/obituary/james-patterson-995751461",
+   "urls": [
+    "https://obituaries.enewscourier.com/obituary/james-patterson-995751461"
+   ]
+  },
+  {
+   "id": "S77",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Find a Grave memorial 184806849, James Garland \"Nick\" Patterson (1931-2017), Germantown Cemetery, Thach, AL; full Spry Funeral Home obituary in bio; family links.",
+   "detail": "Find a Grave memorial 184806849, James Garland \"Nick\" Patterson (1931-2017), Germantown Cemetery, Thach, AL; full Spry Funeral Home obituary in bio; family links. https://www.findagrave.com/memorial/184806849",
+   "urls": [
+    "https://www.findagrave.com/memorial/184806849"
+   ]
+  },
+  {
+   "id": "S78",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Obituary, Cora Bauer Patterson, Quad Cities Daily, 2 Dec 2024.",
+   "detail": "Obituary, Cora Bauer Patterson, Quad Cities Daily, 2 Dec 2024. https://quadcitiesdaily.com/cora-bauer-patterson/",
+   "urls": [
+    "https://quadcitiesdaily.com/cora-bauer-patterson/"
+   ]
+  },
+  {
+   "id": "S79",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Find a Grave memorial 276977190, Cora Belle Bauer Patterson (1930-2024), Germantown Cemetery; obituary in bio; family links.",
+   "detail": "Find a Grave memorial 276977190, Cora Belle Bauer Patterson (1930-2024), Germantown Cemetery; obituary in bio; family links. https://www.findagrave.com/memorial/276977190",
+   "urls": [
+    "https://www.findagrave.com/memorial/276977190"
+   ]
+  },
+  {
+   "id": "S80",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 125956897, James Garland \"Jim\" Patterson Jr. (3 Aug 1954 - 6 Mar 2014), Klein Memorial Park, Tomball, TX.",
+   "detail": "Find a Grave memorial 125956897, James Garland \"Jim\" Patterson Jr. (3 Aug 1954 - 6 Mar 2014), Klein Memorial Park, Tomball, TX. https://www.findagrave.com/memorial/125956897",
+   "urls": [
+    "https://www.findagrave.com/memorial/125956897"
+   ]
+  },
+  {
+   "id": "S81",
+   "type": "family research",
+   "kind": "record",
+   "title": "Limestone Co., AL Probate Court, Estate of James G. Patterson Sr. a/k/a James Garland Patterson, case 32-224: Notice of Hearing (News Courier, Dec 2021) naming heirs Justin...",
+   "detail": "Limestone Co., AL Probate Court, Estate of James G. Patterson Sr. a/k/a James Garland Patterson, case 32-224: Notice of Hearing (News Courier, Dec 2021) naming heirs Justin Thomas Patterson, Jaime Rebecca Cochran, Emmalie Joy Miori, https://marketplace.enewscourier.com/athens-al/public-notices/probate-court-the-state-of-ala/AC1E0369163f41713EC2ES1DFC0D ; Notice to File Claims (letters 25 Jan 2022, William Aaron Patterson PR), https://marketplace.enewscourier.com/athens-al/public-notices/in-the-probate-court-for-limes/AC1E0369163f4186D9rgID48993A",
+   "urls": [
+    "https://marketplace.enewscourier.com/athens-al/public-notices/probate-court-the-state-of-ala/AC1E0369163f41713EC2ES1DFC0D",
+    "https://marketplace.enewscourier.com/athens-al/public-notices/in-the-probate-court-for-limes/AC1E0369163f4186D9rgID48993A"
+   ]
+  },
+  {
+   "id": "S82",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 92458487, William Ernest Patterson (5 Oct 1896 - 24 Jun 1986), Alpine Baptist Church Cemetery.",
+   "detail": "Find a Grave memorial 92458487, William Ernest Patterson (5 Oct 1896 - 24 Jun 1986), Alpine Baptist Church Cemetery. https://www.findagrave.com/memorial/92458487",
+   "urls": [
+    "https://www.findagrave.com/memorial/92458487"
+   ]
+  },
+  {
+   "id": "S83",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 92458524, Margaret Altha Mitchell Patterson (6 Oct 1902 Stanton - 16 Jun 1985), Alpine Baptist Church Cemetery.",
+   "detail": "Find a Grave memorial 92458524, Margaret Altha Mitchell Patterson (6 Oct 1902 Stanton - 16 Jun 1985), Alpine Baptist Church Cemetery. https://www.findagrave.com/memorial/92458524",
+   "urls": [
+    "https://www.findagrave.com/memorial/92458524"
+   ]
+  },
+  {
+   "id": "S84",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 35670840, James Frank Patterson (22 Apr 1868 Jefferson Co., AL - 6 Sep 1962 Denham Springs, LA), Plantersville Christian Cemetery.",
+   "detail": "Find a Grave memorial 35670840, James Frank Patterson (22 Apr 1868 Jefferson Co., AL - 6 Sep 1962 Denham Springs, LA), Plantersville Christian Cemetery. https://www.findagrave.com/memorial/35670840",
+   "urls": [
+    "https://www.findagrave.com/memorial/35670840"
+   ]
+  },
+  {
+   "id": "S85",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 35670837, Lillie Alice Taylor Patterson (27 Jul 1874 - 11 Jul 1943).",
+   "detail": "Find a Grave memorial 35670837, Lillie Alice Taylor Patterson (27 Jul 1874 - 11 Jul 1943). https://www.findagrave.com/memorial/35670837",
+   "urls": [
+    "https://www.findagrave.com/memorial/35670837"
+   ]
+  },
+  {
+   "id": "S86",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 136960142, James H. Mitchell (25 Feb 1855 - 1 Mar 1919), Ebenezer Baptist Church Cemetery, Stanton, AL.",
+   "detail": "Find a Grave memorial 136960142, James H. Mitchell (25 Feb 1855 - 1 Mar 1919), Ebenezer Baptist Church Cemetery, Stanton, AL. https://www.findagrave.com/memorial/136960142",
+   "urls": [
+    "https://www.findagrave.com/memorial/136960142"
+   ]
+  },
+  {
+   "id": "S87",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 136960124, Lula Rivers Lenoir Mitchell (1865 - 21 Mar 1932).",
+   "detail": "Find a Grave memorial 136960124, Lula Rivers Lenoir Mitchell (1865 - 21 Mar 1932). https://www.findagrave.com/memorial/136960124",
+   "urls": [
+    "https://www.findagrave.com/memorial/136960124"
+   ]
+  },
+  {
+   "id": "S88",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 23548982, Fredrick Aron Bauer (21 Nov 1886 - 28 Apr 1939), Germantown Cemetery.",
+   "detail": "Find a Grave memorial 23548982, Fredrick Aron Bauer (21 Nov 1886 - 28 Apr 1939), Germantown Cemetery. https://www.findagrave.com/memorial/23548982",
+   "urls": [
+    "https://www.findagrave.com/memorial/23548982"
+   ]
+  },
+  {
+   "id": "S89",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Find a Grave memorial 23548984, Emma Boesswetter Bauer (19 Jul 1895 - 24 Nov 1979), with transcribed News Courier obituary of 27 Nov 1979.",
+   "detail": "Find a Grave memorial 23548984, Emma Boesswetter Bauer (19 Jul 1895 - 24 Nov 1979), with transcribed News Courier obituary of 27 Nov 1979. https://www.findagrave.com/memorial/23548984",
+   "urls": [
+    "https://www.findagrave.com/memorial/23548984"
+   ]
+  },
+  {
+   "id": "S90",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 23549345, Frederick A. Bauer (13 Apr 1848 Germany - 30 Apr 1903).",
+   "detail": "Find a Grave memorial 23549345, Frederick A. Bauer (13 Apr 1848 Germany - 30 Apr 1903). https://www.findagrave.com/memorial/23549345",
+   "urls": [
+    "https://www.findagrave.com/memorial/23549345"
+   ]
+  },
+  {
+   "id": "S91",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 23549148, Elizabeth Gates Bauer (15 May 1857 - 11 Jan 1907).",
+   "detail": "Find a Grave memorial 23549148, Elizabeth Gates Bauer (15 May 1857 - 11 Jan 1907). https://www.findagrave.com/memorial/23549148",
+   "urls": [
+    "https://www.findagrave.com/memorial/23549148"
+   ]
+  },
+  {
+   "id": "S92",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 23549081, Adolph Boesswetter (9 May 1858 Germany - 17 Oct 1940 Athens, AL).",
+   "detail": "Find a Grave memorial 23549081, Adolph Boesswetter (9 May 1858 Germany - 17 Oct 1940 Athens, AL). https://www.findagrave.com/memorial/23549081",
+   "urls": [
+    "https://www.findagrave.com/memorial/23549081"
+   ]
+  },
+  {
+   "id": "S93",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 23549078, Ida John Boesswetter (21 Jan 1860 Germany - 22 Jan 1929).",
+   "detail": "Find a Grave memorial 23549078, Ida John Boesswetter (21 Jan 1860 Germany - 22 Jan 1929). https://www.findagrave.com/memorial/23549078",
+   "urls": [
+    "https://www.findagrave.com/memorial/23549078"
+   ]
+  },
+  {
+   "id": "S94",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree Boeswetter-12 (Adolph), Boeswetter-18 (Emma), John-2058 (Ida), Bauer-4543 (Frederick Aron). Cites FamilySearch indexes: NYC marriage Adolf Boeswetter & Ida John 30 Jul...",
+   "detail": "WikiTree Boeswetter-12 (Adolph), Boeswetter-18 (Emma), John-2058 (Ida), Bauer-4543 (Frederick Aron). Cites FamilySearch indexes: NYC marriage Adolf Boeswetter & Ida John 30 Jul 1883 (ark 1:1:24S7-VL7); Alabama Deaths, Ida Boeswetter 22 Jan 1929, ref. 2793 (ark 1:1:JK3D-XHS); SSDI Emma Bauer Nov 1979 (ark 1:1:JYLZ-PTY). https://www.wikitree.com/wiki/Boeswetter-12 , https://www.wikitree.com/wiki/Boeswetter-18 , https://www.wikitree.com/wiki/John-2058",
+   "urls": [
+    "https://www.wikitree.com/wiki/Boeswetter-12",
+    "https://www.wikitree.com/wiki/Boeswetter-18",
+    "https://www.wikitree.com/wiki/John-2058"
+   ]
+  },
+  {
+   "id": "S95",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials 58619763 (Rev. W M Taylor, 1840-1899) and 58619753 (Lucinda Wear Taylor, 1842-1910), Marvins Chapel Cemetery, Pinson, AL.",
+   "detail": "Find a Grave memorials 58619763 (Rev. W M Taylor, 1840-1899) and 58619753 (Lucinda Wear Taylor, 1842-1910), Marvins Chapel Cemetery, Pinson, AL. https://www.findagrave.com/memorial/58619763 , https://www.findagrave.com/memorial/58619753",
+   "urls": [
+    "https://www.findagrave.com/memorial/58619763",
+    "https://www.findagrave.com/memorial/58619753"
+   ]
+  },
+  {
+   "id": "S96",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials 56620706 (Pleasent D Wear, 1810-1894) and 56620718 (Rebeca Taylor Wear, 1813-1897), Wear Family Cemetery, with headstone epitaphs.",
+   "detail": "Find a Grave memorials 56620706 (Pleasent D Wear, 1810-1894) and 56620718 (Rebeca Taylor Wear, 1813-1897), Wear Family Cemetery, with headstone epitaphs. https://www.findagrave.com/memorial/56620706 , https://www.findagrave.com/memorial/56620718",
+   "urls": [
+    "https://www.findagrave.com/memorial/56620706",
+    "https://www.findagrave.com/memorial/56620718"
+   ]
+  },
+  {
+   "id": "S97",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "Samuel Wear (1766-1852): Find a Grave 56620750 (DAR marker text)",
+   "detail": "Samuel Wear (1766-1852): Find a Grave 56620750 (DAR marker text) https://www.findagrave.com/memorial/56620750 ; WikiTree Wear-47 (DAR A202393, Kings Mountain, Wear Cemetery historical marker, TN marriage index ark 1:1:XZ72-B83) https://www.wikitree.com/wiki/Wear-47",
+   "urls": [
+    "https://www.findagrave.com/memorial/56620750",
+    "https://www.wikitree.com/wiki/Wear-47"
+   ]
+  },
+  {
+   "id": "S98",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials 7876377 (John Carrell Wear, 1741-1835), 7871959 (Robert Wear, c.1715-1790, bio), 7871960 (Rebecca Carrell Wear), 220587676 (Sarah \"Sallie\" Bean Wear).",
+   "detail": "Find a Grave memorials 7876377 (John Carrell Wear, 1741-1835), 7871959 (Robert Wear, c.1715-1790, bio), 7871960 (Rebecca Carrell Wear), 220587676 (Sarah \"Sallie\" Bean Wear). https://www.findagrave.com/memorial/7876377 , https://www.findagrave.com/memorial/7871959 , https://www.findagrave.com/memorial/7871960 , https://www.findagrave.com/memorial/220587676",
+   "urls": [
+    "https://www.findagrave.com/memorial/7876377",
+    "https://www.findagrave.com/memorial/7871959",
+    "https://www.findagrave.com/memorial/7871960",
+    "https://www.findagrave.com/memorial/220587676"
+   ]
+  },
+  {
+   "id": "S99",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree API ancestors of Wear-47 (Weir, Carrell, Dungan, Latham, VanKirk, Moore lines), read 2026-11-29. Hints only.",
+   "detail": "WikiTree API ancestors of Wear-47 (Weir, Carrell, Dungan, Latham, VanKirk, Moore lines), read 2026-11-29. Hints only. https://api.wikitree.com/api.php?action=getAncestors&key=Wear-47&depth=6",
+   "urls": [
+    "https://api.wikitree.com/api.php?action=getAncestors&key=Wear-47&depth=6"
+   ]
+  },
+  {
+   "id": "S100",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials 112783862 (William Thomas \"Tom\" Lenoir, 1835-1871) and 112783718 (Rebecca Latham Weaver, 1835-1893), Pilgrim Rest Church Cemetery, Maplesville, AL.",
+   "detail": "Find a Grave memorials 112783862 (William Thomas \"Tom\" Lenoir, 1835-1871) and 112783718 (Rebecca Latham Weaver, 1835-1893), Pilgrim Rest Church Cemetery, Maplesville, AL. https://www.findagrave.com/memorial/112783862 , https://www.findagrave.com/memorial/112783718",
+   "urls": [
+    "https://www.findagrave.com/memorial/112783862",
+    "https://www.findagrave.com/memorial/112783718"
+   ]
+  },
+  {
+   "id": "S101",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "WikiTree Gates line: Gates-3956 (Sarah Elizabeth), Gates-3951 (Merrill), Gates-3961, Gates-3962 (Simon Sr.; Ohio marriage index XDFC-PBM), Gates-3963, Gates-127, Gates-35,...",
+   "detail": "WikiTree Gates line: Gates-3956 (Sarah Elizabeth), Gates-3951 (Merrill), Gates-3961, Gates-3962 (Simon Sr.; Ohio marriage index XDFC-PBM), Gates-3963, Gates-127, Gates-35, Gates-37 (Stephen Gates, Diligent 1638; cites NEHGR 15:25-27, Banks 1930, Nourse \"Annals of Lancaster\" p.268). https://www.wikitree.com/wiki/Gates-3956 , https://www.wikitree.com/wiki/Gates-3951 , https://www.wikitree.com/wiki/Gates-37",
+   "urls": [
+    "https://www.wikitree.com/wiki/Gates-3956",
+    "https://www.wikitree.com/wiki/Gates-3951",
+    "https://www.wikitree.com/wiki/Gates-37"
+   ]
+  },
+  {
+   "id": "S102",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Obituary, Annie Lee Bauer Ferguson Willingham (1922-2010), The News Courier, 23 Jan 2010; parents Frederick Aron Bauer and Emma Boeswetter Bauer; sisters incl. Cora Patterson.",
+   "detail": "Obituary, Annie Lee Bauer Ferguson Willingham (1922-2010), The News Courier, 23 Jan 2010; parents Frederick Aron Bauer and Emma Boeswetter Bauer; sisters incl. Cora Patterson. https://enewscourier.com/2010/01/23/annie-willingham/",
+   "urls": [
+    "https://enewscourier.com/2010/01/23/annie-willingham/"
+   ]
+  },
+  {
+   "id": "S103",
+   "type": "family research",
+   "kind": "record",
+   "title": "Limestone County Historical Society, \"Limestone Legacy\" index, Bauer family (articles on Germantown Cemetery, St. Paul's German Lutheran Church at Sand Springs, 1916 marriages).",
+   "detail": "Limestone County Historical Society, \"Limestone Legacy\" index, Bauer family (articles on Germantown Cemetery, St. Paul's German Lutheran Church at Sand Springs, 1916 marriages). https://www.limestonelegacy.org/families/bauer",
+   "urls": [
+    "https://www.limestonelegacy.org/families/bauer"
+   ]
+  },
+  {
+   "id": "S104",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"Texas Deaths, 1890-1976,\" Robert DaCosta Dulin, d. 13 Jul 1956 San Antonio, b. 21 Jul 1890 Minden, TX; parents Robert Dulin and Jessie Evans. Verified in a logged-in...",
+   "detail": "\"Texas Deaths, 1890-1976,\" Robert DaCosta Dulin, d. 13 Jul 1956 San Antonio, b. 21 Jul 1890 Minden, TX; parents Robert Dulin and Jessie Evans. Verified in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K3QJ-WHN . FS tree: Dr Robert Duff Dulin LRQY-SSM; Mattie Jessie Evans K67S-JZ4; spouse Mildred Elizabeth Cole G3MK-CQ6 (1896-1975, m. 1 Sep 1915 Calhoun Co.). https://www.familysearch.org/tree/person/details/LRQY-SSM ; https://www.familysearch.org/tree/person/details/K67S-JZ4 ; https://www.familysearch.org/tree/person/details/G3MK-CQ6",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3QJ-WHN",
+    "https://www.familysearch.org/tree/person/details/LRQY-SSM",
+    "https://www.familysearch.org/tree/person/details/K67S-JZ4",
+    "https://www.familysearch.org/tree/person/details/G3MK-CQ6"
+   ]
+  },
+  {
+   "id": "S105",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"Texas Birth Index,\" Marilyn Dulin, b. 30 Jan 1933 San Antonio (Bexar Co.). Logged-in FamilySearch check 2026-11-29.",
+   "detail": "\"Texas Birth Index,\" Marilyn Dulin, b. 30 Jan 1933 San Antonio (Bexar Co.). Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:V8CB-HHC",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V8CB-HHC"
+   ]
+  },
+  {
+   "id": "S106",
+   "type": "family research",
+   "kind": "record",
+   "title": "Texas birth certificate, Marilyn Dulin, b. 30 Jan 1933 San Antonio; father Robert Dascosta Dulin, mother Mildred Cole. Logged-in FamilySearch check 2026-11-29.",
+   "detail": "Texas birth certificate, Marilyn Dulin, b. 30 Jan 1933 San Antonio; father Robert Dascosta Dulin, mother Mildred Cole. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K6G2-Z99",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K6G2-Z99"
+   ]
+  },
+  {
+   "id": "S107",
+   "type": "family research",
+   "kind": "record",
+   "title": "Obituary index entry naming \"S.E. Dulin\" (relative listed in Marilyn's obituary).",
+   "detail": "Obituary index entry naming \"S.E. Dulin\" (relative listed in Marilyn's obituary). https://www.familysearch.org/ark:/61903/1:1:XQ77-3699 . FS tree Seth Emmitt Dulin (1916-1997) LBJ7-9LS https://www.familysearch.org/tree/person/details/LBJ7-9LS",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XQ77-3699",
+    "https://www.familysearch.org/tree/person/details/LBJ7-9LS"
+   ]
+  },
+  {
+   "id": "S108",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1940,\" Justice Precinct 6, Bexar Co., TX, sheet 1A line 28: Mildred Dulin, 43, head, marked widowed; James 19; \"Marlin\" (Marilyn) 7. Logged-in...",
+   "detail": "\"United States Census, 1940,\" Justice Precinct 6, Bexar Co., TX, sheet 1A line 28: Mildred Dulin, 43, head, marked widowed; James 19; \"Marlin\" (Marilyn) 7. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:KWN2-2FD",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KWN2-2FD"
+   ]
+  },
+  {
+   "id": "S109",
+   "type": "family research",
+   "kind": "record",
+   "title": "Texas death certificate no. 42672, Edgar Joseph Swindler Sr., d. 18 Sep 1954 San Antonio; b. 1 Jul 1900 San Antonio; teacher; father James A. Swindler, b. \"France\"; mother Mary...",
+   "detail": "Texas death certificate no. 42672, Edgar Joseph Swindler Sr., d. 18 Sep 1954 San Antonio; b. 1 Jul 1900 San Antonio; teacher; father James A. Swindler, b. \"France\"; mother Mary Ellen Fortner, b. TX; informant wife Edwina B. Swindler; burial Mission Burial Park. Image read in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K3ZJ-8P7 (screenshot: artifacts/death-cert-1954-edgar-joseph-swindler-sr-tx42672.png)",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3ZJ-8P7"
+   ]
+  },
+  {
+   "id": "S110",
+   "type": "family research",
+   "kind": "record",
+   "title": "Texas death certificate, Grace Ella Swindler, d. 15 Nov 1929 San Antonio; b. 6 Jan 1860 TX; wife of J. M. Swindler (informant); father \"--- Carter\", mother Martha Hardin;...",
+   "detail": "Texas death certificate, Grace Ella Swindler, d. 15 Nov 1929 San Antonio; b. 6 Jan 1860 TX; wife of J. M. Swindler (informant); father \"--- Carter\", mother Martha Hardin; burial St. Mary's Cemetery. Read on FamilySearch with a login, 2026-11-29. (Some details on this record are kept in the private research file.)",
+   "urls": []
+  },
+  {
+   "id": "S111",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"Texas County Marriage Records\": J. M. Swindler and Ella Carter, 26 Oct 1876, DeWitt Co., TX. Logged-in FamilySearch check 2026-11-29.",
+   "detail": "\"Texas County Marriage Records\": J. M. Swindler and Ella Carter, 26 Oct 1876, DeWitt Co., TX. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:V2MV-34V",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V2MV-34V"
+   ]
+  },
+  {
+   "id": "S112",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree: \"Ella Hardin\" L44S-PXN with parents John Hardin L7BD-PRK and Martha Isabelle Wornell G2TX-BLS. Conflicts with [S110] and [S111] and has mis-attached...",
+   "detail": "FamilySearch Family Tree: \"Ella Hardin\" L44S-PXN with parents John Hardin L7BD-PRK and Martha Isabelle Wornell G2TX-BLS. Conflicts with [S110] and [S111] and has mis-attached sources (user-contributed, UNPROVEN). https://www.familysearch.org/tree/person/details/L44S-PXN ; https://www.familysearch.org/tree/person/details/L7BD-PRK ; https://www.familysearch.org/tree/person/details/G2TX-BLS",
+   "urls": [
+    "https://www.familysearch.org/tree/person/details/L44S-PXN",
+    "https://www.familysearch.org/tree/person/details/L7BD-PRK",
+    "https://www.familysearch.org/tree/person/details/G2TX-BLS"
+   ]
+  },
+  {
+   "id": "S113",
+   "type": "family research",
+   "kind": "record",
+   "title": "Texas death certificate, Arthur Rudwick, d. 21 May 1915 San Antonio; b. 11 Apr 1869 Ireland; carpenter; killed by a fall from a scaffold; father John Rudwick, b. Ireland;...",
+   "detail": "Texas death certificate, Arthur Rudwick, d. 21 May 1915 San Antonio; b. 11 Apr 1869 Ireland; carpenter; killed by a fall from a scaffold; father John Rudwick, b. Ireland; mother unknown; burial Mission Burial Park South. Image read in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K7D8-B9N (screenshot: artifacts/death-cert-1915-arthur-rudwick.png)",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K7D8-B9N"
+   ]
+  },
+  {
+   "id": "S114",
+   "type": "family research",
+   "kind": "obituary",
+   "title": "Obituary of Arthur Rudwick, San Antonio newspaper, 22 May 1915 (found via GenealogyBank during the logged-in check; newspaper title and page not recorded); names children...",
+   "detail": "Obituary of Arthur Rudwick, San Antonio newspaper, 22 May 1915 (found via GenealogyBank during the logged-in check; newspaper title and page not recorded); names children Wallan and Eugene.",
+   "urls": []
+  },
+  {
+   "id": "S115",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree: James Merrill Swindler L7GN-3NK (31 Mar 1852 Pointe Coupee - 26 Nov 1930 San Antonio); parents James Dorsey Swindler KNDQ-Q4Z (1819-1868) and Marie...",
+   "detail": "FamilySearch Family Tree: James Merrill Swindler L7GN-3NK (31 Mar 1852 Pointe Coupee - 26 Nov 1930 San Antonio); parents James Dorsey Swindler KNDQ-Q4Z (1819-1868) and Marie Coralie Andre L7GN-3FD (1823-1867); son Edgar Joseph Swindler 94TJ-PF6. User-contributed tree. https://www.familysearch.org/tree/person/details/L7GN-3NK ; https://www.familysearch.org/tree/person/details/KNDQ-Q4Z ; https://www.familysearch.org/tree/person/details/L7GN-3FD ; https://www.familysearch.org/tree/person/details/94TJ-PF6",
+   "urls": [
+    "https://www.familysearch.org/tree/person/details/L7GN-3NK",
+    "https://www.familysearch.org/tree/person/details/KNDQ-Q4Z",
+    "https://www.familysearch.org/tree/person/details/L7GN-3FD",
+    "https://www.familysearch.org/tree/person/details/94TJ-PF6"
+   ]
+  },
+  {
+   "id": "S116",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 14915389, Emily M. Wornell Carter (8 Apr 1842 Anderson Co., TX - 6 Jun 1934 Hill Co.), Hillsboro City Cemetery; sister of Martha Wornell Hardin; m....",
+   "detail": "Find a Grave memorial 14915389, Emily M. Wornell Carter (8 Apr 1842 Anderson Co., TX - 6 Jun 1934 Hill Co.), Hillsboro City Cemetery; sister of Martha Wornell Hardin; m. Hamilton W. Carter (1836-1918) in 1858; children include Sarah E. (1861), Granville Jack Carter Sr. (1871-1937). https://www.findagrave.com/memorial/14915389/emily-m-carter",
+   "urls": [
+    "https://www.findagrave.com/memorial/14915389/emily-m-carter"
+   ]
+  },
+  {
+   "id": "S117",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1860,\" Navarro Co., TX, p. 81: household of John Utsman (36, TN) and Amanda (36, TN) with children Mary J 16, Wm R 14, Sarah A 12, Martha E 9, Margaret R...",
+   "detail": "\"United States Census, 1860,\" Navarro Co., TX, p. 81: household of John Utsman (36, TN) and Amanda (36, TN) with children Mary J 16, Wm R 14, Sarah A 12, Martha E 9, Margaret R 9, Larra 7, Nancy 5, John C 3, Jacob F 0; also Wm R Wornell 70 (KY), Martha E Wornell 22 (TX), and \"Ella Morrell\" 0 (TX) listed beside Martha. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:MXFV-Z4R ; Martha: https://www.familysearch.org/ark:/61903/1:1:MXFV-Z45",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MXFV-Z4R",
+    "https://www.familysearch.org/ark:/61903/1:1:MXFV-Z45"
+   ]
+  },
+  {
+   "id": "S118",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1870,\" DeWitt Co., TX, Precinct 3: John Harden 33 (OH), Martha J 32 (TX), Nancy Ella Harden 11, Alvin C 1. Logged-in FamilySearch check 2026-11-29.",
+   "detail": "\"United States Census, 1870,\" DeWitt Co., TX, Precinct 3: John Harden 33 (OH), Martha J 32 (TX), Nancy Ella Harden 11, Alvin C 1. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:MXGR-JHZ",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MXGR-JHZ"
+   ]
+  },
+  {
+   "id": "S119",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"Texas County Marriage Records\": M. J. Wornell to Z. Jordan, Cass Co., TX, 24/26 Jan 1859. Identity with Martha Wornell UNCLEAR.",
+   "detail": "\"Texas County Marriage Records\": M. J. Wornell to Z. Jordan, Cass Co., TX, 24/26 Jan 1859. Identity with Martha Wornell UNCLEAR. https://www.familysearch.org/ark:/61903/1:1:V2MC-5BJ",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V2MC-5BJ"
+   ]
+  },
+  {
+   "id": "S120",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave index entry on FamilySearch, Martha Wornell Hardin, 16 Jul 1840 - 30 Jan 1908, Uvalde.",
+   "detail": "Find a Grave index entry on FamilySearch, Martha Wornell Hardin, 16 Jul 1840 - 30 Jan 1908, Uvalde. https://www.familysearch.org/ark:/61903/1:1:QV2V-VH7W",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QV2V-VH7W"
+   ]
+  },
+  {
+   "id": "S121",
+   "type": "family research",
+   "kind": "record",
+   "title": "Records naming John Hardin and Martha Wornell as a couple (logged-in FamilySearch check 2026-11-29, arks not recorded): Texas Deaths entry for son Alvin C. Hardin; Social...",
+   "detail": "Records naming John Hardin and Martha Wornell as a couple (logged-in FamilySearch check 2026-11-29, arks not recorded): Texas Deaths entry for son Alvin C. Hardin; Social Security NUMIDENT entry for son Dave B. Hardin; 1880 census of Atascosa Co. No Hardin-Wornell marriage record found.",
+   "urls": []
+  },
+  {
+   "id": "S122",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1870,\" Erath Co., TX: Granville I Carter, b. ~1815 TN. A possible lead only for Ella's Carter father, no link shown.",
+   "detail": "\"United States Census, 1870,\" Erath Co., TX: Granville I Carter, b. ~1815 TN. A possible lead only for Ella's Carter father, no link shown. https://www.familysearch.org/ark:/61903/1:1:MXGT-TLF",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MXGT-TLF"
+   ]
+  },
+  {
+   "id": "S123",
+   "type": "family research",
+   "kind": "record",
+   "title": "Alabama Deaths 1908-1974 index: James H. Mitchell, d. 1919 Stanton, Chilton Co., age 64, b. 1855, farmer; father William Thomas Mitchell, mother Marthy Gandy; spouse Lular R....",
+   "detail": "Alabama Deaths 1908-1974 index: James H. Mitchell, d. 1919 Stanton, Chilton Co., age 64, b. 1855, farmer; father William Thomas Mitchell, mother Marthy Gandy; spouse Lular R. Mitchell. https://www.familysearch.org/ark:/61903/1:1:JDV4-RNY",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JDV4-RNY"
+   ]
+  },
+  {
+   "id": "S124",
+   "type": "family research",
+   "kind": "record",
+   "title": "Alabama Deaths 1908-1974 index: Lillie Alice Patterson, d. 1943 Plantersville, Dallas Co., age 69, b. 1873 Jefferson Co.; father W. M. Taylor, mother L. Ware; spouse J. F....",
+   "detail": "Alabama Deaths 1908-1974 index: Lillie Alice Patterson, d. 1943 Plantersville, Dallas Co., age 69, b. 1873 Jefferson Co.; father W. M. Taylor, mother L. Ware; spouse J. F. Patterson. https://www.familysearch.org/ark:/61903/1:1:JD1P-H4Z",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JD1P-H4Z"
+   ]
+  },
+  {
+   "id": "S125",
+   "type": "family research",
+   "kind": "record",
+   "title": "Alabama Deaths 1908-1974 index: Lula Rivers Mitchell, d. 1932 Stanton, age 64; father \"Thomas Senior\" (as indexed), mother Rebecca Latham; spouse James H. Mitchell.",
+   "detail": "Alabama Deaths 1908-1974 index: Lula Rivers Mitchell, d. 1932 Stanton, age 64; father \"Thomas Senior\" (as indexed), mother Rebecca Latham; spouse James H. Mitchell. https://www.familysearch.org/ark:/61903/1:1:JK3G-489",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JK3G-489"
+   ]
+  },
+  {
+   "id": "S126",
+   "type": "family research",
+   "kind": "record",
+   "title": "Alabama Deaths 1908-1974 index: Fred Aran Bauer, d. 1939 Limestone Co. (\"Powen Hospital\" as indexed), age 52; father Fedric Aran Bauer, mother Elizebith Gates; spouse Emma.",
+   "detail": "Alabama Deaths 1908-1974 index: Fred Aran Bauer, d. 1939 Limestone Co. (\"Powen Hospital\" as indexed), age 52; father Fedric Aran Bauer, mother Elizebith Gates; spouse Emma. https://www.familysearch.org/ark:/61903/1:1:JDYH-T59",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JDYH-T59"
+   ]
+  },
+  {
+   "id": "S127",
+   "type": "family research",
+   "kind": "record",
+   "title": "Ohio Marriages 1800-1958 index: Simon Gates and Catherine Munger, 5 Feb 1820, Clark Co., OH; no parents named.",
+   "detail": "Ohio Marriages 1800-1958 index: Simon Gates and Catherine Munger, 5 Feb 1820, Clark Co., OH; no parents named. https://www.familysearch.org/ark:/61903/1:1:XDFC-PBM",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XDFC-PBM"
+   ]
+  },
+  {
+   "id": "S128",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree (user-contributed): James Franklin Patterson GS9M-DTQ (22 Apr 1868 - 6 Sep 1962); father \"W J Patterson\" GWD2-D4P, no mother; m. Lily Alice Taylor...",
+   "detail": "FamilySearch Family Tree (user-contributed): James Franklin Patterson GS9M-DTQ (22 Apr 1868 - 6 Sep 1962); father \"W J Patterson\" GWD2-D4P, no mother; m. Lily Alice Taylor GS9M-FSG 5 Aug 1891, Jefferson Co., AL; 9 children. https://www.familysearch.org/tree/person/details/GS9M-DTQ",
+   "urls": [
+    "https://www.familysearch.org/tree/person/details/GS9M-DTQ"
+   ]
+  },
+  {
+   "id": "S129",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree (user-contributed): James Garland Patterson Sr. G6Z8-5DJ (b. 3 Jul 1931 Stanton; d. 30 Oct 2017 Tuscaloosa); Cora Belle Bauer G6ZD-9JQ (b. 18 Aug 1930;...",
+   "detail": "FamilySearch Family Tree (user-contributed): James Garland Patterson Sr. G6Z8-5DJ (b. 3 Jul 1931 Stanton; d. 30 Oct 2017 Tuscaloosa); Cora Belle Bauer G6ZD-9JQ (b. 18 Aug 1930; d. 30 Nov 2024 per FS); m. 3 Oct 1953, Alabama City, AL per FS; son James Garland Patterson Jr. PJJP-BMM (merged from G6Z8-RXF; d. 6 Mar 2014, buried Klein Cemetery); daughter Cynthia Daphne Patterson G6ZD-SQY (1959-1961). https://www.familysearch.org/tree/person/details/G6Z8-5DJ",
+   "urls": [
+    "https://www.familysearch.org/tree/person/details/G6Z8-5DJ"
+   ]
+  },
+  {
+   "id": "S130",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1910,\" Justice Precinct 6, Bexar Co., TX, sheet 7B: James M. Swindler 57 (b. Louisiana; father b. England, mother b. France), Ella 50 (b. Texas);...",
+   "detail": "\"United States Census, 1910,\" Justice Precinct 6, Bexar Co., TX, sheet 7B: James M. Swindler 57 (b. Louisiana; father b. England, mother b. France), Ella 50 (b. Texas); children Letha, Agnes, Arthur, Mary, Neva J, Rose H, Edgar (son, 9); Annie Kelly 29 (daughter) with Cecelia and Gertrude Kelly. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:M2MT-Z95",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M2MT-Z95"
+   ]
+  },
+  {
+   "id": "S131",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1900,\" Atascosa/Bandera Co., TX, sheet 18A: James Swindler 48, Ella 40, children Anna, Myrtle, Setha, Alace, Lena, Agnes, Arthur, Mary, Neva (Edgar, b. 1...",
+   "detail": "\"United States Census, 1900,\" Atascosa/Bandera Co., TX, sheet 18A: James Swindler 48, Ella 40, children Anna, Myrtle, Setha, Alace, Lena, Agnes, Arthur, Mary, Neva (Edgar, b. 1 Jul 1900, born after the census day). Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:M3LV-B4J",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M3LV-B4J"
+   ]
+  },
+  {
+   "id": "S132",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree: Edwina Besse Rudwick LT8L-JMJ (26 May 1904 - 29 Oct 1973, San Antonio; buried Mission Burial Park); parents Arthur Rudwick LT8L-KWG and Juanita...",
+   "detail": "FamilySearch Family Tree: Edwina Besse Rudwick LT8L-JMJ (26 May 1904 - 29 Oct 1973, San Antonio; buried Mission Burial Park); parents Arthur Rudwick LT8L-KWG and Juanita Orleana Outerside GSD7-8PY (1878-1974); m. Edgar Joseph Swindler 8 Aug 1923, Bexar Co.; children Dorothy Mae G2SQ-BYZ, Gerald Arthur LRTJ-JM3, E.J. Jr. G8FM-92F. User-contributed tree. https://www.familysearch.org/tree/person/details/LT8L-JMJ",
+   "urls": [
+    "https://www.familysearch.org/tree/person/details/LT8L-JMJ"
+   ]
+  },
+  {
+   "id": "S133",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"Texas, Voter Registration Lists, 1867-1869\": John Hardin, DeWitt Co., 24 Nov 1869, b. Ohio. Logged-in FamilySearch check 2026-11-29.",
+   "detail": "\"Texas, Voter Registration Lists, 1867-1869\": John Hardin, DeWitt Co., 24 Nov 1869, b. Ohio. Logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:W1JX-MW2M",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:W1JX-MW2M"
+   ]
+  },
+  {
+   "id": "S134",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"Alabama County Marriages\": J. F. Patterson and L. A. Taylor, 5 Aug 1891, Jefferson Co., AL, p. 535. Two index entries: groom's father \"W J Patterson\"",
+   "detail": "\"Alabama County Marriages\": J. F. Patterson and L. A. Taylor, 5 Aug 1891, Jefferson Co., AL, p. 535. Two index entries: groom's father \"W J Patterson\" (https://www.familysearch.org/ark:/61903/1:1:FQWJ-8QX) and \"W. F. Patterson\" (https://www.familysearch.org/ark:/61903/1:1:FQ86-PJR); bride's father W M Taylor. Logged-in FamilySearch check 2026-11-29.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FQWJ-8QX",
+    "https://www.familysearch.org/ark:/61903/1:1:FQ86-PJR"
+   ]
+  },
+  {
+   "id": "S135",
+   "type": "family research",
+   "kind": "record",
+   "title": "\"United States Census, 1860,\" Bibb Co., AL, East Side Cahaba River, p. 167: W S Mitchell 39 (SC), Martha 37 (AL), William 11, John 7, James 5, Mary 2, Matilda 71 (SC)....",
+   "detail": "\"United States Census, 1860,\" Bibb Co., AL, East Side Cahaba River, p. 167: W S Mitchell 39 (SC), Martha 37 (AL), William 11, John 7, James 5, Mary 2, Matilda 71 (SC). Candidate family for James H. Mitchell, UNVERIFIED. https://www.familysearch.org/ark:/61903/1:1:MHDH-8F2",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-8F2"
+   ]
+  },
+  {
+   "id": "FST",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree, user-contributed profiles read by the family researcher on 2026-11-29 (Magnia, Chiodini, Brown, Thornhill, Clay, Manzana and Miori ancestors). Not yet checked against records except where noted.",
+   "detail": "See people.md, sections 'FamilySearch Family Tree, read 2026-11-29' and 'FamilySearch tree fixes'. Vittoria Manzana's indexed baptism: https://www.familysearch.org/ark:/61903/1:1:XVRK-HFS",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XVRK-HFS",
+    "https://www.familysearch.org/tree/person/details/GQFC-P35"
+   ]
+  },
+  {
+   "id": "C1",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"SS La Bretagne\" (revision 1327181832, read 2026-11-30)",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/SS_La_Bretagne"
+   ]
+  },
+  {
+   "id": "C2",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipédia (French), \"La Bretagne (paquebot de 1886)\" (revision 222407503)",
+   "detail": null,
+   "urls": [
+    "https://fr.wikipedia.org/wiki/La_Bretagne_(paquebot_de_1886)"
+   ]
+  },
+  {
+   "id": "C3",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "GG Archives, \"SS La Bretagne Archival Collection\"",
+   "detail": null,
+   "urls": [
+    "https://www.ggarchives.com/OT/Ships/LaBretagne.html"
+   ]
+  },
+  {
+   "id": "C4",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Titanic Inquiry Project, \"La Bretagne\" ship particulars",
+   "detail": null,
+   "urls": [
+    "https://www.titanicinquiry.org/ships/labretagne.php"
+   ]
+  },
+  {
+   "id": "C5",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "\"History: French Line, Compagnie Générale Transatlantique, Part II Belle Epoque\" (Earl of Cruise blog, 2016)",
+   "detail": null,
+   "urls": [
+    "https://earlofcruise.blogspot.com/2016/07/french-line-compagnie-generale_25.html"
+   ]
+  },
+  {
+   "id": "C6",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Ellis Island\" (read 2026-11-30)",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Ellis_Island"
+   ]
+  },
+  {
+   "id": "C7",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Library of Congress, \"Emigrants [i.e. immigrants] landing at Ellis Island\" (Thomas A. Edison, Inc., 1903; camera Alfred C. Abadie; photographed July 9, 1903)",
+   "detail": null,
+   "urls": [
+    "https://www.loc.gov/item/00694367/"
+   ]
+  },
+  {
+   "id": "C8",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Library of Congress, \"Today in History: January 1\" (Ellis Island opens, 1892)",
+   "detail": null,
+   "urls": [
+    "https://www.loc.gov/item/today-in-history/january-01/"
+   ]
+  },
+  {
+   "id": "C9",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Fondazione Museo storico del Trentino, \"La Grande Migrazione\" (Emigrazione trentina)",
+   "detail": null,
+   "urls": [
+    "https://emigrazionetrentina.museostorico.it/il-trentino-e-lemigrazione/la-grande-emigrazione/"
+   ]
+  },
+  {
+   "id": "C10",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Filò Tirolès, \"Immigrant History\"",
+   "detail": null,
+   "urls": [
+    "https://filotiroles.com/immigrant-history/"
+   ]
+  },
+  {
+   "id": "C11",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "\"La mobilità dei trentini tra Otto e Novecento\" (Storia e Regione / Geschichte und Region, PDF)",
+   "detail": null,
+   "urls": [
+    "https://storiaeregione.eu/attachment/get/up_410_17097351655815.pdf"
+   ]
+  },
+  {
+   "id": "C12",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia (Italian), \"Mori (Italia)\"",
+   "detail": null,
+   "urls": [
+    "https://it.wikipedia.org/wiki/Mori_(Italia)"
+   ]
+  },
+  {
+   "id": "C13",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Brenner Railway\"",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Brenner_Railway"
+   ]
+  },
+  {
+   "id": "C14",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia (Italian), \"Ferrovia Mori-Arco-Riva\"",
+   "detail": null,
+   "urls": [
+    "https://it.wikipedia.org/wiki/Ferrovia_Mori-Arco-Riva"
+   ]
+  },
+  {
+   "id": "C15",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Museo dell'Emigrazione Italiana, \"In attesa della partenza\"",
+   "detail": null,
+   "urls": [
+    "https://www.museoemigrazioneitaliana.org/il-viaggio/in-attesa-della-partenza/"
+   ]
+  },
+  {
+   "id": "C16",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Ecoistituto della Valle del Ticino, \"Le Havre\" (emigration history page)",
+   "detail": null,
+   "urls": [
+    "https://win.ecoistitutoticino.org/emigrazione/Le_Havre.htm"
+   ]
+  },
+  {
+   "id": "C17",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Steerage\"",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Steerage"
+   ]
+  },
+  {
+   "id": "C18",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Compagnie Générale Transatlantique\"",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Compagnie_G%C3%A9n%C3%A9rale_Transatlantique"
+   ]
+  },
+  {
+   "id": "C19",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Arlberg railway\"",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Arlberg_railway"
+   ]
+  },
+  {
+   "id": "C20",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Immigrant Ships Transcribers Guild, SS Minnesota, London to Philadelphia, arriving 24 June 1903 (manifest column list; NARA T840 roll 43)",
+   "detail": null,
+   "urls": [
+    "https://immigrantships.net/v16/1900v16/minnesota19030624.html"
+   ]
+  },
+  {
+   "id": "C21",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Victoria, Texas\"",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Victoria,_Texas"
+   ]
+  },
+  {
+   "id": "C22",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Ocean Liner Curator, \"SS La Bretagne\"",
+   "detail": null,
+   "urls": [
+    "https://oceanliners.net/ships/ss-la-bretagne"
+   ]
+  },
+  {
+   "id": "C23",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "ShipIndex.org, La Bretagne sailing citations (Le Havre departure and New York arrival dates, 1905-1910)",
+   "detail": null,
+   "urls": [
+    "https://www.shipindex.org/ships/la_bretagne"
+   ]
+  },
+  {
+   "id": "C24",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "MAG Museo Alto Garda, \"History\" (the Mori-Arco-Riva railway)",
+   "detail": null,
+   "urls": [
+    "https://www.museoaltogarda.it/en/il_museo/permanenti/storia"
+   ]
+  },
+  {
+   "id": "C25",
+   "type": "historical context",
+   "kind": "secondary",
+   "title": "Wikipedia, \"Mori, Trentino\"",
+   "detail": null,
+   "urls": [
+    "https://en.wikipedia.org/wiki/Mori,_Trentino"
+   ]
+  }
+ ]
+}

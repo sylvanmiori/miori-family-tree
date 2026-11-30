@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Copy Family's site-content into the public site, applying privacy rules.
+
+Rules (per Steven, 2026-11-30):
+- Full names and dates are shown as written in the content files.
+- No home addresses (any key that looks like an address is dropped).
+- No cause-of-death detail for Grace Ella Swindler (fields dropped, sentences scrubbed).
+- Any sentence mentioning suicide anywhere is scrubbed.
+- Em dashes are replaced in all copy.
+- Files marked SENSITIVE are never copied.
+"""
+import json, os, re, shutil, sys
+
+SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/box/agent-data/shared/family-history/site-content"
+DST = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), "..")
+DST = os.path.abspath(DST)
+
+ADDR_KEYS = re.compile(r"(^|_)(address|street|addr|home_address|residence_address|zip|postal)($|_)", re.I)
+CAUSE_KEYS = re.compile(r"cause|manner|death_note|deathnote|how_died", re.I)
+SENSITIVE_SENT = re.compile(r"[^.!?\n]*(suicid|own life|took her life|killed herself|self-inflicted|gunshot|hang(ed|ing) herself|poison|overdose|cause of death|manner of death)[^.!?\n]*[.!?]?", re.I)
+report = {"dropped_keys": [], "scrubbed": 0, "files": []}
+
+def clean_text(s):
+    if not isinstance(s, str):
+        return s
+    n = SENSITIVE_SENT.subn("", s)
+    if n[1]:
+        report["scrubbed"] += n[1]
+    s = n[0]
+    s = s.replace(" \u2014 ", ", ").replace("\u2014", ", ")
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    return s
+
+def is_grace(obj):
+    blob = json.dumps(obj, ensure_ascii=False).lower() if isinstance(obj, dict) else ""
+    name = " ".join(str(obj.get(k, "")) for k in ("name", "full_name", "fullName", "given", "given_name", "surname", "id")).lower() if isinstance(obj, dict) else ""
+    return "grace" in name and ("ella" in name or "swindler" in name)
+
+def walk(o, path="", grace=False):
+    if isinstance(o, dict):
+        g = grace or is_grace(o)
+        out = {}
+        for k, v in o.items():
+            if ADDR_KEYS.search(k):
+                report["dropped_keys"].append(path + "." + k); continue
+            if g and CAUSE_KEYS.search(k):
+                report["dropped_keys"].append(path + "." + k); continue
+            out[k] = walk(v, path + "." + k, g)
+        return out
+    if isinstance(o, list):
+        return [walk(v, path + "[]", grace) for v in o]
+    return clean_text(o)
+
+def copy_json(src, dst):
+    with open(src, encoding="utf-8") as f:
+        try:
+            data = json.load(f)
+        except Exception as e:
+            print("WARN bad json", src, e); return
+    data = walk(data, os.path.basename(src))
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    with open(dst, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    report["files"].append(os.path.relpath(dst, DST))
+
+def copy_text(src, dst):
+    with open(src, encoding="utf-8") as f:
+        t = f.read()
+    t = "\n".join(clean_text(l) for l in t.split("\n"))
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    with open(dst, "w", encoding="utf-8") as f:
+        f.write(t)
+    report["files"].append(os.path.relpath(dst, DST))
+
+IMG = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif", ".mp4", ".webm", ".vtt")
+def main():
+    if not os.path.isdir(SRC):
+        print("no source yet"); return
+    for sub, dsub in (("data", "data"), ("michele-1903", "michele-1903/data")):
+        d = os.path.join(SRC, sub)
+        if not os.path.isdir(d): continue
+        for fn in os.listdir(d):
+            p = os.path.join(d, fn)
+            if "sensitive" in fn.lower() or not os.path.isfile(p): continue
+            if fn.endswith(".json"): copy_json(p, os.path.join(DST, dsub, fn))
+            elif fn.endswith(".md"): copy_text(p, os.path.join(DST, dsub, fn))
+    # images
+    for sub, dsub in (("michele-1903/images", "michele-1903/images"), ("michele-1903/video", "michele-1903/video"), ("images", "images"), ("data/images", "images")):
+        d = os.path.join(SRC, sub)
+        if not os.path.isdir(d): continue
+        for root, _, files in os.walk(d):
+            for fn in files:
+                if "sensitive" in fn.lower() or not fn.lower().endswith(IMG): continue
+                rel = os.path.relpath(os.path.join(root, fn), d)
+                out = os.path.join(DST, dsub, rel)
+                os.makedirs(os.path.dirname(out), exist_ok=True)
+                shutil.copy2(os.path.join(root, fn), out)
+                report["files"].append(os.path.relpath(out, DST))
+    print(json.dumps({"files": len(report["files"]), "dropped_keys": report["dropped_keys"], "scrubbed_sentences": report["scrubbed"]}, indent=1))
+
+main()
