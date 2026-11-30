@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4efe6">
+<title>Michele Miori: The Journey to America, 1903</title>
+<meta name="description" content="A family history exhibit about Michele Miori's 1903 crossing from Le Havre to New York aboard the SS La Bretagne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="images/la-bretagne-cgt-postcard-450.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+<div class="progress" aria-hidden="true"><span id="prog"></span></div>
+<header class="bar">
+  <a class="back" href="../#/">← Steven Miori's Family Tree</a>
+  <nav class="toc" id="toc" aria-label="Exhibit sections"></nav>
+</header>
+<main id="exhibit">
+  <section class="hero" id="hero" aria-label="Introduction">
+    <figure class="hero-fig" id="heroFig"></figure>
+    <div class="hero-type">
+      <p class="kicker">A Miori family exhibit</p>
+      <h1><span class="name">Michele Miori</span><span class="year">1903</span></h1>
+      <p class="sub">The Journey to America</p>
+    </div>
+  </section>
+  <div class="hero-cap" id="heroCap"></div>
+  <section class="legend-band" aria-label="How to read this exhibit">
+    <h2 class="eyebrow">How to read this exhibit</h2>
+    <div class="ev-legend">
+      <div class="ev ev-verified"><b>Documented</b><span>Found in a record such as a passenger list, census, baptism or death record.</span></div>
+      <div class="ev ev-family"><b>Family-provided</b><span>Passed down by the family or taken from family trees.</span></div>
+      <div class="ev ev-inference"><b>Historical inference</b><span>What the history of the time suggests, not recorded for Michele himself.</span></div>
+      <div class="ev ev-context"><b>Historical context</b><span>The wider world he lived in. Photographs show the era, never Michele or his exact voyage.</span></div>
+    </div>
+  </section>
+  <div id="story"></div>
+</main>
+<footer class="foot">
+  <p>Michele Miori: The Journey to America, 1903. A Miori family history exhibit.</p>
+  <p><a href="../#/">Back to Steven Miori's Family Tree</a> · <a href="#credits">Archival credits</a></p>
+</footer>
+<dialog id="lightbox" aria-label="Image viewer">
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous image">‹</button>
+  <figure><div class="lb-img"></div><figcaption></figcaption></figure>
+  <button class="lb-next" aria-label="Next image">›</button>
+</dialog>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<script src="exhibit.js"></script>
+</body>
+</html>

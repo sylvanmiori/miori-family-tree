@@ -1,0 +1,293 @@
+{
+ "note": "Timeline for the Michele Miori 1903 page. status: verified = a record about our family; family = family-provided; context = documented history (not about Michele personally); inference = what was likely or typical. Sources are in ../data/sources.json.",
+ "events": [
+  {
+   "date": "1826-12-20",
+   "title": "Vittoria Manzana is born in Mori",
+   "text": "Michele's mother, baptized the next day at Santo Stefano.",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S25",
+    "FST"
+   ]
+  },
+  {
+   "date": "1859",
+   "title": "The railway reaches the Adige valley",
+   "text": "The line from Verona to Trento opens, running past Mori and Rovereto. It is completed over the Brenner Pass to Innsbruck in 1867.",
+   "status": "context",
+   "sources": [
+    "C13"
+   ]
+  },
+  {
+   "date": "1862-12-09",
+   "title": "Michele Miori is born",
+   "text": "Michele Giovanni Maria Miori is born in Mori and baptized the next day at Santo Stefano. His parents are Giacomo Melchiorre Miori and Vittoria Manzana.",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S25",
+    "S32"
+   ]
+  },
+  {
+   "date": "1864",
+   "title": "The French Line opens Le Havre to New York",
+   "text": "The Compagnie Générale Transatlantique begins the route Michele would later take.",
+   "status": "context",
+   "sources": [
+    "C18"
+   ]
+  },
+  {
+   "date": "1868",
+   "title": "The Cameras flood in Mori",
+   "text": "The Cameras stream floods the town, one of a string of troubles alongside silkworm disease, vine disease and cholera.",
+   "status": "context",
+   "sources": [
+    "C12"
+   ]
+  },
+  {
+   "date": "1873",
+   "title": "The Vienna stock market crash",
+   "text": "A depression follows that also hits Trentino's economy.",
+   "status": "context",
+   "sources": [
+    "C9",
+    "C10"
+   ]
+  },
+  {
+   "date": "1882",
+   "title": "Floods strike Trentino",
+   "text": "Three disastrous floods hit Trentino between 1882 and 1889. Emigration passports jump from about 500 in 1880 to about 6,500 in 1889.",
+   "status": "context",
+   "sources": [
+    "C9",
+    "C11"
+   ]
+  },
+  {
+   "date": "1884-09-21",
+   "title": "The Arlberg Railway is completed",
+   "text": "A new rail link from Innsbruck west toward Switzerland, the direction of the French ports.",
+   "status": "context",
+   "sources": [
+    "C19"
+   ]
+  },
+  {
+   "date": "1885",
+   "title": "Michele marries Angela Dallabona",
+   "text": "In Mori. Their first son, Giuseppe (Joe), is born on 15 March 1886.",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S7",
+    "S25"
+   ]
+  },
+  {
+   "date": "1885-09-09",
+   "title": "La Bretagne is launched",
+   "text": "At Saint-Nazaire, France, one of four sister ships for the Le Havre to New York route.",
+   "status": "context",
+   "sources": [
+    "C1",
+    "C3"
+   ]
+  },
+  {
+   "date": "1886-08-14",
+   "title": "La Bretagne's maiden voyage",
+   "text": "From Le Havre to New York, arriving 22 August.",
+   "status": "context",
+   "sources": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "date": "1887-1901",
+   "title": "The Miori children are born in Mori",
+   "text": "Maria Vittoria Anna (1887), Giovanni Davide Giacomo (1892), Silvio Antonio Maria (1893), Luigi Giacomo (1895), Giovanni Silvio (1898), Giacomo Giovanni, later James Louis (14 July 1899), and Agnese Rosalia (1901).",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "date": "1891-01-28",
+   "title": "The Mori-Arco-Riva railway opens",
+   "text": "A little narrow-gauge line from Mori station past Lake Loppio to Lake Garda.",
+   "status": "context",
+   "sources": [
+    "C14",
+    "C24"
+   ]
+  },
+  {
+   "date": "1892-01-01",
+   "title": "Ellis Island opens",
+   "text": "Annie Moore, a teenager from Cork, Ireland, is the first immigrant processed.",
+   "status": "context",
+   "sources": [
+    "C8",
+    "C6"
+   ]
+  },
+  {
+   "date": "1895",
+   "title": "La Bretagne is rebuilt",
+   "text": "New engines, two masts instead of four, taller funnels, and room for about 1,500 third-class passengers.",
+   "status": "context",
+   "sources": [
+    "C1",
+    "C2",
+    "C5"
+   ]
+  },
+  {
+   "date": "1897",
+   "title": "Fire destroys the first Ellis Island station",
+   "text": "A new fireproof main building opens in 1900.",
+   "status": "context",
+   "sources": [
+    "C6"
+   ]
+  },
+  {
+   "date": "1903-01-31",
+   "title": "La Bretagne likely leaves Le Havre",
+   "text": "Not recorded for Michele. French Line ships of these years usually sailed on Saturdays and took about nine or ten days to reach New York, so Saturday 31 January 1903 is the most likely departure.",
+   "status": "inference",
+   "sources": [
+    "C23"
+   ]
+  },
+  {
+   "date": "1903-02-10",
+   "title": "Michel Miori arrives at Ellis Island",
+   "text": "An index of New York arrivals lists Michel Miori, 41, married, of Mori, \"Austria, Italian,\" on La Bretagne from Le Havre. The original manifest page has not yet been viewed.",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S29"
+   ]
+  },
+  {
+   "date": "1903-07-09",
+   "title": "Edison films immigrants landing at Ellis Island",
+   "text": "The film shown on this page.",
+   "status": "context",
+   "sources": [
+    "C7"
+   ]
+  },
+  {
+   "date": "1906-11-30",
+   "title": "A Michele Miori arrives from Genoa",
+   "text": "A Michele Miori, 44, of Mori, arrives at New York on the Königin Luise from Genoa. It may be a second trip by our Michele, or another man.",
+   "status": "verified",
+   "confidence": "unproven",
+   "sources": [
+    "S30"
+   ]
+  },
+  {
+   "date": "1905-1914",
+   "title": "Ellis Island's busiest years",
+   "text": "Immigration through Ellis Island peaks; on average about a million immigrants a year arrive in the United States.",
+   "status": "context",
+   "sources": [
+    "C6"
+   ]
+  },
+  {
+   "date": "1910",
+   "title": "The family is together in Texas",
+   "text": "The census lists Michael Miori, 48, Angelina, 50, and James, 10, all born in Italy, in Victoria County, Texas. Joe heads his own household in the same precinct.",
+   "status": "verified",
+   "confidence": "confirmed",
+   "sources": [
+    "S26"
+   ]
+  },
+  {
+   "date": "1912",
+   "title": "La Bretagne leaves the French Line",
+   "text": "Sold to the Compagnie de Navigation Sud-Atlantique for South American service.",
+   "status": "context",
+   "sources": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "date": "1917-11-23",
+   "title": "James Miori marries Victorina Magnia",
+   "text": "In Victoria County, Texas.",
+   "status": "verified",
+   "confidence": "confirmed",
+   "sources": [
+    "S28"
+   ]
+  },
+  {
+   "date": "1919",
+   "title": "Trentino becomes part of Italy",
+   "text": "Under the Treaty of Saint-Germain, Mori passes from Austria to the Kingdom of Italy.",
+   "status": "context",
+   "sources": [
+    "C12"
+   ]
+  },
+  {
+   "date": "1923-12",
+   "title": "The old La Bretagne is lost",
+   "text": "Renamed Alesia, she breaks her tow line on the way to the scrapyard and runs aground off Texel, Netherlands.",
+   "status": "context",
+   "sources": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "date": "1927-08-13",
+   "title": "Michele's grandson Sylvan is born in Victoria",
+   "text": "Son of James Louis and Victorina Miori.",
+   "status": "verified",
+   "confidence": "confirmed",
+   "sources": [
+    "S4",
+    "S20"
+   ]
+  },
+  {
+   "date": "1940-12-06",
+   "title": "Michele Miori dies in Victoria",
+   "text": "His death record gives his birthplace as \"Trenta Mori, Austria.\" He is buried at Catholic Cemetery #2, Victoria, near his son James.",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S7",
+    "S14",
+    "S31"
+   ]
+  },
+  {
+   "date": "1949-07-21",
+   "title": "Angela Dallabona Miori dies",
+   "text": "Buried beside Michele.",
+   "status": "verified",
+   "confidence": "probable",
+   "sources": [
+    "S8"
+   ]
+  }
+ ]
+}

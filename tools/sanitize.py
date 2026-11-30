@@ -96,6 +96,28 @@ def main():
                 os.makedirs(os.path.dirname(out), exist_ok=True)
                 shutil.copy2(os.path.join(root, fn), out)
                 report["files"].append(os.path.relpath(out, DST))
+    # manifest slot: michele-1903/manifest/ (images + optional manifest.json) -> index.json the page reads
+    msrc = os.path.join(SRC, "michele-1903", "manifest")
+    mdst = os.path.join(DST, "michele-1903", "manifest")
+    os.makedirs(mdst, exist_ok=True)
+    meta = {}
+    imgs = []
+    has_meta = os.path.isdir(msrc) and any(f.endswith(".json") for f in os.listdir(msrc))
+    if has_meta:  # publish manifest images only once Family adds manifest.json with captions
+        for fn in sorted(os.listdir(msrc)):
+            fp = os.path.join(msrc, fn)
+            if fn.lower().endswith(IMG) and "sensitive" not in fn.lower():
+                shutil.copy2(fp, os.path.join(mdst, fn)); imgs.append(fn)
+            elif fn.endswith(".json"):
+                try: meta = walk(json.load(open(fp, encoding="utf-8")), fn)
+                except Exception as e: print("WARN manifest json", e)
+    if meta.get("images") or meta.get("files"):
+        meta["images"] = [x for x in (meta.get("images") or meta.get("files")) if (x if isinstance(x, str) else x.get("file", x.get("src", ""))) in imgs]
+    else:
+        meta["images"] = imgs
+    with open(os.path.join(mdst, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+    report["files"].append("michele-1903/manifest/index.json")
     print(json.dumps({"files": len(report["files"]), "dropped_keys": report["dropped_keys"], "scrubbed_sentences": report["scrubbed"]}, indent=1))
 
 main()

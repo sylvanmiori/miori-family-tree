@@ -45,7 +45,8 @@
      "kb_webp": 40
     }
    ],
-   "showsMicheleOrHisVoyage": false
+   "showsMicheleOrHisVoyage": false,
+   "verifyNote": "hdl.loc.gov handle checked 2026-11-30: HTTP 302 redirect to the LOC Prints and Photographs record (the LOC site blocks automated full fetches, so the redirect is the check)."
   },
   {
    "id": "la-bretagne-1890-1895",
@@ -83,7 +84,8 @@
      "kb_webp": 52
     }
    ],
-   "showsMicheleOrHisVoyage": false
+   "showsMicheleOrHisVoyage": false,
+   "verifyNote": "hdl.loc.gov handle checked 2026-11-30: HTTP 302 redirect to the LOC Prints and Photographs record (the LOC site blocks automated full fetches, so the redirect is the check)."
   },
   {
    "id": "la-bretagne-cgt-postcard",
@@ -112,7 +114,8 @@
      "kb_webp": 39
     }
    ],
-   "showsMicheleOrHisVoyage": false
+   "showsMicheleOrHisVoyage": false,
+   "verifyNote": "Commons file page and license verified (HTTP 200) on 2026-11-30. The simplonpc.co.uk credit link returned HTTP 500 on 2026-11-30; it is only the original uploader's credit, not the license source."
   },
   {
    "id": "le-havre-harbor-entrance",
@@ -225,7 +228,8 @@
      "kb_webp": 266
     }
    ],
-   "showsMicheleOrHisVoyage": false
+   "showsMicheleOrHisVoyage": false,
+   "verifyNote": "hdl.loc.gov handle checked 2026-11-30: HTTP 302 redirect to the LOC Prints and Photographs record (the LOC site blocks automated full fetches, so the redirect is the check)."
   },
   {
    "id": "santo-stefano-mori-modern",
@@ -278,7 +282,7 @@
    "archiveId": "Met accession 49.55.13 (photogravure; Alfred Stieglitz Collection, 1949)",
    "license": "CC0 (The Metropolitan Museum of Art Open Access)",
    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "verifyNote": "The Kaiser Wilhelm II and eastbound direction come from the photograph's well-known history (Wikipedia: The Steerage). The Met object page is the source listed on the Commons file page.",
+   "verifyNote": "The Kaiser Wilhelm II and eastbound direction come from the photograph's well-known history (Wikipedia: The Steerage). The Met object page is the source listed on the Commons file page. The Met page returned HTTP 429 (rate limit) to the automated check on 2026-11-30; the Commons file page, which records the Met CC0 Open Access release, returned 200.",
    "originalPixels": [
     2673,
     3803
@@ -482,7 +486,8 @@
      "kb_webp": 58
     }
    ],
-   "showsMicheleOrHisVoyage": false
+   "showsMicheleOrHisVoyage": false,
+   "verifyNote": "hdl.loc.gov handle checked 2026-11-30: HTTP 302 redirect to the LOC Prints and Photographs record (the LOC site blocks automated full fetches, so the redirect is the check)."
   },
   {
    "id": "landing-at-ellis-island-1902",
@@ -665,5 +670,9 @@
   "No archival (pre-1915) photograph of the town of Mori itself was found with a clear reuse license. The closest is the 1890s photochrom of Lake Loppio in the comune of Mori. A modern photo of Santo Stefano church is included and flagged.",
   "No historical photo of the rail journey from Trentino to Le Havre was found; the route is shown on the map as a reconstruction.",
   "No 1903-era photograph of Victoria, Texas was gathered in this pass."
- ]
+ ],
+ "urlCheck": {
+  "date": "2026-11-30",
+  "result": "All Wikimedia Commons file pages, upload.wikimedia.org files, Creative Commons license pages, NYPL and LOC item pages returned HTTP 200 (www.loc.gov/item/2025672261 returned 503 once and 200 on retry). hdl.loc.gov handles return 302 to their LOC record. Exceptions: metmuseum.org returned 429 (rate limit) and simplonpc.co.uk returned 500; both are secondary links."
+ }
 }

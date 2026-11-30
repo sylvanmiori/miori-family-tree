@@ -1,0 +1,44 @@
+{
+ "films": [
+  {
+   "id": "emigrants-landing-ellis-island-1903",
+   "title": "Emigrants [i.e. immigrants] landing at Ellis Island",
+   "date": "Photographed 9 July 1903",
+   "producer": "Thomas A. Edison, Inc.",
+   "camera": "Alfred C. Abadie",
+   "copyrightRegistration": "Thomas A. Edison; 24 July 1903; H33775",
+   "duration": "about 2 minutes 20 seconds at 15 frames per second (LOC); the LOC digital file runs 2:38",
+   "summary": "The steam ferryboat William Myers, crowded with passengers, comes up to a dock at the Ellis Island Immigration Station. The gangway is placed and the immigrants walk up onto the dock and past the camera. The Edison catalog called it \"a most interesting and typical scene.\"",
+   "caption": "Immigrants arriving at Ellis Island by ferry, filmed by the Edison company on 9 July 1903, five months after Michele landed. The people in this film are not the Mioris; it shows what arrival looked like that year.",
+   "locPage": "https://www.loc.gov/item/00694367/",
+   "lccnPermalink": "https://lccn.loc.gov/00694367",
+   "digitalId": "https://hdl.loc.gov/loc.mbrsmi/ntscrm.00049444",
+   "originalMp4": {
+    "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00049444/00049444.mp4",
+    "bytes": 99550154,
+    "resolution": "1440x1080",
+    "verified": "HTTP 200, downloaded 2026-11-30"
+   },
+   "localFile": {
+    "path": "video/emigrants-landing-ellis-island-1903-720p.mp4",
+    "resolution": "960x720",
+    "codec": "H.264, faststart, no audio track",
+    "bytes": 17098412,
+    "note": "Re-encoded from the LOC MP4 for the web. The LOC file has an audio track; the 1903 film itself is silent, so audio was dropped."
+   },
+   "poster": "video/emigrants-landing-ellis-island-1903-poster.jpg",
+   "alternateEmbed": {
+    "wikimediaCommonsPage": "https://commons.wikimedia.org/wiki/File:Ellis_Island_video.ogv",
+    "ogvUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ellis_Island_video.ogv",
+    "resolution": "320x240",
+    "note": "Lower-resolution Ogg copy of the same LOC film, verified on Commons."
+   },
+   "rights": "Library of Congress: \"The Library of Congress is not aware of any U.S. copyright or other restrictions in the vast majority of motion pictures in these collections.\" A 1903 work, public domain in the United States.",
+   "creditLine": "Library of Congress, Motion Picture, Broadcasting, and Recorded Sound Division.",
+   "sources": [
+    "C7",
+    "C8"
+   ]
+  }
+ ]
+}
