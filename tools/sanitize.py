@@ -129,4 +129,48 @@ def main():
     report["files"].append("michele-1903/manifest/index.json")
     print(json.dumps({"files": len(report["files"]), "dropped_keys": report["dropped_keys"], "scrubbed_sentences": report["scrubbed"]}, indent=1))
 
+
+KIN = re.compile(r"\b((?:Great-)*)(Grand(?:pa|ma|father|mother))\s+([A-Z][a-z]+)")
+def fix_story_kinship():
+    """Correct 'Great-...-Grandpa Name' in story text to match people.json relationToKids (build-time override; Family's files untouched)."""
+    try:
+        P = json.load(open(os.path.join(DST, "data/people.json"), encoding="utf-8"))
+        S = json.load(open(os.path.join(DST, "data/stories.json"), encoding="utf-8"))
+    except Exception:
+        return
+    P = P if isinstance(P, list) else P.get("people", [])
+    by = {x.get("id"): x for x in P}
+    lst = S if isinstance(S, list) else S.get("stories", [])
+    changed = []
+    for st in lst:
+        ppl = [by[i] for i in st.get("people", []) if isinstance(i, str) and i in by]
+        def rep(m):
+            name = m.group(3)
+            hit = [x for x in ppl if name in (x.get("name", "") + " " + (x.get("knownAs") or "")).split() or name in x.get("name", "")]
+            if len(hit) != 1: return m.group(0)
+            rel = (hit[0].get("relationToKids") or "").lower()
+            if "grandparent" not in rel: return m.group(0)
+            n = rel.count("great")
+            new = "Great-" * n + m.group(2) + " " + name
+            return new
+        for k in ("title", "summary"):
+            if isinstance(st.get(k), str):
+                new = KIN.sub(rep, st[k])
+                if new != st[k]: changed.append((st.get("id"), k, st[k], new)); st[k] = new
+        if isinstance(st.get("paragraphs"), list):
+            for i, t in enumerate(st["paragraphs"]):
+                if isinstance(t, str):
+                    new = KIN.sub(rep, t)
+                    if new != t: changed.append((st.get("id"), "paragraph", t[:60], new[:60])); st["paragraphs"][i] = new
+    if changed:
+        json.dump(S, open(os.path.join(DST, "data/stories.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        report["kinship_fixes"] = changed
+
+def copy_overrides():
+    src = os.path.join(DST, "tools", "overrides.json")
+    if os.path.isfile(src): shutil.copy2(src, os.path.join(DST, "data", "overrides.json"))
+
 main()
+fix_story_kinship()
+copy_overrides()
+print("kinship fixes:", report.get("kinship_fixes", []))

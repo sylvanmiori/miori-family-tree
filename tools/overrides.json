@@ -1,0 +1,14 @@
+{
+ "_about": "Build-time display notes added by the site builder. Each value quotes a record already in data/sources.json; nothing here is new research.",
+ "conflicts": {
+  "michele": {
+   "birth": {
+    "values": [
+     {"date": "1862-12-09", "label": "birth date in the Santo Stefano baptism record, which gives baptism on 10 Dec 1862", "sources": ["S32"]},
+     {"date": "1862-12-10", "label": "birth date on the Find a Grave memorial (died 6 Dec 1940, Victoria)", "sources": ["S7"]}
+    ],
+    "note": "10 Dec 1862 is also the baptism date in the baptism record. The site lists 9 Dec 1862 from the baptism record and shows both dates here."
+   }
+  }
+ }
+}

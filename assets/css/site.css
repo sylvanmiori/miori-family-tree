@@ -203,3 +203,12 @@ select{cursor:pointer}
 .srcref{font-size:.78em;color:var(--muted);white-space:normal}.srcref a{color:var(--muted)}.srcref a:hover{color:var(--gold2)}
 blockquote.quote{margin:1rem 0;padding:.8rem 1.2rem;border-left:4px solid var(--gold);background:var(--card2);border-radius:0 12px 12px 0;font:600 1.3rem var(--serif);color:var(--gold2)}
 blockquote.quote cite{display:block;font:400 .85rem var(--sans);color:var(--muted);margin-top:.4rem}
+/* QA fixes */
+html,body{overflow-x:clip}
+.conflict{margin:1rem 0;padding:.8rem 1rem;border:1px dashed #e8b86d;border-radius:12px;background:rgba(232,184,109,.07)}
+.conflict div{margin:.2rem 0}.conflict a{color:var(--gold2)}
+.conflict-flag{display:inline-block;font-size:.72rem;letter-spacing:.04em;color:#e8b86d;border:1px solid rgba(232,184,109,.5);border-radius:999px;padding:.05rem .5rem;margin-top:.2rem}
+.reveal{transition:opacity .35s,transform .35s;transform:translateY(8px)}
+.tl-item{transition:opacity .3s,transform .3s}
+@media (prefers-reduced-motion:reduce){.reveal,.tl-item{opacity:1!important;transform:none!important}}
+#map .leaflet-tile-pane{z-index:200}
