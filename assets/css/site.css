@@ -85,7 +85,8 @@ a.card:hover{transform:translateY(-3px);border-color:var(--gold)}
 
 /* tree */
 .tree-wrap{position:relative;background:radial-gradient(circle at 50% 55%,#18223a 0,#0b0f17 70%);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-#fan{width:100%;height:min(82vh,900px);display:block;cursor:grab;touch-action:none}
+#fan{width:100%;aspect-ratio:1;max-height:88vh;height:auto;display:block;cursor:grab;touch-action:none}
+@media (max-width:640px){.tree-tools{position:static;padding:.6rem}}
 #fan text{font-family:var(--sans);fill:#0b0f17;pointer-events:none;font-weight:600}
 #fan .arc{stroke:#0b0f17;stroke-width:1.5;cursor:pointer;transition:opacity .2s}
 #fan .arc:hover{filter:brightness(1.25)}
