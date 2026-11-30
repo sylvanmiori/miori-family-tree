@@ -9,7 +9,8 @@
    "basel",
    "paris",
    "le-havre",
-   "ellis-island"
+   "ellis-island",
+   "victoria-tx"
   ],
   "legs": [
    {
@@ -47,11 +48,19 @@
     "from": "le-havre",
     "to": "ellis-island",
     "mode": "steamship La Bretagne (CGT)",
-    "status": "verified-index",
-    "source": "S29"
+    "status": "verified",
+    "source": "S136",
+    "dates": "31 Jan 1903 to 10 Feb 1903"
+   },
+   {
+    "from": "ellis-island",
+    "to": "victoria-tx",
+    "mode": "probably rail (route unknown)",
+    "status": "destination verified (S136); route inference",
+    "source": "S136"
    }
   ],
-  "caveat": "Only the sea leg (Le Havre to New York) is documented for Michele, and only by an index record. The land route is a reconstruction of a common path for Trentino emigrants bound for Le Havre (C10, C13, C19); we do not know which trains he took."
+  "caveat": "The sea leg (Le Havre 31 Jan 1903 to New York 10 Feb 1903) and the final destination (Victoria, Texas) are documented by the original manifest (S136). The land routes before and after are reconstructions of common paths (C10, C13, C19); we do not know which trains he took."
  },
  "places": [
   {

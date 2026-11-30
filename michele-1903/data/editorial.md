@@ -23,13 +23,13 @@ No em dashes are used anywhere in this file.
 
 {{image: la-bretagne-1900-1915}}
 
-[VERIFIED] On Tuesday, 10 February 1903, a French steamship named La Bretagne came into New York Harbor after crossing the Atlantic from Le Havre. Among the people listed on her passenger records was "Michel Miori," 41 years old, married, from Mori, nationality "Austria, Italian." (S29; grade: probable, because we have seen only the index entry, not the original page.)
+[VERIFIED] On Tuesday, 10 February 1903, a French steamship named La Bretagne came into New York Harbor after crossing the Atlantic from Le Havre. She had left Le Havre ten days earlier, on Saturday, 31 January. On line 30 of one page of her passenger list, a clerk had written "Miori, Michele," 41 years old, married, last home Mori, nationality Austria, going to "Victoria (Texas)." (S136, S29; grade: confirmed)
 
-[VERIFIED] That man was almost certainly Michele Giovanni Maria Miori, born on 9 December 1862 in Mori, a town in the mountains of Trentino, and baptized there the next day at the parish of Santo Stefano. He is the great-great-great-grandfather of Gibson, Pearson, Jamesyn and Ellisyn Miori. (S25, S32)
+[VERIFIED] That man was Michele Giovanni Maria Miori, born on 9 December 1862 in Mori, a town in the mountains of Trentino, and baptized there the next day at the parish of Santo Stefano. He is the great-great-great-grandfather of Gibson, Pearson, Jamesyn and Ellisyn Miori. (S25, S32)
 
 [CONTEXT] Trentino was then the Italian-speaking southern corner of Tyrol, a province of the Austrian Empire. That is why an Italian-speaking man from an Italian town arrived in New York listed as Austrian. Mori did not become part of Italy until 1919. (C9, C12)
 
-[INFERENCE] This page tells the story of that journey: the town he left, the trains and the ship that probably carried him, what the crossing and the arrival were like in 1903, and the Texas family that grew from it. Where we know something from a record, we say so. Where we are describing what was typical for thousands of travelers like him, we say that too.
+[INFERENCE] This page tells the story of that journey: the town he left, the trains that probably carried him, the ship that certainly did, what the crossing and the arrival were like in 1903, and the Texas family that grew from it. Where we know something from a record, we say so. Where we are describing what was typical for thousands of travelers like him, we say that too.
 
 ---
 
@@ -63,7 +63,7 @@ No em dashes are used anywhere in this file.
 
 {{map: route-mori-to-new-york}}
 
-[VERIFIED] The only part of Michele's route we can document is the sea crossing: the index says he sailed on La Bretagne from Le Havre, France. (S29)
+[VERIFIED] The parts of Michele's route we can document are the two ends of the sea crossing and where he was headed: his manifest says he sailed on La Bretagne from Havre (Le Havre, France) on 31 January 1903, bound for Victoria, Texas. (S136, S29)
 
 [CONTEXT] Le Havre, on the coast of Normandy, was a natural port for emigrants from northern Italy and the Alps. An Italian emigration museum notes that northern emigrants reached Le Havre by train because it was easier for them to sail from there than from Genoa or Naples. A history of Trentino emigration says emigrants from the valleys often went first to Trento to buy their tickets, and that the long trip then began from Hamburg in Germany, from Antwerp in Belgium, or by way of Vorarlberg and Switzerland to Le Havre. It also says a steerage ticket from Le Havre or Hamburg to New York cost $15 in 1880 and $28 in 1900. (C15, C10)
 
@@ -77,7 +77,7 @@ No em dashes are used anywhere in this file.
 
 [CONTEXT] The French Line, formally the Compagnie Générale Transatlantique, had run its main route between Le Havre and New York since 1864. Its ships were famous for their meals and wines, which drew wealthy travelers. Le Havre was farther from the biggest emigrant routes than the German and British ports, but French Line ships still carried many emigrants: an Italian history of Le Havre lists northern Italians arriving in New York on La Gascogne in 1881 and La Savoie in 1907, and says that despite the long train ride, the crossing from Le Havre could take as little as seven days. (C18, C16)
 
-[INFERENCE] French Line steamers of these years usually left Le Havre on a Saturday and reached New York nine or ten days later. Counting back from 10 February, Michele most likely boarded on Saturday, 31 January 1903, in the middle of a North Atlantic winter. (C23)
+[VERIFIED] The top of Michele's manifest page records the voyage: La Bretagne, sailing from Havre on 31 January 1903, arriving at New York on 10 February 1903. That was a Saturday departure, the French Line's usual sailing day, and a crossing of ten days in the middle of a North Atlantic winter. (S136, C23)
 
 ---
 
@@ -119,7 +119,11 @@ No em dashes are used anywhere in this file.
 
 {{image: steerage-deck-bain}}
 
-[INFERENCE] Michele crossed in winter. For nine or ten days he would have lived in a shared compartment, eaten what the ship served, and gone up on deck when the weather allowed. Most of the people around him were probably strangers from many countries, though men from the same valleys often traveled in small groups. We do not know whether anyone from Mori sailed with him. The original manifest page may answer that, because passengers who boarded together were often listed together.
+[INFERENCE] Michele crossed in winter. For ten days he would have lived in a shared compartment, eaten what the ship served, and gone up on deck when the weather allowed.
+
+[VERIFIED] He was not among strangers only. His manifest page is full of people from his own corner of the Austrian Tyrol: Stanislao Malfatti from Coredo, bound for Iron Mountain, Michigan; Augusto Recla, 20, from Ronzone, and Claudiano Avi, both bound for Trinidad, Colorado; a Piazzi from Castelfondo going to Central City, Colorado; and Rosa Stancher with six-year-old Davide. And on line 28, just above Michele's name, is Giuseppe Zandonatti, 44, from Tyrol, who was going to the very same place: Victoria, Texas. (S136; spellings as read from the page)
+
+[INFERENCE] Passengers who bought tickets and boarded together were often written down together, so it is very likely that Michele and Giuseppe Zandonatti traveled as companions. Zandonatti had made the trip before, and may have been the experienced traveler who showed the way. The page does not say they knew each other, so this is our best guess, not a fact.
 
 [CONTEXT] The photographs on this page show other ships in other years: Alfred Stieglitz's famous "The Steerage" was taken aboard the Kaiser Wilhelm II in 1907, and the deck view was taken aboard the Friedrich der Grosse sometime between 1907 and 1921. They are shown because they are among the best real images of steerage travel from the period. Neither shows La Bretagne or Michele. (credits.json)
 
@@ -161,20 +165,40 @@ No em dashes are used anywhere in this file.
 ---
 
 <a id="manifest"></a>
-## The manifest: awaiting the original
+## The manifest: Michele's line
 
-{{manifest: placeholder}}
+{{manifest: manifest/transcription.json}}
 
-[VERIFIED] What we have today is an index entry, a typed summary made by FamilySearch volunteers from the original ship's list. It says: Michel Miori, arrived 10 February 1903, ship La Bretagne, departure port Havre, age 41, married, residence Mori, "Austria, Italian." (S29)
-Index record: https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC
+{{image: manifest-page-1903-02-10}}
 
-[VERIFIED] Why "probable" and not "confirmed"? Three reasons. First, we have not yet seen the original page, only the index made from it. Second, the age is a year off: by his baptism Michele was 40 in February 1903, not 41. Ages on ship lists were often approximate, so this is a small difference, but it is a difference. Third, a second index entry lists a Michele Miori of Mori, age 44, arriving at New York from Genoa on the Königin Luise on 30 November 1906. That could be a second trip by our Michele, perhaps after a visit home, or it could be another man from Mori with the same name. (S29, S25, S30)
+{{image: manifest-line30-headers}}
 
-[CONTEXT] Manifests of 1903 asked a lot of questions. A ship's list from June 1903 has columns for each passenger's name, age, sex, marital status, occupation, whether they could read and write, nationality, "race or people," last residence, final destination in the United States, whether they had a ticket to that destination, who paid for the passage, how much money they carried, whether they had been in the United States before, and whether they were joining a relative or friend, with that person's name and address. (C20)
+[VERIFIED] This is the real page. It is a "List or Manifest of Alien Immigrants for the Commissioner of Immigration," filled out for La Bretagne, sailing from Havre on 31 January 1903 and arriving at New York on 10 February 1903. Officials at Ellis Island checked each passenger against a page like this one. Michele is on line 30. (S136)
+Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (National Archives microfilm T715, roll 321)
 
-[INFERENCE] If Michele's page follows that form, it may tell us things no other record does: where in America he was headed in 1903, whether someone already in Texas or elsewhere paid for his ticket, whether he had been to America before, and the name of the relative or friend he was going to join. "Austria, Italian" in the index fits the nationality and "race or people" columns: Austrian by citizenship, Italian by language and people.
+[VERIFIED] Here is what his line says, column by column. Name: Miori, Michele. Age: 41. Sex: male. Married. Nationality: Austria. Last residence: Mori. Final destination in the United States: Victoria (Texas). Money: $25. Ever before in the United States: no. Going to join a relative: "Victoria, Texas." In good health, and "no" to the questions about prison, charity, polygamy and work contracts. (S136; a full transcription with notes is in manifest/transcription.json)
 
-[VERIFIED] Next step: view and save the original manifest image through the FamilySearch record above (it requires a free login) or the Statue of Liberty-Ellis Island Foundation's passenger database. When we have it, this section will show the page with Michele's line highlighted. (research file, open questions)
+[VERIFIED] Some writing is faint or hard to read, and we want to be honest about it. The money, the "no" for earlier visits and the "Victoria, Texas" in the relative column are faint but readable. Under "Going to join a relative," no relative's name can be read, only the place. The occupation and read-and-write columns have marks we cannot read with confidence. Many of the answers are ditto marks ("), which mean "the same as the line above." In the column for seaport, a faint word reads "Italian": clerks added a note of each passenger's people there, and that is where the index got "Austria, Italian." (S136)
+
+[VERIFIED] The age is a year off. By his baptism Michele was 40 in February 1903, not 41. Ship lists often rounded ages or used whatever the traveler said, so this small difference does not change the match. (S136, S32)
+
+[VERIFIED] Why we now call this match confirmed: the name, the age, the hometown of Mori and, most important, the destination of Victoria, Texas, all fit the Michele Miori who lived and died in Victoria County. Before we saw the page, all we had was an index without a destination. Now the passenger and the Texas grandfather are clearly the same man. (S136, S29, S26, S31)
+
+[INFERENCE] The destination tells us something more. Michele was not wandering into America hoping to find work somewhere. He had a plan, and probably a contact, in Victoria before he ever left Mori. The relative column may have been meant to name that person.
+
+### The man on line 28
+
+{{image: manifest-line30-rows}}
+
+[VERIFIED] Directly above Michele's line is a line that was crossed out and marked "Duplicate": it repeated Augusto Recla, who is already listed on line 24. Above that, on line 28, is Giuseppe Zandonatti, 44, from Tyrol, bound for Victoria (Texas), carrying $30. Under "ever before in the United States," his line says 1881 and 1901. (S136)
+
+[VERIFIED] Next to his line, someone wrote "1st paper Dist Court Victoria Co Texas July 26 1897," with the word "Citizen" crossed out. (S136)
+
+[INFERENCE] That note most likely belongs to Zandonatti, the only passenger nearby going to Victoria. A "first paper" was a declaration of intention, the first step toward becoming a United States citizen. If the note is his, Zandonatti had already lived in Victoria County long enough to start his citizenship in 1897, and was going home to Texas after a visit to Tyrol. A man like that would have been a perfect guide for a first-time traveler from Mori. We have not yet found other records of him.
+
+[CONTEXT] Michele's sheet was printed in Paris in December 1902. It has 21 numbered columns, from "No. on List" and "Name in Full" through "Seaport for landing," "Final destination," "Whether having a ticket," "By whom was passage paid," "Whether in possession of money... more than $30," "Whether ever before in the United States," and "Whether going to join a relative," to questions about prison, polygamy, work contracts and health. (S136)
+
+[VERIFIED] One question remains open. A second index entry lists a Michele Miori of Mori, age 44, arriving at New York from Genoa on the Königin Luise on 30 November 1906. That could be a second trip by our Michele, perhaps after a visit home, or another man from Mori with the same name. (S30)
 
 ---
 
@@ -185,7 +209,9 @@ Index record: https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC
 
 [CONTEXT] Most immigrants headed beyond New York left by train. Ellis Island had a railroad waiting room, and an estimated 10.5 million immigrants departed for points across the country from the Central Railroad of New Jersey terminal just across the water from the island. (C6)
 
-[INFERENCE] We do not know how or when Michele got to Texas. He may have gone straight there by rail, or he may have worked somewhere else first. The manifest's "final destination" column should give at least his plan in 1903.
+[VERIFIED] Michele already knew where he was going. His manifest says his final destination was Victoria, Texas, and the ditto marks in the ticket column say that, like the passengers above him, he had a ticket for the whole way. (S136)
+
+[INFERENCE] From New York he most likely went on by train, a trip of well over a thousand miles, perhaps with Giuseppe Zandonatti beside him. We have no ticket or record of the route.
 
 {{image: hine-italian-family-ferry-1905}}
 
@@ -232,6 +258,6 @@ Index record: https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC
 <a id="sources"></a>
 ## Sources and credits
 
-[VERIFIED] Family records used on this page: S5 to S9 (Find a Grave memorials, Catholic Cemetery #2, Victoria), S2 (Sylvan Miori obituary), S12 to S19 (WikiTree and Find a Grave Miori and Magnia profiles, with the records they cite), S24 (Handbook of Texas, "Italians"), S25 (Nati in Trentino baptism index), S26 (1910 census), S28 (1917 marriage), S29 (1903 Ellis Island index), S30 (1906 arrival index), S31 (Texas death record), S32 (1862 baptism), FST (FamilySearch Family Tree). Historical context: C1 to C25. Full titles and links are in ../data/sources.json.
+[VERIFIED] Family records used on this page: S5 to S9 (Find a Grave memorials, Catholic Cemetery #2, Victoria), S2 (Sylvan Miori obituary), S12 to S19 (WikiTree and Find a Grave Miori and Magnia profiles, with the records they cite), S24 (Handbook of Texas, "Italians"), S25 (Nati in Trentino baptism index), S26 (1910 census), S28 (1917 marriage), S29 (1903 Ellis Island index), S30 (1906 arrival index), S31 (Texas death record), S32 (1862 baptism), S136 (original 1903 manifest page, NARA via FamilySearch), FST (FamilySearch Family Tree). Historical context: C1 to C25. Full titles and links are in ../data/sources.json.
 
-[CONTEXT] Every photograph on this page is a genuine archival image from the Library of Congress, the New York Public Library, the Metropolitan Museum of Art or Wikimedia Commons, with one modern photograph of Santo Stefano church clearly labeled as present-day. None of them shows Michele Miori or his exact voyage. Credits, dates, creators, licenses and source links are in credits.json. No AI-generated images are used.
+[CONTEXT] The manifest page is an original federal record from the National Archives, viewed through FamilySearch, and in the public domain. Every photograph on this page is a genuine archival image from the Library of Congress, the New York Public Library, the Metropolitan Museum of Art or Wikimedia Commons, with one modern photograph of Santo Stefano church clearly labeled as present-day. None of them shows Michele Miori or his exact voyage. Credits, dates, creators, licenses and source links are in credits.json. No AI-generated images are used.

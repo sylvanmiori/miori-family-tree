@@ -1048,10 +1048,10 @@
    "side": "miori",
    "line": "miori",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. A Michel Miori of Mori, age 41, landed at Ellis Island on 10 February 1903 aboard La Bretagne from Le Havre. By 1910 the family was farming in Victoria County, Texas. Buried at Catholic Cemetery #2, Victoria.",
-   "notes": null,
+   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. He sailed from Le Havre on La Bretagne on 31 January 1903 and landed at Ellis Island on 10 February. His manifest lists him as Michele Miori, 41, of Mori, bound for Victoria, Texas. By 1910 Angela and their sons James and Joe were with him in Victoria County. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": "Ellis Island match CONFIRMED 2026-11-30 from the original manifest image (S136): name, age, Mori and destination Victoria, Texas all match. Traveled on the same page as Giuseppe Zandonatti, 44, of Tyrol, also bound for Victoria. Parent link to Giacomo Miori and Vittoria Manzana remains probable (baptism index).",
    "sources": [
     "S7",
     "S14",
@@ -1059,7 +1059,8 @@
     "S26",
     "S29",
     "S31",
-    "S32"
+    "S32",
+    "S136"
    ]
   },
   {

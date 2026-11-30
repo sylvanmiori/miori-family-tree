@@ -273,16 +273,31 @@
    ]
   },
   {
-   "date": "1903-02-10",
+   "date": "1903-01-31",
    "year": 1903,
-   "title": "Michele Miori lands at Ellis Island",
-   "detail": "An index of New York arrivals lists Michel Miori, 41, of Mori, on La Bretagne from Le Havre. See the Michele Miori 1903 exhibit.",
+   "title": "Michele sails from Le Havre",
+   "detail": "Michele Miori boards the French Line steamer La Bretagne at Le Havre, bound for Victoria, Texas.",
    "side": "miori",
    "people": [
     "michele"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
+    "S136"
+   ]
+  },
+  {
+   "date": "1903-02-10",
+   "year": 1903,
+   "title": "Michele Miori lands at Ellis Island",
+   "detail": "La Bretagne left Le Havre on 31 January 1903 and reached New York on 10 February. Her manifest lists Michele Miori, 41, of Mori, Austria, bound for Victoria, Texas. See the Michele Miori 1903 exhibit.",
+   "side": "miori",
+   "people": [
+    "michele"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S136",
     "S29"
    ]
   },

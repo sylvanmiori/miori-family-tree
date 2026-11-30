@@ -1,3 +1,350 @@
 {
- "images": []
+ "title": "List or Manifest of Alien Immigrants: S.S. La Bretagne, Havre to New York, 1903, line 30 (Michele Miori)",
+ "record": {
+  "collection": "New York Passenger Arrival Lists (Ellis Island), 1892-1924",
+  "nara": "NARA microfilm publication T715, roll 321",
+  "sheet": "219 (stamped number at top of the sheet)",
+  "familySearchImage": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+  "familySearchIndex": "https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC",
+  "imageFile": "manifest_full_1903-02-10_La-Bretagne_image407.jpg",
+  "imagePixels": [
+   5561,
+   4085
+  ],
+  "credit": "National Archives and Records Administration (NARA), via FamilySearch",
+  "rights": "Public domain (U.S. federal government record, 1903)",
+  "sourceId": "S136",
+  "transcribedBy": "Grok Bot from the image on 2026-11-30, cross-checked against the FamilySearch index (S29)"
+ },
+ "legibilityKey": {
+  "clear": "Read with confidence.",
+  "faint": "Lightly written but readable; small chance of misreading.",
+  "ditto": "A ditto mark repeating the entry above; the repeated value is given with where it comes from.",
+  "unclear": "Mark is present but cannot be read with confidence.",
+  "blank": "Nothing written."
+ },
+ "sheetHeader": {
+  "form": "List or Manifest of Alien Immigrants for the Commissioner of Immigration (printed form, Paris printer's mark dated 12-1902)",
+  "ship": {
+   "value": "La Bretagne",
+   "legibility": "clear (stamped)"
+  },
+  "sailingFrom": {
+   "value": "Havre",
+   "legibility": "clear"
+  },
+  "sailingDate": {
+   "value": "31 January 1903",
+   "legibility": "clear",
+   "note": "Written \"31st January 1903\". The first digit is read as 3. 31 January 1903 was a Saturday, the French Line's usual sailing day, and a ten-day crossing fits La Bretagne's speed."
+  },
+  "arrivingAt": {
+   "value": "New York",
+   "legibility": "clear"
+  },
+  "arrivalDate": {
+   "value": "10 February 1903",
+   "legibility": "clear",
+   "note": "Written \"February 10th 1903\"; matches the index (S29)."
+  }
+ },
+ "columns": [
+  {
+   "col": 1,
+   "header": "No. on List",
+   "value": "30",
+   "legibility": "clear (printed)"
+  },
+  {
+   "col": 2,
+   "header": "Name in Full",
+   "value": "Miori, Michele",
+   "legibility": "clear"
+  },
+  {
+   "col": 3,
+   "header": "Age (Yrs., Mos.)",
+   "value": "41",
+   "legibility": "clear",
+   "note": "By his 1862 baptism he was 40 in February 1903; ages on ship lists were often approximate."
+  },
+  {
+   "col": 4,
+   "header": "Sex",
+   "value": "M",
+   "legibility": "ditto",
+   "note": "Ditto mark repeating M from the lines above."
+  },
+  {
+   "col": 5,
+   "header": "Married or Single",
+   "value": "m (married)",
+   "legibility": "clear"
+  },
+  {
+   "col": 6,
+   "header": "Calling or Occupation",
+   "value": null,
+   "legibility": "unclear",
+   "note": "A long stroke runs through the column; it may be a ditto of the column's first entry (\"Laborer\" on line 1) or a clerk's mark. Not read."
+  },
+  {
+   "col": 7,
+   "header": "Able to Read / Write",
+   "value": null,
+   "legibility": "unclear",
+   "note": "Marks are present but overlapped by a large looping stroke; not read."
+  },
+  {
+   "col": 8,
+   "header": "Nationality",
+   "value": "Austria",
+   "legibility": "faint",
+   "note": "Written over another word; \"Austria\" is the final reading and matches the index."
+  },
+  {
+   "col": 9,
+   "header": "Last Residence",
+   "value": "Mori",
+   "legibility": "clear"
+  },
+  {
+   "col": 10,
+   "header": "Seaport for landing in the United States",
+   "value": "\"Italian\" (annotation)",
+   "legibility": "faint",
+   "note": "This column holds faint added notes of each passenger's people or race (line 1 has \"Slovakian\" above \"New York\"). Michele's reads \"Italian\" and is the source of the index's \"Austria, Italian\"."
+  },
+  {
+   "col": 11,
+   "header": "Final destination in the United States (State, City, or Town)",
+   "value": "Victoria (Texas)",
+   "legibility": "clear"
+  },
+  {
+   "col": 12,
+   "header": "Whether having a ticket to such final destination",
+   "value": "yes",
+   "legibility": "ditto",
+   "note": "Ditto marks run down from line 1 (\"yes\")."
+  },
+  {
+   "col": 13,
+   "header": "By whom was passage paid",
+   "value": "himself",
+   "legibility": "ditto",
+   "note": "Ditto marks run down from line 1 (\"himself\")."
+  },
+  {
+   "col": 14,
+   "header": "Whether in possession of money; if so, whether more than $30, and how much if $30 or less",
+   "value": "$25",
+   "legibility": "faint"
+  },
+  {
+   "col": 15,
+   "header": "Whether ever before in the United States, and if so, when and where",
+   "value": "No",
+   "legibility": "faint ditto",
+   "note": "Faint ditto under \"No\" on line 29."
+  },
+  {
+   "col": 16,
+   "header": "Whether going to join a relative, and if so, what relative, their name and address",
+   "value": "Victoria, Texas",
+   "legibility": "faint",
+   "note": "Only the place is readable. No relative's name can be read; it may never have been written."
+  },
+  {
+   "col": 17,
+   "header": "Ever in prison or almshouse or supported by charity",
+   "value": "No",
+   "legibility": "ditto",
+   "note": "Ditto of \"No\" on line 1."
+  },
+  {
+   "col": 18,
+   "header": "Whether a polygamist",
+   "value": "No",
+   "legibility": "ditto",
+   "note": "Ditto of \"No\" on line 1."
+  },
+  {
+   "col": 19,
+   "header": "Whether under contract, express or implied, to labor in the United States",
+   "value": "No",
+   "legibility": "ditto",
+   "note": "Ditto of \"No\" on line 1."
+  },
+  {
+   "col": 20,
+   "header": "Condition of health, mental and physical",
+   "value": "Good",
+   "legibility": "ditto",
+   "note": "Ditto of \"Good\" on line 1."
+  },
+  {
+   "col": 21,
+   "header": "Deformed or crippled, nature and cause",
+   "value": "No",
+   "legibility": "ditto",
+   "note": "Ditto of \"No\" on line 1."
+  }
+ ],
+ "neighbors": [
+  {
+   "line": 28,
+   "name": "Zandonatti, Giuseppe",
+   "age": 44,
+   "sex": "M (ditto)",
+   "married": "married (ditto)",
+   "nationality": "Austria",
+   "lastResidence": "Tyrol",
+   "seaportAnnotation": "\"Italy\" or \"Italian\" (faint)",
+   "finalDestination": "Victoria (Texas)",
+   "money": "$30",
+   "previouslyInUS": "1881 and 1901 (with a faint \"10 years\" written above)",
+   "joiningRelative": "none",
+   "marginNote": "\"Citizen\" (struck through) and \"1st paper Dist Court Victoria Co Texas July 26 1897\", written across columns 18 to 20 at the level of lines 27 and 28.",
+   "legibility": "name, age, residence, destination, prior visits: clear; money and note: faint",
+   "interpretation": "The note most likely belongs to line 28, the only nearby passenger bound for Victoria. \"1st paper\" means a declaration of intention to become a U.S. citizen, filed in the Victoria County district court on 26 July 1897. This is an interpretation, not stated on the sheet."
+  },
+  {
+   "line": 29,
+   "name": "Recla, Augusto",
+   "age": 20,
+   "lastResidence": "Ronzone",
+   "finalDestination": "Trinidad",
+   "note": "Whole line struck through and marked \"Duplicate\": he is already listed on line 24. So, apart from this cancelled line, Michele's entry comes directly after Zandonatti's.",
+   "legibility": "clear"
+  }
+ ],
+ "otherTrentinoPassengersOnSheet": {
+  "note": "Spellings as read from the image; place names are as written and some are uncertain. Listed to show that Michele crossed among many people from his own region.",
+  "passengers": [
+   {
+    "line": 15,
+    "name": "Malfatti, Stanislao",
+    "age": 28,
+    "lastResidence": "Coredo",
+    "finalDestination": "Iron Mountain, Michigan"
+   },
+   {
+    "line": 19,
+    "name": "Avi, Claudiano",
+    "age": 32,
+    "lastResidence": "Lases (reading uncertain)",
+    "finalDestination": "Trinidad, Colorado"
+   },
+   {
+    "line": 20,
+    "name": "Stancher, Rosa",
+    "age": 38,
+    "finalDestination": "Iron Mountain, Michigan",
+    "note": "Traveling with Davide, 6 (line 21)."
+   },
+   {
+    "line": 24,
+    "name": "Recla, Augusto",
+    "age": 20,
+    "lastResidence": "Ronzone",
+    "finalDestination": "Trinidad, Colorado"
+   },
+   {
+    "line": 25,
+    "name": "Piazzi, Nicolo (first name uncertain)",
+    "lastResidence": "Castelfondo",
+    "finalDestination": "Central City, Colorado"
+   }
+  ]
+ },
+ "images": [
+  "manifest-line30-headers-1200.jpg",
+  "manifest-line30-headers-1200.webp",
+  "manifest-line30-headers-2400.jpg",
+  "manifest-line30-headers-2400.webp",
+  "manifest-line30-rows-1200.jpg",
+  "manifest-line30-rows-1200.webp",
+  "manifest-line30-rows-2400.jpg",
+  "manifest-line30-rows-2400.webp",
+  "manifest-page-1903-02-10-1200.jpg",
+  "manifest-page-1903-02-10-1200.webp",
+  "manifest-page-1903-02-10-2400.jpg",
+  "manifest-page-1903-02-10-2400.webp",
+  "manifest_full_1903-02-10_La-Bretagne_image407.jpg",
+  "michele_line30_crop_all_columns.jpg",
+  "michele_line30_with_headers.jpg",
+  "michele_line30_with_headers_left.jpg",
+  "michele_line30_with_headers_right.jpg"
+ ],
+ "dims": {
+  "manifest-line30-headers-1200.jpg": [
+   1200,
+   140
+  ],
+  "manifest-line30-headers-1200.webp": [
+   1200,
+   140
+  ],
+  "manifest-line30-headers-2400.jpg": [
+   2400,
+   280
+  ],
+  "manifest-line30-headers-2400.webp": [
+   2400,
+   280
+  ],
+  "manifest-line30-rows-1200.jpg": [
+   1200,
+   168
+  ],
+  "manifest-line30-rows-1200.webp": [
+   1200,
+   168
+  ],
+  "manifest-line30-rows-2400.jpg": [
+   2400,
+   337
+  ],
+  "manifest-line30-rows-2400.webp": [
+   2400,
+   337
+  ],
+  "manifest-page-1903-02-10-1200.jpg": [
+   1200,
+   881
+  ],
+  "manifest-page-1903-02-10-1200.webp": [
+   1200,
+   881
+  ],
+  "manifest-page-1903-02-10-2400.jpg": [
+   2400,
+   1763
+  ],
+  "manifest-page-1903-02-10-2400.webp": [
+   2400,
+   1763
+  ],
+  "manifest_full_1903-02-10_La-Bretagne_image407.jpg": [
+   5561,
+   4085
+  ],
+  "michele_line30_crop_all_columns.jpg": [
+   4644,
+   652
+  ],
+  "michele_line30_with_headers.jpg": [
+   4644,
+   542
+  ],
+  "michele_line30_with_headers_left.jpg": [
+   2322,
+   542
+  ],
+  "michele_line30_with_headers_right.jpg": [
+   2322,
+   542
+  ]
+ }
 }

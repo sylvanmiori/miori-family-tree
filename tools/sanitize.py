@@ -27,6 +27,7 @@ def clean_text(s):
     if n[1]:
         report["scrubbed"] += n[1]
     s = n[0]
+    s = re.sub(r'\s*\(A reading of "?21st"?[^)]*\)', "", s)
     s = s.replace(" \u2014 ", ", ").replace("\u2014", ", ")
     s = re.sub(r"[ \t]{2,}", " ", s)
     return s
@@ -115,6 +116,14 @@ def main():
         meta["images"] = [x for x in (meta.get("images") or meta.get("files")) if (x if isinstance(x, str) else x.get("file", x.get("src", ""))) in imgs]
     else:
         meta["images"] = imgs
+    dims = {}
+    try:
+        from PIL import Image
+        for fn in imgs:
+            with Image.open(os.path.join(mdst, fn)) as im: dims[fn] = list(im.size)
+    except Exception as e:
+        print("WARN dims", e)
+    meta["dims"] = dims
     with open(os.path.join(mdst, "index.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
     report["files"].append("michele-1903/manifest/index.json")

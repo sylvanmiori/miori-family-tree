@@ -161,21 +161,34 @@
    ]
   },
   {
-   "date": "1903-01-31",
-   "title": "La Bretagne likely leaves Le Havre",
-   "text": "Not recorded for Michele. French Line ships of these years usually sailed on Saturdays and took about nine or ten days to reach New York, so Saturday 31 January 1903 is the most likely departure.",
+   "date": "1897-07-26",
+   "title": "A Victoria County citizenship note",
+   "text": "A note beside Giuseppe Zandonatti's line on Michele's 1903 manifest reads \"1st paper Dist Court Victoria Co Texas July 26 1897\": a declaration of intention to become a citizen. The note most likely refers to Zandonatti, who had lived in Texas before Michele came.",
    "status": "inference",
+   "confidence": "probable",
    "sources": [
-    "C23"
+    "S136"
    ]
   },
   {
-   "date": "1903-02-10",
-   "title": "Michel Miori arrives at Ellis Island",
-   "text": "An index of New York arrivals lists Michel Miori, 41, married, of Mori, \"Austria, Italian,\" on La Bretagne from Le Havre. The original manifest page has not yet been viewed.",
+   "date": "1903-01-31",
+   "title": "La Bretagne sails from Le Havre",
+   "text": "Michele's manifest page records the sailing: La Bretagne, from Havre, 31 January 1903, a Saturday. The winter crossing takes ten days.",
    "status": "verified",
-   "confidence": "probable",
    "sources": [
+    "S136",
+    "C23"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "date": "1903-02-10",
+   "title": "Michele Miori arrives at Ellis Island",
+   "text": "La Bretagne reaches New York. Line 30 of her manifest: Miori, Michele, 41, married, Austria, last residence Mori, final destination Victoria (Texas), $25, never before in the United States. Two lines above him is Giuseppe Zandonatti, 44, of Tyrol, also bound for Victoria.",
+   "status": "verified",
+   "confidence": "confirmed",
+   "sources": [
+    "S136",
     "S29"
    ]
   },
@@ -189,6 +202,15 @@
    ]
   },
   {
+   "date": "1905-1914",
+   "title": "Ellis Island's busiest years",
+   "text": "Immigration through Ellis Island peaks; on average about a million immigrants a year arrive in the United States.",
+   "status": "context",
+   "sources": [
+    "C6"
+   ]
+  },
+  {
    "date": "1906-11-30",
    "title": "A Michele Miori arrives from Genoa",
    "text": "A Michele Miori, 44, of Mori, arrives at New York on the Königin Luise from Genoa. It may be a second trip by our Michele, or another man.",
@@ -196,15 +218,6 @@
    "confidence": "unproven",
    "sources": [
     "S30"
-   ]
-  },
-  {
-   "date": "1905-1914",
-   "title": "Ellis Island's busiest years",
-   "text": "Immigration through Ellis Island peaks; on average about a million immigrants a year arrive in the United States.",
-   "status": "context",
-   "sources": [
-    "C6"
    ]
   },
   {

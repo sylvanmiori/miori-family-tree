@@ -40,5 +40,80 @@
     "C8"
    ]
   }
+ ],
+ "documents": [
+  {
+   "id": "manifest-1903-la-bretagne",
+   "title": "List or Manifest of Alien Immigrants, S.S. La Bretagne, Havre 31 January 1903 to New York 10 February 1903, sheet 219",
+   "michelesLine": 30,
+   "familySearchImage": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "familySearchIndex": "https://www.familysearch.org/ark:/61903/1:1:JFPD-GMC",
+   "nara": "T715, roll 321",
+   "credit": "NARA, via FamilySearch",
+   "rights": "Public domain (U.S. federal government record)",
+   "files": {
+    "fullOriginal": "manifest/manifest_full_1903-02-10_La-Bretagne_image407.jpg",
+    "crops": [
+     "manifest/michele_line30_with_headers.jpg",
+     "manifest/michele_line30_with_headers_left.jpg",
+     "manifest/michele_line30_with_headers_right.jpg",
+     "manifest/michele_line30_crop_all_columns.jpg"
+    ],
+    "web": [
+     {
+      "width": 2400,
+      "height": 1763,
+      "jpg": "manifest/manifest-page-1903-02-10-2400.jpg",
+      "webp": "manifest/manifest-page-1903-02-10-2400.webp",
+      "kb_jpg": 497,
+      "kb_webp": 274
+     },
+     {
+      "width": 1200,
+      "height": 881,
+      "jpg": "manifest/manifest-page-1903-02-10-1200.jpg",
+      "webp": "manifest/manifest-page-1903-02-10-1200.webp",
+      "kb_jpg": 145,
+      "kb_webp": 85
+     },
+     {
+      "width": 2400,
+      "height": 280,
+      "jpg": "manifest/manifest-line30-headers-2400.jpg",
+      "webp": "manifest/manifest-line30-headers-2400.webp",
+      "kb_jpg": 110,
+      "kb_webp": 63
+     },
+     {
+      "width": 1200,
+      "height": 140,
+      "jpg": "manifest/manifest-line30-headers-1200.jpg",
+      "webp": "manifest/manifest-line30-headers-1200.webp",
+      "kb_jpg": 32,
+      "kb_webp": 19
+     },
+     {
+      "width": 2400,
+      "height": 337,
+      "jpg": "manifest/manifest-line30-rows-2400.jpg",
+      "webp": "manifest/manifest-line30-rows-2400.webp",
+      "kb_jpg": 162,
+      "kb_webp": 110
+     },
+     {
+      "width": 1200,
+      "height": 168,
+      "jpg": "manifest/manifest-line30-rows-1200.jpg",
+      "webp": "manifest/manifest-line30-rows-1200.webp",
+      "kb_jpg": 47,
+      "kb_webp": 32
+     }
+    ]
+   },
+   "transcription": "manifest/transcription.json",
+   "sources": [
+    "S136"
+   ]
+  }
  ]
 }

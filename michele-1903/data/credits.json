@@ -661,12 +661,137 @@
     }
    ],
    "showsMicheleOrHisVoyage": false
+  },
+  {
+   "id": "manifest-page-1903-02-10",
+   "role": "manifest",
+   "section": "manifest",
+   "title": "Manifest page, S.S. La Bretagne, Havre to New York, 31 January to 10 February 1903 (sheet 219)",
+   "date": "1903 (record); digitized image viewed 2026-11-30",
+   "creator": "U.S. Immigration Service / ship's officers of La Bretagne (Compagnie Générale Transatlantique)",
+   "caption": "The real passenger list page with Michele Miori on line 30. List or Manifest of Alien Immigrants, La Bretagne, sailing from Havre 31 January 1903, arriving New York 10 February 1903. NARA, via FamilySearch.",
+   "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "archiveUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "archiveId": "NARA T715, roll 321, sheet 219, image 407",
+   "license": "Public domain (U.S. federal government record)",
+   "licenseUrl": null,
+   "attribution": "NARA, via FamilySearch",
+   "flag": "This record DOES show Michele Miori (line 30). Original page image supplied by the family research team.",
+   "processing": "Web versions resized from the supplied file, aspect ratio kept; no retouching.",
+   "downloadedFrom": "supplied in michele-1903/manifest/ (manifest_full_1903-02-10_La-Bretagne_image407.jpg)",
+   "originalPixels": [
+    5561,
+    4085
+   ],
+   "aspectRatio": 1.3613,
+   "files": [
+    {
+     "width": 2400,
+     "height": 1763,
+     "jpg": "manifest/manifest-page-1903-02-10-2400.jpg",
+     "webp": "manifest/manifest-page-1903-02-10-2400.webp",
+     "kb_jpg": 497,
+     "kb_webp": 274
+    },
+    {
+     "width": 1200,
+     "height": 881,
+     "jpg": "manifest/manifest-page-1903-02-10-1200.jpg",
+     "webp": "manifest/manifest-page-1903-02-10-1200.webp",
+     "kb_jpg": 145,
+     "kb_webp": 85
+    }
+   ],
+   "showsMicheleOrHisVoyage": true
+  },
+  {
+   "id": "manifest-line30-headers",
+   "role": "manifest",
+   "section": "manifest",
+   "title": "Manifest detail: column headings with lines 28 to 30",
+   "date": "1903 (record); digitized image viewed 2026-11-30",
+   "creator": "U.S. Immigration Service / ship's officers of La Bretagne (Compagnie Générale Transatlantique)",
+   "caption": "Lines 28 to 30 under the printed column headings: Giuseppe Zandonatti (line 28), a crossed-out duplicate line, and Michele Miori (line 30), both men bound for Victoria, Texas. NARA, via FamilySearch.",
+   "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "archiveUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "archiveId": "NARA T715, roll 321, sheet 219, image 407",
+   "license": "Public domain (U.S. federal government record)",
+   "licenseUrl": null,
+   "attribution": "NARA, via FamilySearch",
+   "flag": "This record DOES show Michele Miori (line 30). Original page image supplied by the family research team.",
+   "processing": "Web versions resized from the supplied file, aspect ratio kept; no retouching.",
+   "downloadedFrom": "supplied in michele-1903/manifest/ (michele_line30_with_headers.jpg)",
+   "originalPixels": [
+    4644,
+    542
+   ],
+   "aspectRatio": 8.5683,
+   "files": [
+    {
+     "width": 2400,
+     "height": 280,
+     "jpg": "manifest/manifest-line30-headers-2400.jpg",
+     "webp": "manifest/manifest-line30-headers-2400.webp",
+     "kb_jpg": 110,
+     "kb_webp": 63
+    },
+    {
+     "width": 1200,
+     "height": 140,
+     "jpg": "manifest/manifest-line30-headers-1200.jpg",
+     "webp": "manifest/manifest-line30-headers-1200.webp",
+     "kb_jpg": 32,
+     "kb_webp": 19
+    }
+   ],
+   "showsMicheleOrHisVoyage": true
+  },
+  {
+   "id": "manifest-line30-rows",
+   "role": "manifest",
+   "section": "manifest",
+   "title": "Manifest detail: lines 28 to 30, all columns",
+   "date": "1903 (record); digitized image viewed 2026-11-30",
+   "creator": "U.S. Immigration Service / ship's officers of La Bretagne (Compagnie Générale Transatlantique)",
+   "caption": "All 21 columns for lines 28 to 30, including Michele's destination, money and the faint \"Victoria, Texas\" in the relative column. NARA, via FamilySearch.",
+   "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "archiveUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS",
+   "archiveId": "NARA T715, roll 321, sheet 219, image 407",
+   "license": "Public domain (U.S. federal government record)",
+   "licenseUrl": null,
+   "attribution": "NARA, via FamilySearch",
+   "flag": "This record DOES show Michele Miori (line 30). Original page image supplied by the family research team.",
+   "processing": "Web versions resized from the supplied file, aspect ratio kept; no retouching.",
+   "downloadedFrom": "supplied in michele-1903/manifest/ (michele_line30_crop_all_columns.jpg)",
+   "originalPixels": [
+    4644,
+    652
+   ],
+   "aspectRatio": 7.1227,
+   "files": [
+    {
+     "width": 2400,
+     "height": 337,
+     "jpg": "manifest/manifest-line30-rows-2400.jpg",
+     "webp": "manifest/manifest-line30-rows-2400.webp",
+     "kb_jpg": 162,
+     "kb_webp": 110
+    },
+    {
+     "width": 1200,
+     "height": 168,
+     "jpg": "manifest/manifest-line30-rows-1200.jpg",
+     "webp": "manifest/manifest-line30-rows-1200.webp",
+     "kb_jpg": 47,
+     "kb_webp": 32
+    }
+   ],
+   "showsMicheleOrHisVoyage": true
   }
  ],
  "gaps": [
   "Pre- and post-1895 photos of La Bretagne: FOUND. Genuine Library of Congress Detroit Publishing glass negatives exist for both (1890-1895 with four masts; 1900-1915 with two). The CGT postcard is a small 450-pixel copy.",
   "No photograph of Michele Miori is known to the family research file.",
-  "Michele's original manifest page image has not been viewed or downloaded (FamilySearch login needed). No placeholder image is supplied; the page should show an 'awaiting the original' panel.",
   "No archival (pre-1915) photograph of the town of Mori itself was found with a clear reuse license. The closest is the 1890s photochrom of Lake Loppio in the comune of Mori. A modern photo of Santo Stefano church is included and flagged.",
   "No historical photo of the rail journey from Trentino to Le Havre was found; the route is shown on the map as a reconstruction.",
   "No 1903-era photograph of Victoria, Texas was gathered in this pass."
