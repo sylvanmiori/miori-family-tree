@@ -212,3 +212,5 @@ html,body{overflow-x:clip}
 .tl-item{transition:opacity .3s,transform .3s}
 @media (prefers-reduced-motion:reduce){.reveal,.tl-item{opacity:1!important;transform:none!important}}
 #map .leaflet-tile-pane{z-index:200}
+@media (max-width:640px){.tree-tools{position:static;padding:.6rem .6rem 0}}
+#fan .fan-lab text{font-family:var(--sans)}

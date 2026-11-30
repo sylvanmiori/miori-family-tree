@@ -268,19 +268,83 @@ V.treeAfter=()=>{ if(!$("#fan")) return; drawFan(); $$(".seg button[data-mode]")
   for(let g=1;g<=mg;g++){ let c=0; for(let n=2**g;n<2**(g+1);n++) if(D.slots.has(n)) c++; const tot=2**g; rows.push(`<div style="margin:.5rem 0"><div style="display:flex;justify-content:space-between;font-size:.9rem"><span>Generation ${g}: ${esc(labels[g]||greats(g-2)+"grandparents")}</span><span class="muted">${c} of ${tot} found</span></div><div style="height:10px;background:var(--card2);border-radius:99px;overflow:hidden"><div style="height:100%;width:${Math.max(2,100*c/tot)}%;background:linear-gradient(90deg,var(--gold),var(--gold2))"></div></div></div>`); }
   $("#genCounter").innerHTML=rows.join(""); };
 const confColor=c=>({confirmed:"#43d17a",probable:"#f2c14e",unproven:"#ef7a7a"}[c]||"#8d98ad");
+/* ----- fan chart: every label is measured and fitted inside its own wedge ----- */
+const FAN={minPx:8,minDatePx:7.5,minInitPx:6.5,maxPx:15,padPx:1.6,ink:[0.80,0.25]};
+const FANFONT='Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
+const _fmc=document.createElement("canvas").getContext("2d"); const _fmCache=new Map();
+function fanTextW(s,fs,wt){ const k=(wt||600)+"|"+s; let v=_fmCache.get(k); if(v==null){ _fmc.font=`${wt||600} 100px ${FANFONT}`; v=_fmc.measureText(s).width/100; _fmCache.set(k,v); } return v*fs; }
+const fanPolar=(a,r)=>[Math.sin(a)*r,-Math.cos(a)*r];
+function fanAng(x,y){ let a=Math.atan2(x,-y); if(a<0) a+=2*Math.PI; return a; }
+function fanRect(cx,cy,rotDeg,x0,y0,x1,y1){ const t=rotDeg*Math.PI/180,c=Math.cos(t),s=Math.sin(t); return [[x0,y0],[x1,y0],[x1,y1],[x0,y1]].map(([x,y])=>[cx+x*c-y*s,cy+x*s+y*c]); }
+function fanSegDist(p,q){ const dx=q[0]-p[0],dy=q[1]-p[1],L=dx*dx+dy*dy; let t=L?-(p[0]*dx+p[1]*dy)/L:0; t=Math.max(0,Math.min(1,t)); return Math.hypot(p[0]+t*dx,p[1]+t*dy); }
+/* is a convex polygon inside the annular wedge w={a0,a1,rIn,rOut}? (wedges are at most a half circle, so checking corners is enough for the sides) */
+function fanInWedge(pts,w,pad){
+  for(const p of pts) if(Math.hypot(p[0],p[1])>w.rOut-pad) return false;
+  if(w.rIn>0) for(let i=0;i<pts.length;i++) if(fanSegDist(pts[i],pts[(i+1)%pts.length])<w.rIn+pad) return false;
+  const span=w.a1-w.a0; if(span<2*Math.PI-1e-9){ for(const p of pts){ const r=Math.hypot(p[0],p[1]); const a=fanAng(p[0],p[1]); const da=((a-w.a0)%(2*Math.PI)+2*Math.PI)%(2*Math.PI); if(da>span) return false; const d0=da<Math.PI/2?r*Math.sin(da):r, d1=(span-da)<Math.PI/2?r*Math.sin(span-da):r; if(d0<pad||d1<pad) return false; } }
+  return true; }
+/* lines: [{t,wt,rel}] ; returns placed lines with baselines for font size fs */
+function fanBlock(lines,fs){ const out=[]; let b=0,prev=null; for(const L of lines){ const f=fs*L.rel; if(prev) b+=FAN.ink[1]*prev+fs*0.14+FAN.ink[0]*f; out.push({...L,f,base:b,w:fanTextW(L.t,f,L.wt)}); prev=f; }
+  const top=-FAN.ink[0]*out[0].f, bot=out[out.length-1].base+FAN.ink[1]*out[out.length-1].f, sh=-(top+bot)/2; out.forEach(o=>o.base+=sh); return out; }
+function fanFits(w,lines,fs,cx,cy,rot,pad){ const bl=fanBlock(lines,fs); for(const o of bl){ if(!fanInWedge(fanRect(cx,cy,rot,-o.w/2,o.base-FAN.ink[0]*o.f,o.w/2,o.base+FAN.ink[1]*o.f),w,pad)) return null; } return bl; }
+/* largest font (in chart units) at which these lines fit; binary search */
+function fanMaxFs(w,lines,lo,hi,cx,cy,rot,pad){ if(!fanFits(w,lines,lo,cx,cy,rot,pad)) return 0; if(fanFits(w,lines,hi,cx,cy,rot,pad)) return hi; let a=lo,b=hi; for(let i=0;i<12;i++){ const m=(a+b)/2; if(fanFits(w,lines,m,cx,cy,rot,pad)) a=m; else b=m; } return a; }
+/* curved text along the wedge's arc: lines stacked radially, read upright on the top half (clockwise) and bottom half (counter-clockwise) */
+function fanArcFits(w,lines,fs,pad){ const bl=fanBlock(lines,fs); const mid=(w.a0+w.a1)/2, rm=(w.rIn+w.rOut)/2; const md=((mid%(2*Math.PI))+2*Math.PI)%(2*Math.PI); const top=md<=Math.PI/2+1e-9||md>=1.5*Math.PI-1e-9;
+  const out=[]; for(const o of bl){ const r=top?rm-o.base:rm+o.base; const lo=top?r-FAN.ink[1]*o.f:r-FAN.ink[0]*o.f, hi=top?r+FAN.ink[0]*o.f:r+FAN.ink[1]*o.f;
+    if(lo<w.rIn+pad||hi>w.rOut-pad) return null; const half=o.w/(2*r)+pad/lo; if(mid-half<w.a0||mid+half>w.a1) return null; out.push({...o,r}); } return {lines:out,top}; }
+function fanArcMax(w,lines,lo,hi,pad){ if(!fanArcFits(w,lines,lo,pad)) return 0; if(fanArcFits(w,lines,hi,pad)) return hi; let a=lo,b=hi; for(let i=0;i<12;i++){ const m=(a+b)/2; if(fanArcFits(w,lines,m,pad)) a=m; else b=m; } return a; }
+function fanSplits(name){ const ws=name.split(/\s+/).filter(Boolean); const out=[[name]]; for(let i=1;i<ws.length;i++) out.push([ws.slice(0,i).join(" "),ws.slice(i).join(" ")]); return out; }
+const FANTITLE=/^(rev|dr|mr|mrs|ms|sgt|capt|col|lt|gen|hon|sir|st)\.?$/i;
+function fanFirst(p){ const ws=p.name.replace(/"[^"]*"/g,"").split(/\s+/).filter(w=>w&&!FANTITLE.test(w)); return p.knownAs&&p.knownAs.length<=10?p.knownAs:(ws[0]||p.name); }
+function fanInitials(p){ const ws=p.name.replace(/"[^"]*"|\([^)]*\)/g,"").split(/\s+/).filter(w=>w&&!FANTITLE.test(w)&&!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)); return ws.length>1?ws[0][0]+ws[ws.length-1][0]:(ws[0]||"?").slice(0,2); }
+/* choose the best text + orientation for a wedge. u = chart units per screen px */
+function fanLayout(d,w,u){ const pad=FAN.padPx*u; const mid=(w.a0+w.a1)/2, deg=mid*180/Math.PI, rm=(w.rIn+w.rOut)/2; const [cx,cy]=fanPolar(mid,rm);
+  const rots=w.a1-w.a0>=2*Math.PI-1e-9?[0]:[(deg>90&&deg<270)?deg+180:deg,(deg>180)?deg+90:deg-90];
+  const hi=FAN.maxPx*u; const arcPx=(w.a1-w.a0)*rm/u;
+  const arcOK=w.a1-w.a0<2*Math.PI-1e-9&&w.a1-w.a0>0.12; const upArc=Math.abs(Math.cos(mid));
+  const best=(lineSets,minPx,maxPx)=>{ const hi=(maxPx||FAN.maxPx)*u; let bestR=null; for(const ls of lineSets){ for(const rot of rots){ const fs=fanMaxFs(w,ls,minPx*u,hi,cx,cy,rot,pad); if(!fs) continue; const up=Math.abs(Math.cos(rot*Math.PI/180)); const sc=fs*(1+0.25*up)*(ls.length===1?1.04:1); if(!bestR||sc>bestR.sc) bestR={sc,fs,rot,ls,mode:"straight"}; }
+      if(arcOK){ const fs=fanArcMax(w,ls,minPx*u,hi,pad); if(fs){ const sc=fs*(1+0.25*upArc)*(ls.length===1?1.04:1)*1.02; if(!bestR||sc>bestR.sc) bestR={sc,fs,ls,mode:"arc"}; } } } return bestR; };
+  const fin=(r,kind)=>{ if(r.mode==="arc"){ const A=fanArcFits(w,r.ls,r.fs,pad); return {...r,kind,mode:"arc",top:A.top,lines:A.lines}; } return {...r,cx,cy,kind,lines:fanBlock(r.ls,r.fs)}; };
+  const N=t=>({t,wt:600,rel:1});
+  if(!d.p) { const r=best([[N("?")]],FAN.minInitPx,11); return r&&fin(r,"unknown"); }
+  const p=d.p, yrs=life(p), name=p.name; const splits=fanSplits(name);
+  const tries=[];
+  if(yrs&&arcPx>=56&&d.gen<=7) tries.push({kind:"full+dates",min:FAN.minDatePx/0.78,sets:splits.map(s=>[...s.map(N),{t:yrs,wt:500,rel:0.78}])});
+  tries.push({kind:"full",min:FAN.minPx,sets:splits.map(s=>s.map(N))});
+  const ws=name.replace(/"[^"]*"|\([^)]*\)/g,"").split(/\s+/).filter(w=>w&&!FANTITLE.test(w)); const SUF=/^(jr|sr|ii|iii|iv)\.?$/i; const sfx=ws.length>1&&SUF.test(ws[ws.length-1])?ws[ws.length-1]:""; const core=sfx?ws.slice(0,-1):ws;
+  const shorts=[...new Set([core.length>1?[core[0],core[core.length-1],sfx].filter(Boolean).join(" "):null, core.length>1?core[0]+" "+core[core.length-1]:null].filter(x=>x&&x!==name))];
+  for(const fl of shorts) tries.push({kind:"short",min:FAN.minPx,sets:fanSplits(fl).map(s=>s.map(N))});
+  tries.push({kind:"first",min:FAN.minPx,max:12,sets:[[N(fanFirst(p))]]});
+  tries.push({kind:"initials",min:FAN.minInitPx,max:10,sets:[[N(fanInitials(p))]]});
+  for(const T of tries){ const r=best(T.sets,T.min,T.max); if(r) return fin(r,T.kind); }
+  return null; }
+function fanCenter(names,R0,u){ const w={a0:0,a1:2*Math.PI,rIn:0,rOut:R0}; const pad=FAN.padPx*u*1.5; const N=t=>({t,wt:600,rel:1});
+  const sets=[names.map(N)]; if(names.length===4) sets.push([N(names[0]+" · "+names[1]),N(names[2]+" · "+names[3])]);
+  let bestR=null; for(const ls of sets){ const fs=fanMaxFs(w,ls,6*u,Math.min(16*u,R0/2.2),0,0,0,pad); if(fs&&(!bestR||fs>bestR.fs)) bestR={fs,ls}; }
+  if(!bestR){ const ls=[N(names.map(n=>n[0]).join(" "))]; const fs=fanMaxFs(w,ls,4*u,16*u,0,0,0,pad); if(fs) bestR={fs,ls}; }
+  return bestR&&{lines:fanBlock(bestR.ls,bestR.fs),fs:bestR.fs}; }
+
+let fanView=null;
+function fanUnits(svgEl,k){ const r=svgEl.getBoundingClientRect(); const px=Math.min(r.width,r.height)||r.width||1000; return 1000/px/(k||1); }
 function drawFan(){
-  const svg=d3.select("#fan"); svg.selectAll("*").remove(); const W=1000,H=1000; svg.attr("viewBox",`${-W/2} ${-H/2} ${W} ${H}`);
-  const g=svg.append("g"); const z=d3.zoom().scaleExtent([.5,10]).on("zoom",e=>g.attr("transform",e.transform)); svg.call(z); $("#fanReset").onclick=()=>svg.transition().duration(500).call(z.transform,d3.zoomIdentity);
-  const mg=maxGen(); const G=Math.max(2,Math.min(mg,12)); const rings=[70]; let w=95; for(let i=1;i<=G;i++){ rings.push(rings[i-1]+w); w=Math.max(26,w*0.84); }
-  const scale=490/rings[G]; const R=rings.map(r=>r*scale);
+  const svgEl=$("#fan"); if(!svgEl) return; const svg=d3.select(svgEl); svg.selectAll("*").remove(); const W=1000,H=1000; svg.attr("viewBox",`${-W/2} ${-H/2} ${W} ${H}`);
+  const u0=fanUnits(svgEl,1);
+  const g=svg.append("g"); const z=d3.zoom().scaleExtent([.5,10]).on("zoom",e=>g.attr("transform",e.transform)).on("end",e=>{ fanView=e.transform; const k=e.transform.k; if(Math.abs(k-labK)/labK>0.12){ labK=k; drawLabels(k); } });
+  svg.call(z); $("#fanReset").onclick=()=>svg.transition().duration(500).call(z.transform,d3.zoomIdentity);
+  const mg=maxGen(); const G=Math.max(2,Math.min(mg,12));
+  const ws=[]; let w=95; for(let i=1;i<=G;i++){ ws.push(w); w=Math.max(26,w*0.84); }
+  const R0=Math.min(150,Math.max(70*490/(70+ws.reduce((a,b)=>a+b,0)),46*u0)); const sc=(490-R0)/ws.reduce((a,b)=>a+b,0); const R=[R0]; ws.forEach((x,i)=>R.push(R[i]+x*sc));
   const tip=$("#tip"); const arc=d3.arc();
-  g.append("circle").attr("r",R[0]).attr("fill","#e8b86d");
-  const kn=kidsNames(); const fs0=Math.min(15,R[0]/4.2); kn.forEach((n,i)=>g.append("text").attr("text-anchor","middle").attr("dy",(i-(kn.length-1)/2)*fs0*1.2+fs0*0.35).attr("font-size",fs0).text(n));
-  const data=[]; for(let gen=1;gen<=G;gen++){ const cnt=2**gen; for(let k=0;k<cnt;k++){ const n=cnt+k; const p=D.slots.get(n); const listed=D.unknownSlots&&D.unknownSlots.has(n); const childKnown=gen===1||listed||(gen<=5&&D.slots.has(n>>1)); if(!p&&!childKnown) continue; data.push({n,gen,k,cnt,p}); } }
+  g.append("circle").attr("class","fan-center").attr("r",R0).attr("fill","#e8b86d").append("title").text(kidsNames().join(", "));
+  const data=[]; for(let gen=1;gen<=G;gen++){ const cnt=2**gen; for(let k=0;k<cnt;k++){ const n=cnt+k; const p=D.slots.get(n); const listed=D.unknownSlots&&D.unknownSlots.has(n); const childKnown=gen===1||listed||(gen<=5&&D.slots.has(n>>1)); if(!p&&!childKnown) continue;
+    data.push({n,gen,k,cnt,p,w:{a0:2*Math.PI*k/cnt,a1:2*Math.PI*(k+1)/cnt,rIn:R[gen-1]+1,rOut:R[gen]-1}}); } }
   const brOf=n=>{ const gen=Math.floor(Math.log2(n)); if(gen<2) return "center"; return ["miori","swindler","patterson","thomas"][(n>>(gen-2))-4]; };
   const go=d=>{ if(d.p) location.hash=`#/person/${encodeURIComponent(d.p.id)}`; };
+  const wedgePath=d=>arc({innerRadius:d.w.rIn,outerRadius:d.w.rOut,startAngle:d.w.a0,endAngle:d.w.a1});
+  const defs=svg.append("defs"); defs.selectAll("clipPath").data(data).enter().append("clipPath").attr("id",d=>"fw"+d.n).append("path").attr("d",wedgePath);
   const nodes=g.selectAll("path.arc").data(data).enter().append("path").attr("class",d=>"arc"+(d.p?"":" empty"))
-    .attr("d",d=>arc({innerRadius:R[d.gen-1]+1,outerRadius:R[d.gen]-1,startAngle:2*Math.PI*d.k/d.cnt,endAngle:2*Math.PI*(d.k+1)/d.cnt}))
+    .attr("d",wedgePath)
     .attr("fill",d=>{ if(!d.p) return null; if(fanMode==="confidence") return confColor(d.p.confidence); return BRCOL[d.gen>=2?(d.p.branch||brOf(d.n)):"center"]||BRCOL.other; })
     .attr("fill-opacity",d=>!d.p?1:fanMode==="confidence"?.9:({confirmed:1,probable:.75,unproven:.48}[d.p.confidence]??.8))
     .attr("tabindex",d=>d.p?0:null).attr("role",d=>d.p?"link":null).attr("aria-label",d=>d.p?`${d.p.name} ${life(d.p)}`:null)
@@ -289,17 +353,27 @@ function drawFan(){
       tip.innerHTML=d.p?`<b>${esc(d.p.name)}</b><br>${esc(life(d.p))}${d.p.birth.place?`<br><span class="muted">Born in ${esc(d.p.birth.place)}</span>`:""}<br>${esc(toKids(d.p))} ${badge(d.p.confidence)}`:`<b>Not found yet</b><br><span class="muted">The ${d.n%2?"mother":"father"} of ${esc(D.slots.get(d.n>>1)?.name||"someone")}. A family mystery to solve!</span>`;
       const chain=new Set(); let x=d.n; while(x>=2){chain.add(x); x=x>>1;} nodes.classed("dim",o=>!chain.has(o.n)); })
     .on("mouseleave",()=>{ tip.hidden=true; nodes.classed("dim",false); });
-  g.selectAll("text.lab").data(data).enter().append("text").attr("class","lab").attr("fill",d=>d.p?"#0b0f17":"#5c6a88").each(function(d){
-    const a0=2*Math.PI*d.k/d.cnt,a1=2*Math.PI*(d.k+1)/d.cnt,mid=(a0+a1)/2, rIn=R[d.gen-1],rOut=R[d.gen], rm=(rIn+rOut)/2; const arcLen=(a1-a0)*rm, depth=rOut-rIn;
-    const deg=mid*180/Math.PI; const x=Math.sin(mid)*rm, y=-Math.cos(mid)*rm; const t=d3.select(this);
-    const label=d.p?d.p.name:"?"; const yrs=d.p?life(d.p):"";
-    if(arcLen>depth*1.05){ let rot=deg; if(rot>90&&rot<270) rot+=180; const fs=Math.max(7,Math.min(15,depth/4.2)); t.attr("transform",`translate(${x},${y}) rotate(${rot})`).attr("text-anchor","middle").attr("font-size",fs);
-      const parts=d.p?wrap(label,Math.max(4,Math.floor(arcLen*0.9/(fs*0.56)))):["?"]; const lines=parts.length+(yrs?1:0); let dy=-(lines-1)/2*fs*1.1+fs*0.35;
-      parts.forEach((s,i)=>t.append("tspan").attr("x",0).attr("y",dy+i*fs*1.1).text(s)); if(yrs) t.append("tspan").attr("x",0).attr("y",dy+parts.length*fs*1.1).attr("font-size",fs*0.8).attr("font-weight",500).text(yrs);
-    } else { let rot=deg-90; if(deg>180) rot+=180; const fs=Math.max(4,Math.min(11,arcLen*0.5)); t.attr("transform",`translate(${x},${y}) rotate(${rot})`).attr("text-anchor","middle").attr("font-size",fs).attr("dy",fs*0.35);
-      const maxc=Math.floor(depth*0.92/(fs*0.56)); t.text(d.p?(label.length>maxc?shortName(d.p,maxc):label):"?"); }
-  });
+  nodes.append("title").text(d=>d.p?`${d.p.name}${life(d.p)?", "+life(d.p):""}`:"Not found yet");
+  const labG=g.append("g").attr("class","fan-labels");
+  const put=(sel,L,cx,cy,rot,fill)=>{ const t=sel.append("text").attr("class","lab").attr("transform",`translate(${cx.toFixed(2)},${cy.toFixed(2)}) rotate(${rot.toFixed(2)})`).attr("text-anchor","middle").attr("fill",fill);
+    L.forEach(o=>t.append("tspan").attr("x",0).attr("y",o.base.toFixed(2)).attr("font-size",o.f.toFixed(2)).attr("font-weight",o.wt).text(o.t)); return t; };
+  let labK=fanView?fanView.k:1;
+  const labDefs=svg.append("defs").attr("class","fan-paths");
+  function drawLabels(k){ labG.selectAll("*").remove(); labDefs.selectAll("*").remove(); const u=u0/k; const stats={full:0,"full+dates":0,short:0,first:0,initials:0,unknown:0,none:0};
+    const c=fanCenter(kidsNames(),R0,u); if(c){ const cg=labG.append("g").attr("class","fan-lab center").attr("data-a0",0).attr("data-a1",2*Math.PI).attr("data-rin",0).attr("data-rout",R0); put(cg,c.lines,0,0,0,"#0b0f17"); }
+    for(const d of data){ const L=fanLayout(d,d.w,u); if(!L){ stats.none++; continue; } stats[L.kind]++;
+      const lg=labG.append("g").attr("class","fan-lab").attr("clip-path",`url(#fw${d.n})`).attr("data-n",d.n).attr("data-kind",L.kind).attr("data-a0",d.w.a0).attr("data-a1",d.w.a1).attr("data-rin",d.w.rIn).attr("data-rout",d.w.rOut);
+      if(L.mode==="arc"){ L.lines.forEach((o,i)=>{ const id=`fp${d.n}_${i}`; const p0=fanPolar(L.top?d.w.a0:d.w.a1,o.r), p1=fanPolar(L.top?d.w.a1:d.w.a0,o.r); const large=(d.w.a1-d.w.a0)>Math.PI?1:0;
+          labDefs.append("path").attr("id",id).attr("d",`M${p0[0].toFixed(2)},${p0[1].toFixed(2)}A${o.r.toFixed(2)},${o.r.toFixed(2)} 0 ${large} ${L.top?1:0} ${p1[0].toFixed(2)},${p1[1].toFixed(2)}`);
+          lg.append("text").attr("class","lab").attr("fill",d.p?"#0b0f17":"#5c6a88").attr("font-size",o.f.toFixed(2)).attr("font-weight",o.wt).attr("text-anchor","middle").append("textPath").attr("href","#"+id).attr("startOffset","50%").attr("text-anchor","middle").text(o.t); }); }
+      else put(lg,L.lines,L.cx,L.cy,L.rot,d.p?"#0b0f17":"#5c6a88"); }
+    svgEl.dataset.labelStats=JSON.stringify(stats); svgEl.dataset.unitsPerPx=u.toFixed(4); }
+  drawLabels(labK);
+  if(fanView) svg.call(z.transform,fanView);
+  if(!svgEl._ro&&"ResizeObserver" in window){ let lastW=svgEl.getBoundingClientRect().width, tm=0; svgEl._ro=new ResizeObserver(()=>{ const nw=svgEl.getBoundingClientRect().width; if(Math.abs(nw-lastW)<2) return; lastW=nw; clearTimeout(tm); tm=setTimeout(()=>{ if(document.contains(svgEl)) drawFan(); },150); }); svgEl._ro.observe(svgEl); }
 }
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>{ _fmCache.clear(); if($("#fan")) drawFan(); });
+
 function wrap(s,n){ if(s.length<=n) return [s]; const w=s.split(/\s+/); const out=[""]; for(const x of w){ if((out[out.length-1]+" "+x).trim().length>n&&out[out.length-1]) out.push(x); else out[out.length-1]=(out[out.length-1]+" "+x).trim(); } if(out.length>2) return [out[0],out.slice(1).join(" ")]; return out; }
 function shortName(p,n){ const parts=p.name.split(/\s+/); let s=parts[0]+" "+parts[parts.length-1]; if(s.length>n) s=parts[0][0]+". "+parts[parts.length-1]; if(s.length>n) s=s.slice(0,Math.max(1,n-1))+"."; return s; }
 
