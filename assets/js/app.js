@@ -116,11 +116,18 @@ function linkAll(){
     p.father=f; p.mother=m; p.parents=[f,m].filter(Boolean);
   }
   for(const p of D.people){
-    for(const r of refIds(p._spouseRef)){ const q=resolve(r); if(q&&q!==p){ if(!p.spouses.includes(q)) p.spouses.push(q); if(!q.spouses.includes(p)) q.spouses.push(p);} }
+    // spouseIds first, in data order. Do not copy a one-way link onto the other person.
+    p.spouses=[];
+    for(const r of refIds(p._spouseRef)){
+      const q=resolve(r);
+      if(!q){ console.warn("spouseIds: missing id "+r+" on "+p.id); continue; }
+      if(q!==p&&!p.spouses.includes(q)) p.spouses.push(q);
+    }
     for(const r of refIds(p._childRef)){ const c=resolve(r); if(c&&!c.parents.includes(p)){ if(p.sex==="F"){ if(!c.mother) c.mother=p; } else if(p.sex==="M"){ if(!c.father) c.father=p; } else if(!c.father) c.father=p; else if(!c.mother) c.mother=p; c.parents=[c.father,c.mother].filter(Boolean);} }
   }
   for(const p of D.people) for(const q of p.parents) if(!q.children.includes(p)) q.children.push(p);
-  for(const p of D.people){ if(p.father&&p.mother&&!p.father.spouses.includes(p.mother)){ p.father.spouses.push(p.mother); p.mother.spouses.push(p.father);} }
+  // Inferred spouses from a shared child, appended after any spouseIds.
+  for(const p of D.people){ if(p.father&&p.mother){ if(!p.father.spouses.includes(p.mother)) p.father.spouses.push(p.mother); if(!p.mother.spouses.includes(p.father)) p.mother.spouses.push(p.father);} }
   for(const p of D.people){ if(!p.sex){ if(p.children.some(c=>c.father===p)) p.sex="M"; else if(p.children.some(c=>c.mother===p)) p.sex="F"; } }
   for(const p of D.people) sortChildrenList(p.children);
 }
@@ -201,8 +208,8 @@ function relate(a,b,depth){
   if(best){ const path=[...best.x.path,...best.y.path.slice(0,-1).reverse()]; return {label:relName(best.x.d,best.y.d,a),path,da:best.x.d,db:best.y.d}; }
   if(a.spouses.includes(b)) return {label:g3(a.sex,"husband","wife","spouse"),path:[a,b]};
   if(depth) return null;
-  for(const s of a.spouses){ const r=relate(s,b,1); if(r&&r.da!=null) return {label:`${g3(a.sex,"husband","wife","spouse")} of ${b.given}'s ${r.label}`,path:[a,...r.path],inlaw:true}; }
-  for(const s of b.spouses){ const r=relate(a,s,1); if(r&&r.da!=null) return {label:`${r.label} of ${b.given}'s ${g3(s.sex,"husband","wife","spouse")}`,path:[...r.path,b],inlaw:true}; }
+  for(const s of a.spouses){ const r=relate(s,b,1); if(r&&r.da!=null) return {label:`${g3(a.sex,"Husband","Wife","Spouse")} of ${b.given}'s ${r.label} ${firstGiven(s)}`.trim(),path:[a,...r.path],inlaw:true,through:s}; }
+  for(const s of b.spouses){ const r=relate(a,s,1); if(r&&r.da!=null) return {label:`${r.label} of ${b.given}'s ${g3(s.sex,"husband","wife","spouse")}`,path:[...r.path,b],inlaw:true,through:s}; }
   return null;
 }
 function kidsNames(){ return D.kids.length?D.kids.map(k=>k.given):["Gibson","Pearson","Jamesyn","Ellisyn"]; }
@@ -242,11 +249,39 @@ function pickRelAnchor(p){
   const tied=opts[0].inlaw===opts[1].inlaw&&opts[0].dist===opts[1].dist;
   return {...opts[0],why:tied?"tied-shorter-or-name": (opts[0].inlaw!==opts[1].inlaw?"prefer-blood":"shorter-path"),alt:opts[1]};
 }
+function firstGiven(p){
+  if(!p) return "";
+  const skip=/^(mr|mrs|ms|miss|dr|rev)\.?$/i;
+  const raw=String(p.given||"").trim();
+  if(raw&&!skip.test(raw)) return raw.split(/\s+/)[0];
+  const n=String(p.name||"").replace(/"[^"]*"/g,"").replace(/\([^)]*\)/g,"");
+  const parts=n.split(/\s+/).filter(w=>w&&!skip.test(w));
+  return parts[0]||"";
+}
+function parentCallName(p){
+  if(!p) return "";
+  const nick=String(p.nickname||"").trim();
+  const first=nick||firstGiven(p);
+  const sur=String(p.surname||"").trim();
+  if(first&&sur&&!new RegExp("\\b"+sur.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"$","i").test(first)) return (first+" "+sur).trim();
+  return first||p.name||"";
+}
+function parentLinkLabel(p){
+  // D.J. Petter and similar: no path to Steven or Emmalie. Use "Doug Petter's son"
+  // unless a parent is Marsha Miori, in which case the blood label should have won.
+  if(!p) return "";
+  if((p.mother&&p.mother.id==="marsha-miori")||(p.father&&p.father.id==="marsha-miori")) return "";
+  const par=p.father||p.mother;
+  if(!par) return "";
+  const child=p.sex==="F"?"daughter":p.sex==="M"?"son":"child";
+  const name=parentCallName(par);
+  return name?name+"'s "+child:"";
+}
 function formatAnchoredRel(who, label){
   label=String(label||"").trim();
   if(!label) return "";
   const poss=who+"'s ";
-  // In-law labels from relate() already name the anchor, e.g. "husband of Steven's aunt".
+  // In-law labels from relate() already name the anchor, e.g. "Husband of Steven's aunt Marsha".
   if(label.toLowerCase().includes(poss.toLowerCase())) return label;
   return poss+label;
 }
@@ -259,6 +294,8 @@ function toKids(p){
   if(p===stevenOf()||p===emmalieOf()||p.id==="steven"||p.id==="emmalie") return "";
   const pick=pickRelAnchor(p);
   if(pick) return formatAnchoredRel(pick.who, pick.rel.label);
+  const viaParent=parentLinkLabel(p);
+  if(viaParent) return viaParent;
   return relNeutralFallback(p.relToKids);
 }
 
@@ -628,10 +665,12 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   for(const [k,v] of p.extra) if(!EXTLINK.test(k)&&!/^(_|slot|ahnen|ahnentafel|order|sort)/i.test(k)&&!/^https?:/.test(v)) facts.push([k.replace(/_/g," "),v]);
   const ext=p.extra.filter(([k,v])=>/^https?:/.test(v)||EXTLINK.test(k));
   const fam=(t,l)=>l.length?`<div class="card"><h3>${t}</h3>${l.map(x=>`<div>${plink(x)} <span class="muted small">${esc(life(x))}</span></div>`).join("")}</div>`:"";
+  const spouseLabel=p.spouses.length>1?"Spouses":"Spouse";
+  const spouseFact=p.spouses.length?`<div class="fact spouse-line"><small>${spouseLabel}</small>${p.spouses.map(s=>plink(s)).join(", ")}</div>`:"";
   return `<div class="person-hero"><div class="avatar" style="background:${col}">${heroSrc?`<img src="${esc(heroSrc)}" alt="${esc(p.name)}">`:esc(initials(p.name))}</div>
    <div><h1 style="margin:0">${esc(p.name)}</h1>${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div>${badge(p.confidence)} ${branchChip(p.branch)} ${life(p)?`<span class="chip">${esc(life(p))}</span>`:""}</div>${p.confRaw&&!p.confidence?`<p class="small muted">Certainty: ${esc(p.confRaw)}</p>`:""}</div></div>
    ${isMichele?`<a class="card exhibit-card" href="michele-1903/" style="margin:1rem 0"><div class="txt"><div class="eyebrow">Special exhibit</div><h3 style="color:#f4ead6">Michele Miori: The Journey to America, 1903</h3><p>Follow the crossing from Le Havre to New York.</p></div><div class="img" data-exhibit-img></div></a>`:""}
-   ${facts.length?`<div class="facts">${facts.map(([k,v])=>`<div class="fact"><small>${esc(k)}</small>${esc(v)}${k==="Born"&&CONF(p,"birth")?` <span class="conflict-flag">Records differ</span>`:""}</div>`).join("")}</div>`:""}${conflictNote(p)}
+   ${(facts.length||spouseFact)?`<div class="facts">${facts.map(([k,v])=>`<div class="fact"><small>${esc(k)}</small>${esc(v)}${k==="Born"&&CONF(p,"birth")?` <span class="conflict-flag">Records differ</span>`:""}</div>`).join("")}${spouseFact}</div>`:""}${conflictNote(p)}
    ${photosHTML(p)}
    ${p.notes?`<section class="section"><h2>Life story</h2><div class="prose">${md(p.notes)}${p.moreNotes?md(p.moreNotes):""}</div></section>`:""}
    ${p.funFacts.length?`<div class="dyk"><div class="bulb" aria-hidden="true">⭐</div><div><h3>Fun facts</h3><ul>${p.funFacts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div></div>`:""}

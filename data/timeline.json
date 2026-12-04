@@ -730,17 +730,36 @@
    ]
   },
   {
+   "date": "1931-07-03",
+   "year": 1931,
+   "title": "Nick Patterson is born in Stanton, Alabama",
+   "detail": "Son of William Ernest Patterson and Margaret Mitchell. He later graduated from Maplesville High School.",
+   "side": "patterson",
+   "people": [
+    "nick-patterson",
+    "william-ernest-patterson",
+    "margaret-mitchell"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S76",
+    "S77",
+    "S261"
+   ]
+  },
+  {
    "date": "1950s",
    "year": 1950,
    "title": "Nick Patterson leads an Army battery in Korea",
-   "detail": "He was a lieutenant over an anti-aircraft artillery battery.",
+   "detail": "He was a lieutenant over an anti-aircraft artillery battery. After he came home, he and Cora lived in Luverne, Alabama, and then moved to Selma.",
    "side": "patterson",
    "people": [
     "nick-patterson"
    ],
    "confidence": "confirmed",
    "sources": [
-    "S76"
+    "S76",
+    "S261"
    ]
   },
   {
@@ -803,21 +822,23 @@
    "sources": [
     "S76",
     "S77",
-    "S78"
+    "S78",
+    "S261"
    ]
   },
   {
    "date": "1956",
    "year": 1956,
    "title": "Nick brings the chainsaw to Central Alabama",
-   "detail": "He founded Patterson Service Center in Selma.",
+   "detail": "He founded Patterson Service Center in Selma and introduced the one-man chainsaw to Central Alabama when the business opened. It later grew into a service station, motor scooters and motorcycles.",
    "side": "patterson",
    "people": [
     "nick-patterson"
    ],
    "confidence": "probable",
    "sources": [
-    "S77"
+    "S77",
+    "S261"
    ]
   },
   {
@@ -996,6 +1017,38 @@
    "sources": [
     "S0",
     "S1"
+   ]
+  },
+  {
+   "date": "2017-10-30",
+   "year": 2017,
+   "title": "Nick Patterson dies at 86",
+   "detail": "At the Eagles Cove Hospice Unit of the VA Hospital in Tuscaloosa. He and Cora had retired to her childhood home in Thach, Alabama.",
+   "side": "patterson",
+   "people": [
+    "nick-patterson",
+    "cora-bauer"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S76",
+    "S77",
+    "S261"
+   ]
+  },
+  {
+   "date": "2017-11-03",
+   "year": 2017,
+   "title": "A celebration of Nick's life",
+   "detail": "Visitation and a service at Spry Funeral Home in Athens, Alabama, then burial at Germantown Cemetery and a gathering at the Oak Grove Community Center. These details come from the obituary, which was written before the service.",
+   "side": "patterson",
+   "people": [
+    "nick-patterson"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S261",
+    "S77"
    ]
   },
   {

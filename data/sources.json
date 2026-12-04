@@ -271,10 +271,13 @@
    "type": "family research",
    "kind": "record",
    "title": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household, Michael 48, Angelina 50, James 10, all born Italy.",
-   "detail": "https://www.familysearch.org/ark:/61903/1:1:M234-8QW (Angelina ...M234-8Q4; James ...M234-8QH). Joe Miori household sheet 4A: https://www.familysearch.org/ark:/61903/1:1:M234-GX4 Immigration and naturalization columns were not indexed; those fields still need the census image.",
+   "detail": "https://www.familysearch.org/ark:/61903/1:1:M234-8QW (Angelina ...M234-8Q4; James ...M234-8QH). Joe Miori household sheet 4A: https://www.familysearch.org/ark:/61903/1:1:M234-GX4 Immigration and naturalization columns were not indexed; those fields still need the census image. UPDATE 2026-12-04: original images read from Internet Archive T624 roll 1588 (13thcensus1910po1588unit), ED 173, Justice Precinct 1. Michael sheet 2A family 19, IA n423, immigration 1903, Al (Alien), surname looks like Meori. Angelina and James also written 1903 (probable enumerator error vs 1906 landing). Joe sheet 4A family 60, IA n427, immigration 1903, Al. 1910 has no Pa column. https://archive.org/download/13thcensus1910po1588unit/page/n423_w2400.jpg and n427_w2400.jpg.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:M234-8QW",
-    "https://www.familysearch.org/ark:/61903/1:1:M234-GX4"
+    "https://www.familysearch.org/ark:/61903/1:1:M234-GX4",
+    "https://archive.org/details/13thcensus1910po1588unit",
+    "https://archive.org/download/13thcensus1910po1588unit/page/n423_w2400.jpg",
+    "https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg"
    ]
   },
   {
@@ -282,10 +285,12 @@
    "type": "family research",
    "kind": "record",
    "title": "United States Census, 1930, Precinct 1, Victoria Co., TX, sheet 9B line 79 (NARA T626 film 2405), indexed \"Muori\": Jim L household.",
-   "detail": "United States Census, 1930, Precinct 1, Victoria Co., TX, sheet 9B line 79 (NARA T626 film 2405), indexed \"Muori\": Jim L household. https://www.familysearch.org/ark:/61903/1:1:H22J-QT2 ; Mike Muori household https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z",
+   "detail": "United States Census, 1930, Precinct 1, Victoria Co., TX, sheet 9B line 79 (NARA T626 film 2405), indexed \"Muori\": Jim L household. https://www.familysearch.org/ark:/61903/1:1:H22J-QT2 ; Mike Muori household https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z UPDATE 2026-12-04: Jim L image read from Internet Archive T626 roll 2405 (texascensus00reel2405rs), ED 235-5, sheet 9B line 79, IA n311, 18 Apr 1930. Year of immigration 1906, naturalization NA: CONFIRMED (matches S242, S245). Age written 30 (correct for a birth date of 14 Jul 1899, since his birthday had not yet come). Mike Muori (ark H2LB-G3Z) is not on ED 235-5 (sheets 1A-15B scanned); that image and Joe's 1930 household were not read in this pass. https://archive.org/download/texascensus00reel2405rs/page/n311_w2400.jpg .",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:H22J-QT2",
-    "https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z"
+    "https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z",
+    "https://archive.org/details/texascensus00reel2405rs",
+    "https://archive.org/download/texascensus00reel2405rs/page/n311_w2400.jpg"
    ]
   },
   {
@@ -325,7 +330,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\"; also age, dates and a parent conflict in the 2026-12-03 index reading (S207).",
-   "detail": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\". https://www.familysearch.org/ark:/61903/1:1:K39S-27P A related ark is https://www.familysearch.org/ark:/61903/1:1:K39S-275 . The 2026-12-03 index reading (S207) adds age 77, married, death 6 Dec 1940 in Victoria, birth 10 Dec 1862, and parents Pietro Miori and Angenia Delabong. See S207 for the parent conflict. Certificate 57960 was not visible in that index text (it is cited in earlier compiled sources).",
+   "detail": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\". https://www.familysearch.org/ark:/61903/1:1:K39S-27P A related ark is https://www.familysearch.org/ark:/61903/1:1:K39S-275 . The 2026-12-03 index reading (S207) adds age 77, married, death 6 Dec 1940 in Victoria, birth 10 Dec 1862, and parents Pietro Miori and Angenia Delabong. See S207 for the parent conflict. Certificate 57960 was not visible in that index text (it is cited in earlier compiled sources). UPDATE 2026-12-04: the death-certificate image (cert. 57960) was still not viewed in this no-login pass. The FamilySearch index text has no citizenship field. A signed-in FamilySearch session, or another image source, is needed to see whether the certificate states citizenship.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:K39S-27P",
     "https://www.familysearch.org/ark:/61903/1:1:K39S-275"
@@ -2857,6 +2862,66 @@
    "title": "Five photographs of Louis and Michelle Miori's immediate family, shared by Steven Miori, 2026-12-04, with his identifications.",
    "detail": "Michelle with her three children, Jennifer, Steven and baby Michael, about 1991 to 1993 (inference). Jennifer, Steven and Michael with Easter baskets, about 1993 or 1994 (inference), and at Christmas, about 1992 or 1993 (inference). Louis and Steven Miori with a snake, about the mid to late 1990s (inference). Louis baptizing Steven at Champion Forest Baptist Church, Houston, 17 December 1995 (probable; camera date stamp 95 12 17 plus Steven's identification). Web copies are EXIF stripped. Originals stay in artifacts/.",
    "urls": []
+  },
+  {
+   "id": "S259",
+   "type": "archival reply",
+   "kind": "record",
+   "title": "NARA Fort Worth (Stacey Wiens, 4 Dec 2026): no federal naturalization record for Michael/Michele Miori or Giuseppe/Joe Miori in the SDTX Victoria Division Index to Petitioners, ca. 1907-91.",
+   "detail": "Archives Specialist Stacey Wiens, Fort Worth Archives Mailbox, 4 Dec 2026, 11:06 AM CT (America/Chicago). They searched STX084T1 (Index to Petitioners, ca. 1907-91, U.S. District Court, Southern District of Texas, Victoria Division; they noted the index is digitized in the catalog). Negative for Michael/Michele/Michele Giovanni Maria/Mike/Michel Miori/Muori and Giuseppe/Joe Miori/Muori. They suggested state or local courts and TSLAC microfilm of some Victoria County naturalization records (S260). No fee. Do not reply and do not pay. Confirmed negative for that Victoria Division petitioner index only.",
+   "urls": []
+  },
+  {
+   "id": "S260",
+   "type": "finding aid",
+   "kind": "record",
+   "title": "TSLAC official inventory of Victoria County records on microfilm, including county and district clerk naturalization declarations and records, largely 1849-1906.",
+   "detail": "https://www.tsl.texas.gov/arc/local/victoria.html (page last modified 24 Nov 2026, viewed 4 Dec 2026). Films are held at Victoria College/Texas A&M-Victoria, not at TSLAC Austin. County Clerk: Declarations of Intention 1864 (reel 1010590) and 1888-1894 / 1896-1906 (reel 1009887, with index 1888-1906); Naturalization Record 1904-1906 vol. 1 (reel 1009887). District Clerk: Declarations 1849-1887 (reel 1009884) and 1904 (reel 1009887); Naturalization Record 1879 and 1895-1897 (reel 1009887). A volume mistitled Naturalization Book on reel 1009887 is the 1870 voter list. County films on this list end about 1906. The Texas Digital Archive Victoria County folder did not include these naturalization reels. FamilySearch catalog home-viewability was not confirmed without a login.",
+   "urls": [
+    "https://www.tsl.texas.gov/arc/local/victoria.html",
+    "https://www.tsl.texas.gov/arc/local/index",
+    "https://ldsgenealogy.com/TX/Victoria-County-Immigration-Records.htm",
+    "https://www.txgenwebcounties.net/victoria/court/records.htm"
+   ]
+  },
+  {
+   "id": "S261",
+   "type": "obituary",
+   "kind": "family-provided",
+   "title": "Obituary, James Garland \"Nick\" Patterson, 86, of Thach, Alabama (died 30 Oct 2017), full text as pasted by Steven Miori in chat on 2026-12-04 (t90u).",
+   "detail": "Saved as documents/obit-james-garland-nick-patterson-2017.txt. Steven did not name the publisher. It says services are by Spry Funeral Home, Athens, Alabama. The text matches the shorter News Courier version (S76) and the full Spry text that Find a Grave carries in its bio (S77). No online original of the full text could be opened: the Spry Funeral Home site returned server errors, the News Courier page is the abbreviated version, and Find a Grave blocks this computer. The closing paragraph (thanks and memorial gifts, which lists organization street addresses) is left out of the saved file. Facts used: born 3 Jul 1931 in Stanton, AL; Maplesville High School; US Army lieutenant over an anti-aircraft artillery battery in Korea; married Cora Bauer 2 Oct 1953 at Central Baptist Church, Selma; lived in Luverne, then Selma, then retired to Cora's childhood home in Thach; Tissier Hardware salesman, then Patterson Service Center (opened 1956; one-man chainsaw); cattle ranch; president of the Alabama Service Station Association and an officer in the Alabama Cattleman's Association; planted 1 million pine trees; with others chartered Boy Scout Troop 29 at Central Baptist and was Scoutmaster 17 years, both sons Eagle Scouts; survivors Cora, son William Aaron \"Billy\", five named grandchildren and eleven named great-grandchildren; predeceased by two children, James Garland \"Jimmy\" Patterson (March 3, 2014) and Cynthia Daphene \"Cindy\" Patterson (April 14, 1961), by his parents (William Earnest, June 23, 1986; Margaret Althea, June 16, 1985) and by siblings Ralph Vernon and Robert Earl Patterson; died Monday 30 Oct 2017, 6:40 pm, Eagles Cove Hospice Unit, VA Hospital, Tuscaloosa; celebration Friday 3 Nov 2017, visitation 1:00 pm and service 2:00 pm at Spry Funeral Home, Athens, burial at Germantown Cemetery, then a gathering at the Oak Grove Community Center; Revs. Robert Roseberry, Larry Hicks and Joe Teal officiating. NOTE: the \"predeceased\" line names a son \"Jimmy\" who died 3 Mar 2014. See open-questions.md (Jim versus Jimmy).",
+   "urls": [
+    "https://obituaries.enewscourier.com/obituary/james-patterson-995751461",
+    "https://www.findagrave.com/memorial/184806849"
+   ]
+  },
+  {
+   "id": "S262",
+   "type": "photograph",
+   "kind": "family-provided",
+   "title": "Six photographs of Jim and Rebecca Patterson's family, shared by Steven Miori, 2026-12-04, with his identifications (t90u).",
+   "detail": "Web copies in site-content/media/people/ are JPEG, EXIF stripped, long side at most 1600 px, not upscaled. Originals stay in artifacts/. (1) patterson-five-c2003-1193.jpg: Jim, Rebecca, Justin, Jaime and Emmalie (\"Patterson 5\"); Steven's guess \"probably taken around 2003\" (family-provided, approximate; no positions given). (2) emmalie-and-jim-dock-1600.jpg: Emmalie and Jim; original camera date stamp 21 Oct 2005 (derived; camera clock unverified). (3) patterson-extended-family-nick-cora-897.jpg: the extended family with Nick and Cora. Positions come from Steven's labeled reference copy (artifacts/photo-patterson-extended-family-LABELED-reference.png, a research artifact that must never be published). Back row, left to right: Billy, Beth (Billy's wife), Rebecca, Jim, Justin, Kristen (with baby Hudson in front of her). Middle: Robert Breland Roseberry (left), Cora and Nick seated in the center, Nick Cochran (Jaime's husband, right). Front, left to right: Elizabeth Heather (goes by Heather), Chad, Emmalie, Jaime (now Jaime Cochran). No camera date; dated by inference only. (4) emmalie-rebecca-jim-railing-1600.jpg: Emmalie with Rebecca and Jim; original camera date stamp 9 Apr 2006 (derived); the word \"Epcot\" is legible on a sign in the background, and that is the only reason the place is named. (5) jim-and-emmalie-red-wall-895.jpg: Jim and Emmalie; no camera date, dated by inference from Emmalie's apparent age; no place named. (6) rebecca-and-jim-stadium-1600.jpg: Rebecca and Jim; original camera date stamp 7 Apr 2006 (derived); no place named. Photos 2, 4 and 6 were taken on the same Canon PowerShot A85 (EXIF), which is why their dates are graded derived rather than inference; the original files carried no GPS data.",
+   "urls": []
+  },
+  {
+   "id": "S263",
+   "type": "newspaper announcement",
+   "kind": "record",
+   "title": "The Tuscaloosa News, \"Roseberry-Patterson\" (page dated 19 Feb 2006 in the URL; an index lists it as 18 Feb 2006). Contents NOT read.",
+   "detail": "Steven supplied this link in t90u as more on the Roseberry family: https://www.tuscaloosanews.com/story/news/2006/02/19/roseberry-patterson/27670359007/ . The page is behind a paywall (HTTP 402 from WebFetch and curl on 4 Dec 2026), and no archived copy could be opened (the Wayback Machine returned 502). Only the headline and date are known, so this source shows that a Roseberry-Patterson item ran in February 2006, nothing more. Do not take the names, the parents or a wedding date from it. A wedding announcement of this kind usually names the couple and both sets of parents, so reading it is the next step (subscription or a library copy).",
+   "urls": [
+    "https://www.tuscaloosanews.com/story/news/2006/02/19/roseberry-patterson/27670359007/"
+   ]
+  },
+  {
+   "id": "S264",
+   "type": "obituary",
+   "kind": "record",
+   "title": "Obituary, Robert Clarence Roseberry (born 9 Jul 1953, died 5 Apr 2008), Greensboro, AL, The Tuscaloosa News, published 7 Apr 2008, on Legacy.com (guestbook entries dated 14 Apr 2008).",
+   "detail": "Survivors include \"his son, Robert Breland Roseberry and his wife Heather of Gulf Port, Florida.\" A guestbook entry signed Robert Breland Roseberry (14 Apr 2008) mentions his own wife and a new home in Florida. This shows a Robert Breland Roseberry married to a Heather by April 2008. It does not give her maiden name, so the tie to Heather Patterson rests on Nick's 2017 obituary (S261 lists Heather (Patterson) Roseberry as a grandchild, and Revs. Robert Roseberry officiated) plus Steven's identifications (S262). The father's other family details are kept in the research file only. https://www.legacy.com/us/obituaries/tuscaloosa/name/robert-roseberry-obituary?id=23897930",
+   "urls": [
+    "https://www.legacy.com/us/obituaries/tuscaloosa/name/robert-roseberry-obituary?id=23897930"
+   ]
   }
  ]
 }

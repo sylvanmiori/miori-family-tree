@@ -260,7 +260,43 @@ def copy_overrides():
     src = os.path.join(DST, "tools", "overrides.json")
     if os.path.isfile(src): shutil.copy2(src, os.path.join(DST, "data", "overrides.json"))
 
+def validate_spouse_ids():
+    """Every spouseIds entry must exist. A missing id fails the build. A one-way pair is a warning."""
+    path = os.path.join(DST, "data", "people.json")
+    if not os.path.isfile(path):
+        return
+    data = json.load(open(path, encoding="utf-8"))
+    people = data if isinstance(data, list) else data.get("people", [])
+    by = {str(p.get("id")): p for p in people if p.get("id") is not None}
+    missing = []
+    nonrecip = []
+    for p in people:
+        pid = str(p.get("id"))
+        ids = p.get("spouseIds")
+        if ids is None:
+            continue
+        if not isinstance(ids, list):
+            missing.append(f"{pid}: spouseIds must be an array, got {type(ids).__name__}")
+            continue
+        for sid in ids:
+            sid = str(sid)
+            if sid not in by:
+                missing.append(f"{pid} lists {sid}, who is not in people.json")
+                continue
+            other = by[sid].get("spouseIds") or []
+            if not isinstance(other, list) or pid not in {str(x) for x in other}:
+                nonrecip.append(f"{pid} lists {sid}, but {sid} does not list {pid}")
+    if missing:
+        for line in missing:
+            print("ERROR spouseIds:", line)
+        raise SystemExit("spouseIds build failed: " + "; ".join(missing))
+    for line in nonrecip:
+        print("WARNING spouseIds not reciprocal:", line)
+    print("spouseIds: %d people with spouseIds, %d missing, %d not reciprocal" % (
+        sum(1 for p in people if p.get("spouseIds") is not None), len(missing), len(nonrecip)))
+
 main()
+validate_spouse_ids()
 fix_story_kinship()
 copy_overrides()
 print("kinship fixes:", report.get("kinship_fixes", []))
