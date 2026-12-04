@@ -637,6 +637,40 @@
    ]
   },
   {
+   "date": "1929-10-01",
+   "year": 1929,
+   "title": "Betty Brown is born in Gulf, Texas",
+   "detail": "She moved soon after to New Gulf, near Boling. She later married Sylvan Miori.",
+   "side": "miori",
+   "people": [
+    "betty-brown"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S11",
+    "S274",
+    "S276"
+   ]
+  },
+  {
+   "date": "1931-07-03",
+   "year": 1931,
+   "title": "Nick Patterson is born in Stanton, Alabama",
+   "detail": "Son of William Ernest Patterson and Margaret Mitchell. He later graduated from Maplesville High School.",
+   "side": "patterson",
+   "people": [
+    "nick-patterson",
+    "william-ernest-patterson",
+    "margaret-mitchell"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S76",
+    "S77",
+    "S261"
+   ]
+  },
+  {
    "date": "1933",
    "year": 1933,
    "title": "William Franklin Thomas dies in Detroit, Alabama",
@@ -743,6 +777,20 @@
    ]
   },
   {
+   "date": "1947",
+   "year": 1947,
+   "title": "Betty Brown graduates from Boling High School",
+   "detail": "Then she attended Southwest Texas Teachers College in San Marcos.",
+   "side": "miori",
+   "people": [
+    "betty-brown"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S274"
+   ]
+  },
+  {
    "date": "1947-03-02",
    "year": 1947,
    "title": "Robert Thomas marries Pauline Reach",
@@ -760,6 +808,21 @@
    ]
   },
   {
+   "date": "1949",
+   "year": 1949,
+   "title": "Sylvan Miori graduates from Texas A&I",
+   "detail": "He earned a Bachelor of Science in Vocational Agriculture at Kingsville on a football scholarship.",
+   "side": "miori",
+   "people": [
+    "sylvan"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S2",
+    "S275"
+   ]
+  },
+  {
    "date": "1949-07-21",
    "year": 1949,
    "title": "Angela Miori dies in Victoria",
@@ -772,24 +835,6 @@
    "sources": [
     "S208",
     "S8"
-   ]
-  },
-  {
-   "date": "1931-07-03",
-   "year": 1931,
-   "title": "Nick Patterson is born in Stanton, Alabama",
-   "detail": "Son of William Ernest Patterson and Margaret Mitchell. He later graduated from Maplesville High School.",
-   "side": "patterson",
-   "people": [
-    "nick-patterson",
-    "william-ernest-patterson",
-    "margaret-mitchell"
-   ],
-   "confidence": "confirmed",
-   "sources": [
-    "S76",
-    "S77",
-    "S261"
    ]
   },
   {
@@ -850,7 +895,9 @@
    "confidence": "confirmed",
    "sources": [
     "S2",
-    "S21"
+    "S21",
+    "S274",
+    "S275"
    ]
   },
   {
@@ -902,6 +949,21 @@
    ]
   },
   {
+   "date": "1959",
+   "year": 1959,
+   "title": "Sylvan buys the T.S. Clements Company and renames it S.L. Miori Company",
+   "detail": "He had worked there since 1954. It sold auto parts and sporting goods in Wharton. He sold the business in November 1993.",
+   "side": "miori",
+   "people": [
+    "sylvan"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S2",
+    "S275"
+   ]
+  },
+  {
    "date": "1960-07-09",
    "year": 1960,
    "title": "Michelle Gay Swindler is born",
@@ -931,6 +993,20 @@
    ]
   },
   {
+   "date": "1986-09-07",
+   "year": 1986,
+   "title": "Sylvan is invested into the Knights of St. Gregory the Great",
+   "detail": "His program says Bishop Charles V. Grahmann invested him in this papal honor.",
+   "side": "miori",
+   "people": [
+    "sylvan"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S275"
+   ]
+  },
+  {
    "date": "1995",
    "year": 1995,
    "title": "Sylvan starts the TAPS blood drive",
@@ -941,7 +1017,9 @@
    ],
    "confidence": "confirmed",
    "sources": [
-    "S2"
+    "S2",
+    "S275",
+    "S277"
    ]
   },
   {
@@ -1068,6 +1146,39 @@
    ]
   },
   {
+   "date": "2014-07-29",
+   "year": 2014,
+   "title": "Sylvan Louis Miori dies at home in Wharton",
+   "detail": "He was 86. His Celebration of Life was held at Holy Family Catholic Church in Wharton on 9 August 2014.",
+   "side": "miori",
+   "people": [
+    "sylvan",
+    "betty-brown",
+    "louis"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S2",
+    "S10",
+    "S275"
+   ]
+  },
+  {
+   "date": "2014-10-05",
+   "year": 2014,
+   "title": "Jennifer Miori marries Ben Hodges",
+   "detail": "Jennifer is Steven's sister. They later had two sons, Franklin and Charlie.",
+   "side": "miori",
+   "people": [
+    "jennifer-miori",
+    "ben-hodges"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S278"
+   ]
+  },
+  {
    "date": "2016-10-11",
    "year": 2016,
    "title": "Jamesyn Joy Miori is born",
@@ -1112,6 +1223,22 @@
    "sources": [
     "S261",
     "S77"
+   ]
+  },
+  {
+   "date": "2019-04-10",
+   "year": 2019,
+   "title": "Betty Brown Miori dies",
+   "detail": "She had been married to Sylvan for 61 years and lived in Wharton the rest of her life. Grandchildren shared readings and songs at her Memorial Mass.",
+   "side": "miori",
+   "people": [
+    "betty-brown",
+    "louis"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S11",
+    "S274"
    ]
   },
   {
