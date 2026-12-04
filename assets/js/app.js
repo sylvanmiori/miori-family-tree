@@ -172,6 +172,7 @@ function normStory(s,i){ return {id:String(s.id||slug(s.title)||"s"+i),title:tex
 function normSource(s,i){ if(typeof s==="string") return {id:"S"+(i+1),title:s}; return {id:String(first(s,["id","key","ref"])??"S"+(i+1)),title:text(first(s,["title","name","citation","label"]))||"Source",url:text(first(s,["url","link","href"]))||text(asArr(s.urls)[0]),urls:asArr(s.urls).map(String),
   type:text(first(s,["kind","type","category"])),repo:text(first(s,["repository","publisher","site","archive"])),notes:first(s,["notes","note","detail","description","summary"]),accessed:text(first(s,["accessed","date_accessed","retrieved"])),date:text(first(s,["date","year"]))}; }
 
+let _ready=false;
 async function load(){
   const [pp,tl,st,sr,fa,pl,si]=await Promise.all(["people","timeline","stories","sources","facts","places","site"].map(n=>getJSON(`data/${n}.json`))); D.overrides=await getJSON("data/overrides.json").catch(()=>null)||{};
   D.site=si||(pp&&!Array.isArray(pp)&&pp.site)||{}; if(pp&&pp.fanChart){ D.fan=pp.fanChart; if(!D.site.center_ids&&pp.fanChart.center) D.site.center_ids=pp.fanChart.center.ids; } if(pp&&pp.title&&!D.site.title) D.site.title=pp.title; D.confKey=(pp&&pp.confidenceKey)||{}; D.lines=(D.fan&&D.fan.lines)||{}; D.unknownSlots=new Set(((D.fan&&D.fan.unknownSlots)||[]).map(x=>x.ahnentafel));
@@ -184,6 +185,7 @@ async function load(){
   D.facts=listFrom(fa,["facts"]).map(text).filter(Boolean);
   D.places=listFrom(pl,["places"]); D.route=pl&&!Array.isArray(pl)?(pl.michele1903Route||null):null;
   buildEvents(); buildAlbum(); buildSearch();
+  _ready=true;
 }
 function buildEvents(){
   const ev=[...D.timeline];
@@ -1226,6 +1228,7 @@ function closeNav(){
   if(btn) btn.setAttribute("aria-expanded","false");
 }
 function route(){
+  if(!_ready){ $("#main").innerHTML='<div class="loading">Opening the family archive...</div>'; return; }
   const h=location.hash.replace(/^#\/?/,"");
   const [path,query]=h.split("?");
   const [view,arg]=path.split("/");
