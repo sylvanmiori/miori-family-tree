@@ -43,7 +43,7 @@ async function getJSON(u){ try{ const r=await fetch(u,{cache:"no-cache"}); if(!r
 function listFrom(j,keys){ if(!j) return []; if(Array.isArray(j)) return j; for(const k of keys) if(Array.isArray(j[k])) return j[k];
   if(typeof j==="object"){ const vals=Object.entries(j).filter(([k,v])=>v&&typeof v==="object"&&!Array.isArray(v)); if(vals.length&&vals.length===Object.keys(j).length) return vals.map(([k,v])=>({id:k,...v})); } return []; }
 
-const KNOWN=new Set("id pid key name full_name fullName display_name given given_name givenName first first_name firstName surname last last_name lastName family_name maiden maiden_name nickname aka birth born birth_date birthDate born_date birth_place birthPlace death died death_date deathDate died_date death_place deathPlace burial buried burial_place burialPlace confidence status certainty parents father mother father_id mother_id fatherId motherId parent_ids parentIds spouse spouses spouse_id spouse_ids spouseIds married_to children child_ids childIds sex gender branch line side sources source source_ids sourceIds bio summary notes story description about fun_facts fun_fact facts highlights photo image portrait living generation gen occupation military marriage marriages knownAs known_as ahnentafel relationToKids side directAncestor parentLinkConfidence photos".split(" "));
+const KNOWN=new Set("id pid key name full_name fullName display_name given given_name givenName first first_name firstName surname last last_name lastName family_name maiden maiden_name nickname aka birth born birth_date birthDate born_date birth_place birthPlace death died death_date deathDate died_date death_place deathPlace burial buried burial_place burialPlace confidence status certainty parents father mother father_id mother_id fatherId motherId parent_ids parentIds spouse spouses spouse_id spouse_ids spouseIds married_to children child_ids childIds sex gender branch line side sources source source_ids sourceIds bio summary notes story description about fun_facts fun_fact facts highlights photo image portrait living generation gen occupation military marriage marriages knownAs known_as ahnentafel relationToKids side directAncestor parentLinkConfidence photos siblingOrder sibling_order birthOrder".split(" "));
 
 function normPhotos(p){
   return asArr(p.photos).map((ph,i)=>{
@@ -74,6 +74,7 @@ function normPerson(p,i){
     occupation:text(first(p,["occupation"])),military:text(first(p,["military"])),
     marriage:first(p,["marriage","marriages"]),
     living:p.living===true||String(p.living).toLowerCase()==="true",
+    siblingOrder:(()=>{ const v=first(p,["siblingOrder","sibling_order","birthOrder"]); const n=Number(v); return v!==undefined&&v!==null&&v!==""&&Number.isFinite(n)?n:null; })(),
     sourcesRaw:asArr(first(p,["sources","source","source_ids","sourceIds"])),
     _fatherRef:first(p,["father","father_id","fatherId"]),_motherRef:first(p,["mother","mother_id","motherId"]),
     _parentsRef:first(p,["parents","parent_ids","parentIds"]),_spouseRef:first(p,["spouses","spouse","spouse_ids","spouseIds","married_to"]),
@@ -86,6 +87,24 @@ function normPerson(p,i){
 function refIds(v){ const out=[]; for(const x of asArr(v)){ if(x==null) continue; if(typeof x==="object"){ const id=first(x,["id","pid","key"]); if(id!=null) out.push(String(id)); else if(x.name) out.push(String(x.name)); else { for(const k of ["father","mother"]) if(x[k]) out.push(...refIds(x[k])); } } else out.push(String(x)); } return out; }
 function resolve(ref){ if(ref==null) return null; const s=String(ref); if(D.byId.has(s)) return D.byId.get(s); const l=s.toLowerCase(); return D.people.find(p=>p.name.toLowerCase()===l)||D.byId.get(slug(s))||null; }
 
+function sortChildrenList(kids){
+  if(!kids||kids.length<2) return kids;
+  const all=kids.every(c=>c.siblingOrder!=null);
+  kids.sort((a,b)=>{
+    const ao=a.siblingOrder, bo=b.siblingOrder;
+    const ay=a.birth&&a.birth.year, by=b.birth&&b.birth.year;
+    if(all) return (ao-bo) || a.name.localeCompare(b.name);
+    if(ay&&by&&ay!==by) return ay-by;
+    if(ay&&by){ if(ao!=null&&bo!=null&&ao!==bo) return ao-bo; return a.name.localeCompare(b.name); }
+    if(ao!=null&&bo!=null&&ao!==bo) return ao-bo;
+    if(ay&&!by) return -1;
+    if(!ay&&by) return 1;
+    if(ao!=null&&bo==null) return -1;
+    if(ao==null&&bo!=null) return 1;
+    return a.name.localeCompare(b.name);
+  });
+  return kids;
+}
 function linkAll(){
   for(const p of D.people){
     let f=null,m=null;
@@ -103,7 +122,7 @@ function linkAll(){
   for(const p of D.people) for(const q of p.parents) if(!q.children.includes(p)) q.children.push(p);
   for(const p of D.people){ if(p.father&&p.mother&&!p.father.spouses.includes(p.mother)){ p.father.spouses.push(p.mother); p.mother.spouses.push(p.father);} }
   for(const p of D.people){ if(!p.sex){ if(p.children.some(c=>c.father===p)) p.sex="M"; else if(p.children.some(c=>c.mother===p)) p.sex="F"; } }
-  for(const p of D.people) p.children.sort((a,b)=>(a.birth.year||9999)-(b.birth.year||9999));
+  for(const p of D.people) sortChildrenList(p.children);
 }
 function findCenter(){
   let kids=asArr(D.site.center_ids||D.site.kids).map(resolve).filter(Boolean);
@@ -415,6 +434,7 @@ function photoDateLine(ph){
   let d=(ph.date||"").trim();
   const conf=ph.dateConfidence||"";
   if(!d) return "";
+  if(/^\d{4}-\d{2}-\d{2}/.test(d)) d=fdate(d)||d;
   if(conf==="inference"){
     if(!/^about\b/i.test(d)) d="about "+d;
     return `<span class="photo-est">Estimate: ${esc(d)}</span>`;

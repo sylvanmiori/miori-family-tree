@@ -304,16 +304,17 @@
      "width": 792,
      "height": 1200,
      "mime": "image/jpeg",
-     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day.",
+     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day, 11 July 1981.",
      "credit": "family-provided",
      "source": "S248",
-     "date": null,
-     "dateConfidence": null,
-     "dateNote": "The wedding date and place are not yet in the research file.",
+     "date": "1981-07-11",
+     "dateConfidence": "family-provided",
+     "dateNote": "Wedding date from Steven Miori; agrees with the couple's 45th anniversary in July 2026",
      "role": "wedding",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "siblingOrder": 4
   },
   {
    "id": "debbie-swindler",
@@ -356,7 +357,8 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "siblingOrder": 1
   },
   {
    "id": "ronnie-swindler",
@@ -399,7 +401,8 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "siblingOrder": 2
   },
   {
    "id": "marsha-crabtree",
@@ -442,7 +445,8 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "siblingOrder": 3
   },
   {
    "id": "jim-patterson",
@@ -751,12 +755,12 @@
      "width": 792,
      "height": 1200,
      "mime": "image/jpeg",
-     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day.",
+     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day, 11 July 1981.",
      "credit": "family-provided",
      "source": "S248",
-     "date": null,
-     "dateConfidence": null,
-     "dateNote": "The wedding date and place are not yet in the research file.",
+     "date": "1981-07-11",
+     "dateConfidence": "family-provided",
+     "dateNote": "Wedding date from Steven Miori; agrees with the couple's 45th anniversary in July 2026",
      "role": "wedding",
      "added": "2026-12-04"
     }
@@ -862,12 +866,12 @@
      "width": 792,
      "height": 1200,
      "mime": "image/jpeg",
-     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day.",
+     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day, 11 July 1981.",
      "credit": "family-provided",
      "source": "S248",
-     "date": null,
-     "dateConfidence": null,
-     "dateNote": "The wedding date and place are not yet in the research file.",
+     "date": "1981-07-11",
+     "dateConfidence": "family-provided",
+     "dateNote": "Wedding date from Steven Miori; agrees with the couple's 45th anniversary in July 2026",
      "role": "wedding",
      "added": "2026-12-04"
     }

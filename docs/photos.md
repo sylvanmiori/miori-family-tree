@@ -30,3 +30,15 @@ The same file may be listed on more than one person. Publish the JPEG once. The 
 - Person pages: a responsive gallery with caption, credit, and date confidence. Tap or click to open a lightbox (arrows and Esc on desktop, swipe on a phone).
 - Family Album (`#/album`): every photo once, with filters by person and by decade, and links to everyone in the picture.
 - Person cards (Everyone) and the tree page portrait list: a small thumbnail only when `role` is `portrait`.
+
+
+## Sibling order
+
+On a person record, optional `siblingOrder` is a 1-based number for birth order among brothers and sisters (for example Debbie 1, Ronnie 2, Marsha 3, Michelle 4). Use it when a birth year is not on file yet, or when you want a stable order. Do not invent a birth date just to sort the list.
+
+Children lists follow these rules:
+
+- If every child in the list has `siblingOrder`, the list is sorted by `siblingOrder` only. That is how E.J. and Marilyn's children stay Debbie, Ronnie, Marsha, Michelle even though only Michelle has a recorded birth date.
+- Otherwise the list is sorted by birth date. `siblingOrder` breaks ties and orders children who have no date relative to each other.
+
+Families with no `siblingOrder` keep their previous birth-date order.
