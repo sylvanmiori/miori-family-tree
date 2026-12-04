@@ -250,7 +250,103 @@
     "S269",
     "S270",
     "S272",
-    "S273"
+    "S273",
+    "S300"
+   ],
+   "images": [
+    {
+     "id": "metz-378th-infantry-1944-11-17",
+     "src": "media/history/metz-378th-infantry-1944-11-17.jpg",
+     "width": 400,
+     "height": 450,
+     "caption": "General background, not Robert's camp. Men of the 378th Infantry, which Robert probably served in, enter the outskirts of Metz, France, on the morning of 17 November 1944 during the Lorraine fighting.",
+     "credit": "US Army (army.mil, Center of Military History), public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:EnteringMetz.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1944-11-17"
+    },
+    {
+     "id": "metz-95th-division-patrol-1944-11-20",
+     "src": "media/history/metz-95th-division-patrol-1944-11-20.jpg",
+     "width": 1600,
+     "height": 1286,
+     "caption": "General background, not Robert's camp. 95th Infantry Division soldiers patrol a section of Metz, France, in search of snipers, 20 November 1944, during the Lorraine fighting in the weeks before Robert was reported captured.",
+     "credit": "US Army Signal Corps (SC 196554-S) / NARA, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:SC_196554-S_-_American_infantrymen_patrol_a_section_of_Metz_in_search_of_snipers._20_November,_1944._(49538864782).jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1944-11-20"
+    },
+    {
+     "id": "stalag-ivb-arrival-departure",
+     "src": "media/history/stalag-ivb-arrival-departure.jpg",
+     "width": 1600,
+     "height": 1093,
+     "caption": "Taken at Stalag IV-B, Muhlberg, Germany (date not recorded). Prisoners beside freight cars at the camp, photographed during an arrival or departure. Not known to show Robert.",
+     "credit": "J.H. Adam / Netwerk Oorlogsbronnen, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:175-Stalag_IV-B7.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "stalag-ivb"
+    },
+    {
+     "id": "stalag-ivb-roll-call",
+     "src": "media/history/stalag-ivb-roll-call.jpg",
+     "width": 1600,
+     "height": 1123,
+     "caption": "Taken at Stalag IV-B, Muhlberg, Germany (date not recorded). Prisoners formed up for roll call, the camp where Robert was held after his capture in France. Not known to show Robert.",
+     "credit": "J.H. Adam / Netwerk Oorlogsbronnen, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:174-Stalag_IV-B6.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "stalag-ivb"
+    },
+    {
+     "id": "stalag-ivb-parcel-distribution",
+     "src": "media/history/stalag-ivb-parcel-distribution.jpg",
+     "width": 1600,
+     "height": 1132,
+     "caption": "Taken at Stalag IV-B, Muhlberg, Germany (date not recorded). Prisoners collect parcels at the camp's distribution counter. Not known to show Robert.",
+     "credit": "J.H. Adam / Netwerk Oorlogsbronnen, CC BY-SA 4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:169-Stalag_IV-B.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "stalag-ivb"
+    },
+    {
+     "id": "stalag-ivb-christmas-menu-1944",
+     "src": "media/history/stalag-ivb-christmas-menu-1944.jpg",
+     "width": 1600,
+     "height": 915,
+     "caption": "Made at Stalag IV-B, Muhlberg, Germany. A handwritten Christmas dinner menu signed by prisoners, 25 December 1944, when Robert was probably a prisoner there.",
+     "credit": "Rijksmuseum (NG-1991-23-12), CC0",
+     "source": "https://commons.wikimedia.org/wiki/File:Kerstmenu,_25_december_1944,_van_een_diner_in_het_krijgsgevangenen_kamp_Stalag_IV_B_in_M%C3%BChlberg_ad_Elbe_uit_het_bezit_van_D._van_Maarseveen,_NG-1991-23-12.jpg",
+     "license": "CC0",
+     "scope": "stalag-ivb",
+     "date": "1944-12-25"
+    },
+    {
+     "id": "torgau-elbe-generals-1945-04-26",
+     "src": "media/history/torgau-elbe-generals-1945-04-26.jpg",
+     "width": 1597,
+     "height": 1200,
+     "caption": "General background, not Robert's camp. American and Soviet generals meet on the Elbe near Torgau, Germany, 26 April 1945, days after the Red Army reached Stalag IV-B.",
+     "credit": "US Army Signal Corps (111-SC-229966) / NARA, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:American_and_Soviet_generals_on_the_banks_of_the_Elbe,_Torgau,_26_April_1945_(111-SC-229966).jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1945-04-26"
+    },
+    {
+     "id": "luckenwalde-liberated-pows-1945-05-04",
+     "src": "media/history/luckenwalde-liberated-pows-1945-05-04.jpg",
+     "width": 1600,
+     "height": 1250,
+     "caption": "General background, not Robert's camp. British and American prisoners at Luckenwalde (Stalag III-A), first freed by the Russians, wait for a US-supervised return to American lines, 4 May 1945.",
+     "credit": "US Army Signal Corps (SC 335544, T/4 John E. Freeney) / NARA, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:SC_335544_-_Liberated_British_and_American_prisoners_in_Nazi_camp_at_Luckenwalde,_first_released_by_Russians._(52123647336).jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1945-05-04"
+    }
    ]
   },
   {

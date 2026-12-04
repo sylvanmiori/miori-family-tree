@@ -68,6 +68,13 @@ function normPhotos(p){
       added:text(first(ph,["added","addedDate","dateAdded","added_at"]))};
   }).filter(Boolean);
 }
+function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope)}; }); }
+function storyImageItem(ph){ return {src:ph.src,id:ph.id,width:ph.width,height:ph.height,caption:ph.caption||"",alt:ph.caption||"Historical photograph",credit:ph.credit||"",extSource:ph.source||"",license:ph.license||"",dateHTML:"",dateNote:"",source:"",people:[]}; }
+function storyCreditHTML(ph){ return `<span class="photo-credit">${/^https?:\/\//i.test(ph.source||ph.extSource||"")?`<a class="story-img-credit" href="${esc(ph.source||ph.extSource)}" rel="noopener" target="_blank">${esc(ph.credit)}</a>`:esc(ph.credit)}</span>${ph.license?` <span class="story-img-license">${esc(ph.license)}</span>`:""}`; }
+function storyGalleryHTML(s){ if(!s.images||!s.images.length) return "";
+  return `<section class="story-gallery" data-gallery="story" aria-label="Historical photographs">${s.images.map((ph,i)=>{ const alt=ph.caption||"Historical photograph"; const ar=(ph.width&&ph.height)?`aspect-ratio:${ph.width}/${ph.height};`:"";
+    return `<figure class="story-fig"><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
+    <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption></figure>`; }).join("")}</section>`; }
 function normPerson(p,i){
   const given=text(first(p,["given","given_name","givenName","first","first_name","firstName"]));
   const sur=text(first(p,["surname","last","last_name","lastName","family_name"]));
@@ -165,7 +172,7 @@ function normEvent(e,i){
     people:refIds(first(e,["people","person_ids","persons","person","who"])).map(resolve).filter(Boolean),branch:normBranch(first(e,["branch","side","line"])),
     sources:asArr(first(e,["sources","source","source_ids"])),raw:e};
 }
-function normStory(s,i){ return {id:String(s.id||slug(s.title)||"s"+i),title:text(first(s,["title","name","headline"]))||"A family story",body:first(s,["body","paragraphs","text","content","story","markdown","description"]),quote:s.quote&&typeof s.quote==="object"?s.quote:(s.quote?{text:String(s.quote)}:null),link:text(s.link),
+function normStory(s,i){ return {images:normStoryImages(s),id:String(s.id||slug(s.title)||"s"+i),title:text(first(s,["title","name","headline"]))||"A family story",body:first(s,["body","paragraphs","text","content","story","markdown","description"]),quote:s.quote&&typeof s.quote==="object"?s.quote:(s.quote?{text:String(s.quote)}:null),link:text(s.link),
   summary:text(first(s,["summary","teaser","kid_version","short"])),year:text(first(s,["year","date","era"])),confidence:normConf(text(first(s,["confidence","status"]))),
   people:refIds(first(s,["people","person_ids","persons","person"])).map(resolve).filter(Boolean),branch:normBranch(first(s,["branch","side","line"])),
   tags:asArr(first(s,["tags","tag","category"])).map(text),image:text(first(s,["image","photo"])),sources:asArr(first(s,["sources","source","source_ids"])),funFact:text(first(s,["fun_fact","did_you_know"]))}; }
@@ -1128,7 +1135,7 @@ V.stories=(id)=>{ setTitle("Family Stories"); if(!D.stories.length) return `<h1>
  return `<header class="page-header"><span class="eyebrow">Chronicles &amp; Oral Tradition</span><h1>Family Stories</h1><p class="lede">Documented biographies from archival records alongside cherished family accounts, each marked with its level of proof.</p></header>
   <search class="toolbar" aria-label="Filter stories"><div class="chips" id="stb">${["all","miori","swindler","patterson","thomas"].map(b=>`<button type="button" data-b="${b}" class="${b==="all"?"on":""}">${b==="all"?"All Lines":BR[b]}</button>`).join("")}</div></search>
   <div class="story-grid" id="stl"></div>`; };
-V.storiesAfter=()=>{ if(!$("#stl")) return; const draw=b=>{ $("#stl").innerHTML=D.stories.filter(s=>b==="all"||s.branch===b||s.people.some(p=>p.branch===b)).map(storyCardHTML).join("")||emptyState("No stories recorded for this line yet."); };
+V.storiesAfter=()=>{ if($(".story-gallery")){ const sid=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const s=D.stories.find(x=>x.id===sid); if(s) bindPhotoLightbox(s.images.map(storyImageItem)); } if(!$("#stl")) return; const draw=b=>{ $("#stl").innerHTML=D.stories.filter(s=>b==="all"||s.branch===b||s.people.some(p=>p.branch===b)).map(storyCardHTML).join("")||emptyState("No stories recorded for this line yet."); };
   $$("#stb button").forEach(x=>x.onclick=()=>{ $$("#stb button").forEach(y=>y.classList.toggle("on",y===x)); draw(x.dataset.b); }); draw("all"); };
 function storyCardHTML(s){
   const br=s.branch||s.people[0]?.branch||"other";
@@ -1155,6 +1162,7 @@ function storyEssayHTML(s){
     </header>
     ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" style="margin:0 0 1.75rem;border:1px solid var(--line)">`:""}
     <div class="prose dropcap">${md(s.body||s.summary)}</div>
+    ${storyGalleryHTML(s)}
     ${s.quote&&s.quote.text?`<blockquote class="quote">"${esc(s.quote.text)}"${s.quote.cite?`<cite>${md(s.quote.cite).replace(/^<p>|<\/p>\s*$/g,"")}</cite>`:""}</blockquote>`:""}
     ${s.link?`<p style="margin-top:1.75rem"><a class="btn" href="${esc(s.link)}">${/michele/.test(s.link)?"Enter the 1903 Exhibition":"Explore Further"} →</a></p>`:""}
     <footer class="essay-footer">
@@ -1269,7 +1277,7 @@ function renderPhotoLb(){
   const lb=$("#photo-lb");
   img.src=ph.src; img.alt=ph.alt||"";
   if(cap) cap.textContent=ph.caption||ph.alt||"";
-  if(meta) meta.innerHTML=`${ph.dateHTML||""} <span class="photo-credit">${esc(ph.credit||"Family-provided")}</span>${ph.source?` <a class="photo-src" href="#/sources/${encodeURIComponent(ph.source)}">${esc(ph.source)}</a>`:""}${ph.dateNote?`<div class="photo-note">${esc(ph.dateNote)}</div>`:""}`;
+  if(meta&&ph.extSource!==undefined){ meta.innerHTML=storyCreditHTML(ph); } else if(meta) meta.innerHTML=`${ph.dateHTML||""} <span class="photo-credit">${esc(ph.credit||"Family-provided")}</span>${ph.source?` <a class="photo-src" href="#/sources/${encodeURIComponent(ph.source)}">${esc(ph.source)}</a>`:""}${ph.dateNote?`<div class="photo-note">${esc(ph.dateNote)}</div>`:""}`;
   if(who) who.innerHTML=(ph.people&&ph.people.length)?("Pictured: "+ph.people.map(p=>plink(p)).join(", ")):"";
   if(st) st.textContent=items.length>1?(`${i+1} of ${items.length}`):"";
   const prev=$(".photo-lb-prev",lb), next=$(".photo-lb-next",lb);

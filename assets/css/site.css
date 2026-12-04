@@ -2806,3 +2806,12 @@ blockquote.quote cite {
     border: 1px solid CanvasText;
   }
 }
+
+/* story image gallery (robert-purple-heart) */
+.story-gallery { margin: 2.5rem 0 1rem; display: flex; flex-direction: column; gap: 2rem; }
+.story-fig { margin: 0; background: var(--card); border: 1px solid var(--line); padding: 0.7rem; color: var(--text); }
+.story-fig .photo-open { display: block; width: 100%; margin: 0 auto; padding: 0; border: 0; background: var(--mat); cursor: zoom-in; color: inherit; }
+.story-fig img { display: block; width: 100%; height: auto; max-width: 100%; }
+.story-img-credit { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.story-img-credit:hover { color: var(--text); }
+.story-img-license { color: var(--muted); border: 1px solid var(--line); padding: 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.04em; }

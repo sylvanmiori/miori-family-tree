@@ -221,6 +221,84 @@ def publish_people_photos():
         report["files"].append(os.path.relpath(dstp, DST))
     print("published people photos:", len(refs))
 
+def jpeg_has_metadata(path):
+    """True if the JPEG still carries EXIF, XMP, IPTC, GPS or Photoshop/APP13 metadata."""
+    from PIL import Image
+    with Image.open(path) as im:
+        info = im.info
+        if im.getexif():
+            return True
+        if any(k in info for k in ("exif", "xmp", "XML:com.adobe.xmp", "photoshop", "iptc")):
+            return True
+        app = getattr(im, "applist", []) or []
+        for name, body in app:
+            if name == "APP1" or name == "APP13":
+                return True
+    return False
+
+
+def publish_story_images():
+    """Copy story images[] from site-content/media/history/ only (never artifacts/). Validate file, dims, credit, source; strip and verify metadata."""
+    sp = os.path.join(DST, "data", "stories.json")
+    if not os.path.isfile(sp):
+        return
+    data = json.load(open(sp, encoding="utf-8"))
+    stories = data if isinstance(data, list) else data.get("stories", [])
+    from PIL import Image
+    errors, refs, seen = [], [], set()
+    for s in stories:
+        for i, ph in enumerate(s.get("images") or []):
+            label = f"story {s.get('id','?')} image {ph.get('id', i) if isinstance(ph, dict) else i}"
+            if not isinstance(ph, dict):
+                errors.append(f"{label} is not an object"); continue
+            src = str(ph.get("src") or "").strip().replace("\\", "/").lstrip("/")
+            for k in ("caption", "credit"):
+                if not str(ph.get(k) or "").strip():
+                    errors.append(f"{label} is missing {k}")
+            url = str(ph.get("source") or ph.get("sourceUrl") or "").strip()
+            if not re.match(r"^https?://", url):
+                errors.append(f"{label} is missing an http(s) source URL")
+            if "artifacts" in src.split("/") or not src.startswith("media/history/") or "/../" in f"/{src}/" or src.count("/") != 2:
+                errors.append(f"{label} src must be media/history/<file>: {src}"); continue
+            fn = os.path.basename(src)
+            if not fn.lower().endswith((".jpg", ".jpeg")):
+                errors.append(f"{label} is not a JPEG: {src}"); continue
+            srcp = os.path.join(SRC, "media", "history", fn)
+            if not os.path.isfile(srcp):
+                errors.append(f"Missing story image file for {label}: {src}"); continue
+            with Image.open(srcp) as im:
+                w, h = im.size
+            if (ph.get("width"), ph.get("height")) != (w, h):
+                errors.append(f"{label} width/height {ph.get('width')}x{ph.get('height')} != file {w}x{h}")
+            if src not in seen:
+                seen.add(src); refs.append((fn, srcp, (w, h)))
+    if errors:
+        for e in errors:
+            print("ERROR story images:", e)
+        raise SystemExit("Story image build failed: " + "; ".join(errors))
+    hdst = os.path.join(DST, "media", "history")
+    if refs:
+        os.makedirs(hdst, exist_ok=True)
+    bad = []
+    for fn, srcp, dims in refs:
+        dstp = os.path.join(hdst, fn)
+        shutil.copy2(srcp, dstp)
+        strip_jpeg_metadata(dstp)
+        with Image.open(dstp) as im:
+            if im.size != dims:
+                bad.append(f"{fn} size changed {dims} -> {im.size}")
+        if jpeg_has_metadata(dstp):
+            bad.append(f"{fn} still has EXIF/XMP/IPTC metadata")
+        report["files"].append(os.path.relpath(dstp, DST))
+    if os.path.isdir(hdst):
+        for fn in os.listdir(hdst):
+            fp = os.path.join(hdst, fn)
+            if fn.lower().endswith((".jpg", ".jpeg")) and jpeg_has_metadata(fp):
+                bad.append(f"{fn} in media/history has metadata")
+    if bad:
+        raise SystemExit("Story image metadata check failed: " + "; ".join(sorted(set(bad))))
+    print("published story images:", len(refs), "(metadata clean)")
+
 def main():
     if not os.path.isdir(SRC):
         print("no source yet"); return
@@ -246,6 +324,7 @@ def main():
                 report["files"].append(os.path.relpath(out, DST))
     # people photographs: auto-discover from people.json; only media/people/*.jpg (never artifacts/)
     publish_people_photos()
+    publish_story_images()
     # manifest slot: michele-1903/manifest/ (images + optional manifest.json) -> index.json the page reads
     msrc = os.path.join(SRC, "michele-1903", "manifest")
     mdst = os.path.join(DST, "michele-1903", "manifest")
