@@ -269,8 +269,8 @@
    "id": "S26",
    "type": "family research",
    "kind": "record",
-   "title": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household.",
-   "detail": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household. https://www.familysearch.org/ark:/61903/1:1:M234-8QW (Angelina ...M234-8Q4; James ...M234-8QH). Joe Miori household sheet 4A: https://www.familysearch.org/ark:/61903/1:1:M234-GX4",
+   "title": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household, Michael 48, Angelina 50, James 10, all born Italy.",
+   "detail": "https://www.familysearch.org/ark:/61903/1:1:M234-8QW (Angelina ...M234-8Q4; James ...M234-8QH). Joe Miori household sheet 4A: https://www.familysearch.org/ark:/61903/1:1:M234-GX4 Immigration and naturalization columns were not indexed; those fields still need the census image.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:M234-8QW",
     "https://www.familysearch.org/ark:/61903/1:1:M234-GX4"
@@ -312,12 +312,12 @@
    "id": "S30",
    "type": "family research",
    "kind": "record",
-   "title": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori. Same ship and page as Angela, Maria and a 7-year-old indexed as Onirino (S210).",
-   "detail": "Earlier note that the age fit less well, and that this might be another man, is outdated. Michele would have been 43 years and 11 months old, often written as 44. With Angela and Maria on the same page, this is probably Michele returning with his family (probable; index only, image not viewed). https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM",
+   "title": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori. Same ship and page as Angela, Maria and their 7-year-old son (S210, S242).",
+   "detail": "Original image now viewed (S242). This is the same Michele, returning with his family: CONFIRMED. He listed a prior stay in Texas 1902-06; see the 1902 vs 1903 conflict in S242. https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM"
    ],
-   "confidence": "probable"
+   "confidence": "confirmed"
   },
   {
    "id": "S31",
@@ -335,7 +335,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Baptism of Michele Giovanni Maria Miori, b. 9 Dec 1862, bapt. 10 Dec 1862, Santo Stefano, Mori; father Giacomo Melchiorre Miori, mother Vittoria Manzana; p.158. Italia, Trento,...",
-   "detail": "Baptism of Michele Giovanni Maria Miori, b. 9 Dec 1862, bapt. 10 Dec 1862, Santo Stefano, Mori; father Giacomo Melchiorre Miori, mother Vittoria Manzana; p.158. Italia, Trento, Diocesi di Trento, Registri Parrocchiali 1548-1937. https://www.familysearch.org/ark:/61903/1:1:XVRL-QF8 (attached in FS tree to GL9S-K6R, likely duplicate of GQFC-P35).",
+   "detail": "Baptism of Michele Giovanni Maria Miori, b. 9 Dec 1862, bapt. 10 Dec 1862, Santo Stefano, Mori; father Giacomo Melchiorre Miori, mother Vittoria Manzana; p.158. https://www.familysearch.org/ark:/61903/1:1:XVRL-QF8 (attached in FS tree to GL9S-K6R, likely duplicate of GQFC-P35). The FamilySearch record page was opened again on 2026-12-03; the parent and date lines match. No image link was present, so the register image itself has still not been viewed.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:XVRL-QF8"
    ]
@@ -2378,8 +2378,8 @@
    "id": "S210",
    "type": "passenger index",
    "kind": "record",
-   "title": "Ellis Island index: Angela Miori 46, Maria Miori 19, and Onirino Miori 7, arrived 30 Nov 1906 on the Konigin Luise from Genoa, last residence Mori, Austrian; contact Giuseppe, cousin. Same page as Michele Miori (S30). Index only.",
-   "detail": "NARA T715 roll 803, page 22. FLAG: no Miori-Dallabona child named Onirino or Quirino is in the Mori baptism index (S25). The 7-year-old's age matches James Louis (Giacomo Giovanni), born 14 Jul 1899. Do not add a child named Onirino or Quirino until the image is read. The contact \"Giuseppe, cousin\" is unproven. Other children of Michele and Angela are not in this index extract.",
+   "title": "Ellis Island index, later confirmed by the original image (S242): Angela Miori 46, Maria Miori 19, and a 7-year-old son (indexed Onirino; the image reads Quirino), arrived 30 Nov 1906 on the Konigin Luise from Genoa with Michele (S30).",
+   "detail": "NARA T715 roll 803. See S242 for the full image reading, the Quirino identification, the Texas 1902-06 column, and the Zandonatti group on the same sheet.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X9",
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XS",
@@ -2390,11 +2390,12 @@
    "id": "S211",
    "type": "passenger index",
    "kind": "record",
-   "title": "Ellis Island index: Guiseppe Miori, 17, of Mori, arrived 28 Nov 1903 on La Touraine from Havre; father indexed as \"Michele Jori\" (probably Michele Miori). Index only.",
-   "detail": "NARA T715 roll 417, page 158. Giuseppe Giacomo Maria \"Joe\" Miori was born 15 Mar 1886 (S25), so he would have been 17. This is probably Joe (probable). The separate 1910 Giuseppe Miori index in S16 (ark JJD1-6M8) remains unresolved.",
+   "title": "Ellis Island index, later confirmed by the original image (S243): Guiseppe Miori, 17, of Mori, arrived 28 Nov 1903 on La Touraine from Havre; father Michele, already in Victoria.",
+   "detail": "Identification as Joe is now confirmed (S243). Destination on the image is a cousin, Ortolan Germano, in Lodi, New Jersey. The 1910 Giuseppe Miori index in S16 (ark JJD1-6M8) remains unresolved.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JFY5-4TP"
-   ]
+   ],
+   "confidence": "confirmed"
   },
   {
    "id": "S212",
@@ -2695,6 +2696,38 @@
    "title": "U.S. Social Security NUMIDENT, Cathleen R. (Reach) Hall: born 11 Oct 1930, Vance, Tuscaloosa Co., AL; died 26 Jan 2007, Tuscaloosa; parents Jessie Legrone and Earnest T Reach. Index only; ark not captured; no Social Security number recorded here.",
    "detail": null,
    "urls": []
+  },
+  {
+   "id": "S242",
+   "type": "record",
+   "kind": "primary",
+   "title": "Original image, S.S. Konigin Luise from Genoa, arrived New York 30 Nov 1906, NARA T715 roll 803, image 380 of 726, lines 22-25: Michele, Angela, Maria, and a 7-year-old son, last residence Mori, destination Victoria, Texas.",
+   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. CONFLICT: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old is probably James Louis (Giacomo Giovanni, b. 14 Jul 1899); no Quirino was baptized to this couple (S25). Do not add Quirino as a separate child. Viewed 2026-12-03. Credit: NARA, via FamilySearch. Public domain.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X9"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S243",
+   "type": "record",
+   "kind": "primary",
+   "title": "Original image, S.S. La Touraine from Havre, arrived New York 28 Nov 1903, NARA T715 roll 417, image 301 of 317, line 18: Guiseppe Miori, about 17, of Mori, joining cousin Ortolan Germano in Lodi, New Jersey; father Jori Michele already in Victoria, Texas.",
+   "detail": "Paid his own passage, $40. Note: Father Jori Michele, C. Victoria Tex. This confirms he is Michele's son and that Michele was already in Victoria by November 1903. Identification as Giuseppe Giacomo Maria Joe Miori (born 15 Mar 1886, S25): CONFIRMED. The 1910 Giuseppe Miori index (S16, ark JJD1-6M8) remains unresolved. Viewed 2026-12-03. Credit: NARA, via FamilySearch. Public domain.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JFY5-4TP"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S244",
+   "type": "census index",
+   "kind": "record",
+   "title": "United States Census, 1940, Justice Precinct 1, Victoria Co., TX: Mike Miori 77, Angelina 79. Index only for the age lines; immigration columns were not indexed.",
+   "detail": "Related earlier arks include K4QW-ZC4 (Mike) and K4QW-ZC9 (James in the J L Miori household), cited in S13 and S14. The 1920 census for this family was not found under Miori, Mori, Miore, Maiori or Muori in the 2026-12-03 signed-in pass.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZCH"
+   ]
   }
  ]
 }

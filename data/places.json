@@ -127,7 +127,7 @@
    "lon": 0.1,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Le_Havre",
-   "note": "Michele sailed from here on La Bretagne on 31 January 1903 (S136). Joe's 1903 ship, La Touraine, also left from Le Havre (S211)."
+   "note": "Michele sailed from here on La Bretagne on 31 January 1903 (S136). Joe sailed from here on La Touraine and landed on 28 November 1903 (S243)."
   },
   {
    "id": "saint-nazaire",
@@ -154,7 +154,7 @@
    "lon": -74.0397,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Ellis_Island",
-   "note": "Michele Miori landed here on 10 February 1903 (S136). Joe probably landed here on 28 November 1903 (S211). Angela, Maria, and probably Michele again landed here on 30 November 1906 (S210, S30)."
+   "note": "Michele Miori landed here on 10 February 1903 (S136). Joe landed here on 28 November 1903 (S243). Michele brought Angela, Maria and their 7-year-old son here on 30 November 1906 (S242)."
   },
   {
    "id": "genoa",
@@ -163,7 +163,7 @@
    "lon": 8.9339,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Genoa",
-   "note": "Angela and Maria Miori sailed from here on the Konigin Luise and landed at Ellis Island on 30 November 1906. Michele, age 44, is on the same passenger list and was probably returning with them (S210, S30)."
+   "note": "Michele, Angela, Maria and their 7-year-old son sailed from here on the Konigin Luise and landed at Ellis Island on 30 November 1906, bound for Victoria, Texas (S242)."
   },
   {
    "id": "victoria-tx",

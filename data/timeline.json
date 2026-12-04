@@ -402,7 +402,7 @@
    "date": "1903-02-10",
    "year": 1903,
    "title": "Michele Miori lands at Ellis Island",
-   "detail": "La Bretagne left Le Havre on 31 January 1903 and reached New York on 10 February. Her manifest lists Michele Miori, 41, of Mori, Austria, bound for Victoria, Texas. See the Michele Miori 1903 exhibit.",
+   "detail": "La Bretagne left Le Havre on 31 January 1903 and reached New York on 10 February. Her manifest lists Michele Miori, 41, of Mori, Austria, bound for Victoria, Texas, and recorded that he had not been in the United States before. The 1906 return list later said he had been in Texas from 1902 to 1906; the 1902 year is unproven. See the Michele Miori 1903 exhibit.",
    "side": "miori",
    "people": [
     "michele"
@@ -410,29 +410,31 @@
    "confidence": "confirmed",
    "sources": [
     "S136",
-    "S29"
+    "S29",
+    "S242"
    ]
   },
   {
    "date": "1903-11-28",
    "year": 1903,
-   "title": "Joe Miori probably lands at Ellis Island",
-   "detail": "A 17-year-old Guiseppe Miori of Mori, father indexed as Michele Jori, arrived on La Touraine from Le Havre. That is probably Joe, coming after his father.",
+   "title": "Joe Miori lands at Ellis Island",
+   "detail": "At 17 he arrived on La Touraine from Le Havre. The list names his father, Michele, already in Victoria, and says Joe was going to a cousin in Lodi, New Jersey.",
    "side": "miori",
    "people": [
     "joe-miori",
     "michele"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
+    "S243",
     "S211"
    ]
   },
   {
    "date": "1906-11-30",
    "year": 1906,
-   "title": "Angela and Maria land at Ellis Island",
-   "detail": "They sailed from Genoa on the Konigin Luise, last residence Mori. A 7-year-old on the same list may be James, but the indexed name is Onirino, so that is not proven. Michele, age 44, is on the same page and was probably coming back from a trip home.",
+   "title": "Michele brings the family through Ellis Island",
+   "detail": "They sailed from Genoa on the Konigin Luise: Michele, Angela, Maria, and their 7-year-old son, bound for Victoria. The boy's name on the list looks like Quirino, but he is probably James. Michele's list says he had already been in Texas from 1902 to 1906. A Zandonatti family from Mori was on the same page.",
    "side": "miori",
    "people": [
     "angela-dallabona",
@@ -440,8 +442,9 @@
     "michele",
     "james-louis"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
+    "S242",
     "S210",
     "S30"
    ]
@@ -480,7 +483,7 @@
    "date": "1910",
    "year": 1910,
    "title": "The Mioris are farming in Victoria County, Texas",
-   "detail": "The census lists Michael, 48, Angelina, 50, and James, 10, all born in Italy. Angela and Maria had arrived in 1906; Joe had a household of his own on another page.",
+   "detail": "The census lists Michael, 48, Angelina, 50, and James, 10, all born in Italy. Angela, Maria and the 7-year-old son had arrived with Michele in 1906; Joe had a household of his own on another page.",
    "side": "miori",
    "people": [
     "michele",
@@ -491,7 +494,8 @@
    "confidence": "confirmed",
    "sources": [
     "S26",
-    "S210"
+    "S210",
+    "S242"
    ]
   },
   {

@@ -2,7 +2,7 @@
 title: "Michele Miori: The Journey to America, 1903"
 subtitle: "From a mountain town in Austrian Trentino to Ellis Island and the Texas coastal plain"
 author: "Miori family history project"
-updated: "2026-11-30"
+updated: "2026-12-03"
 hero_image: "la-bretagne-1900-1915"
 ---
 
@@ -42,7 +42,7 @@ No em dashes are used anywhere in this file.
 
 [VERIFIED] In 1885 Michele married Angela (Angelina) Dallabona, who was also from the Mori area. Their children were all baptized at Santo Stefano: Giuseppe Giacomo Maria (Joe) in 1886, Maria Vittoria Anna in 1887, Giovanni Davide Giacomo in 1892, Silvio Antonio Maria in 1893, Luigi Giacomo in 1895, Giovanni Silvio in 1898, Giacomo Giovanni in 1899, and Agnese Rosalia in 1901. Giacomo Giovanni, born on 14 July 1899, grew up to be James Louis Miori of Victoria, Texas. (S7, S8, S25, S5; grade: probable)
 
-[VERIFIED] We do not yet know what happened to several of those children. Maria Vittoria probably became Mary (Miori) Rossi, who died in Victoria, Texas, in 1920; her death record names her father as Mike Miori. But Giovanni Davide, Silvio, Luigi, Giovanni Silvio and Agnese do not appear in any record we have found after their baptisms. Some may have died young in Mori, as many children did then, but we have no record either way. (S16, S25; open question in the research file)
+[VERIFIED] Maria Vittoria Anna became Mary (Miori) Rossi, who died in Victoria, Texas, in 1920; her death record names her parents as Mike Miori and Angelina Dalabona, and she arrived with the family in 1906. Giovanni Davide, Silvio, Luigi, Giovanni Silvio and Agnese do not appear in any record we have found after their baptisms, and they are not in the 1906 family group. Some may have died young in Mori, as many children did then, but we have no record either way. (S16, S25, S209, S242; Mary's identity: confirmed)
 
 [CONTEXT] Mori's name is traditionally linked to the mulberry tree (in Latin, morus), whose leaves feed silkworms. For centuries the town lived on silk. In the first half of the 1800s its silk mills were the main source of work. Then a disease of the silkworm sent the silk trade into crisis, and the town also suffered from cholera, from diseases of the grapevines, and from a flood of the Cameras stream in 1868, when Michele was five. (C12)
 
@@ -50,7 +50,9 @@ No em dashes are used anywhere in this file.
 
 [CONTEXT] People answered by leaving. One study of passports found that about 500 were issued in Trentino in 1880 and about 6,500 in 1889. A priest named Don Lorenzo Guetti counted almost 24,000 people who left Trentino for the Americas between 1870 and 1887. About 78 out of every 100 went to South America, especially Brazil and Argentina, where farmers hoped to own land of their own. The rest, 22 out of 100, went to North America. The emigrants came mostly from the low, crowded valleys, including the Adige valley where Mori lies. (C9, C10, C11)
 
-[INFERENCE] Michele was 40 years old with a wife and a houseful of children when he left in 1903. That fits a common pattern: a father went ahead to earn money and find a place, and the family followed. We have no letter or family story that tells us his reasons, so this is a likely picture, not a known one.
+[VERIFIED] Michele was 40 years old with a wife and a houseful of children when he left in 1903. The later records show what happened next: he worked in Texas, and in 1906 he went back to Mori and brought Angela and the children over himself. (S136, S242, S243)
+
+[INFERENCE] We have no letter or family story that tells us his reasons for leaving, so those reasons remain a likely picture, not a known one.
 
 {{image: santo-stefano-mori-modern}}
 
@@ -123,7 +125,7 @@ No em dashes are used anywhere in this file.
 
 [VERIFIED] He was not among strangers only. His manifest page is full of people from his own corner of the Austrian Tyrol: Stanislao Malfatti from Coredo, bound for Iron Mountain, Michigan; Augusto Recla, 20, from Ronzone, and Claudiano Avi, both bound for Trinidad, Colorado; a Piazzi from Castelfondo going to Central City, Colorado; and Rosa Stancher with six-year-old Davide. And on line 28, just above Michele's name, is Giuseppe Zandonatti, 44, from Tyrol, who was going to the very same place: Victoria, Texas. (S136; spellings as read from the page)
 
-[INFERENCE] Passengers who bought tickets and boarded together were often written down together, so it is very likely that Michele and Giuseppe Zandonatti traveled as companions. Zandonatti had made the trip before, and may have been the experienced traveler who showed the way. The page does not say they knew each other, so this is our best guess, not a fact.
+[INFERENCE] Passengers who bought tickets and boarded together were sometimes written down together, so Giuseppe Zandonatti may have been a travel companion, or even part of the reason Michele chose Victoria. Zandonatti had made the trip before. The page does not say they knew each other. A Zandonati family with the same first names lived in Mori, and one son, Giuseppe Luigi, was born there in 1859 and would have been 44 in 1903, the age on this list. That match is a guess, not proven. (S136, S182; grade: unproven)
 
 [CONTEXT] The photographs on this page show other ships in other years: Alfred Stieglitz's famous "The Steerage" was taken aboard the Kaiser Wilhelm II in 1907, and the deck view was taken aboard the Friedrich der Grosse sometime between 1907 and 1921. They are shown because they are among the best real images of steerage travel from the period. Neither shows La Bretagne or Michele. (credits.json)
 
@@ -194,11 +196,19 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 
 [VERIFIED] Next to his line, someone wrote "1st paper Dist Court Victoria Co Texas July 26 1897," with the word "Citizen" crossed out. (S136)
 
-[INFERENCE] That note most likely belongs to Zandonatti, the only passenger nearby going to Victoria. A "first paper" was a declaration of intention, the first step toward becoming a United States citizen. If the note is his, Zandonatti had already lived in Victoria County long enough to start his citizenship in 1897, and was going home to Texas after a visit to Tyrol. A man like that would have been a perfect guide for a first-time traveler from Mori. We have not yet found other records of him.
+[INFERENCE] That note most likely belongs to Zandonatti, the only passenger nearby going to Victoria. A "first paper" was a declaration of intention, the first step toward becoming a United States citizen. If the note is his, Zandonatti had already lived in Victoria County long enough to start his citizenship in 1897, and was going home to Texas after a visit to Tyrol. He may have been a useful guide for a first-time traveler from Mori, but that is a guess, not a fact. (S136)
+
+[VERIFIED] Three years later, a Zandonatti family crossed with the Mioris again. On the Konigin Luise from Genoa, arriving 30 November 1906, Beniamino and Angelo Zandonatti are on the same sheet as Michele, Angela, Maria, and their 7-year-old son, also heading to Victoria, Texas, to join "his father Giacomo." Beniamino is the Benjamin Zandonatti later buried in Catholic Cemetery #2 in Victoria. They were shipmates and later neighbors, not documented relatives. (S242, S212)
 
 [CONTEXT] Michele's sheet was printed in Paris in December 1902. It has 21 numbered columns, from "No. on List" and "Name in Full" through "Seaport for landing," "Final destination," "Whether having a ticket," "By whom was passage paid," "Whether in possession of money... more than $30," "Whether ever before in the United States," and "Whether going to join a relative," to questions about prison, polygamy, work contracts and health. (S136)
 
-[VERIFIED] One question remains open. A second index entry lists a Michele Miori of Mori, age 44, arriving at New York from Genoa on the Königin Luise on 30 November 1906. That could be a second trip by our Michele, perhaps after a visit home, or another man from Mori with the same name. (S30)
+[VERIFIED] The 1903 crossing was not the end of Michele's travel. On 30 November 1906 he landed again at Ellis Island, this time from Genoa on the Konigin Luise, with Angela, their daughter Maria, and their 7-year-old son. Last residence Mori, destination Victoria, Texas. Michele, then 44, is listed as a farm laborer who paid the passages. The list says he had already been in the United States, "Texas 1902-06." (S242, S210, S30; grade: confirmed)
+
+[VERIFIED] That 1902 start year conflicts with this 1903 page, which recorded that he had not been in the United States before, and with his confirmed landing on 10 February 1903. We treat 1902 as unproven and keep the 1903 landing as the first trip we can document. That he worked in Texas, went back to Mori, and brought the family over himself is confirmed. (S136, S242)
+
+[VERIFIED] Their oldest son, Joe, had already come in between. A 17-year-old Guiseppe Miori of Mori landed at Ellis Island on 28 November 1903 on La Touraine from Le Havre. The list names "Father Jori Michele, C. Victoria Tex," which confirms that this is Michele's son and that Michele was already in Victoria by that November. Joe was going first to a cousin, Ortolan Germano, in Lodi, New Jersey. (S243, S211; grade: confirmed)
+
+[VERIFIED] The 7-year-old son on the 1906 list is named Quirino on the image (read with moderate confidence; the index had Onirino). Michele and Angela had no son baptized Quirino or Onirino. Their only son born about 1899 is Giacomo Giovanni, later James Louis, who would have been 7 in November 1906 and was James, age 10, in the 1910 census. He is probably that boy, but the given name does not match, so the identification is probable, not confirmed. He is not a separate child. (S242, S25, S26)
 
 ---
 
@@ -211,7 +221,7 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 
 [VERIFIED] Michele already knew where he was going. His manifest says his final destination was Victoria, Texas, and the ditto marks in the ticket column say that, like the passengers above him, he had a ticket for the whole way. (S136)
 
-[INFERENCE] From New York he most likely went on by train, a trip of well over a thousand miles, perhaps with Giuseppe Zandonatti beside him. We have no ticket or record of the route.
+[INFERENCE] From New York he most likely went on by train, a trip of well over a thousand miles. Whether Giuseppe Zandonatti was with him on that train is unknown. We have no ticket or record of the route.
 
 {{image: hine-italian-family-ferry-1905}}
 
@@ -221,11 +231,11 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 
 [VERIFIED] By the 1910 census the Mioris were settled in Justice Precinct 1 of Victoria County. The household of Michael Miori, 48, born in Italy, included his wife Angelina, 50, and their son James, 10, both also born in Italy. Their oldest son, Joe, headed his own household in the same precinct. (S26; grade: confirmed)
 
-[VERIFIED] That means Angela and at least James and Joe crossed the ocean too, sometime between 1903 and 1910. We have not found their ship yet. An index entry for a Giuseppe Miori arriving at Ellis Island in 1910 conflicts with the fact that Joe's son Frank was born in Texas in 1909, so it may be a return trip or a different man. (S26, S16, open questions)
+[VERIFIED] Angela, Maria, and their 7-year-old son (probably James) crossed with Michele on the Konigin Luise in November 1906. Joe had arrived earlier, in November 1903. We still have not found how, or whether, Giovanni Davide, Silvio, Luigi, Giovanni Silvio and Agnese came to Texas; they are not in the 1906 family group. An index entry for a Giuseppe Miori arriving at Ellis Island in 1910 conflicts with the fact that Joe's son Frank was born in Texas in 1909, so it may be a later trip or a different man. (S242, S243, S26, S16)
 
 [FAMILY] The family has always remembered that James Louis Miori came from Italy as a child and settled in Victoria, Texas, though the name of his hometown had been forgotten. The records found in 2026 bring that memory back to Mori. (S0, S25)
 
-[VERIFIED] Michele, who became "Mike" in Texas, spent the rest of his life in Victoria County. In the 1940 census his household was listed right next to his son James's, on the same census sheet. He died in Victoria on 6 December 1940. His Texas death record gives his birthplace as "Trenta Mori, Austria," still naming the old empire nearly forty years after he left it. (S13, S14, S7, S31; grade: probable)
+[VERIFIED] Michele, who became "Mike" in Texas, spent the rest of his life in Victoria County. In the 1940 census he was 77 and Angelina was 79, listed right next to their son James's household. He died in Victoria on 6 December 1940. His Texas death record gives his birthplace as "Trenta Mori, Austria," still naming the old empire nearly forty years after he left it. (S13, S14, S7, S31, S207, S244; grade: confirmed)
 
 ---
 
@@ -251,13 +261,13 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 
 [CONTEXT] La Bretagne's own story ended far from New York. The French Line sold her in 1912 to a company serving South America. She became a hospital ship in World War I and was renamed twice, finally Alesia. In December 1923, on her way to the scrapyard, her tow line parted and she ran aground off the Dutch island of Texel and was lost. (C1, C2)
 
-[INFERENCE] The ship is gone, and so is the old Austrian Tyrol that Michele was born in. What remains is the record of one crossing in the winter of 1903, and a family that is still here because he made it.
+[INFERENCE] The ship is gone, and so is the old Austrian Tyrol that Michele was born in. What remains is the record of the winter crossing of 1903, the return with his family in 1906, and a family that is still here because those journeys were made.
 
 ---
 
 <a id="sources"></a>
 ## Sources and credits
 
-[VERIFIED] Family records used on this page: S5 to S9 (Find a Grave memorials, Catholic Cemetery #2, Victoria), S2 (Sylvan Miori obituary), S12 to S19 (WikiTree and Find a Grave Miori and Magnia profiles, with the records they cite), S24 (Handbook of Texas, "Italians"), S25 (Nati in Trentino baptism index), S26 (1910 census), S28 (1917 marriage), S29 (1903 Ellis Island index), S30 (1906 arrival index), S31 (Texas death record), S32 (1862 baptism), S136 (original 1903 manifest page, NARA via FamilySearch), FST (FamilySearch Family Tree). Historical context: C1 to C25. Full titles and links are in ../data/sources.json.
+[VERIFIED] Family records used on this page: S5 to S9 (Find a Grave memorials, Catholic Cemetery #2, Victoria), S2 (Sylvan Miori obituary), S12 to S19 (WikiTree and Find a Grave Miori and Magnia profiles, with the records they cite), S24 (Handbook of Texas, "Italians"), S25 (Nati in Trentino baptism index), S26 (1910 census), S28 (1917 marriage), S29 (1903 Ellis Island index), S30 and S210 (1906 arrival index), S31 and S207 (Texas death record), S32 (1862 baptism), S136 (original 1903 manifest page, NARA via FamilySearch), S209 (Mary Rossi death index), S211 and S243 (Joe's 1903 La Touraine manifest), S212 (Benjamin Zandonatti), S242 (original 1906 Konigin Luise manifest page), S244 (1940 census), FST (FamilySearch Family Tree). Historical context: C1 to C25. Full titles and links are in ../data/sources.json.
 
 [CONTEXT] The manifest page is an original federal record from the National Archives, viewed through FamilySearch, and in the public domain. Every photograph on this page is a genuine archival image from the Library of Congress, the New York Public Library, the Metropolitan Museum of Art or Wikimedia Commons, with one modern photograph of Santo Stefano church clearly labeled as present-day. None of them shows Michele Miori or his exact voyage. Credits, dates, creators, licenses and source links are in credits.json. No AI-generated images are used.
