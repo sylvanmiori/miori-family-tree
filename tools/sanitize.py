@@ -20,7 +20,13 @@ CAUSE_KEYS = re.compile(r"cause|manner|death_note|deathnote|how_died", re.I)
 SENSITIVE_SENT = re.compile(r"[^.!?\n]*(suicid|own life|took her life|killed herself|self-inflicted|gunshot|hang(ed|ing) herself|poison|overdose|cause of death|manner of death)[^.!?\n]*[.!?]?", re.I)
 report = {"dropped_keys": [], "scrubbed": 0, "files": []}
 
-DENIAL_COD = re.compile(r"does not (give|state|name|include|mention).{0,40}cause of death|no cause of death", re.I)
+DENIAL_COD = re.compile(
+    r"does not (give|state|name|include|mention).{0,40}cause of death"
+    r"|no cause of death"
+    r"|cause of death.{0,100}(research file only|not (used )?on the (public )?site|must stay off|stays off)"
+    r"|(research file only|not used on the (public )?site|is not on the site).{0,80}cause of death",
+    re.I,
+)
 
 def clean_text(s):
     if not isinstance(s, str):

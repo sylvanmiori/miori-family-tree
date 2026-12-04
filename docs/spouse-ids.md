@@ -31,4 +31,4 @@ The relationship engine treats `spouseIds` as spouses, together with spouses inf
 
 On a person page, a Spouse line (or Spouses, when there is more than one) links to each spouse in that order. The same people also appear in the Family section. Steven and Emmalie have no relationship subtitle of their own, but each still shows the Spouse line.
 
-In-law subtitles use the spouse link. For example, Lance Crabtree and Doug Petter are shown as "Husband of Steven's aunt Marsha", using the first given name of the blood relative.
+In-law subtitles use the spouse link. For example, Lance Crabtree and Doug Petter are shown as "Husband of Steven's aunt Marsha". The name of the blood relative is their knownAs (the same value the site stores as nickname when the data uses that field) when Family provided one, and otherwise their first given name. So Beth Patterson is "Wife of Emmalie's uncle Billy", and Robert Breland Roseberry is "Husband of Emmalie's 1st cousin Heather".

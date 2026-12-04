@@ -208,7 +208,7 @@ function relate(a,b,depth){
   if(best){ const path=[...best.x.path,...best.y.path.slice(0,-1).reverse()]; return {label:relName(best.x.d,best.y.d,a),path,da:best.x.d,db:best.y.d}; }
   if(a.spouses.includes(b)) return {label:g3(a.sex,"husband","wife","spouse"),path:[a,b]};
   if(depth) return null;
-  for(const s of a.spouses){ const r=relate(s,b,1); if(r&&r.da!=null) return {label:`${g3(a.sex,"Husband","Wife","Spouse")} of ${b.given}'s ${r.label} ${firstGiven(s)}`.trim(),path:[a,...r.path],inlaw:true,through:s}; }
+  for(const s of a.spouses){ const r=relate(s,b,1); if(r&&r.da!=null) return {label:`${g3(a.sex,"Husband","Wife","Spouse")} of ${b.given}'s ${r.label} ${inlawCallName(s)}`.trim(),path:[a,...r.path],inlaw:true,through:s}; }
   for(const s of b.spouses){ const r=relate(a,s,1); if(r&&r.da!=null) return {label:`${r.label} of ${b.given}'s ${g3(s.sex,"husband","wife","spouse")}`,path:[...r.path,b],inlaw:true,through:s}; }
   return null;
 }
@@ -257,6 +257,13 @@ function firstGiven(p){
   const n=String(p.name||"").replace(/"[^"]*"/g,"").replace(/\([^)]*\)/g,"");
   const parts=n.split(/\s+/).filter(w=>w&&!skip.test(w));
   return parts[0]||"";
+}
+function inlawCallName(p){
+  // Prefer knownAs (mapped onto nickname) when Family provided one, else the first given name.
+  if(!p) return "";
+  const nick=String(p.nickname||"").trim();
+  if(nick) return nick;
+  return firstGiven(p);
 }
 function parentCallName(p){
   if(!p) return "";
