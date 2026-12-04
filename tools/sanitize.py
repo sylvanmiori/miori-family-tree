@@ -74,6 +74,87 @@ def copy_text(src, dst):
     report["files"].append(os.path.relpath(dst, DST))
 
 IMG = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif", ".mp4", ".webm", ".vtt")
+def strip_jpeg_metadata(path):
+    """Strip EXIF/GPS/XMP/IPTC from a published JPEG. Do not recrop or resize."""
+    import subprocess
+    try:
+        r = subprocess.run(
+            ["exiftool", "-overwrite_original", "-all=", path],
+            capture_output=True, text=True,
+        )
+        if r.returncode == 0:
+            return
+        print("WARN exiftool", path, (r.stderr or r.stdout or "").strip())
+    except FileNotFoundError:
+        print("WARN exiftool not found; falling back to Pillow re-save")
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            size = im.size
+            data = im.convert("RGB") if im.mode != "RGB" else im.copy()
+        data.save(path, "JPEG", quality=95, optimize=True)
+        if data.size != size:
+            print("WARN size changed", path, size, data.size)
+    except Exception as e:
+        print("WARN strip metadata failed", path, e)
+
+
+def publish_people_photos():
+    """Copy only JPEGs listed in people.json photos[], from site-content/media/people/. Never artifacts/. Fail on a missing file or caption."""
+    people_path = os.path.join(DST, "data", "people.json")
+    if not os.path.isfile(people_path):
+        return
+    data = json.load(open(people_path, encoding="utf-8"))
+    people = data if isinstance(data, list) else data.get("people", [])
+    errors = []
+    refs = []
+    seen = set()
+    for p in people:
+        pid = p.get("id", "?")
+        for i, ph in enumerate(p.get("photos") or []):
+            label = f"{pid} photo {ph.get('id') if isinstance(ph, dict) and ph.get('id') else i}"
+            if not isinstance(ph, dict):
+                errors.append(f"{label} is not an object")
+                continue
+            src = str(ph.get("src") or "").strip().replace("\\", "/")
+            cap = str(ph.get("caption") or "").strip()
+            if not cap:
+                errors.append(f"{label} is missing a caption")
+            if not src:
+                errors.append(f"{label} is missing src")
+                continue
+            norm = src.lstrip("/")
+            if "artifacts" in norm.split("/") or norm.startswith("artifacts/"):
+                errors.append(f"{label} points at artifacts/ and must not be published: {src}")
+                continue
+            if not norm.startswith("media/people/") or "/../" in f"/{norm}/":
+                errors.append(f"{label} src is not under media/people/: {src}")
+                continue
+            fn = os.path.basename(norm)
+            if not fn.lower().endswith((".jpg", ".jpeg")):
+                errors.append(f"{label} is not a JPEG: {src}")
+                continue
+            srcp = os.path.join(SRC, "media", "people", fn)
+            if not os.path.isfile(srcp):
+                errors.append(f"Missing photo file for {label}: {src}")
+                continue
+            if src not in seen:
+                seen.add(src)
+                refs.append((fn, srcp))
+    if errors:
+        for e in errors:
+            print("ERROR photos:", e)
+        raise SystemExit("Photo build failed: " + "; ".join(errors))
+    pdst = os.path.join(DST, "media", "people")
+    if refs:
+        os.makedirs(pdst, exist_ok=True)
+    for fn, srcp in refs:
+        dstp = os.path.join(pdst, fn)
+        shutil.copy2(srcp, dstp)
+        strip_jpeg_metadata(dstp)
+        report["files"].append(os.path.relpath(dstp, DST))
+    print("published people photos:", len(refs))
+
 def main():
     if not os.path.isdir(SRC):
         print("no source yet"); return
@@ -97,6 +178,8 @@ def main():
                 os.makedirs(os.path.dirname(out), exist_ok=True)
                 shutil.copy2(os.path.join(root, fn), out)
                 report["files"].append(os.path.relpath(out, DST))
+    # people photographs: auto-discover from people.json; only media/people/*.jpg (never artifacts/)
+    publish_people_photos()
     # manifest slot: michele-1903/manifest/ (images + optional manifest.json) -> index.json the page reads
     msrc = os.path.join(SRC, "michele-1903", "manifest")
     mdst = os.path.join(DST, "michele-1903", "manifest")

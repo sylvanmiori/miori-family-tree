@@ -1,0 +1,32 @@
+# Family photographs
+
+Photographs are listed on person records in `data/people.json` and stored as JPEGs in `site-content/media/people/`. Adding a new photo should take a data edit and a JPEG only. Do not change site code for an ordinary new picture, and never point `src` at `artifacts/`.
+
+## The `photos` array
+
+On a person object, `photos` is an optional array. Omit it when that person has no photograph. Each entry uses this shape:
+
+- `id`: stable id for the picture (shared when the same file appears on more than one person, for example `ej-family-078`).
+- `src`: path from the site-content root, always under `media/people/` and ending in `.jpg` or `.jpeg`.
+- `width`, `height`: pixel size of the published file.
+- `mime`: usually `image/jpeg`.
+- `caption` (required): the text shown under the picture and used as alt text. Do not put a school or place name in the caption.
+- `credit`: use `family-provided` for family pictures. The site displays this as "Family-provided".
+- `source`: the source id (for example `S246`).
+- `date`: a human date or range, such as `late 1920s` or `about 1935 to 1938`.
+- `dateConfidence`: `family-provided`, `inference`, or `derived`. An inference date is shown as an estimate, for example "about 1935 to 1938". A derived date is labeled Derived.
+- `dateNote` (optional): a short note about how the date was judged. Do not name a school or place here.
+- `role`: a short label such as `portrait`, `family`, `childhood`, or `military`. Only `portrait` is used as the small thumbnail on person cards and on the tree page portrait list. Other role values are stored and shown with the photo, and future photos can use new role names without a code change. The fan chart stays text-only.
+- `added`: `YYYY-MM-DD`, the date the photo was added to the site data. The Family Album lists each file once, sorted by `added` newest first. When two photos share the same `added` date, the Album keeps a stable tie-break: the order they first appear when walking `people.json`.
+
+The same file may be listed on more than one person. Publish the JPEG once. The Album tags every person who has that `src`.
+
+## Build rules
+
+`tools/sanitize.py` reads every `photos[]` entry in `people.json`, copies only the referenced JPEGs from `site-content/media/people/`, and strips EXIF, GPS, XMP, and IPTC. The build fails with a clear error if a file is missing or a caption is empty. Files sitting in `media/people/` that no person lists are not published. Nothing is copied from `artifacts/`.
+
+## Where photos appear
+
+- Person pages: a responsive gallery with caption, credit, and date confidence. Tap or click to open a lightbox (arrows and Esc on desktop, swipe on a phone).
+- Family Album (`#/album`): every photo once, with filters by person and by decade, and links to everyone in the picture.
+- Person cards (Everyone) and the tree page portrait list: a small thumbnail only when `role` is `portrait`.

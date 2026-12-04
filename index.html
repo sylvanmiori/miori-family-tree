@@ -25,6 +25,7 @@
   <nav id="nav" class="nav">
     <a href="#/tree">Tree</a>
     <a href="#/people">People</a>
+    <a href="#/album">Album</a>
     <a href="#/timeline">Timeline</a>
     <a href="#/map">Map</a>
     <a href="#/stories">Stories</a>
@@ -47,6 +48,23 @@
 </div>
 <div id="tip" class="tip" role="tooltip" hidden></div>
 
+
+<div id="photo-lb" class="photo-lb" role="dialog" aria-modal="true" aria-labelledby="photo-lb-cap" hidden>
+  <button type="button" class="photo-lb-close" aria-label="Close photograph">Close</button>
+  <figure class="photo-lb-fig">
+    <img id="photo-lb-img" alt="">
+    <figcaption>
+      <div id="photo-lb-cap"></div>
+      <div id="photo-lb-meta" class="photo-lb-meta"></div>
+      <div id="photo-lb-people" class="photo-lb-people"></div>
+    </figcaption>
+  </figure>
+  <div class="photo-lb-toolbar">
+    <button type="button" class="photo-lb-prev" aria-label="Previous photograph">Previous</button>
+    <span id="photo-lb-status" class="photo-lb-status" aria-live="polite"></span>
+    <button type="button" class="photo-lb-next" aria-label="Next photograph">Next</button>
+  </div>
+</div>
 <footer class="footer">
   <p>Steven Miori's Family Tree. Research by the Miori family. Every person is tagged by how sure we are:
     <span class="badge confirmed">Confirmed</span> <span class="badge probable">Probable</span> <span class="badge unproven">Unproven</span></p>

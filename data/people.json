@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
  "generated": "2026-12-04",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori.",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori. Updated 2026-12-04: Swindler photo round. Family photographs of Edgar Joseph Swindler Sr. (late 1920s) and of E.J.'s family (about the mid-1930s) added as optional photos arrays on person records. Updated 2026-12-04 (later): Swindler photo round 2. Four family photographs of E.J. Swindler Jr. added (S248). The coaching-years portrait is his card thumbnail (role portrait).",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -445,7 +445,85 @@
    "sources": [
     "S34",
     "S37",
-    "S38"
+    "S38",
+    "S247",
+    "S248"
+   ],
+   "photos": [
+    {
+     "id": "ej-jr-boy-with-gun",
+     "src": "media/people/ej-jr-boy-with-gun-1200.jpg",
+     "width": 831,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. as a little boy, about 1932 to 1934, shouldering a rifle beside the house.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about 1932 to 1934",
+     "dateConfidence": "inference",
+     "dateNote": "He was born 26 Jul 1929 and looks about 3 to 5 years old in the photograph.",
+     "role": "childhood",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-family-078",
+     "src": "media/people/ej-family-078-1200.jpg",
+     "width": 1200,
+     "height": 900,
+     "mime": "image/jpeg",
+     "caption": "E.J.'s family, about the mid-1930s. From top to bottom: Edgar, Edwina, Dot, Jerry and E.J. Family photo; names from the note on the back.",
+     "credit": "family-provided",
+     "source": "S247",
+     "date": "about 1935 to 1938",
+     "dateConfidence": "inference",
+     "dateNote": "The print is not dated. E.J. Jr. (born 1929) looks about 6 to 9 years old. The place is not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-jr-soldier",
+     "src": "media/people/ej-jr-soldier-1200.jpg",
+     "width": 922,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. as a young soldier.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": null,
+     "dateConfidence": "inference",
+     "dateNote": "young soldier, likely late 1940s to early 1950s (inference).",
+     "role": "military",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-jr-coaching-years",
+     "src": "media/people/ej-jr-coaching-years-1200.jpg",
+     "width": 894,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. during his coaching years.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the 1970s",
+     "dateConfidence": "inference",
+     "role": "portrait",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-jr-young-and-90th-birthday",
+     "src": "media/people/ej-jr-young-and-90th-birthday-959.jpg",
+     "width": 959,
+     "height": 933,
+     "mime": "image/jpeg",
+     "caption": "Then and now: young E.J., and E.J. at his 90th birthday in 2019.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "2019",
+     "dateConfidence": "derived",
+     "dateNote": "His 90th birthday was 26 Jul 2019, derived from his birth date. The party itself may have been on another day in 2019. The young portrait on the left is not separately dated.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
    ]
   },
   {
@@ -713,12 +791,45 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "A teacher. The 1910 census shows him at age 9 in James Merrill and Ella Swindler's home, which settled who his parents were. Buried at Mission Burial Park, San Antonio.",
-   "notes": null,
+   "notes": "A family photo from about the mid-1930s names the children Dot, Jerry and E.J. Dot is Dorothy Mae (Swindler) Tidwell (1924-2003); Jerry is Gerald Arthur Swindler Sr. (1926-2010). Both are deceased.",
    "sources": [
     "S37",
     "S109",
     "S130",
-    "S131"
+    "S131",
+    "S246",
+    "S247"
+   ],
+   "photos": [
+    {
+     "id": "edgar-swindler-sr-late1920s",
+     "src": "media/people/edgar-swindler-sr-late1920s-1200.jpg",
+     "width": 859,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Edgar Joseph Swindler Sr., late 1920s. Family photo; date from the note on the back.",
+     "credit": "family-provided",
+     "source": "S246",
+     "date": "late 1920s",
+     "dateConfidence": "family-provided",
+     "role": "portrait",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-family-078",
+     "src": "media/people/ej-family-078-1200.jpg",
+     "width": 1200,
+     "height": 900,
+     "mime": "image/jpeg",
+     "caption": "E.J.'s family, about the mid-1930s. From top to bottom: Edgar, Edwina, Dot, Jerry and E.J. Family photo; names from the note on the back.",
+     "credit": "family-provided",
+     "source": "S247",
+     "date": "about 1935 to 1938",
+     "dateConfidence": "inference",
+     "dateNote": "The print is not dated. E.J. Jr. (born 1929) looks about 6 to 9 years old. The place is not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
    ]
   },
   {
@@ -750,7 +861,25 @@
    "sources": [
     "S38",
     "S132",
-    "S41"
+    "S41",
+    "S247"
+   ],
+   "photos": [
+    {
+     "id": "ej-family-078",
+     "src": "media/people/ej-family-078-1200.jpg",
+     "width": 1200,
+     "height": 900,
+     "mime": "image/jpeg",
+     "caption": "E.J.'s family, about the mid-1930s. From top to bottom: Edgar, Edwina, Dot, Jerry and E.J. Family photo; names from the note on the back.",
+     "credit": "family-provided",
+     "source": "S247",
+     "date": "about 1935 to 1938",
+     "dateConfidence": "inference",
+     "dateNote": "The print is not dated. E.J. Jr. (born 1929) looks about 6 to 9 years old. The place is not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
    ]
   },
   {
