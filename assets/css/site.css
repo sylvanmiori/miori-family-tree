@@ -999,6 +999,7 @@ a.ledger-item:hover b {
 }
 
 .home-story {
+  min-width: 0;
   padding-top: 1.25rem;
   border-top: 1px solid var(--line);
   display: flex;
@@ -2325,6 +2326,7 @@ body.photo-lb-open .topbar {
 }
 
 .story-card {
+  min-width: 0;
   padding-top: 1.4rem;
   border-top: 1px solid var(--line);
   display: flex;
@@ -2807,21 +2809,449 @@ blockquote.quote cite {
   }
 }
 
-/* story image gallery (robert-purple-heart) */
-.story-gallery { margin: 2.5rem 0 1rem; display: flex; flex-direction: column; gap: 2rem; }
-.story-fig { margin: 0; background: var(--card); border: 1px solid var(--line); padding: 0.7rem; color: var(--text); }
-.story-fig .photo-open { display: block; width: 100%; margin: 0 auto; padding: 0; border: 0; background: var(--mat); cursor: zoom-in; color: inherit; }
-.story-fig img { display: block; width: 100%; height: auto; max-width: 100%; }
-.story-img-credit { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
-.story-img-credit:hover { color: var(--text); }
-.story-img-license { color: var(--muted); border: 1px solid var(--line); padding: 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.04em; }
+.story-gallery-head {
+  margin: 2.75rem 0 1.25rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.story-gallery {
+  margin: 1.25rem 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.story-gallery.multi-plate {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+  .story-gallery.multi-plate {
+    grid-template-columns: 1fr;
+  }
+}
+
+.story-fig {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 0.7rem;
+  color: var(--text);
+}
+
+.story-plate-num {
+  display: block;
+  font: 600 0.64rem/1.2 var(--sans);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 0.45rem;
+}
+
+.story-fig .photo-open {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: var(--mat);
+  cursor: zoom-in;
+  color: inherit;
+}
+
+.story-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.story-img-credit {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.story-img-credit:hover {
+  color: var(--text);
+}
+
+.story-img-license {
+  color: var(--muted);
+  border: 1px solid var(--line);
+  padding: 0 0.35rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+/* Illustrated Story Lead Plates (Homepage & Stories Index, 100% uncropped) */
+.story-lead-plate {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  margin: 0.15rem 0 0.95rem;
+  background: var(--mat);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.story-lead-plate:hover {
+  border-color: var(--gold);
+}
+
+.story-lead-plate img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 1.3rem);
+  max-height: calc(100% - 1.3rem);
+  display: block;
+}
+
+/* Essay Reading Progress Bar & Prev/Next Navigation */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 95;
+  pointer-events: none;
+  background: rgba(232, 220, 198, 0.08);
+}
+
+.reading-progress span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--gold), var(--gold2));
+  transition: width 0.08s linear;
+}
+
+.essay.has-gallery {
+  max-width: 920px;
+}
+
+.essay.has-gallery .essay-header,
+.essay.has-gallery .prose,
+.essay.has-gallery blockquote.quote,
+.essay.has-gallery .essay-footer,
+.essay.has-gallery .essay-actions {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.essay-meta-line {
+  font: 500 0.72rem/1.4 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 0.65rem;
+}
+
+.essay-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.essay-nav a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: var(--text);
+  padding: 0.5rem 0;
+}
+
+.essay-nav a:hover b {
+  color: var(--gold2);
+}
+
+.essay-nav a.next {
+  text-align: right;
+  margin-inline-start: auto;
+}
+
+.essay-nav small {
+  font: 600 0.66rem/1.3 var(--sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.essay-nav b {
+  font: 500 1.25rem/1.2 var(--display);
+  transition: color 0.18s ease;
+}
+
+@media (max-width: 600px) {
+  .essay-nav {
+    grid-template-columns: 1fr;
+  }
+  .essay-nav a.next {
+    text-align: left;
+    margin-inline-start: 0;
+  }
+}
+
+/* Direct Lineage Trail on Person Monographs */
+.lineage-trail {
+  margin: -0.75rem 0 2rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.5rem;
+  font: 400 0.84rem/1.5 var(--sans);
+  color: var(--muted);
+}
+
+.lineage-trail-label {
+  font: 600 0.65rem/1.3 var(--sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-inline-end: 0.45rem;
+}
+
+.lineage-trail a {
+  color: var(--text-soft);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.lineage-trail a:hover {
+  color: var(--gold2);
+  border-bottom-color: var(--gold2);
+}
+
+.lineage-trail strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.lineage-trail .sep {
+  color: var(--gold);
+}
+
+.person-actions,
+.essay-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+/* Interactive Fan Chart Branch Spotlight Chips */
+.legend button.chip {
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+}
+
+.legend button.chip:hover {
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+
+.legend button.chip.on {
+  border-color: var(--gold);
+  background: rgba(212, 175, 114, 0.12);
+  color: var(--text);
+}
+
+/* Timeline Era Quick-Jump Strip */
+.era-rail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  padding: 0.75rem 0;
+  margin: 0.25rem 0 0.75rem;
+  border-top: 1px solid var(--line-subtle);
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.era-rail-label {
+  font: 600 0.66rem/1.2 var(--sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-inline-end: 0.35rem;
+}
+
+.era-rail button {
+  background: transparent;
+  border: 0;
+  padding: 0.25rem 0.45rem;
+  color: var(--gold2);
+  font: 500 0.78rem/1.2 var(--sans);
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+}
+
+.era-rail button:hover {
+  color: #fff;
+  border-bottom-color: var(--gold);
+}
+
+.album-tools {
+  max-width: 100%;
+}
+
+.album-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+}
+
+.album-bar .album-count {
+  margin: 0;
+}
+
+.album-reset {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: 500 0.74rem/1.2 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.album-reset:hover {
+  color: #fff;
+}
 
 /* person context photos (role "context") */
 .context-fig .photo-open { margin: 0 auto; }
 .context-fig img { width: 100%; height: auto; }
+.context-intro { margin: -0.35rem 0 1.35rem; max-width: 66ch; }
 
 /* update note (version.json mismatch) */
-.update-note { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 60; display: flex; align-items: center; gap: 0.25rem; max-width: calc(100vw - 2rem); background: var(--card); border: 1px solid var(--line); color: var(--text); font: 500 0.8rem/1.3 var(--sans); box-shadow: 0 6px 24px rgba(0,0,0,.45); }
-.update-note button { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 0.6rem 0.8rem; }
-.update-note-go:hover { color: var(--accent, #d4af72); }
-.update-note-x { color: var(--muted); border-left: 1px solid var(--line) !important; }
+.update-note {
+  position: fixed;
+  left: 50%;
+  bottom: 1.1rem;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+  max-width: calc(100vw - 2rem);
+  background: var(--bg-elev);
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--gold);
+  border-radius: var(--r-sm);
+  color: var(--text);
+  font: 500 0.74rem/1.3 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+}
+
+.update-note button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  padding: 0.65rem 0.9rem;
+}
+
+.update-note-go:hover {
+  color: var(--gold2);
+}
+
+.update-note-x {
+  color: var(--muted);
+  border-left: 1px solid var(--line) !important;
+  font-size: 1rem !important;
+  padding: 0.45rem 0.75rem !important;
+}
+
+/* ==========================================================================
+   Archival Keepsake Print Stylesheet
+   ========================================================================== */
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --bg-elev: #ffffff;
+    --card: #faf8f4;
+    --card2: #f4f0e8;
+    --mat: #f4f0e8;
+    --text: #181613;
+    --text-soft: #312d27;
+    --muted: #5c554b;
+    --gold: #7d5b24;
+    --gold2: #5c4116;
+    --line: #d4cbb9;
+    --line-strong: #a89c86;
+    --line-subtle: #e5dfd2;
+  }
+  body {
+    background: #ffffff !important;
+    color: #181613 !important;
+    font-size: 11pt;
+    line-height: 1.55;
+  }
+  .topbar,
+  .footer,
+  .search,
+  .photo-lb,
+  .reading-progress,
+  .update-note,
+  .person-actions,
+  .essay-actions,
+  .essay-nav,
+  .breadcrumb,
+  .toolbar,
+  .album-tools,
+  .era-rail,
+  .tree-tools,
+  .btn {
+    display: none !important;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+  a {
+    color: #181613;
+    text-decoration: none;
+  }
+  .photo-grid,
+  .story-gallery.multi-plate {
+    columns: unset;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  .photo-fig,
+  .story-fig,
+  .fam-group,
+  .vital-item {
+    break-inside: avoid;
+  }
+}
