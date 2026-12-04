@@ -127,7 +127,7 @@
    "lon": 0.1,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Le_Havre",
-   "note": "Michele sailed from here on La Bretagne (index record S29)."
+   "note": "Michele sailed from here on La Bretagne on 31 January 1903 (S136). Joe's 1903 ship, La Touraine, also left from Le Havre (S211)."
   },
   {
    "id": "saint-nazaire",
@@ -154,7 +154,7 @@
    "lon": -74.0397,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Ellis_Island",
-   "note": "Michel Miori landed here on 10 February 1903 (index record S29)."
+   "note": "Michele Miori landed here on 10 February 1903 (S136). Joe probably landed here on 28 November 1903 (S211). Angela, Maria, and probably Michele again landed here on 30 November 1906 (S210, S30)."
   },
   {
    "id": "genoa",
@@ -163,7 +163,7 @@
    "lon": 8.9339,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Genoa",
-   "note": "A Michele Miori of Mori, age 44, arrived at New York from Genoa in 1906 (S30); it may be a second trip or another man."
+   "note": "Angela and Maria Miori sailed from here on the Konigin Luise and landed at Ellis Island on 30 November 1906. Michele, age 44, is on the same passenger list and was probably returning with them (S210, S30)."
   },
   {
    "id": "victoria-tx",
@@ -172,7 +172,7 @@
    "lon": -96.9933,
    "group": "miori",
    "coordSource": "https://en.wikipedia.org/wiki/Victoria%2C_Texas",
-   "note": "The Miori family was here by the 1910 census; Michele, Angela and James Louis are buried at Catholic Cemetery #2."
+   "note": "The Miori family was here by the 1910 census; Michele, Angela, James Louis and Mary Rossi are buried at Catholic Cemetery #2."
   },
   {
    "id": "wharton-tx",
@@ -518,6 +518,33 @@
    "group": "thomas",
    "coordSource": "https://en.wikipedia.org/wiki/Fort_McClellan",
    "note": "A Robert H. Thomas enlisted in the Army here on 5 October 1942 (probable match)."
+  },
+  {
+   "id": "detroit-al",
+   "name": "Detroit, Lamar County, Alabama",
+   "lat": 34.0275,
+   "lon": -88.16778,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Detroit,_Alabama",
+   "note": "William Franklin Thomas died here in 1933. This is a town in Lamar County, not the city in Michigan."
+  },
+  {
+   "id": "itawamba-ms",
+   "name": "Itawamba County, Mississippi",
+   "lat": 34.28,
+   "lon": -88.36,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Itawamba_County,_Mississippi",
+   "note": "Frank Thomas and Martha Garrett lived in Beat 4 here in 1900 and 1910, and they married here in 1909."
+  },
+  {
+   "id": "west-blocton-al",
+   "name": "West Blocton, Bibb County, Alabama",
+   "lat": 33.11806,
+   "lon": -87.125,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/West_Blocton,_Alabama",
+   "note": "Jessie Naomi LaGrone was a child in Blocton in the 1910 census."
   }
  ]
 }

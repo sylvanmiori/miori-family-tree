@@ -9,21 +9,28 @@
     "michele",
     "angela-dallabona",
     "james-louis",
-    "victorina"
+    "victorina",
+    "joe-miori",
+    "mary-rossi"
    ],
    "confidence": "confirmed",
    "paragraphs": [
     "James Louis Miori was born in 1899 in Mori, a small town in the mountains of Trentino. Back then it belonged to Austria, and today it is part of Italy. He was baptized Giacomo Giovanni, and Giacomo is Italian for James. (S25)",
-    "His dad, Michele, sailed from Le Havre, France, on 31 January 1903 on a French steamship called La Bretagne and landed at Ellis Island ten days later. On the ship's passenger list, a clerk wrote down exactly where he was headed: Victoria, Texas. By 1910 his wife Angelina and their sons James and Joe were with him in Victoria County. (S136, S26)",
-    "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. (S19, S28)"
+    "His dad, Michele, went first. He sailed from Le Havre, France, on 31 January 1903 on a French steamship called La Bretagne and landed at Ellis Island ten days later, bound for Victoria, Texas. Joe, then 17, probably followed that November on La Touraine. (S136, S211)",
+    "Angela and their daughter Maria sailed from Genoa on the Konigin Luise and landed at Ellis Island on 30 November 1906. Michele was probably on that ship too, coming back from a trip home. A 7-year-old traveling with them may be James, but the passenger list index gives a different name, so we are careful not to count it as proven. By 1910 the family was farming in Victoria County. (S210, S30, S26)",
+    "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. Mary, James's sister, died in Victoria in 1920, at 33. (S19, S28, S209)"
    ],
    "sources": [
     "S25",
     "S136",
     "S29",
+    "S211",
+    "S210",
+    "S30",
     "S26",
     "S19",
-    "S28"
+    "S28",
+    "S209"
    ],
    "link": "michele-1903/"
   },

@@ -89,18 +89,21 @@
    ]
   },
   {
-   "date": "1852",
+   "date": "1852-03-21",
    "year": 1852,
    "title": "James Merrill Swindler is born in Louisiana",
-   "detail": "In Pointe Coupee Parish, to J. D. Swindler and Coralie Andre of a French-speaking family.",
+   "detail": "In Pointe Coupee Parish. His death record names his parents as J. Dorsey Swindler and Coralie Andree and gives 21 March 1852. His stone says 31 March 1853; the year 1852 is the better fit with the 1860 census.",
    "side": "swindler",
    "people": [
-    "james-merrill-swindler"
+    "james-merrill-swindler",
+    "james-dorsey-swindler",
+    "marie-coralie-andre"
    ],
-   "confidence": "confirmed",
+   "confidence": "probable",
    "sources": [
     "S42",
-    "S115"
+    "S115",
+    "S216"
    ]
   },
   {
@@ -122,11 +125,12 @@
    "date": "1860",
    "year": 1860,
    "title": "Baby Ella appears in the census",
-   "detail": "She is listed beside her 22-year-old mother, Martha Wornell, in Navarro County, Texas.",
+   "detail": "She is listed beside her 22-year-old mother, Martha Wornell, and her grandfather William R. Wornell, age 70, in a Navarro County, Texas, household.",
    "side": "swindler",
    "people": [
     "grace-ella-carter",
-    "martha-wornell"
+    "martha-wornell",
+    "william-richard-wornell"
    ],
    "confidence": "probable",
    "sources": [
@@ -177,6 +181,21 @@
    ]
   },
   {
+   "date": "1871",
+   "year": 1871,
+   "title": "Jerry Reach marries Fereba Hubbard",
+   "detail": "The 1900 census says they had married about 1871. Their marriage record has not been found.",
+   "side": "thomas",
+   "people": [
+    "jerry-reach",
+    "fereba-reach"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S233"
+   ]
+  },
+  {
    "date": "1876-10-26",
    "year": 1876,
    "title": "James Merrill Swindler marries Ella Carter",
@@ -205,6 +224,22 @@
    "sources": [
     "S149",
     "S160"
+   ]
+  },
+  {
+   "date": "1878-03",
+   "year": 1878,
+   "title": "William Franklin Thomas is born in Mississippi",
+   "detail": "Mom's great-grandpa, and the kids' 2x-great-grandpa. The 1900 census gives March 1878.",
+   "side": "thomas",
+   "people": [
+    "william-franklin-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S192",
+    "S193",
+    "S145"
    ]
   },
   {
@@ -239,6 +274,37 @@
    ]
   },
   {
+   "date": "1886-03-15",
+   "year": 1886,
+   "title": "Joe Miori is born in Mori",
+   "detail": "Giuseppe Giacomo Maria, Michele and Angela's first child, baptized at Santo Stefano.",
+   "side": "miori",
+   "people": [
+    "joe-miori",
+    "michele",
+    "angela-dallabona"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S25"
+   ]
+  },
+  {
+   "date": "1887-09-12",
+   "year": 1887,
+   "title": "Maria Vittoria Anna Miori is born in Mori",
+   "detail": "Later Mary Rossi. The baptism index gives 12 September; her death record says 3 September, and a grave index says 13 September.",
+   "side": "miori",
+   "people": [
+    "mary-rossi"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S25",
+    "S209"
+   ]
+  },
+  {
    "date": "1891-08-05",
    "year": 1891,
    "title": "James Frank Patterson marries Lillie Alice Taylor",
@@ -253,6 +319,22 @@
     "S134",
     "S124",
     "S128"
+   ]
+  },
+  {
+   "date": "1894-02",
+   "year": 1894,
+   "title": "Martha Eliza Garrett is born in Mississippi",
+   "detail": "The 1900 census gives February 1894. She was living with her widowed mother, Sarah, in Itawamba County.",
+   "side": "thomas",
+   "people": [
+    "martha-eliza-garrett",
+    "sarah-garrett"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S195",
+    "S146"
    ]
   },
   {
@@ -332,19 +414,84 @@
    ]
   },
   {
+   "date": "1903-11-28",
+   "year": 1903,
+   "title": "Joe Miori probably lands at Ellis Island",
+   "detail": "A 17-year-old Guiseppe Miori of Mori, father indexed as Michele Jori, arrived on La Touraine from Le Havre. That is probably Joe, coming after his father.",
+   "side": "miori",
+   "people": [
+    "joe-miori",
+    "michele"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S211"
+   ]
+  },
+  {
+   "date": "1906-11-30",
+   "year": 1906,
+   "title": "Angela and Maria land at Ellis Island",
+   "detail": "They sailed from Genoa on the Konigin Luise, last residence Mori. A 7-year-old on the same list may be James, but the indexed name is Onirino, so that is not proven. Michele, age 44, is on the same page and was probably coming back from a trip home.",
+   "side": "miori",
+   "people": [
+    "angela-dallabona",
+    "mary-rossi",
+    "michele",
+    "james-louis"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S210",
+    "S30"
+   ]
+  },
+  {
+   "date": "1906-12-27",
+   "year": 1906,
+   "title": "Jessie Naomi LaGrone is born",
+   "detail": "Pauline's mother, and the kids' 2x-great-grandma. She grew up in Bibb County, Alabama.",
+   "side": "thomas",
+   "people": [
+    "jessie-naomi-lagrone"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S231"
+   ]
+  },
+  {
+   "date": "1909-12-26",
+   "year": 1909,
+   "title": "William Thomas marries Martha Garrett",
+   "detail": "They married in Itawamba County, Mississippi. By 1910 they were still there, with no children yet. Later they moved to Lamar County, Alabama.",
+   "side": "thomas",
+   "people": [
+    "william-franklin-thomas",
+    "martha-eliza-garrett"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S196",
+    "S194"
+   ]
+  },
+  {
    "date": "1910",
    "year": 1910,
    "title": "The Mioris are farming in Victoria County, Texas",
-   "detail": "The census lists Michael, 48, Angelina, 50, and James, 10, all born in Italy.",
+   "detail": "The census lists Michael, 48, Angelina, 50, and James, 10, all born in Italy. Angela and Maria had arrived in 1906; Joe had a household of his own on another page.",
    "side": "miori",
    "people": [
     "michele",
     "angela-dallabona",
-    "james-louis"
+    "james-louis",
+    "joe-miori"
    ],
    "confidence": "confirmed",
    "sources": [
-    "S26"
+    "S26",
+    "S210"
    ]
   },
   {
@@ -363,6 +510,22 @@
    ]
   },
   {
+   "date": "1920-12-29",
+   "year": 1920,
+   "title": "Mary Rossi dies in Victoria",
+   "detail": "Age 33. Her death record names her parents as Mike Miori and Angelina Dalabona.",
+   "side": "miori",
+   "people": [
+    "mary-rossi",
+    "michele",
+    "angela-dallabona"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S209"
+   ]
+  },
+  {
    "date": "1922-06-27",
    "year": 1922,
    "title": "Robert Houston Thomas is born in Fulton, Mississippi",
@@ -376,6 +539,22 @@
     "S154",
     "S152",
     "S143"
+   ]
+  },
+  {
+   "date": "1923-01-14",
+   "year": 1923,
+   "title": "Jerry M. Reach dies",
+   "detail": "The death record says Tuscaloosa. He is buried with Fereba at Ada Chapel Cemetery in Bibb County.",
+   "side": "thomas",
+   "people": [
+    "jerry-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S203",
+    "S166",
+    "S206"
    ]
   },
   {
@@ -423,6 +602,37 @@
    ]
   },
   {
+   "date": "1933",
+   "year": 1933,
+   "title": "William Franklin Thomas dies in Detroit, Alabama",
+   "detail": "He died in Detroit, a town in Lamar County, Alabama, not the city in Michigan. His death record names his parents as James Thomas and Tabitha Moore Perry.",
+   "side": "thomas",
+   "people": [
+    "william-franklin-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S193",
+    "S145"
+   ]
+  },
+  {
+   "date": "1940-12-06",
+   "year": 1940,
+   "title": "Michele Miori dies in Victoria",
+   "detail": "Age 77. Buried at Catholic Cemetery #2.",
+   "side": "miori",
+   "people": [
+    "michele"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S207",
+    "S7",
+    "S31"
+   ]
+  },
+  {
    "date": "1940s",
    "year": 1940,
    "title": "Sylvan Miori serves in the Navy in World War II",
@@ -456,7 +666,7 @@
    "date": "1947-03-02",
    "year": 1947,
    "title": "Robert Thomas marries Pauline Reach",
-   "detail": "They married at Trion, Tuscaloosa County, Alabama. By 1950 they were living in Vance.",
+   "detail": "They married at Trion, Tuscaloosa County, Alabama (the original entry is reported as Vance). The index names both sets of parents. By 1950 they were living in Vance.",
    "side": "thomas",
    "people": [
     "robert-houston-thomas",
@@ -464,8 +674,24 @@
    ],
    "confidence": "probable",
    "sources": [
+    "S155",
     "S156",
-    "S155"
+    "S229"
+   ]
+  },
+  {
+   "date": "1949-07-21",
+   "year": 1949,
+   "title": "Angela Miori dies in Victoria",
+   "detail": "Age 88. Buried two days later at Catholic Cemetery #2.",
+   "side": "miori",
+   "people": [
+    "angela-dallabona"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S208",
+    "S8"
    ]
   },
   {
@@ -587,6 +813,20 @@
    "sources": [
     "S0",
     "S1"
+   ]
+  },
+  {
+   "date": "1986-08-20",
+   "year": 1986,
+   "title": "Jessie Naomi LaGrone Reach dies",
+   "detail": "She is buried at Tuscaloosa Memorial Park in Cottondale, Alabama.",
+   "side": "thomas",
+   "people": [
+    "jessie-naomi-lagrone"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S231"
    ]
   },
   {

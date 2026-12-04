@@ -228,8 +228,8 @@
    "id": "S22",
    "type": "family research",
    "kind": "record",
-   "title": "SSDI transcription at locateancestors.com: JAMES MIORI, SSN issued TX (466-), b. 14 Jul 1899, d. Dec 1973, last residence 77901 Victoria; JAMES MIORI b. 7 Aug 1918 d. Sep 1982;...",
-   "detail": "SSDI transcription at locateancestors.com: JAMES MIORI, SSN issued TX (466-), b. 14 Jul 1899, d. Dec 1973, last residence 77901 Victoria; JAMES MIORI b. 7 Aug 1918 d. Sep 1982; REYNOLD MIORI b. 10 Nov 1920 d. May 1986. https://www.locateancestors.com/miori/",
+   "title": "SSDI transcription at locateancestors.com: JAMES MIORI, SSN issued TX, b. 14 Jul 1899, d. Dec 1973, last residence 77901 Victoria; JAMES MIORI b. 7 Aug 1918 d. Sep 1982;...",
+   "detail": "SSDI transcription at locateancestors.com: JAMES MIORI, SSN issued TX, b. 14 Jul 1899, d. Dec 1973, last residence 77901 Victoria; JAMES MIORI b. 7 Aug 1918 d. Sep 1982; REYNOLD MIORI b. 10 Nov 1920 d. May 1986. https://www.locateancestors.com/miori/",
    "urls": [
     "https://www.locateancestors.com/miori/"
    ]
@@ -312,20 +312,22 @@
    "id": "S30",
    "type": "family research",
    "kind": "record",
-   "title": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori (age fits less well; possibly return trip or other man).",
-   "detail": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori (age fits less well; possibly return trip or other man). https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM",
+   "title": "NY Passenger Arrival Lists (Ellis Island): Michele Miori, 30 Nov 1906, Konigin Luise from Genoa, age 44, residence Mori. Same ship and page as Angela, Maria and a 7-year-old indexed as Onirino (S210).",
+   "detail": "Earlier note that the age fit less well, and that this might be another man, is outdated. Michele would have been 43 years and 11 months old, often written as 44. With Angela and Maria on the same page, this is probably Michele returning with his family (probable; index only, image not viewed). https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XM"
-   ]
+   ],
+   "confidence": "probable"
   },
   {
    "id": "S31",
    "type": "family research",
    "kind": "record",
-   "title": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\".",
-   "detail": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\". https://www.familysearch.org/ark:/61903/1:1:K39S-27P",
+   "title": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\"; also age, dates and a parent conflict in the 2026-12-03 index reading (S207).",
+   "detail": "Texas death record, Mike Miori, birthplace \"Trenta Mori, Austria\". https://www.familysearch.org/ark:/61903/1:1:K39S-27P A related ark is https://www.familysearch.org/ark:/61903/1:1:K39S-275 . The 2026-12-03 index reading (S207) adds age 77, married, death 6 Dec 1940 in Victoria, birth 10 Dec 1862, and parents Pietro Miori and Angenia Delabong. See S207 for the parent conflict. Certificate 57960 was not visible in that index text (it is cited in earlier compiled sources).",
    "urls": [
-    "https://www.familysearch.org/ark:/61903/1:1:K39S-27P"
+    "https://www.familysearch.org/ark:/61903/1:1:K39S-27P",
+    "https://www.familysearch.org/ark:/61903/1:1:K39S-275"
    ]
   },
   {
@@ -2066,6 +2068,633 @@
    "urls": [
     "https://westbatonrougemuseum.org/957/New-Settlements"
    ]
+  },
+  {
+   "id": "S181",
+   "type": "index",
+   "kind": "record",
+   "title": "Nati in Trentino (1815-1923) Miori baptism export: 1,745 Miori baptisms in the index (Arco 397, Riva del Garda 393, Vezzano 367, Mori 288, and smaller comunes). 1904 is slightly undercounted because of the export cap.",
+   "detail": "Queried one birth year at a time (export caps at about 29 rows per query; only 1904 hit the cap). Saved as sources/natitrentino_miori_all_1815-1923_by-year.csv. Reading: Miori is an old surname across the Alto Garda and Valle dei Laghi as well as Mori; Mori is about the fourth biggest cluster (16% of index baptisms).",
+   "urls": [
+    "https://www.natitrentino.mondotrentino.net/"
+   ]
+  },
+  {
+   "id": "S182",
+   "type": "index",
+   "kind": "record",
+   "title": "Nati in Trentino, Zandonati/Zandonatti baptisms (Mori, Rovereto, Nomi) and births with mother surname Leita, including Giuseppe Luigi (26 Jan 1859) and Beniamino Quirino (30 Jan 1892).",
+   "detail": "Mori, S. Stefano: children of Michele Zandonati and Margarita (Margherita) Leita: Domenico Giuseppe 15 Nov 1854, Giacomo Michele 16 Dec 1856, Giuseppe Luigi 26 Jan 1859, Antonio Michele 10 May 1860, Maria 20 Aug 1861 (indexed Zandonatti). Mori children of Giacomo Zandonati and Domenica Leita: Beniamino Quirino 30 Jan 1892, Angelo Francesco Rocco 13 Aug 1893, Maria Giustina 20 Jun 1895. Saved as sources/natitrentino_zandonati_1835-1900.csv.",
+   "urls": [
+    "https://www.natitrentino.mondotrentino.net/"
+   ]
+  },
+  {
+   "id": "S183",
+   "type": "family tree compilation",
+   "kind": "secondary",
+   "title": "WikiTree Zandonatti-2 (Benjamin Joseph Zandonatti, 1892-1976, Victoria Co., TX; buried Catholic Cemetery #2; Texas death certificate 64674) and Zandonatti-5 (Giacomo Zandonatti, d. 27 Nov 1919 San Antonio; Texas death certificate 31365).",
+   "detail": "Compiled tree, cites FamilySearch records; images not viewed. Benjamin's parents named as Giacoma [Giacomo] Zandonatti and Dominica Leita, per death certificate 64674. Keep the death certificate numbers; no Social Security numbers.",
+   "urls": [
+    "https://www.wikitree.com/wiki/Zandonatti-2",
+    "https://www.wikitree.com/wiki/Zandonatti-5",
+    "https://www.familysearch.org/ark:/61903/1:1:K3FX-G83",
+    "https://www.familysearch.org/ark:/61903/1:1:K381-TZF"
+   ]
+  },
+  {
+   "id": "S184",
+   "type": "photograph",
+   "kind": "secondary",
+   "title": "Victoria Regional History Center photo of Erminia (Zandonatti) Innocenti; caption says her father came to Victoria in 1879 to work on the Macaroni Railroad. His first name is not given.",
+   "detail": null,
+   "urls": [
+    "https://digitalcollections.tamuv.edu/digital/collection/p16791coll2/id/2376/"
+   ]
+  },
+  {
+   "id": "S185",
+   "type": "index",
+   "kind": "record",
+   "title": "Mapping Mobilities (FBK) sample of 12,531 Trentino passport requests, 1868-1915: no match for Michele Miori of Mori, Giuseppe Zandonati, or Angela Dallabona of Mori. A sample, so absence proves nothing.",
+   "detail": null,
+   "urls": [
+    "https://mappingmobilities.fbk.eu/",
+    "http://mappingmobilities.fbk.eu/data/passaporti_trentini_1868_1915_mappingmobilities.csv"
+   ]
+  },
+  {
+   "id": "S186",
+   "type": "encyclopedia",
+   "kind": "secondary",
+   "title": "Italian Wikipedia, Manzano (Mori): a frazione of Mori in Val di Gresta. No mention of the Miori surname. A link between Vittoria Manzana and the frazione Manzano is a guess only.",
+   "detail": null,
+   "urls": [
+    "https://it.wikipedia.org/wiki/Manzano_(Mori)"
+   ]
+  },
+  {
+   "id": "S187",
+   "type": "photograph",
+   "kind": "secondary",
+   "title": "Archivio della Memoria photo of Eugenio and Maria Miori of Lon, Vallelaghi, about 1915-16. Evidence that Miori families also lived in the Valle dei Laghi. Not known to be related to our Miori.",
+   "detail": null,
+   "urls": [
+    "https://archiviomemoria.ecomuseovalledeilaghi.it/s/archivio/item/111"
+   ]
+  },
+  {
+   "id": "S188",
+   "type": "research notes",
+   "kind": "secondary",
+   "title": "Notes on access to Trentino parish registers: no online images for Mori marriages were found. Points to the Diocese of Trento archive request process, Antenati holdings, and FamilySearch / ItalianParishRecords coverage.",
+   "detail": null,
+   "urls": [
+    "https://www.diocesitn.it/area-cultura/archivi-parrocchiali/",
+    "https://antenati.cultura.gov.it/archivio/archivio-di-stato-di-trento/",
+    "https://trentinogenealogy.com/2023/11/7-faq-genealogy-research/",
+    "https://www.italianparishrecords.org/search-by-region/trentino-alto-adige/trentino",
+    "https://www.diocesitn.it/site/wd-annuario-enti/vallagarina-83/mori-s-stefano-407/"
+   ]
+  },
+  {
+   "id": "S189",
+   "type": "encyclopedia",
+   "kind": "secondary",
+   "title": "Handbook of Texas, Italians (Belfiglio) and Victoria, TX entries: Italians worked on the New York, Texas and Mexican Railway (the Macaroni Line) between Victoria and Rosenberg, finished 4 Jul 1882.",
+   "detail": null,
+   "urls": [
+    "https://www.tshaonline.org/handbook/entries/italians",
+    "https://www.tshaonline.org/handbook/entries/victoria-tx-victoria-county"
+   ]
+  },
+  {
+   "id": "S190",
+   "type": "surname notes",
+   "kind": "secondary",
+   "title": "Surname-meaning pages for Miori (low reliability, no named scholarly source). The Province of Trento press-office piece on common Trentino surnames does not cover Miori.",
+   "detail": null,
+   "urls": [
+    "https://significatodelcognome.com/miori",
+    "https://www.ufficiostampa.provincia.tn.it/content/download/63199/968115/file/cognomi_12.pdf"
+   ]
+  },
+  {
+   "id": "S191",
+   "type": "index",
+   "kind": "record",
+   "title": "Nati in Trentino, Dallabona / Dalla Bona baptisms 1 Jan 1860 to 30 Jun 1862: no 3 Jun 1861 birth. Includes Angela Elisabetta Dallabona, 10 Jul 1860, Mori (a candidate only, not proven as Angela Dallabona Miori).",
+   "detail": null,
+   "urls": [
+    "https://www.natitrentino.mondotrentino.net/"
+   ]
+  },
+  {
+   "id": "S192",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Beat 4, Itawamba Co., MS: William F Thomas, 22, b. Mar 1878 MS, with mother Tabitha Hathcock, 50, b. TN, widowed, and half-brother Wiley Hathcock, 12. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9XM-WG4"
+   ]
+  },
+  {
+   "id": "S193",
+   "type": "death index",
+   "kind": "record",
+   "title": "Alabama Deaths index: William Franklin Thomas, d. 1933, Detroit, Lamar Co., AL, age 55, b. 1878 MS, married; parents James Thomas and Tabitha Moore Perry. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JDPX-M3K"
+   ]
+  },
+  {
+   "id": "S194",
+   "type": "census",
+   "kind": "record",
+   "title": "1910 U.S. census, Beat 4, Itawamba Co., MS: William F Thomas, 28, wife Martha, 16, no children; his father b. US, his mother b. TN. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MP8K-NSY"
+   ]
+  },
+  {
+   "id": "S195",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Beat 4, Itawamba Co., MS, same page as William: Sarah Garret, 38, b. Sep 1862 MS, widowed, with daughters Archie, Lula and Martha (b. Feb 1894 MS). Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9XM-WPZ"
+   ]
+  },
+  {
+   "id": "S196",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Mississippi Marriages index: M. E. Garrett and William Thomas, 26 Dec 1909, Itawamba Co., MS. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:HQF4-S5PZ"
+   ]
+  },
+  {
+   "id": "S197",
+   "type": "social security index",
+   "kind": "record",
+   "title": "U.S. Social Security Applications and Claims index: a record naming Robert Houston Thomas as a son. Index only; no Social Security number is recorded here.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:6K79-HJB9"
+   ]
+  },
+  {
+   "id": "S198",
+   "type": "census",
+   "kind": "record",
+   "title": "1910 U.S. census, Blocton, Bibb Co., AL: Robert B Lagrone 29, Marsefler 29, Jessie N 3, R C 1. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MK3L-XFB"
+   ]
+  },
+  {
+   "id": "S199",
+   "type": "census",
+   "kind": "record",
+   "title": "1920 U.S. census, Eoline, Bibb Co., AL: Bruce Legrone 39, Marcella 40, Jessie 13, R C 11, Bartie 9, Nellie 8, Effie 1 month. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MXCK-DPC"
+   ]
+  },
+  {
+   "id": "S200",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Centerville, Bibb Co., AL: Pearl Stewart, 19, b. Sep 1881, parents William T and Rachel A Stewart. Unproven candidate for Osco Reach's wife; not attached as a parent.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-47J"
+   ]
+  },
+  {
+   "id": "S201",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Scottsville, Bibb Co., AL: Mary P Stewart, 18, b. Mar 1882, parents Nathaniel E and Sarah A Stewart. Unproven candidate for Osco Reach's wife; not attached as a parent.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-ZV3"
+   ]
+  },
+  {
+   "id": "S202",
+   "type": "census",
+   "kind": "record",
+   "title": "1860 U.S. census, West Side Cahaba River, Bibb Co., AL: Bailey Reach 51 GA, Tabitha 49 GA, Jeramiah 14 AL. Unproven and age-conflicting lead for Jerry M. Reach; not attached.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-LBV"
+   ]
+  },
+  {
+   "id": "S203",
+   "type": "death index",
+   "kind": "record",
+   "title": "Alabama Deaths index: Jerry M. Reach, d. 1923, Tuscaloosa, b. 1850 Bibb Co., father Jerry Reach Sr., spouse Sis Reach. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JD25-KX1"
+   ]
+  },
+  {
+   "id": "S204",
+   "type": "index",
+   "kind": "record",
+   "title": "FamilySearch Find A Grave Index, ark QV23-59Z2. Associated with the Jerry / Fereba Reach search; the index page was not opened.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QV23-59Z2"
+   ]
+  },
+  {
+   "id": "S205",
+   "type": "index",
+   "kind": "record",
+   "title": "FamilySearch Find A Grave Index, ark QV23-59ZJ. Associated with the Jerry / Fereba Reach search; the index page was not opened.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QV23-59ZJ"
+   ]
+  },
+  {
+   "id": "S206",
+   "type": "cemetery memorial",
+   "kind": "record",
+   "title": "Find a Grave memorial 64510464, Jeremiah M. Reach (16 Jan 1851 - 14 Jan 1923), Ada Chapel Bible Methodist Church Cemetery, with spouse memorial 64510547 and linked children (user-submitted hints).",
+   "detail": null,
+   "urls": [
+    "https://www.findagrave.com/memorial/64510464",
+    "https://www.findagrave.com/memorial/64510547"
+   ]
+  },
+  {
+   "id": "S207",
+   "type": "death index",
+   "kind": "record",
+   "title": "Texas Deaths index: Mike Miori, age 77, married, d. 6 Dec 1940 Victoria; b. 10 Dec 1862 \"Trenta Mori, Austria\"; parents Pietro Miori and Angenia Delabong. Index only.",
+   "detail": "Certificate 57960 was not visible in the index text (earlier compiled sources already cite it). FamilySearch tree GQFC-P35. Find a Grave Index ark QV2S-FTHG, burial Catholic Cemetery #2, Victoria. FLAG: \"Angenia Delabong\" looks like his wife, Angela Dallabona, so those parents are unproven and likely informant confusion. Pietro conflicts with the 1862 baptism index, which names Giacomo Melchiorre Miori and Vittoria Manzana (S25, S32). Do not attach ark KSBX-L9L to Mike; S16 already uses it for Joseph Miori's 1963 death, certificate 38805.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K39S-275",
+    "https://www.familysearch.org/ark:/61903/1:1:K39S-27P",
+    "https://www.familysearch.org/ark:/61903/1:1:QV2S-FTHG"
+   ]
+  },
+  {
+   "id": "S208",
+   "type": "death index",
+   "kind": "record",
+   "title": "Texas Deaths index: Angela Miori, age 88, widowed, b. 3 Jun 1861 Austria, d. 21 Jul 1949 Victoria, buried 23 Jul 1949 Catholic No. Two; certificate 45910; other person Jim Miori. Index only.",
+   "detail": "McCabe-Carruth funeral home. Find a Grave Index lists her as Angela Dallabona Miori.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K78V-DG7",
+    "https://www.familysearch.org/ark:/61903/1:1:QV2S-FTH6"
+   ]
+  },
+  {
+   "id": "S209",
+   "type": "death index",
+   "kind": "record",
+   "title": "Texas Deaths index: Mary Rossi, age 33, married, b. 3 Sep 1887 Austria, d. 29 Dec 1920 Victoria, certificate 39442; parents Mike Miori and Angelina Dalabona. Index only.",
+   "detail": "A related earlier citation in S16 used ark K36M-VYD for the same certificate. FamilySearch tree: Marie Vittoria Anna Miori GKM6-X6C. CONFLICT on her birth date: 3 Sep 1887 (this index), 12 Sep 1887 (Mori baptism index, S25), 13 Sep 1887 (Find a Grave index, \"Maria Rossi\").",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K36M-VY8",
+    "https://www.familysearch.org/ark:/61903/1:1:VZN7-GHJ"
+   ]
+  },
+  {
+   "id": "S210",
+   "type": "passenger index",
+   "kind": "record",
+   "title": "Ellis Island index: Angela Miori 46, Maria Miori 19, and Onirino Miori 7, arrived 30 Nov 1906 on the Konigin Luise from Genoa, last residence Mori, Austrian; contact Giuseppe, cousin. Same page as Michele Miori (S30). Index only.",
+   "detail": "NARA T715 roll 803, page 22. FLAG: no Miori-Dallabona child named Onirino or Quirino is in the Mori baptism index (S25). The 7-year-old's age matches James Louis (Giacomo Giovanni), born 14 Jul 1899. Do not add a child named Onirino or Quirino until the image is read. The contact \"Giuseppe, cousin\" is unproven. Other children of Michele and Angela are not in this index extract.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X9",
+    "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5XS",
+    "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X3"
+   ]
+  },
+  {
+   "id": "S211",
+   "type": "passenger index",
+   "kind": "record",
+   "title": "Ellis Island index: Guiseppe Miori, 17, of Mori, arrived 28 Nov 1903 on La Touraine from Havre; father indexed as \"Michele Jori\" (probably Michele Miori). Index only.",
+   "detail": "NARA T715 roll 417, page 158. Giuseppe Giacomo Maria \"Joe\" Miori was born 15 Mar 1886 (S25), so he would have been 17. This is probably Joe (probable). The separate 1910 Giuseppe Miori index in S16 (ark JJD1-6M8) remains unresolved.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JFY5-4TP"
+   ]
+  },
+  {
+   "id": "S212",
+   "type": "death index",
+   "kind": "record",
+   "title": "Texas Deaths index: Benjamin Zandonatti, b. 30 Jan 1892 \"Mari Trento\", d. 18 Aug 1976 Victoria; parents Giacomo Zandonatti and Dominica Leita. Index only. Context only, not family.",
+   "detail": "Also World War I draft registration, birthplace Mori. FamilySearch tree 97BK-XTD; wife Christina Rigamonti. This confirms he is the same man as Beniamino Quirino Zandonati, born 30 Jan 1892 in Mori (S182). Keep the death certificate number 64674 from S183. No Social Security number. A fellow Mori immigrant, buried in the same cemetery as the Mioris, not a documented relative.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3FX-G83",
+    "https://www.familysearch.org/ark:/61903/1:1:KZF9-SJ2"
+   ]
+  },
+  {
+   "id": "S213",
+   "type": "catalog",
+   "kind": "record",
+   "title": "FamilySearch catalog: FHL film 1329942, Registri ecclesiastici di Mori, Battesimi 1777-1905, image group 4046908 (catalog koha:572957, 1574-1923, 4 reels). Online viewability unconfirmed.",
+   "detail": "S14 and S32 already cite this film for Michele's 1862 baptism (ark XVRL-QF8). Marriage registers, if filmed, were not identified in this pass.",
+   "urls": []
+  },
+  {
+   "id": "S214",
+   "type": "index",
+   "kind": "secondary",
+   "title": "U.S. Social Security NUMIDENT index: John Hardin, spouse Martha J Wornel, child Dave B Hardin. Confirms the couple; not a marriage record. No Social Security number is recorded here.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:6K4Z-FKHP"
+   ]
+  },
+  {
+   "id": "S215",
+   "type": "death index",
+   "kind": "record",
+   "title": "Texas Deaths index: Hamp Carter (K39P-PVM) and H. W. Carter (KSBN-L31), wife Emily Wornel, matching the 1858 Emily Wornell and Hamilton W. Carter marriage.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K39P-PVM",
+    "https://www.familysearch.org/ark:/61903/1:1:KSBN-L31"
+   ]
+  },
+  {
+   "id": "S216",
+   "type": "death index",
+   "kind": "record",
+   "title": "Texas Deaths index, James Merrill Swindler: born 21 Mar 1852, Louisiana; died 26 Nov 1930, San Antonio; parents J Dorsey Swindler and Coralie Andree. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3S5-5KV"
+   ]
+  },
+  {
+   "id": "S217",
+   "type": "death index",
+   "kind": "record",
+   "title": "Louisiana Deaths index: Joseph Bernard Swindler and Thillia Swindler Mougeot, each naming parents Dorsey Swindler and Coralie Andre.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:F39X-G3D",
+    "https://www.familysearch.org/ark:/61903/1:1:F3SH-YQ2"
+   ]
+  },
+  {
+   "id": "S218",
+   "type": "christening index",
+   "kind": "record",
+   "title": "Louisiana Births and Christenings index: Juan Eugene and Josef Tonson Swindler, children of Dorsey P. Swindler and Elizabeth Mahiers.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V2WV-R17",
+    "https://www.familysearch.org/ark:/61903/1:1:V2WV-QXR"
+   ]
+  },
+  {
+   "id": "S219",
+   "type": "christening index",
+   "kind": "secondary",
+   "title": "Louisiana Births and Christenings index, ark V2WV-RC3: names a Josefina Mills in the Dorsey P. Swindler search set. Full entry not copied; unproven.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V2WV-RC3"
+   ]
+  },
+  {
+   "id": "S220",
+   "type": "death index",
+   "kind": "record",
+   "title": "Orleans Parish death index: child Gilbert, parents Dorsey P Swindler and Mrs Elizabeth Maiher.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:ZCNZ-MMT2"
+   ]
+  },
+  {
+   "id": "S221",
+   "type": "census index",
+   "kind": "record",
+   "title": "United States Census, 1850, Pointe Coupee Parish, Louisiana: Dorsey Swindler 35, Mary Swindler 25, and children John, Mary, Joseph and Alexander. Index only. Mary may be Marie Coralie (unproven).",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MCJD-S3F"
+   ]
+  },
+  {
+   "id": "S222",
+   "type": "cemetery memorial",
+   "kind": "secondary",
+   "title": "Find a Grave memorial 175020336, Michel Mahier: died Oct 1830, buried 26 Oct 1830, Saint Joseph Catholic Cemetery, Baton Rouge; no marker and no family links. Death-year conflict with compiled sources.",
+   "detail": null,
+   "urls": [
+    "https://www.findagrave.com/memorial/175020336"
+   ]
+  },
+  {
+   "id": "S223",
+   "type": "birth index",
+   "kind": "secondary",
+   "title": "FamilySearch Ireland birth indexes: Arthur Rudwick born 11 Apr 1870, Clough, County Down, parents Thomas Rudwick and Mary O'Brien. Unproven possible lead only; father's name conflicts with John on the Texas death certificate.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FYYG-NJ3",
+    "https://www.familysearch.org/ark:/61903/1:1:FP1Q-KM6",
+    "https://www.familysearch.org/ark:/61903/1:1:QGV3-7B1B"
+   ]
+  },
+  {
+   "id": "S224",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census index, Tabitha Hathcock: born May 1850, Tennessee, both parents born in Tennessee, widowed. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9XM-WGH"
+   ]
+  },
+  {
+   "id": "S225",
+   "type": "census",
+   "kind": "record",
+   "title": "1910 U.S. census, Beat 1, Monroe Co., MS: Tabitha Hathcock, born about 1851, Tennessee, with children Wiley and Ada Hathcock. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MPD4-H59"
+   ]
+  },
+  {
+   "id": "S226",
+   "type": "census",
+   "kind": "record",
+   "title": "1880 U.S. census, Beat 4, Itawamba Co., MS: Emly Thomas, 28, widowed, born Tennessee, with children including William, 3. Possible but unlikely match; not attached.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M4G6-XG5"
+   ]
+  },
+  {
+   "id": "S227",
+   "type": "census",
+   "kind": "record",
+   "title": "1910 U.S. census, Beat 4, Itawamba Co., MS: Sarah J Garrett, born 1863, Mississippi, with daughter Lula E Lantrip. Same Sarah as in 1900. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MP82-3G9"
+   ]
+  },
+  {
+   "id": "S228",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Mississippi Marriages index: Sarah M. Garrett and J. A. Johnson, 1888. Probably a different woman from Sarah J. Garrett. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V2ZC-F2Z"
+   ]
+  },
+  {
+   "id": "S229",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Alabama County Marriages index, read directly: Robert H Thomas and Pauline Reach, 2 Mar 1947, Trion, Tuscaloosa Co., AL (original reported as Vance). Names both sets of parents. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q2D3-G1ZN"
+   ]
+  },
+  {
+   "id": "S230",
+   "type": "family tree",
+   "kind": "secondary",
+   "title": "FamilySearch tree L2XW-64H, Earnest Theodore Reach, dated there as 1907-1982. Compiled tree only; the 1907 year conflicts with 27 Oct 1901.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/tree/person/details/L2XW-64H"
+   ]
+  },
+  {
+   "id": "S231",
+   "type": "death index",
+   "kind": "record",
+   "title": "Jessie Naomi (LaGrone) Reach: Social Security Death Index, Find a Grave Index, and BillionGraves. Born 27 Dec 1906, died 20 Aug 1986, buried Tuscaloosa Memorial Park, Cottondale. Index only; no Social Security number recorded here.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:J1VW-N2L",
+    "https://www.familysearch.org/ark:/61903/1:1:QK1K-92H7"
+   ]
+  },
+  {
+   "id": "S232",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Alabama County Marriages indexes, Osco and Pearl, Bibb Co., AL, both read as 2 Jan 1901 in this pass, no parents indexed: Oscar O Reach p. 184 and Oscar P Reach p. 159. Same arks as S162.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XTWG-Y5R",
+    "https://www.familysearch.org/ark:/61903/1:1:XTWZ-CY7"
+   ]
+  },
+  {
+   "id": "S233",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Scottsville, Bibb Co., AL: Jerry Reach, born Jan 1851, married 1871 to Fereba C, children Osco, Pearl, Pier, Nim. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-ZJD"
+   ]
+  },
+  {
+   "id": "S234",
+   "type": "census",
+   "kind": "record",
+   "title": "1910 U.S. census, Centerville, Bibb Co., AL: Jerry Reach with Ferbie and Pierre. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MK32-YY4"
+   ]
+  },
+  {
+   "id": "S235",
+   "type": "social security index",
+   "kind": "record",
+   "title": "U.S. Social Security NUMIDENT, Pearl Reach Freeman: parents Jerry Reach and Fereba Hubbard. Index only; ark not captured; no Social Security number recorded here.",
+   "detail": null,
+   "urls": []
+  },
+  {
+   "id": "S236",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death record of a child, Jim Reach: mother indexed as Feerbey C. Hubbard. Index only; ark not captured.",
+   "detail": null,
+   "urls": []
+  },
+  {
+   "id": "S237",
+   "type": "index",
+   "kind": "record",
+   "title": "FamilySearch Find a Grave Index: Robert Houston Thomas, burial given as Tuscaloosa Cemetery. Conflicts with Tuscaloosa Memorial Park.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QK1K-92BB"
+   ]
+  },
+  {
+   "id": "S238",
+   "type": "index",
+   "kind": "record",
+   "title": "FamilySearch BillionGraves index: Robert Houston Thomas, burial Tuscaloosa Memorial Park, Cottondale.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QKKS-MS4M"
+   ]
+  },
+  {
+   "id": "S239",
+   "type": "death index",
+   "kind": "record",
+   "title": "U.S. Social Security Death Index, Robert Houston Thomas. Index only; no Social Security number recorded here.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JL85-649"
+   ]
+  },
+  {
+   "id": "S240",
+   "type": "social security index",
+   "kind": "record",
+   "title": "U.S. Social Security NUMIDENT, Robert Houston Thomas, born Fulton Itawa[mba], Mississippi. Same ark as S154. Index only; no Social Security number recorded here.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:6K79-HJY5"
+   ]
+  },
+  {
+   "id": "S241",
+   "type": "social security index",
+   "kind": "record",
+   "title": "U.S. Social Security NUMIDENT, Cathleen R. (Reach) Hall: born 11 Oct 1930, Vance, Tuscaloosa Co., AL; died 26 Jan 2007, Tuscaloosa; parents Jessie Legrone and Earnest T Reach. Index only; ark not captured; no Social Security number recorded here.",
+   "detail": null,
+   "urls": []
   }
  ]
 }

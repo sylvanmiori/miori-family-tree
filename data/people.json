@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
  "generated": "2026-12-03",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates.",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt.",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -44,46 +44,11 @@
   },
   "unknownSlots": [
    {
-    "ahnentafel": 56,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "M"
-   },
-   {
-    "ahnentafel": 57,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
-   },
-   {
     "ahnentafel": 58,
     "generation": 6,
     "side": "thomas",
-    "label": "Not found yet",
+    "label": "Martha's father (not found yet)",
     "sex": "M"
-   },
-   {
-    "ahnentafel": 59,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
-   },
-   {
-    "ahnentafel": 62,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "M"
-   },
-   {
-    "ahnentafel": 63,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
    }
   ]
  },
@@ -608,8 +573,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He was in Victoria, Texas by the 1910 census, married Victorina Magnia on 23 November 1917, and farmed and ranched. Buried at Catholic Cemetery #2, Victoria.",
-   "notes": null,
+   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). His mother and sister Maria landed at Ellis Island on 30 November 1906, and a 7-year-old on that passenger list may be him, but the indexed name is Onirino, so we have not counted it as proven. He was in Victoria, Texas by the 1910 census, married Victorina Magnia on 23 November 1917, and farmed and ranched. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": "The 1906 Onirino identification is unproven (S210). A 1973 death attached to Michele's FamilySearch tree profile GQFC-P35 is probably this James Louis record, mis-attached; it has not been edited.",
    "sources": [
     "S5",
     "S13",
@@ -617,7 +582,8 @@
     "S25",
     "S26",
     "S28",
-    "S2"
+    "S2",
+    "S210"
    ]
   },
   {
@@ -989,7 +955,8 @@
    },
    "death": {
     "date": "1940-12-06",
-    "place": "Victoria, Texas"
+    "place": "Victoria, Texas",
+    "note": "Age 77, married. Birthplace on the death index: Trenta Mori, Austria. Certificate 57960 is cited in earlier compiled sources; it was not visible in the 2026-12-03 index text."
    },
    "fatherId": "giacomo-miori",
    "motherId": "vittoria-manzana",
@@ -1001,17 +968,23 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. He sailed from Le Havre on La Bretagne on 31 January 1903 and landed at Ellis Island on 10 February. His manifest lists him as Michele Miori, 41, of Mori, bound for Victoria, Texas. By 1910 Angela and their sons James and Joe were with him in Victoria County. Buried at Catholic Cemetery #2, Victoria.",
-   "notes": "Ellis Island match CONFIRMED 2026-11-30 from the original manifest image (S136): name, age, Mori and destination Victoria, Texas all match. Traveled on the same page as Giuseppe Zandonatti, 44, of Tyrol, also bound for Victoria. Parent link to Giacomo Miori and Vittoria Manzana remains probable (baptism index).",
+   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. He sailed from Le Havre on La Bretagne on 31 January 1903 and landed at Ellis Island on 10 February, bound for Victoria, Texas. He probably went back and returned with Angela and their daughter Maria on the Konigin Luise from Genoa, landing on 30 November 1906. By 1910 they were farming in Victoria County. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": "Ellis Island 1903 match CONFIRMED from the original manifest image (S136). The 1906 return with Angela and Maria is probable from the passenger index (S30, S210); the image has not been viewed. Traveled in 1903 on the same page as Giuseppe Zandonatti, 44, of Tyrol, also bound for Victoria. A Zandonati family with the same first names lived in Mori, and Giuseppe Luigi, born 1859, would have been 44 in 1903, but that match is a guess, not proven. Benjamin Zandonatti of Victoria (1892 to 1976) was born in Mori and is buried in the same Catholic Cemetery #2 (confirmed as the Mori-born man, S212). He is a fellow immigrant, not a documented relative. Angela's maiden name is Dallabona, confirmed, not Zandonati. Parent link to Giacomo Miori and Vittoria Manzana remains from the 1862 baptism index (S25, S32). The 1940 death index names Pietro Miori and Angenia Delabong, which looks like his wife Angela Dallabona; those death-index parents are unproven and are not used on the tree.",
    "sources": [
     "S7",
     "S14",
     "S25",
     "S26",
     "S29",
+    "S30",
     "S31",
     "S32",
-    "S136"
+    "S136",
+    "S182",
+    "S183",
+    "S207",
+    "S210",
+    "S212"
    ]
   },
   {
@@ -1026,7 +999,8 @@
    },
    "death": {
     "date": "1949-07-21",
-    "place": null
+    "place": "Victoria, Texas",
+    "note": "Age 88, widowed. Buried 23 July 1949 at Catholic Cemetery #2. Texas death certificate 45910. Jim Miori is the other person on the record, probably the informant."
    },
    "fatherId": null,
    "motherId": null,
@@ -1036,14 +1010,87 @@
    "side": "miori",
    "line": "miori",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Married Michele Miori in 1885 and raised their family in Mori before joining him in Texas. Her own baptism has not been identified yet.",
-   "notes": null,
+   "bio": "Great-great-great-grandma Angela. Her maiden name was Dallabona. She married Michele Miori in 1885 and raised their family in Mori. After Michele went ahead to Texas in 1903, she sailed from Genoa on the Konigin Luise with their daughter Maria and a 7-year-old traveling companion, and landed at Ellis Island on 30 November 1906. Michele was probably on the same ship, coming back from a trip home. Buried at Catholic Cemetery #2, Victoria. Her own baptism has not been identified yet.",
+   "notes": "Maiden name Dallabona is confirmed by the children's Mori baptisms (S25), daughter Mary's 1920 death index (Angelina Dalabona, S209), and the Find a Grave index (S208, S8). The 1906 arrival is from a passenger index; the image has not been viewed (S210). The 7-year-old on that list is indexed as Onirino, a name that does not match any baptized child; the age matches James Louis, but that identification is unproven.",
    "sources": [
     "S8",
     "S17",
-    "S26"
+    "S25",
+    "S26",
+    "S208",
+    "S209",
+    "S210"
+   ]
+  },
+  {
+   "id": "joe-miori",
+   "name": "Giuseppe Giacomo Maria \"Joe\" Miori",
+   "knownAs": "Joe",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1886-03-15",
+    "place": "Mori (Santo Stefano parish), Trentino, Austria-Hungary"
+   },
+   "death": {
+    "date": "1963-06-03",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "michele",
+   "motherId": "angela-dallabona",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "James Louis's older brother, so he is the kids' great-great-granduncle. Baptized in Mori in 1886. A 17-year-old Guiseppe Miori of Mori, father indexed as Michele Jori, landed at Ellis Island on 28 November 1903 on La Touraine from Le Havre. That is probably Joe, coming after his father and before the rest of the family. He later married Rosie Magnia, Victorina's sister, and is buried in Victoria.",
+   "notes": "The 1903 arrival is probable from the passenger index (S211); the image has not been viewed. A separate 1910 Ellis Island index for Giuseppe Miori (S16) is still unresolved and may be a later trip or another man.",
+   "sources": [
+    "S16",
+    "S12",
+    "S25",
+    "S26",
+    "S211"
+   ]
+  },
+  {
+   "id": "mary-rossi",
+   "name": "Maria Vittoria Anna (Miori) Rossi",
+   "knownAs": "Mary",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1887-09-12",
+    "place": "Mori (Santo Stefano parish), Trentino, Austria-Hungary",
+    "note": "Baptism index gives 12 September 1887. The Texas death index says 3 September 1887, and a Find a Grave index says 13 September 1887."
+   },
+   "death": {
+    "date": "1920-12-29",
+    "place": "Victoria, Texas",
+    "note": "Age 33, married. Texas death certificate 39442."
+   },
+   "fatherId": "michele",
+   "motherId": "angela-dallabona",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "James Louis's older sister, so she is the kids' great-great-grandaunt. Baptized Maria Vittoria Anna in Mori. She sailed from Genoa with her mother on the Konigin Luise and landed at Ellis Island on 30 November 1906, age 19. She later married and was known as Mary Rossi. She died in Victoria in 1920, at 33. Her Texas death record names her parents as Mike Miori and Angelina Dalabona.",
+   "notes": "Birth-date conflict: 12 Sep 1887 (baptism index, used here), 3 Sep 1887 (death index), 13 Sep 1887 (Find a Grave index). The baptism index is the best source until an image is read.",
+   "sources": [
+    "S25",
+    "S16",
+    "S209",
+    "S210"
    ]
   },
   {
@@ -1239,9 +1286,9 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1852",
+    "date": "1852-03-21",
     "place": "Pointe Coupee Parish, Louisiana",
-    "note": "Find a Grave gives 31 Mar 1853; the 1860 census and FamilySearch tree favor 1852."
+    "note": "His death record gives 21 Mar 1852. Find a Grave and his stone say 31 Mar 1853. The 1860 census age of 8 favors 1852. The day of the month is still in conflict."
    },
    "death": {
     "date": "1930-11-26",
@@ -1256,8 +1303,8 @@
    "line": "swindler",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
-   "bio": "Grew up in a French-speaking Louisiana family, then moved to Texas. Married Ella Carter in DeWitt County on 26 October 1876 and raised eleven children. Buried at St. Mary's Catholic Cemetery, San Antonio.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Grew up in a French-speaking Louisiana family, then moved to Texas. His death record names his parents as J. Dorsey Swindler and Coralie Andree, and gives his birth as 21 March 1852 in Louisiana. He married Ella Carter in DeWitt County on 26 October 1876 and raised eleven children. Buried at St. Mary's Catholic Cemetery, San Antonio.",
    "notes": null,
    "sources": [
     "S39",
@@ -1266,7 +1313,9 @@
     "S111",
     "S115",
     "S130",
-    "S131"
+    "S131",
+    "S216",
+    "S217"
    ]
   },
   {
@@ -1294,7 +1343,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
    "bio": "Called Ella. As a baby she appears in the 1860 census beside her young mother Martha Wornell; by 1870 she lived with Martha and her stepfather John Hardin. She married James Merrill Swindler in 1876 as Ella Carter. Buried at St. Mary's Catholic Cemetery, San Antonio.",
-   "notes": "Maiden name Carter is probable; her father's first name is unknown.",
+   "notes": "Maiden name Carter is probable; her father's first name is unknown. The 1870 census lists her as Nancy Ella Harden, so her full first name may be Nancy Ella; later records use Grace Ella or Ella.",
    "sources": [
     "S40",
     "S44",
@@ -1330,12 +1379,13 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
    "bio": "An Irish-born carpenter. He married Juanita Outterside in Galveston on 13 April 1897 and lived in San Antonio.",
-   "notes": null,
+   "notes": "Find a Grave says he was born in Clough, County Antrim (unproven). A FamilySearch Ireland birth index has an Arthur Rudwick born 11 Apr 1870 in Clough, County Down, to Thomas Rudwick and Mary O'Brien. Same month and day, year off by one, and the father's name (Thomas) conflicts with John on the Texas death certificate. That Irish birth is an unproven possible lead; Thomas and Mary are not attached as his parents. Find a Grave gives his marriage as 3 Apr 1897; the Galveston County index says 13 Apr 1897, which is the date used here.",
    "sources": [
     "S49",
     "S55",
     "S113",
-    "S114"
+    "S114",
+    "S223"
    ]
   },
   {
@@ -1770,10 +1820,11 @@
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
    "bio": "Michele's father, named on Michele's 1862 baptism in Mori. He and Vittoria baptized at least 13 children at Santo Stefano between 1849 and 1872.",
-   "notes": null,
+   "notes": "Michele's 1940 death index names the father as Pietro Miori (S207). That conflicts with this baptism evidence and is treated as an error (the mother's name on the same index looks like Michele's wife). Pietro is not added to the tree. If that identification had been right, Pietro would have been the kids' 4x-great-grandfather, the same ahnentafel slot (64) this person already holds.",
    "sources": [
     "S25",
-    "S32"
+    "S32",
+    "S207"
    ]
   },
   {
@@ -2044,7 +2095,7 @@
    "birth": {
     "date": "1819",
     "place": null,
-    "note": "Age 45 in the 1860 census."
+    "note": "A compiled tree says 1819. The 1850 and 1860 census ages (35 and 45) point to about 1815."
    },
    "death": {
     "date": "1868-12-27",
@@ -2059,14 +2110,17 @@
    "side": "swindler",
    "line": "swindler",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "A carpenter in Pointe Coupee Parish, Louisiana. The 1860 census lists him with Coralie and eight children, including Meril, age 8.",
+   "bio": "A carpenter in Pointe Coupee Parish, Louisiana. The 1860 census lists him with Coralie and eight children, including Meril, age 8. James Merrill's death record names him as the father, so that parent link is confirmed. The 1850 census lists a Dorsey Swindler, age 35, with a wife Mary, 25, and children whose ages fit this family; Mary may be Coralie, but that reading is unproven. That he was the son of Dorsey P. Swindler and Elizabeth Mahier is still unproven.",
    "notes": null,
    "sources": [
     "S41",
     "S42",
-    "S176"
+    "S176",
+    "S216",
+    "S217",
+    "S221"
    ]
   },
   {
@@ -2092,13 +2146,16 @@
    "side": "swindler",
    "line": "swindler",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "From a Louisiana French family. Age 36 in the 1860 census.",
+   "bio": "From a Louisiana French family. Age 36 in the 1860 census. James Merrill's death record names her as his mother (spelled Andree). The 1850 census lists a Mary Swindler, age 25, in the Dorsey Swindler household; she may be the same woman, but that is unproven.",
    "notes": null,
    "sources": [
     "S41",
-    "S42"
+    "S42",
+    "S216",
+    "S217",
+    "S221"
    ]
   },
   {
@@ -2155,7 +2212,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Ella's mother. In 1860 she was 22 and living in her father's and sister's household in Navarro County. She later married John Hardin and is buried at Uvalde Cemetery.",
+   "bio": "Ella's mother. In 1860 she was 22 and living in the same Navarro County household as her father, William R. Wornell, age 70, and baby Ella. Those two censuses confirm William as her father. Her mother, Judith, is still probable. She later married John Hardin and is buried at Uvalde Cemetery.",
    "notes": null,
    "sources": [
     "S46",
@@ -2860,14 +2917,16 @@
    "side": "swindler",
    "line": "swindler",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "A planter in West Baton Rouge, Louisiana, according to a compiled family tree and a newspaper death index entry for 4 February 1828. Married in Pointe Coupee Parish in 1815. That he was the father of James Dorsey Swindler comes from the compiled tree only.",
+   "bio": "A planter in West Baton Rouge, Louisiana. Christening and death records name him, with Elizabeth Mahier, as the father of Juan Eugene, Josef Tonson and Gilbert, so they are a documented couple. A newspaper death index gives his death as 4 February 1828. That he was the father of James Dorsey Swindler comes from a compiled tree only and is still unproven.",
    "notes": null,
    "sources": [
     "S41",
     "S176",
-    "S178"
+    "S178",
+    "S218",
+    "S220"
    ]
   },
   {
@@ -2892,15 +2951,18 @@
    "side": "swindler",
    "line": "swindler",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "From a compiled family tree, which names her father as Dr. Michel Mahier, a French doctor who laid out the town of St. Michel, the first settlement on the site of Port Allen, Louisiana. The doctor is documented by the West Baton Rouge Museum. That Elizabeth was his daughter is the tree's claim only.",
+   "bio": "Christening and death records name her, with Dorsey P. Swindler, as the mother of Juan Eugene, Josef Tonson and Gilbert, so they are a documented couple. A compiled family tree names her father as Dr. Michel Mahier, a French doctor who laid out the town of St. Michel, the first settlement on the site of Port Allen, Louisiana. The doctor is documented, and a Find a Grave memorial places his burial in 1830 at Saint Joseph Catholic Cemetery in Baton Rouge, with no marker and no family links. That Elizabeth was his daughter is still the tree's claim only.",
    "notes": null,
    "sources": [
     "S41",
     "S1",
     "S176",
-    "S179"
+    "S179",
+    "S218",
+    "S220",
+    "S222"
    ]
   },
   {
@@ -2989,12 +3051,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "His grave carries a War of 1812 inscription and a Citizen of the Republic of Texas marker.",
+   "bio": "His grave carries a War of 1812 inscription and a Citizen of the Republic of Texas marker. The 1850 and 1860 censuses confirm that he was the father of Martha Isabelle Wornell.",
    "notes": null,
    "sources": [
     "S47",
     "S41",
-    "S174"
+    "S174",
+    "S117"
    ]
   },
   {
@@ -3978,7 +4041,7 @@
     "date": "2003-07-21",
     "place": "Tuscaloosa, Alabama"
    },
-   "notes": null,
+   "notes": "Burial conflict: a Find a Grave Index entry says Tuscaloosa Cemetery, while BillionGraves and his memorial say Tuscaloosa Memorial Park in Cottondale. Memorial Park is favored. No 2003 obituary has been found.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
@@ -4007,7 +4070,12 @@
     "S151",
     "S155",
     "S156",
-    "S139"
+    "S139",
+    "S229",
+    "S237",
+    "S238",
+    "S239",
+    "S240"
    ]
   },
   {
@@ -4045,30 +4113,65 @@
     "S158",
     "S155",
     "S156",
-    "S137"
+    "S137",
+    "S229"
+   ]
+  },
+  {
+   "id": "cathleen-reach-hall",
+   "name": "Cathleen R. (Reach) Hall",
+   "knownAs": "Cathleen",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1930-10-11",
+    "place": "Vance, Tuscaloosa Co., Alabama"
+   },
+   "death": {
+    "date": "2007-01-26",
+    "place": "Tuscaloosa, Alabama",
+    "note": "Buried at Tuscaloosa Memorial Park, Section 12. No obituary has been found."
+   },
+   "fatherId": "earnest-t-reach",
+   "motherId": "jessie-naomi-lagrone",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Pauline's younger sister, so she is the kids' great-grandaunt. She was born in Vance, Alabama, in 1930, and later married Herbert Hall. She is buried at Tuscaloosa Memorial Park.",
+   "notes": "The 1940 census lists her as Kathleen, age 9. A NUMIDENT record names her parents as Jessie Legrone and Earnest T Reach.",
+   "sources": [
+    "S148",
+    "S158",
+    "S241"
    ]
   },
   {
    "knownAs": "Frank",
    "death": {
     "date": "1933",
-    "place": null,
-    "note": "By 1940 his wife Martha was a widow in Lamar County, Alabama."
+    "place": "Detroit, Lamar Co., Alabama",
+    "note": "A town in Lamar County, Alabama, not the city in Michigan. Date and place from the Alabama death index."
    },
-   "notes": null,
+   "notes": "Parents James Thomas and Tabitha Moore Perry come from his 1933 death record (probable). The 1900 census calls his mother Tabitha Hathcock. His 1910 census says father born in the US; the 1930 census says Alabama.",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": null,
-   "bio": "Robert's father. The family was in Itawamba County, Mississippi, when Robert was born, and by 1930 they were farming in Lamar County, Alabama.",
+   "parentLinkConfidence": "probable",
+   "bio": "Robert's father. He was born in Mississippi in March 1878 and was living in Itawamba County, with his mother Tabitha, in 1900. He married Martha Garrett there in 1909. By 1930 they were farming in Lamar County, Alabama, and he died in 1933 in Detroit, Alabama, a town in Lamar County.",
    "id": "william-franklin-thomas",
    "name": "William Franklin Thomas",
    "sex": "M",
    "birth": {
-    "date": "1878",
-    "place": "Mississippi"
+    "date": "1878-03",
+    "place": "Mississippi",
+    "note": "March 1878 from the 1900 census (index)."
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "james-thomas",
+   "motherId": "tabitha-moore",
    "generation": 5,
    "ahnentafel": 28,
    "relationToKids": "great-great-grandparent",
@@ -4079,7 +4182,12 @@
     "S145",
     "S150",
     "S151",
-    "S154"
+    "S154",
+    "S192",
+    "S193",
+    "S194",
+    "S196",
+    "S229"
    ]
   },
   {
@@ -4088,20 +4196,21 @@
     "date": "1990",
     "place": null
    },
-   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application); middle initial C (1930 census) vs E (1940 census and Social Security).",
+   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application) vs Garrette (1947 marriage index); middle initial C (1930 census) vs E (1940 census and Social Security).",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": null,
-   "bio": "Robert's mother. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E.",
+   "parentLinkConfidence": "probable",
+   "bio": "Robert's mother. She was born in February 1894 in Mississippi and married William Thomas in 1909, when she was still a teenager. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E.",
    "id": "martha-eliza-garrett",
    "name": "Martha Eliza (Garrett) Thomas",
    "sex": "F",
    "birth": {
-    "date": "1894",
-    "place": "Mississippi"
+    "date": "1894-02",
+    "place": "Mississippi",
+    "note": "February 1894 from the 1900 census (index)."
    },
    "fatherId": null,
-   "motherId": null,
+   "motherId": "sarah-garrett",
    "generation": 5,
    "ahnentafel": 29,
    "relationToKids": "great-great-grandparent",
@@ -4112,7 +4221,12 @@
     "S146",
     "S150",
     "S151",
-    "S154"
+    "S154",
+    "S194",
+    "S195",
+    "S196",
+    "S197",
+    "S229"
    ]
   },
   {
@@ -4121,7 +4235,7 @@
     "date": "1982-04-11",
     "place": null
    },
-   "notes": null,
+   "notes": "A FamilySearch tree gives the middle name Theodore and a 1907 birth year. Theodore is unproven. The year 1907 is wrong; records give 27 Oct 1901.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "probable",
@@ -4147,29 +4261,32 @@
     "S158",
     "S159",
     "S156",
-    "S163"
+    "S163",
+    "S229"
    ]
   },
   {
    "knownAs": null,
    "death": {
-    "date": "1986",
-    "place": null
+    "date": "1986-08-20",
+    "place": "Alabama",
+    "note": "Buried at Tuscaloosa Memorial Park, Cottondale."
    },
    "notes": null,
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": null,
-   "bio": "Pauline's mother. She and Earnest raised Pauline and her sister Cathleen in Vance, Alabama.",
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline's mother. She grew up in a LaGrone family in Bibb County, Alabama, and she and Earnest raised Pauline and her sister Cathleen in Vance.",
    "id": "jessie-naomi-lagrone",
    "name": "Jessie Naomi (LaGrone) Reach",
    "sex": "F",
    "birth": {
-    "date": "1906",
-    "place": null
+    "date": "1906-12-27",
+    "place": "Alabama",
+    "note": "She was 3 in the 1910 census in Blocton, Bibb County."
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "robert-bruce-lagrone",
+   "motherId": "marcella-lagrone",
    "generation": 5,
    "ahnentafel": 31,
    "relationToKids": "great-great-grandparent",
@@ -4181,7 +4298,100 @@
     "S157",
     "S158",
     "S159",
-    "S156"
+    "S156",
+    "S198",
+    "S199",
+    "S231",
+    "S229"
+   ]
+  },
+  {
+   "id": "james-thomas",
+   "name": "James Thomas",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": null,
+    "place": null,
+    "note": "He had died by 1900, when Tabitha was already a widow."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 56,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Frank's father. His name comes from Frank's Alabama death record. He had died by 1900, when Tabitha was already a widow.",
+   "notes": "Named on a single death index, so the link is probable, not confirmed.",
+   "sources": [
+    "S193",
+    "S192"
+   ]
+  },
+  {
+   "id": "tabitha-moore",
+   "name": "Tabitha (Moore) Thomas",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1850-05",
+    "place": "Tennessee",
+    "note": "May 1850 from the 1900 census (index). Both parents were born in Tennessee."
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 57,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Frank's mother. A death record calls her Tabitha Moore Perry. In 1900 she was a widow named Tabitha Hathcock, living with Frank in Itawamba County, Mississippi. By 1910 she was in Monroe County, Mississippi, with her Hathcock children Wiley and Ada. She was born in Tennessee in May 1850.",
+   "notes": "Surnames Moore, Perry and Hathcock are not yet sorted out. No marriage record was found. An 1880 household of a widowed Emly Thomas with a young son William is a possible but unlikely match and is not linked.",
+   "sources": [
+    "S193",
+    "S192",
+    "S224",
+    "S225"
+   ]
+  },
+  {
+   "id": "sarah-garrett",
+   "name": "Sarah J. Garrett",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1862-09",
+    "place": "Mississippi",
+    "note": "September 1862 from the 1900 census; the 1910 census says 1863. Middle initial J from the 1910 census."
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 59,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Martha's mother. In 1900 she was a widow in Itawamba County, Mississippi, living near the Thomas family with her daughters Archie, Lula and Martha. In 1910 she was still there, with her daughter Lula Lantrip. Martha's father's name has not been found.",
+   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. She is not linked as a parent on a second independent record yet.",
+   "sources": [
+    "S195",
+    "S227"
    ]
   },
   {
@@ -4194,7 +4404,7 @@
    "notes": "Marriage to Pearl Stewart is indexed as 2 Jan 1901, with a related entry of 31 Dec 1900.",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": "probable",
+   "parentLinkConfidence": "confirmed",
    "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, was widowed in 1908, and later married again. He is buried at Ada Chapel in Bibb County, Alabama.",
    "id": "osco-reach",
    "name": "Osco Reach",
@@ -4215,7 +4425,11 @@
     "S149",
     "S160",
     "S162",
-    "S163"
+    "S163",
+    "S206",
+    "S232",
+    "S233",
+    "S234"
    ]
   },
   {
@@ -4248,27 +4462,87 @@
    "sources": [
     "S149",
     "S162",
-    "S166"
+    "S166",
+    "S232"
+   ]
+  },
+  {
+   "id": "robert-bruce-lagrone",
+   "name": "Robert Bruce LaGrone",
+   "knownAs": "Bruce",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1881",
+    "place": "Alabama",
+    "note": "About 1881; he was 29 in 1910 and 39 in 1920."
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 62,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Jessie's father. The 1910 census calls him Robert B. Lagrone and the 1920 census calls him Bruce Legrone, almost certainly the same man. The family lived in Blocton and later Eoline, in Bibb County, Alabama.",
+   "notes": "No marriage or death record has yet named him as Jessie's father, so the link stays probable.",
+   "sources": [
+    "S198",
+    "S199"
+   ]
+  },
+  {
+   "id": "marcella-lagrone",
+   "name": "Marcella LaGrone",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1880",
+    "place": "Alabama",
+    "note": "About 1880 or 1881; she was 29 in 1910 (spelled Marsefler) and 40 in 1920."
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 63,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Jessie's mother. The 1910 census spells her name Marsefler, and the 1920 census spells it Marcella. Her own family name has not been found.",
+   "notes": "Maiden name unknown. The link to Jessie is probable, from the 1910 and 1920 censuses.",
+   "sources": [
+    "S198",
+    "S199"
    ]
   },
   {
    "knownAs": null,
    "death": {
     "date": "1923-01-14",
-    "place": "Bibb Co., Alabama",
-    "note": "From a transcription of the shared stone at Ada Chapel Cemetery."
+    "place": "Tuscaloosa, Alabama",
+    "note": "The death index says Tuscaloosa. He is buried at Ada Chapel Cemetery in Bibb County."
    },
-   "notes": null,
+   "notes": "His parents are not known. A death record names his father as Jerry Reach Sr. and his spouse as Sis Reach, which may be a nickname for Fereba. An 1860 census household of Bailey Reach with a Jeramiah, age 14, is a conflicting and unproven lead and is not attached.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
-   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama. He and Fereba share a stone at Ada Chapel Cemetery in Bibb County. His own parents have not been found.",
+   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama, and the census says they had married about 1871. He died in 1923 and is buried with Fereba at Ada Chapel Cemetery in Bibb County.",
    "id": "jerry-reach",
    "name": "Jerry M. Reach",
    "sex": "M",
    "birth": {
     "date": "1851-01-16",
-    "place": "Alabama"
+    "place": "Bibb Co., Alabama",
+    "note": "The stone and Find a Grave memorial give 16 Jan 1851; the death index says 1850 and names Bibb County as the birthplace."
    },
    "fatherId": null,
    "motherId": null,
@@ -4277,10 +4551,15 @@
    "relationToKids": "great-great-great-great-grandparent",
    "side": "thomas",
    "line": "reach",
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
     "S160",
-    "S166"
+    "S166",
+    "S203",
+    "S206",
+    "S233",
+    "S234",
+    "S235"
    ]
   },
   {
@@ -4290,13 +4569,13 @@
     "place": "Bibb Co., Alabama",
     "note": "From a transcription of the shared stone."
    },
-   "notes": null,
+   "notes": "Spellings include Fereba, Ferbie, Ferbia and Feerbey. A death record calls Jerry's spouse Sis Reach, which may be a nickname for her.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
-   "bio": "Osco's mother. A death index is reported to list her as Ferbia Hubbard, so Hubbard may be her family name, but that record has not been viewed.",
+   "bio": "Osco's mother. Later records of her children name her as Fereba Hubbard, so Hubbard is her family name. She and Jerry had married about 1871, and they are buried together at Ada Chapel Cemetery in Bibb County.",
    "id": "fereba-reach",
-   "name": "Fereba C. Reach",
+   "name": "Fereba C. (Hubbard) Reach",
    "sex": "F",
    "birth": {
     "date": "1851-03-10",
@@ -4309,11 +4588,16 @@
    "relationToKids": "great-great-great-great-grandparent",
    "side": "thomas",
    "line": "reach",
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
     "S160",
     "S161",
-    "S166"
+    "S166",
+    "S206",
+    "S233",
+    "S234",
+    "S235",
+    "S236"
    ]
   }
  ]
