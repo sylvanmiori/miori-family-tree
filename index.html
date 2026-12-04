@@ -5,70 +5,105 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0b0f17">
+<meta name="theme-color" content="#0e0d0b">
 <title>Steven Miori's Family Tree</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230b0f17'/%3E%3Cpath d='M32 52V30M32 36l-10-10M32 32l10-10M32 42l-14-6M32 40l14-8' stroke='%23e8b86d' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230e0d0b'/%3E%3Crect x='4' y='4' width='56' height='56' rx='5' fill='none' stroke='%23d4af72' stroke-opacity='.45' stroke-width='1.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='32' font-weight='600' fill='%23f2ece1'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+
 <header class="topbar">
-  <a class="brand" href="#/" aria-label="Home">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56V30M32 38L20 26M32 33l12-12M32 46l-15-7M32 43l15-9" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="20" cy="24" r="5"/><circle cx="45" cy="19" r="5"/><circle cx="15" cy="38" r="4"/><circle cx="48" cy="33" r="4"/><circle cx="32" cy="24" r="4"/></svg>
-    <span>Miori Family Tree</span>
-  </a>
-  <button class="navtoggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">&#9776;</button>
-  <nav id="nav" class="nav">
-    <a href="#/tree">Tree</a>
-    <a href="#/people">People</a>
-    <a href="#/album">Album</a>
-    <a href="#/timeline">Timeline</a>
-    <a href="#/map">Map</a>
-    <a href="#/stories">Stories</a>
-    <a href="#/related">How We're Related</a>
-    <a href="#/play">Play</a>
-    <a href="#/sources">Sources</a>
-    <a class="nav-exhibit" href="michele-1903/">1903 Exhibit</a>
-  </nav>
-  <button class="searchbtn" id="openSearch" aria-label="Search (press /)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+  <div class="topbar-inner">
+    <a class="brand" href="#/" aria-label="Miori Family Tree, Home">
+      <span class="brand-monogram" aria-hidden="true">M</span>
+      <span class="brand-text">
+        <span class="brand-title">Miori Family Tree</span>
+        <span class="brand-sub">The Family Archive</span>
+      </span>
+    </a>
+
+    <nav id="nav" class="nav" aria-label="Primary">
+      <a href="#/tree">Tree</a>
+      <a href="#/people">People</a>
+      <a href="#/album">Album</a>
+      <a href="#/stories">Stories</a>
+      <a href="#/timeline">Timeline</a>
+      <a href="#/map">Map</a>
+      <a href="#/related">Kinship</a>
+      <a href="#/play">Play</a>
+      <a href="#/sources">Sources</a>
+      <a class="nav-exhibit" href="michele-1903/">1903 Exhibit</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button type="button" class="searchbtn" id="openSearch" aria-label="Search the archive (press /)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M19.5 19.5l-4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span>Search</span>
+        <kbd>/</kbd>
+      </button>
+      <button type="button" class="navtoggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
 
-<main id="main" tabindex="-1"><div class="loading">Loading the family...</div></main>
+<main id="main" tabindex="-1"><div class="loading">Opening the family archive...</div></main>
 
-<div id="search" class="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+<div id="search" class="search" role="dialog" aria-modal="true" aria-label="Search the family archive" hidden>
   <div class="search-box">
-    <input id="searchInput" type="search" placeholder="Search people, places, stories, sources..." autocomplete="off" aria-label="Search">
-    <div id="searchResults" class="search-results" role="listbox"></div>
-    <p class="search-hint">Press <kbd>Esc</kbd> to close</p>
+    <div class="search-head">
+      <label for="searchInput" class="eyebrow">Search the Archive</label>
+      <button type="button" class="search-close" id="closeSearchBtn" aria-label="Close search">Esc</button>
+    </div>
+    <input id="searchInput" type="search" placeholder="Names, places, stories, or source numbers..." autocomplete="off">
+    <div id="searchResults" class="search-results" role="listbox" aria-label="Search results"></div>
+    <p class="search-hint">Use <kbd>↑</kbd> <kbd>↓</kbd> to navigate, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close</p>
   </div>
 </div>
-<div id="tip" class="tip" role="tooltip" hidden></div>
 
+<div id="tip" class="tip" role="tooltip" hidden></div>
 
 <div id="photo-lb" class="photo-lb" role="dialog" aria-modal="true" aria-labelledby="photo-lb-cap" hidden>
   <button type="button" class="photo-lb-close" aria-label="Close photograph">Close</button>
   <figure class="photo-lb-fig">
-    <img id="photo-lb-img" alt="">
+    <div class="photo-lb-stage">
+      <img id="photo-lb-img" alt="">
+    </div>
     <figcaption>
-      <div id="photo-lb-cap"></div>
+      <div id="photo-lb-cap" class="photo-lb-cap"></div>
       <div id="photo-lb-meta" class="photo-lb-meta"></div>
       <div id="photo-lb-people" class="photo-lb-people"></div>
     </figcaption>
   </figure>
   <div class="photo-lb-toolbar">
-    <button type="button" class="photo-lb-prev" aria-label="Previous photograph">Previous</button>
+    <button type="button" class="photo-lb-prev" aria-label="Previous photograph">← Previous</button>
     <span id="photo-lb-status" class="photo-lb-status" aria-live="polite"></span>
-    <button type="button" class="photo-lb-next" aria-label="Next photograph">Next</button>
+    <button type="button" class="photo-lb-next" aria-label="Next photograph">Next →</button>
   </div>
 </div>
+
 <footer class="footer">
-  <p>Steven Miori's Family Tree. Research by the Miori family. Every person is tagged by how sure we are:
-    <span class="badge confirmed">Confirmed</span> <span class="badge probable">Probable</span> <span class="badge unproven">Unproven</span></p>
-  <p class="muted small">Unproven links come from other people's trees or family stories and still need records. Corrections welcome.</p>
+  <div class="footer-inner">
+    <div class="footer-colophon">
+      <p class="footer-title">Steven Miori's Family Tree</p>
+      <p class="muted">A private family archive compiled by the Miori family. Unproven connections come from compiled trees or family tradition and await primary records. Corrections and photographs are always welcome.</p>
+    </div>
+    <div class="footer-key" aria-label="Evidence standard">
+      <span class="eyebrow">Standard of Proof</span>
+      <div class="footer-badges">
+        <span class="badge confirmed">Confirmed</span>
+        <span class="badge probable">Probable</span>
+        <span class="badge unproven">Unproven</span>
+      </div>
+    </div>
+  </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
