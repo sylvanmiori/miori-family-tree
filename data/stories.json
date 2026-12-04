@@ -201,18 +201,29 @@
    ]
   },
   {
-   "id": "thomas-mystery",
-   "title": "A mystery for you to solve: the Thomas family",
+   "id": "robert-purple-heart",
+   "title": "Great-Grandpa Robert's Purple Heart",
    "side": "thomas",
    "people": [
+    "robert-houston-thomas",
+    "pearl-pauline-reach",
     "rebecca-thomas"
    ],
-   "confidence": "unknown",
+   "confidence": "probable",
    "paragraphs": [
-    "We haven't found Grandma Rebecca's Thomas family yet. Her parents' names and hometown are the key that will open this whole side of the tree."
+    "Great-Grandpa Robert Houston Thomas was born in 1922 in Fulton, a small town in Itawamba County, Mississippi. By the time he was eight, his family had moved to Lamar County, Alabama. (S154, S150)",
+    "In June 1942 he signed his World War II draft card in Centreville, Alabama. That October a man of the same name enlisted in the Army at Fort McClellan. His grave marker at Tuscaloosa Memorial Park says he served in the U.S. Army in World War II and received the Purple Heart, a medal given to those wounded or killed in the service. We have not yet found a record that says where he was hurt, so we are careful not to guess. (S152, S153, S143)",
+    "After the war he married Pauline Reach, in 1947, and they made their home in Vance, near Tuscaloosa. Pauline is the kids' great-grandma. (S156, S155, S144)"
    ],
    "sources": [
-    "S0"
+    "S143",
+    "S154",
+    "S150",
+    "S152",
+    "S153",
+    "S156",
+    "S155",
+    "S144"
    ]
   }
  ]

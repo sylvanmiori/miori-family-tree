@@ -193,6 +193,21 @@
    ]
   },
   {
+   "date": "1877-05-22",
+   "year": 1877,
+   "title": "Osco Reach is born",
+   "detail": "Osco, later Earnest Reach's father, was born in Alabama and appears as a 23-year-old in the 1900 Bibb County census.",
+   "side": "thomas",
+   "people": [
+    "osco-reach"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S149",
+    "S160"
+   ]
+  },
+  {
    "date": "1883-07-30",
    "year": 1883,
    "title": "Adolph Boesswetter marries Ida John in New York",
@@ -273,6 +288,21 @@
    ]
   },
   {
+   "date": "1901-01-02",
+   "year": 1901,
+   "title": "Osco Reach marries Pearl Stewart",
+   "detail": "They married in Bibb County, Alabama. A related index entry says 31 Dec 1900.",
+   "side": "thomas",
+   "people": [
+    "osco-reach",
+    "pearl-stewart"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S162"
+   ]
+  },
+  {
    "date": "1903-01-31",
    "year": 1903,
    "title": "Michele sails from Le Havre",
@@ -333,6 +363,22 @@
    ]
   },
   {
+   "date": "1922-06-27",
+   "year": 1922,
+   "title": "Robert Houston Thomas is born in Fulton, Mississippi",
+   "detail": "Mom's grandpa, and the kids' great-grandpa, was born in Itawamba County, Mississippi.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S154",
+    "S152",
+    "S143"
+   ]
+  },
+  {
    "date": "1923-08-08",
    "year": 1923,
    "title": "Edgar Swindler marries Edwina Rudwick",
@@ -345,6 +391,20 @@
    "confidence": "probable",
    "sources": [
     "S132"
+   ]
+  },
+  {
+   "date": "1927-02-13",
+   "year": 1927,
+   "title": "Pearl Pauline Reach is born",
+   "detail": "Mom's grandma, and the kids' great-grandma. Her stone gives this date.",
+   "side": "thomas",
+   "people": [
+    "pearl-pauline-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S144"
    ]
   },
   {
@@ -374,6 +434,38 @@
    "confidence": "confirmed",
    "sources": [
     "S2"
+   ]
+  },
+  {
+   "date": "1942-06-30",
+   "year": 1942,
+   "title": "Robert Thomas registers for the World War II draft",
+   "detail": "He registered in Centreville, Alabama. A probable match enlisted at Fort McClellan on 5 Oct 1942. His marker later named a Purple Heart.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S152",
+    "S153",
+    "S143"
+   ]
+  },
+  {
+   "date": "1947-03-02",
+   "year": 1947,
+   "title": "Robert Thomas marries Pauline Reach",
+   "detail": "They married at Trion, Tuscaloosa County, Alabama. By 1950 they were living in Vance.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas",
+    "pearl-pauline-reach"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S156",
+    "S155"
    ]
   },
   {
@@ -512,6 +604,21 @@
    ]
   },
   {
+   "date": "2003-07-21",
+   "year": 2003,
+   "title": "Robert Houston Thomas dies in Tuscaloosa",
+   "detail": "He is buried at Tuscaloosa Memorial Park. His marker names his World War II service and a Purple Heart.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S143",
+    "S139"
+   ]
+  },
+  {
    "date": "2004",
    "year": 2004,
    "title": "E.J. joins the Gulf Coast Track Coaches Hall of Fame",
@@ -583,6 +690,20 @@
    "sources": [
     "S0",
     "S1"
+   ]
+  },
+  {
+   "date": "2019-06-17",
+   "year": 2019,
+   "title": "Pearl Pauline Reach Thomas dies",
+   "detail": "The date is from her gravestone. An older family tree had the year 2017, which is wrong.",
+   "side": "thomas",
+   "people": [
+    "pearl-pauline-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S144"
    ]
   },
   {

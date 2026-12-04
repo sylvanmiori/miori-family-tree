@@ -473,6 +473,51 @@
    "lon": -74.0059,
    "group": "patterson",
    "coordSource": "https://en.wikipedia.org/wiki/Manhattan"
+  },
+  {
+   "id": "fulton-ms",
+   "name": "Fulton, Itawamba County, Mississippi",
+   "lat": 34.26111111,
+   "lon": -88.40138889,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Fulton,_Mississippi",
+   "note": "Robert Houston Thomas was born here on 27 June 1922."
+  },
+  {
+   "id": "vance-al",
+   "name": "Vance, Tuscaloosa County, Alabama",
+   "lat": 33.1625,
+   "lon": -87.25111111,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Vance,_Alabama",
+   "note": "The Reach family and, later, Robert and Pauline Thomas lived here."
+  },
+  {
+   "id": "centreville-al",
+   "name": "Centreville, Bibb County, Alabama",
+   "lat": 32.95,
+   "lon": -87.134708,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Centreville,_Alabama",
+   "note": "Robert Thomas listed Centerville (Centreville) as his residence on his 1942 draft card."
+  },
+  {
+   "id": "lamar-al",
+   "name": "Lamar County, Alabama",
+   "lat": 33.78055556,
+   "lon": -88.09638889,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Lamar_County,_Alabama",
+   "note": "Frank and Martha Thomas were in Precinct 7 (Millville) here in 1930 and 1940."
+  },
+  {
+   "id": "fort-mcclellan",
+   "name": "Fort McClellan, Alabama",
+   "lat": 33.71083333,
+   "lon": -85.73722222,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Fort_McClellan",
+   "note": "A Robert H. Thomas enlisted in the Army here on 5 October 1942 (probable match)."
   }
  ]
 }

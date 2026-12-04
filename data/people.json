@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
- "generated": "2026-11-30",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses.",
+ "generated": "2026-12-03",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Rebecca's link to Robert and Pauline is probable.",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -39,51 +39,10 @@
    "mitchell": "Mitchell, Lenoir and Latham",
    "bauer": "Bauer (Germany) and Gates",
    "boesswetter": "Boesswetter and John (Germany)",
-   "thomas": "Thomas (not found yet)"
+   "thomas": "Thomas (Mississippi and Alabama)",
+   "reach": "Reach and LaGrone (Bibb and Tuscaloosa, Alabama)"
   },
   "unknownSlots": [
-   {
-    "ahnentafel": 14,
-    "generation": 4,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "M"
-   },
-   {
-    "ahnentafel": 15,
-    "generation": 4,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
-   },
-   {
-    "ahnentafel": 28,
-    "generation": 5,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "M"
-   },
-   {
-    "ahnentafel": 29,
-    "generation": 5,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
-   },
-   {
-    "ahnentafel": 30,
-    "generation": 5,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "M"
-   },
-   {
-    "ahnentafel": 31,
-    "generation": 5,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
-   },
    {
     "ahnentafel": 56,
     "generation": 6,
@@ -107,20 +66,6 @@
    },
    {
     "ahnentafel": 59,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "F"
-   },
-   {
-    "ahnentafel": 60,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Not found yet",
-    "sex": "M"
-   },
-   {
-    "ahnentafel": 61,
     "generation": 6,
     "side": "thomas",
     "label": "Not found yet",
@@ -417,8 +362,8 @@
    "living": true,
    "birth": null,
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "robert-houston-thomas",
+   "motherId": "pearl-pauline-reach",
    "generation": 3,
    "ahnentafel": 7,
    "relationToKids": "grandparent",
@@ -426,12 +371,17 @@
    "line": "thomas",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Mom's mom, from Alabama. Her parents are the family's biggest mystery so far: nothing about the Thomas side has turned up in public records yet.",
+   "parentLinkConfidence": "probable",
+   "bio": "Mom's mom, from Alabama. Her parents were Robert Houston Thomas, a World War II Army veteran, and Pearl Pauline Reach of Vance, Alabama. A public record that names Rebecca as their daughter has not yet been found, so that last link is still marked probable.",
    "notes": null,
    "sources": [
     "S0",
-    "S78"
+    "S78",
+    "S137",
+    "S143",
+    "S144",
+    "S155",
+    "S156"
    ]
   },
   {
@@ -4004,6 +3954,339 @@
     "S45",
     "S118",
     "S133"
+   ]
+  },
+  {
+   "knownAs": "Robert",
+   "death": {
+    "date": "2003-07-21",
+    "place": "Tuscaloosa, Alabama"
+   },
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mom's grandpa, and the kids' great-grandpa. He was born in Fulton, Mississippi, served in the U.S. Army in World War II, and his marker at Tuscaloosa Memorial Park reads Purple Heart. After the war he married Pauline Reach and they made their home in Vance, near Tuscaloosa.",
+   "id": "robert-houston-thomas",
+   "name": "Robert Houston Thomas",
+   "sex": "M",
+   "birth": {
+    "date": "1922-06-27",
+    "place": "Fulton, Itawamba Co., Mississippi"
+   },
+   "fatherId": "william-franklin-thomas",
+   "motherId": "martha-eliza-garrett",
+   "generation": 4,
+   "ahnentafel": 14,
+   "relationToKids": "great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "confidence": "confirmed",
+   "sources": [
+    "S143",
+    "S154",
+    "S152",
+    "S153",
+    "S150",
+    "S151",
+    "S155",
+    "S156",
+    "S139"
+   ]
+  },
+  {
+   "knownAs": "Pauline",
+   "death": {
+    "date": "2019-06-17",
+    "place": "Alabama",
+    "note": "Date from her gravestone. An Ancestry tree said 2017, which is wrong."
+   },
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mom's grandma, and the kids' great-grandma. She grew up in the Reach family of Vance, Alabama, and married Robert Thomas in 1947. Her stone gives her name as Pearl Pauline Reach Thomas.",
+   "id": "pearl-pauline-reach",
+   "name": "Pearl Pauline (Reach) Thomas",
+   "sex": "F",
+   "birth": {
+    "date": "1927-02-13",
+    "place": "Bibb Co., Alabama",
+    "note": "Birthplace is probable (family and the Reach family in Bibb and Vance); the 1930 census already has her in Vance at age 3."
+   },
+   "fatherId": "earnest-t-reach",
+   "motherId": "jessie-naomi-lagrone",
+   "generation": 4,
+   "ahnentafel": 15,
+   "relationToKids": "great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "confirmed",
+   "sources": [
+    "S144",
+    "S157",
+    "S158",
+    "S155",
+    "S156",
+    "S137"
+   ]
+  },
+  {
+   "knownAs": "Frank",
+   "death": {
+    "date": "1933",
+    "place": null,
+    "note": "By 1940 his wife Martha was a widow in Lamar County, Alabama."
+   },
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": null,
+   "bio": "Robert's father. The family was in Itawamba County, Mississippi, when Robert was born, and by 1930 they were farming in Lamar County, Alabama.",
+   "id": "william-franklin-thomas",
+   "name": "William Franklin Thomas",
+   "sex": "M",
+   "birth": {
+    "date": "1878",
+    "place": "Mississippi"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 5,
+   "ahnentafel": 28,
+   "relationToKids": "great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "confidence": "confirmed",
+   "sources": [
+    "S145",
+    "S150",
+    "S151",
+    "S154"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": {
+    "date": "1990",
+    "place": null
+   },
+   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application); middle initial C (1930 census) vs E (1940 census and Social Security).",
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": null,
+   "bio": "Robert's mother. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E.",
+   "id": "martha-eliza-garrett",
+   "name": "Martha Eliza (Garrett) Thomas",
+   "sex": "F",
+   "birth": {
+    "date": "1894",
+    "place": "Mississippi"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 5,
+   "ahnentafel": 29,
+   "relationToKids": "great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "confidence": "confirmed",
+   "sources": [
+    "S146",
+    "S150",
+    "S151",
+    "S154"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": {
+    "date": "1982-04-11",
+    "place": null
+   },
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline's father. He lived in Vance, Alabama. The 1950 census writes his middle initial as I, but other records say T.",
+   "id": "earnest-t-reach",
+   "name": "Earnest T. Reach",
+   "sex": "M",
+   "birth": {
+    "date": "1901-10-27",
+    "place": null
+   },
+   "fatherId": "osco-reach",
+   "motherId": "pearl-stewart",
+   "generation": 5,
+   "ahnentafel": 30,
+   "relationToKids": "great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "confirmed",
+   "sources": [
+    "S148",
+    "S157",
+    "S158",
+    "S159",
+    "S156",
+    "S163"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": {
+    "date": "1986",
+    "place": null
+   },
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": null,
+   "bio": "Pauline's mother. She and Earnest raised Pauline and her sister Cathleen in Vance, Alabama.",
+   "id": "jessie-naomi-lagrone",
+   "name": "Jessie Naomi (LaGrone) Reach",
+   "sex": "F",
+   "birth": {
+    "date": "1906",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 5,
+   "ahnentafel": 31,
+   "relationToKids": "great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "confirmed",
+   "sources": [
+    "S148",
+    "S157",
+    "S158",
+    "S159",
+    "S156"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": {
+    "date": "1959-02-06",
+    "place": "Alabama",
+    "note": "Buried at Ada Chapel Bible Methodist Church Cemetery, Bibb County."
+   },
+   "notes": "Marriage to Pearl Stewart is indexed as 2 Jan 1901, with a related entry of 31 Dec 1900.",
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": "probable",
+   "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, was widowed in 1908, and later married again. He is buried at Ada Chapel in Bibb County, Alabama.",
+   "id": "osco-reach",
+   "name": "Osco Reach",
+   "sex": "M",
+   "birth": {
+    "date": "1877-05-22",
+    "place": "Alabama"
+   },
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": 60,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "probable",
+   "sources": [
+    "S149",
+    "S160",
+    "S162",
+    "S163"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": {
+    "date": "1908",
+    "place": null
+   },
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": null,
+   "bio": "Earnest's mother. She died when he was about six years old. She is not the same person as Osco's younger sister Pearl, who appears in the 1900 census.",
+   "id": "pearl-stewart",
+   "name": "Pearl (Stewart) Reach",
+   "sex": "F",
+   "birth": {
+    "date": "1881",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 61,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "probable",
+   "sources": [
+    "S149",
+    "S162"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": null,
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": null,
+   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama. A link to the earlier Bibb County Reach family has not been proven.",
+   "id": "jerry-reach",
+   "name": "Jerry Reach",
+   "sex": "M",
+   "birth": {
+    "date": "1851",
+    "place": "Alabama",
+    "note": "About 1851; he was 49 in the 1900 census."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 120,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "probable",
+   "sources": [
+    "S160"
+   ]
+  },
+  {
+   "knownAs": null,
+   "death": null,
+   "notes": null,
+   "living": false,
+   "directAncestor": true,
+   "parentLinkConfidence": null,
+   "bio": "Osco's mother. A death index is reported to list her as Ferbia Hubbard, but that record has not been viewed.",
+   "id": "fereba-reach",
+   "name": "Fereba C. Reach",
+   "sex": "F",
+   "birth": {
+    "date": "1851",
+    "place": "Alabama",
+    "note": "About 1851; she was 49 in the 1900 census."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 121,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "confidence": "probable",
+   "sources": [
+    "S160",
+    "S161"
    ]
   }
  ]
