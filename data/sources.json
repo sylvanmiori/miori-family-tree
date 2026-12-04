@@ -33,9 +33,10 @@
    "type": "family research",
    "kind": "obituary",
    "title": "\"Genevieve Lee Miori Hall\" obituary, Victoria Advocate, published 2 Sep 2012.",
-   "detail": "\"Genevieve Lee Miori Hall\" obituary, Victoria Advocate, published 2 Sep 2012. https://victoriaadvocate.com/2012/09/02/genevieve-lee-miori-hall/",
+   "detail": "Factual abstract (not a full reprint): Genevieve Lee Miori Hall, known as Lee, died 1 Sep 2012 at age 89; born 10 Jun 1923 in Victoria, Texas, to James L. and Victorina Magnia Miori. Children named: Donna (Mitch) Stewart, Gwen Hall, and John W. (Lori) Hall. Preceded in death by husbands Arthur Hall and Prosper F. Dischinger, sister Mary Virginia Miori, and brothers James M. and Reynold S. Miori. Burial at Resurrection Cemetery, Victoria, after a 4 Sep 2012 funeral at Our Lady of Victory Cathedral. Find a Grave memorial 101647769 (viewed 2026-12-04) gives plot B-9-73 at Resurrection Catholic Cemetery, Victoria. Compiled spouse dates and marriage years on that memorial have not been confirmed from a marriage record.",
    "urls": [
-    "https://victoriaadvocate.com/2012/09/02/genevieve-lee-miori-hall/"
+    "https://victoriaadvocate.com/2012/09/02/genevieve-lee-miori-hall/",
+    "https://www.findagrave.com/memorial/101647769/genevieve-lee-hall"
    ]
   },
   {
@@ -2812,6 +2813,23 @@
    "urls": [
     "https://www.uiltexas.org/track-field/archive-teams"
    ]
+  },
+  {
+   "id": "S254",
+   "type": "family photograph",
+   "kind": "family-provided",
+   "title": "Photographs shared by Steven Miori, 2026-12-04, with his identifications and nicknames. Steven and Emmalie's wedding day, 29 March 2008, with E.J. and Marilyn; and E.J. and Marilyn with their grandchildren, about 1994 or 1995. Grandchildren called E.J. Poppa and Marilyn Honey. Web copies are in media/people/. Originals stay in artifacts/ and must not be deployed. A labeled reference copy of the grandchildren photograph is a research artifact only and must never be published.",
+   "detail": null,
+   "urls": []
+  },
+  {
+   "id": "S255",
+   "type": "family research",
+   "kind": "photograph",
+   "title": "Studio portrait of Genevieve Lee Miori Hall, identified by Steven Miori on 2026-12-04 as Sylvan's sister, known as Aunt Lee, and as Sylvan's oldest sister. Family-provided.",
+   "detail": "Black-and-white studio portrait of an elderly woman with white hair, a white cardigan, and pearls. The print is not dated and has no place written on it. A date of about the 1990s or early 2000s is inference from her apparent age (born 1923, died 2012; she looks to be in her seventies or eighties). Research copy: artifacts/photo-genevieve-lee-miori-hall-aunt-lee.jpg. Web copy, 375 x 459, JPEG, EXIF stripped, not upscaled: site-content/media/people/genevieve-lee-miori-hall-aunt-lee-459.jpg. \"Oldest sister\" fits the birth order: two older brothers, James Mike (1918) and Reynold (1920); she was the oldest daughter.",
+   "urls": [],
+   "confidence": "family-provided"
   }
  ]
 }
