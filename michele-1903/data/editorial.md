@@ -235,6 +235,19 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 
 [FAMILY] The family has always remembered that James Louis Miori came from Italy as a child and settled in Victoria, Texas, though the name of his hometown had been forgotten. The records found in 2026 bring that memory back to Mori. (S0, S25)
 
+---
+
+<a id="quirino-to-james"></a>
+## From Quirino to James
+
+[VERIFIED] On 7 April 1923, James, then 23 and farming near Victoria, went to federal court in Victoria and declared his intention to become a United States citizen. The form describes him as 5 feet 9 inches tall, 148 pounds, with black hair and brown eyes. He renounced the Republic of Austria. Asked the name of the ship that had brought him as a boy, he wrote that he did not remember. (S245; grade: confirmed)
+
+[VERIFIED] By then he had already married Victorina Magnia, in 1917, and they were raising a family in Victoria County. (S28)
+
+[VERIFIED] On 16 January 1928 he filed his petition for naturalization, naming Victorina and their five children, the youngest of them baby Sylvan, born the summer before. A Certificate of Arrival issued at Ellis Island in 1927 had already tied him to the boy listed as Quirino on the Konigin Luise, which landed at New York on 30 November 1906. On 14 May 1928, in open court at Victoria, he was admitted as a citizen. The court legally changed his name from Quirino Miori to James Louis Miori, and he signed the oath with both names. (S245, S242; grade: confirmed)
+
+[INFERENCE] His 1899 baptism index records him as Giacomo Giovanni, the Italian name that became James. We have not yet seen the parish register itself, so we do not know where the name Quirino came from. That remains an open question. (S25, S245)
+
 [VERIFIED] Michele, who became "Mike" in Texas, spent the rest of his life in Victoria County. In the 1940 census he was 77 and Angelina was 79, listed right next to their son James's household. He died in Victoria on 6 December 1940. His Texas death record gives his birthplace as "Trenta Mori, Austria," still naming the old empire nearly forty years after he left it. (S13, S14, S7, S31, S207, S244; grade: confirmed)
 
 ---
@@ -268,6 +281,6 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 <a id="sources"></a>
 ## Sources and credits
 
-[VERIFIED] Family records used on this page: S5 to S9 (Find a Grave memorials, Catholic Cemetery #2, Victoria), S2 (Sylvan Miori obituary), S12 to S19 (WikiTree and Find a Grave Miori and Magnia profiles, with the records they cite), S24 (Handbook of Texas, "Italians"), S25 (Nati in Trentino baptism index), S26 (1910 census), S28 (1917 marriage), S29 (1903 Ellis Island index), S30 and S210 (1906 arrival index), S31 and S207 (Texas death record), S32 (1862 baptism), S136 (original 1903 manifest page, NARA via FamilySearch), S209 (Mary Rossi death index), S211 and S243 (Joe's 1903 La Touraine manifest), S212 (Benjamin Zandonatti), S242 (original 1906 Konigin Luise manifest page), S244 (1940 census), FST (FamilySearch Family Tree). Historical context: C1 to C25. Full titles and links are in ../data/sources.json.
+[VERIFIED] Family records used on this page: S5 to S9 (Find a Grave memorials, Catholic Cemetery #2, Victoria), S2 (Sylvan Miori obituary), S12 to S19 (WikiTree and Find a Grave Miori and Magnia profiles, with the records they cite), S24 (Handbook of Texas, "Italians"), S25 (Nati in Trentino baptism index), S26 (1910 census), S28 (1917 marriage), S29 (1903 Ellis Island index), S30 and S210 (1906 arrival index), S31 and S207 (Texas death record), S32 (1862 baptism), S136 (original 1903 manifest page, NARA via FamilySearch), S209 (Mary Rossi death index), S211 and S243 (Joe's 1903 La Touraine manifest), S212 (Benjamin Zandonatti), S242 (original 1906 Konigin Luise manifest page), S244 (1940 census), S245 (James Louis Miori naturalization file: declaration 7 Apr 1923 and petition admitted 14 May 1928), FST (FamilySearch Family Tree). Historical context: C1 to C25. Full titles and links are in ../data/sources.json.
 
 [CONTEXT] The manifest page is an original federal record from the National Archives, viewed through FamilySearch, and in the public domain. Every photograph on this page is a genuine archival image from the Library of Congress, the New York Public Library, the Metropolitan Museum of Art or Wikimedia Commons, with one modern photograph of Santo Stefano church clearly labeled as present-day. None of them shows Michele Miori or his exact voyage. Credits, dates, creators, licenses and source links are in credits.json. No AI-generated images are used.
