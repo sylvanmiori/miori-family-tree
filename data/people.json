@@ -1793,17 +1793,18 @@
    "line": "brown",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
+   "parentLinkConfidence": "confirmed",
    "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 and attended Southwest Texas Teachers College in San Marcos. She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
-   "notes": "Her parents' names are not in her funeral program (S274). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse.",
+   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse.",
    "sources": [
-    "S2",
     "S11",
+    "S2",
     "S21",
     "S267",
     "S274",
     "S275",
-    "S276"
+    "S276",
+    "S279"
    ]
   },
   {
@@ -2419,11 +2420,12 @@
    "birth": {
     "date": "1902",
     "place": "",
-    "note": "Ancestry tree says 1903; FamilySearch tree says 1902."
+    "note": "Ancestry tree says 1903; FamilySearch tree says 1902. Dates are tree-only (S1, FST). Family says he died at 68 (S279), which fits 1902 or 1903 to 1970."
    },
    "death": {
     "date": "1970",
-    "place": null
+    "place": null,
+    "note": "Year from the family trees; family says he died soon after he retired, at 68 (S279)."
    },
    "fatherId": "john-w-brown",
    "motherId": "mary-mcmahon",
@@ -2433,13 +2435,14 @@
    "side": "miori",
    "line": "brown",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Betty Brown's father. Dates come from family trees only so far.",
-   "notes": null,
+   "bio": "Betty Brown's father, confirmed by family testimony (S279). He worked for Gulf Sulphur at Newgulf, Texas, the company town near Boling, and retired from there; he and his wife then moved to Wharton. He died a short time later. His birth and death years come from family trees.",
+   "notes": "Identity and the father-daughter link are confirmed by family testimony (S279). His own parents (John W. Brown and Mary McMahon) are still from trees only.",
    "sources": [
+    "FST",
     "S1",
-    "FST"
+    "S279"
    ]
   },
   {
@@ -2451,11 +2454,12 @@
    "birth": {
     "date": "1899",
     "place": "",
-    "note": "Ancestry tree says 1900."
+    "note": "Ancestry tree says 1900; FamilySearch tree says 1899. Dates are tree-only (S1, FST). Family says she died at 79 or 80 (S279), which fits 1899 or 1900 to 1979."
    },
    "death": {
     "date": "1979",
-    "place": null
+    "place": null,
+    "note": "Year from the family trees; family says she died at 79 or 80, in the late 1970s (S279)."
    },
    "fatherId": "william-george-thornhill",
    "motherId": "tassie-clay",
@@ -2465,13 +2469,14 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Betty Brown's mother. Dates come from family trees only so far.",
-   "notes": null,
+   "bio": "Betty Brown's mother, confirmed by family testimony (S279). She and John Edgar Brown lived at Newgulf, where he worked for Gulf Sulphur, and later moved to Wharton. Her birth and death years come from family trees.",
+   "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Her own parents (William George Thornhill and Tassie Clay) are still from trees only.",
    "sources": [
+    "FST",
     "S1",
-    "FST"
+    "S279"
    ]
   },
   {
