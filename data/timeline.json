@@ -357,7 +357,7 @@
    "date": "1899-07-14",
    "year": 1899,
    "title": "James Louis Miori is born in Mori",
-   "detail": "Baptized Giacomo Giovanni Miori at Santo Stefano.",
+   "detail": "Baptized Giacomo Giovanni Miori at Santo Stefano. He later swore to this date and to Mori as his birthplace (S245).",
    "side": "miori",
    "people": [
     "james-louis"
@@ -366,7 +366,8 @@
    "sources": [
     "S25",
     "S5",
-    "S22"
+    "S22",
+    "S245"
    ]
   },
   {
@@ -434,7 +435,7 @@
    "date": "1906-11-30",
    "year": 1906,
    "title": "Michele brings the family through Ellis Island",
-   "detail": "They sailed from Genoa on the Konigin Luise: Michele, Angela, Maria, and their 7-year-old son, bound for Victoria. The boy's name on the list looks like Quirino, but he is probably James. Michele's list says he had already been in Texas from 1902 to 1906. A Zandonatti family from Mori was on the same page.",
+   "detail": "They sailed from Genoa on the Konigin Luise: Michele, Angela, Maria, and their 7-year-old son, bound for Victoria. The boy's name on the list looks like Quirino. James Louis's 1928 Certificate of Arrival names that same crossing (Miori, Quirino, 30 Nov 1906, Konigin Luise), so the boy is confirmed as James. Michele's list says he had already been in Texas from 1902 to 1906. A Zandonatti family from Mori was on the same page.",
    "side": "miori",
    "people": [
     "angela-dallabona",
@@ -446,7 +447,8 @@
    "sources": [
     "S242",
     "S210",
-    "S30"
+    "S30",
+    "S245"
    ]
   },
   {
@@ -483,7 +485,7 @@
    "date": "1910",
    "year": 1910,
    "title": "The Mioris are farming in Victoria County, Texas",
-   "detail": "The census lists Michael, 48, Angelina, 50, and James, 10, all born in Italy. Angela, Maria and the 7-year-old son had arrived with Michele in 1906; Joe had a household of his own on another page.",
+   "detail": "The census lists Michael, 48, Angelina, 50, and James, 10, all born in Italy. Angela, Maria and James (listed on the ship as Quirino) had arrived with Michele in 1906; Joe had a household of his own on another page.",
    "side": "miori",
    "people": [
     "michele",
@@ -495,7 +497,8 @@
    "sources": [
     "S26",
     "S210",
-    "S242"
+    "S242",
+    "S245"
    ]
   },
   {
@@ -562,6 +565,20 @@
    ]
   },
   {
+   "date": "1923-04-07",
+   "year": 1923,
+   "title": "James Louis Miori files his declaration of intention",
+   "detail": "In the U.S. District Court at Victoria he swore he was born in Mori on 14 July 1899, had come from Genoa, and had landed at New York on or about 15 November 1906. He did not then remember the ship. Declaration of Intention No. 243.",
+   "side": "miori",
+   "people": [
+    "james-louis"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S245"
+   ]
+  },
+  {
    "date": "1923-08-08",
    "year": 1923,
    "title": "Edgar Swindler marries Edwina Rudwick",
@@ -603,6 +620,20 @@
    "sources": [
     "S4",
     "S20"
+   ]
+  },
+  {
+   "date": "1928-05-14",
+   "year": 1928,
+   "title": "James Louis Miori becomes a United States citizen",
+   "detail": "In open court at Victoria he took the oath, was admitted, and the court legally changed his name from Quirino Miori to James Louis Miori. Certificate of Naturalization No. 2,758,317. His petition, filed 16 January 1928, and a 1927 Certificate of Arrival confirm that he was the Quirino Miori who landed at Ellis Island on 30 November 1906 on the Konigin Luise.",
+   "side": "miori",
+   "people": [
+    "james-louis"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S245"
    ]
   },
   {

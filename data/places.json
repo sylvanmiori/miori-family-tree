@@ -70,7 +70,7 @@
    "lon": 10.9817,
    "group": "miori",
    "coordSource": "https://it.wikipedia.org/wiki/Mori_(Italia)",
-   "note": "Michele, Angela, James Louis and Giacomo and Vittoria Miori were baptized at the parish of Santo Stefano here."
+   "note": "Michele, Angela, James Louis and Giacomo and Vittoria Miori were baptized at the parish of Santo Stefano here. James Louis swore on his naturalization papers that he was born here (S245)."
   },
   {
    "id": "rovereto",
@@ -154,7 +154,7 @@
    "lon": -74.0397,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Ellis_Island",
-   "note": "Michele Miori landed here on 10 February 1903 (S136). Joe landed here on 28 November 1903 (S243). Michele brought Angela, Maria and their 7-year-old son here on 30 November 1906 (S242)."
+   "note": "Michele Miori landed here on 10 February 1903 (S136). Joe landed here on 28 November 1903 (S243). Michele brought Angela, Maria and their 7-year-old son, James Louis (listed as Quirino), here on 30 November 1906 (S242, S245)."
   },
   {
    "id": "genoa",
@@ -163,7 +163,7 @@
    "lon": 8.9339,
    "group": "route",
    "coordSource": "https://en.wikipedia.org/wiki/Genoa",
-   "note": "Michele, Angela, Maria and their 7-year-old son sailed from here on the Konigin Luise and landed at Ellis Island on 30 November 1906, bound for Victoria, Texas (S242)."
+   "note": "Michele, Angela, Maria and their 7-year-old son, James Louis (listed as Quirino), sailed from here on the Konigin Luise and landed at Ellis Island on 30 November 1906, bound for Victoria, Texas (S242, S245)."
   },
   {
    "id": "victoria-tx",
@@ -172,7 +172,7 @@
    "lon": -96.9933,
    "group": "miori",
    "coordSource": "https://en.wikipedia.org/wiki/Victoria%2C_Texas",
-   "note": "The Miori family was here by the 1910 census; Michele, Angela, James Louis and Mary Rossi are buried at Catholic Cemetery #2."
+   "note": "The Miori family was here by the 1910 census. James Louis farmed in Victoria County and became a United States citizen here on 14 May 1928 (S245). Michele, Angela, James Louis and Mary Rossi are buried at Catholic Cemetery #2."
   },
   {
    "id": "wharton-tx",

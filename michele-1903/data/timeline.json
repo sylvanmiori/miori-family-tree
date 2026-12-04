@@ -224,25 +224,27 @@
   {
    "date": "1906-11-30",
    "title": "Michele brings the family through Ellis Island",
-   "text": "Michele, Angela, Maria, and their 7-year-old son (probably James) arrive at New York on the Konigin Luise from Genoa, bound for Victoria, Texas. The list says Michele had already been in Texas from 1902 to 1906; that 1902 year conflicts with the 1903 page and is unproven. Beniamino and Angelo Zandonatti are on the same sheet, also heading to Victoria to join their father Giacomo.",
+   "text": "Michele, Angela, Maria, and their 7-year-old son, James Louis (listed as Quirino), arrive at New York on the Konigin Luise from Genoa, bound for Victoria, Texas. James's 1928 Certificate of Arrival names this same crossing, so the identification is confirmed (S245). The list says Michele had already been in Texas from 1902 to 1906; that 1902 year conflicts with the 1903 page and is unproven. Beniamino and Angelo Zandonatti are on the same sheet, also heading to Victoria to join their father Giacomo.",
    "status": "verified",
    "confidence": "confirmed",
    "sources": [
     "S242",
     "S210",
-    "S30"
+    "S30",
+    "S245"
    ]
   },
   {
    "date": "1910",
    "title": "The family is together in Texas",
-   "text": "The census lists Michael Miori, 48, Angelina, 50, and James, 10, all born in Italy, in Victoria County, Texas. Joe heads his own household in the same precinct. Angela, Maria and the 7-year-old son had arrived with Michele in 1906; Joe had arrived in November 1903.",
+   "text": "The census lists Michael Miori, 48, Angelina, 50, and James, 10, all born in Italy, in Victoria County, Texas. Joe heads his own household in the same precinct. Angela, Maria and James had arrived with Michele in 1906; Joe had arrived in November 1903.",
    "status": "verified",
    "confidence": "confirmed",
    "sources": [
     "S26",
     "S242",
-    "S243"
+    "S243",
+    "S245"
    ]
   },
   {

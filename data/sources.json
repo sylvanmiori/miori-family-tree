@@ -2702,7 +2702,7 @@
    "type": "record",
    "kind": "primary",
    "title": "Original image, S.S. Konigin Luise from Genoa, arrived New York 30 Nov 1906, NARA T715 roll 803, image 380 of 726, lines 22-25: Michele, Angela, Maria, and a 7-year-old son, last residence Mori, destination Victoria, Texas.",
-   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. CONFLICT: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old is probably James Louis (Giacomo Giovanni, b. 14 Jul 1899); no Quirino was baptized to this couple (S25). Do not add Quirino as a separate child. Viewed 2026-12-03. Credit: NARA, via FamilySearch. Public domain.",
+   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. CONFLICT: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old was later confirmed as James Louis (Giacomo Giovanni, b. 14 Jul 1899) by his Certificate of Arrival and petition (S245). No Quirino was baptized to this couple (S25). Do not add Quirino as a separate child. Viewed 2026-12-03. Credit: NARA, via FamilySearch. Public domain.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X9"
    ],
@@ -2728,6 +2728,15 @@
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZCH"
    ]
+  },
+  {
+   "id": "S245",
+   "type": "record",
+   "kind": "primary",
+   "title": "Naturalization file of James Louis Miori (also Quirino Miori): Declaration of Intention No. 243 (7 Apr 1923) and Petition for Naturalization No. 206 (filed 16 Jan 1928, admitted 14 May 1928), U.S. District Court, Southern District of Texas, Victoria Division. Copies from NARA Fort Worth, 4 Dec 2026.",
+   "detail": "He swore he was born 14 July 1899 in Mori, Austria (the petition adds \"now Italy\"), emigrated from Genoa on or about 15 Nov 1906, and arrived at Ellis Island, New York, on 30 Nov 1906 on the Konigin Luise. A Certificate of Arrival (Form 145, Issue No. 406317, 17 Jun 1927) names the arriving alien \"Miori, Quirino.\" He petitioned and signed as Quirino Miori, known as James Louis Miori. On 14 May 1928 the court admitted him and legally changed his name to James Louis Miori; Certificate of Naturalization No. 2,758,317 was issued that day. Wife: Victorina Magnia Miori, born 8 Aug 1898 at Victoria, Texas. This confirms that the 7-year-old listed as Quirino on the 1906 Konigin Luise (S242) is James Louis. The papers do not name his father or mother. No Social Security number is in the file. Do not publish the PDF images on the site.",
+   "urls": [],
+   "confidence": "confirmed"
   }
  ]
 }

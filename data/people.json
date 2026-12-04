@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
- "generated": "2026-12-03",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added.",
+ "generated": "2026-12-04",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori.",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -557,7 +557,7 @@
    "birth": {
     "date": "1899-07-14",
     "place": "Mori (Santo Stefano parish), Trentino, Austria-Hungary",
-    "note": "Baptized Giacomo Giovanni Miori. Birth date confirmed; birthplace probable (baptism index)."
+    "note": "Baptized Giacomo Giovanni Miori. Traveled in 1906 as Quirino. The court legally changed his name from Quirino Miori to James Louis Miori on 14 May 1928 (S245). Birth date and Mori birthplace are confirmed."
    },
    "death": {
     "date": "1973-12-20",
@@ -572,9 +572,9 @@
    "line": "miori",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
-   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). In 1906 he was probably the 7-year-old son who crossed from Genoa to Ellis Island with Michele, Angela and Maria, though the name on that passenger list looks like Quirino, not Giacomo. By the 1910 census he was James, age 10, in his parents' Victoria County household. He married Victorina Magnia on 23 November 1917, and farmed and ranched. Buried at Catholic Cemetery #2, Victoria.",
-   "notes": "Identification as the 7-year-old on the 1906 Konigin Luise list is probable, not confirmed (S242). The image reads Quirino (moderate confidence; indexed as Onirino). No son named Quirino or Onirino was baptized to Michele and Angela (S25). Their only son born about 1899 is Giacomo Giovanni, b. 14 Jul 1899, who would have been 7 in November 1906 and was James, 10, in 1910 (S26). He was not added as a separate child. A 1973 death attached to Michele's FamilySearch tree profile GQFC-P35 is probably this James Louis record, mis-attached; it has not been edited.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He came to America as a 7-year-old, sailing from Genoa on the Konigin Luise with Angela and Maria and landing at Ellis Island on 30 November 1906. The passenger list and his later arrival certificate give his name as Quirino. By the 1910 census he was James, age 10, in his parents' Victoria County household. He married Victorina Magnia on 23 November 1917 and farmed near Victoria. On 14 May 1928 he became a United States citizen, and the court legally changed his name from Quirino Miori to James Louis Miori. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": "The boy listed as Quirino on the 30 Nov 1906 Konigin Luise (S242) is confirmed as James Louis by his Certificate of Arrival and petition (S245). Do not add a separate child named Quirino or Onirino. The naturalization papers do not name his father or mother. The parent link is confirmed by a chain: the 14 Jul 1899 Mori baptism of Giacomo Giovanni to Michele and Angela (S25), his own sworn birth date and place (S245), the arrival certificate matching that 1906 list (S245, S242), and James, age 10, in Michael's 1910 household (S26). Child birth dates on the 1928 petition sometimes disagree with birth records (see people.md); those conflicts are not used to change displayed dates here. A 1973 death attached to Michele's FamilySearch tree profile GQFC-P35 is probably this James Louis record, mis-attached; it has not been edited.",
    "sources": [
     "S5",
     "S13",
@@ -584,7 +584,8 @@
     "S28",
     "S2",
     "S210",
-    "S242"
+    "S242",
+    "S245"
    ]
   },
   {
@@ -595,7 +596,8 @@
    "living": false,
    "birth": {
     "date": "1898-08-08",
-    "place": "Texas"
+    "place": "Victoria, Texas",
+    "note": "Born in Victoria, Texas, on 8 August 1898: confirmed by James's 1928 naturalization petition (S245) and consistent with her headstone (S6)."
    },
    "death": {
     "date": "1945-04-03",
@@ -611,14 +613,15 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Born in Texas to Italian parents. She and her sister Rosie married two Miori brothers, James and Joe. Mother of seven, including Sylvan.",
+   "bio": "Born in Victoria, Texas, to Italian parents. She and her sister Rosie married two Miori brothers, James and Joe. Mother of seven, including Sylvan.",
    "notes": null,
    "sources": [
     "S4",
     "S6",
     "S18",
     "S2",
-    "S3"
+    "S3",
+    "S245"
    ]
   },
   {
@@ -969,8 +972,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. He went ahead to Texas, landed at Ellis Island on 10 February 1903, and was already in Victoria by that November, when his son Joe arrived. The passenger list from his return trip says he had been in Texas from 1902 to 1906 (the 1902 start year does not match the 1903 landing, so we keep both facts in view). In 1906 he went back to Mori and brought Angela, their daughter Maria, and their 7-year-old son over himself, sailing from Genoa on the Konigin Luise and landing on 30 November, bound for Victoria. A Zandonatti family from Mori was on the same page, also headed to Victoria. By 1910 the Mioris were farming in Victoria County. Buried at Catholic Cemetery #2, Victoria.",
-   "notes": "1903 Ellis Island landing CONFIRMED from the original La Bretagne image (S136), which recorded that he had not been in the United States before. 1906 return with Angela, Maria and their 7-year-old son CONFIRMED from the original Konigin Luise image (S242): farm laborer, paid the passages, about $400, previously in Texas 1902-06, race Italian North. CONFLICT: 1906 list says the first stay began in 1902; the 1903 list said he had not been here before. The 1902 year is unproven. Giuseppe Zandonatti was on the same 1903 page (possible companion, unproven). Beniamino and Angelo Zandonatti were on the same 1906 sheet, joining their father Giacomo in Victoria: confirmed shipmates, not documented relatives. Parent link to Giacomo Miori and Vittoria Manzana is from the 1862 baptism record (S25, S32; record page opened, no image link). The 1940 death index names Pietro Miori and Angenia Delabong, which looks like his wife; those names are unproven and are not used on the tree.",
+   "bio": "The family's immigrant. Baptized in Mori in 1862, he married Angela Dallabona in 1885 and had at least eight children there. He went ahead to Texas, landed at Ellis Island on 10 February 1903, and was already in Victoria by that November, when his son Joe arrived. The passenger list from his return trip says he had been in Texas from 1902 to 1906 (the 1902 start year does not match the 1903 landing, so we keep both facts in view). In 1906 he went back to Mori and brought Angela, their daughter Maria, and their 7-year-old son (James Louis, listed on the ship as Quirino) over himself, sailing from Genoa on the Konigin Luise and landing on 30 November, bound for Victoria. A Zandonatti family from Mori was on the same page, also headed to Victoria. By 1910 the Mioris were farming in Victoria County. Buried at Catholic Cemetery #2, Victoria.",
+   "notes": "1903 Ellis Island landing CONFIRMED from the original La Bretagne image (S136), which recorded that he had not been in the United States before. 1906 return with Angela, Maria and their 7-year-old son CONFIRMED from the original Konigin Luise image (S242): farm laborer, paid the passages, about $400, previously in Texas 1902-06, race Italian North. CONFLICT: 1906 list says the first stay began in 1902; the 1903 list said he had not been here before. The 1902 year is unproven. Giuseppe Zandonatti was on the same 1903 page (possible companion, unproven). Beniamino and Angelo Zandonatti were on the same 1906 sheet, joining their father Giacomo in Victoria: confirmed shipmates, not documented relatives. Parent link to Giacomo Miori and Vittoria Manzana is from the 1862 baptism record (S25, S32; record page opened, no image link). The 1940 death index names Pietro Miori and Angenia Delabong, which looks like his wife; those names are unproven and are not used on the tree. The 7-year-old on that 1906 list is confirmed as James Louis Miori (S245). Do not add a child named Quirino.",
    "sources": [
     "S7",
     "S14",
@@ -988,7 +991,8 @@
     "S212",
     "S242",
     "S243",
-    "S244"
+    "S244",
+    "S245"
    ]
   },
   {
@@ -1016,8 +1020,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Great-great-great-grandma Angela. Her maiden name was Dallabona. She married Michele Miori in 1885 and raised their family in Mori. After Michele went ahead to Texas, he came back for them. She sailed with him from Genoa on the Konigin Luise, with their daughter Maria and their 7-year-old son, and landed at Ellis Island on 30 November 1906, bound for Victoria. Michele paid her passage. Buried at Catholic Cemetery #2, Victoria. Her own baptism has not been identified yet.",
-   "notes": "Maiden name Dallabona is confirmed (S25, S209, S208, S8). The 1906 arrival is now confirmed from the original manifest image (S242). The 7-year-old son on that list is named Quirino on the image (moderate confidence; indexed as Onirino) and is probably James Louis, not a separate child (see his notes).",
+   "bio": "Great-great-great-grandma Angela. Her maiden name was Dallabona. She married Michele Miori in 1885 and raised their family in Mori. After Michele went ahead to Texas, he came back for them. She sailed with him from Genoa on the Konigin Luise, with their daughter Maria and their 7-year-old son, James (listed on the ship as Quirino), and landed at Ellis Island on 30 November 1906, bound for Victoria. Michele paid her passage. Buried at Catholic Cemetery #2, Victoria. Her own baptism has not been identified yet.",
+   "notes": "Maiden name Dallabona is confirmed (S25, S209, S208, S8). The 1906 arrival is confirmed from the original manifest image (S242). The 7-year-old son on that list, named Quirino on the image (indexed as Onirino), is confirmed as James Louis Miori by his naturalization file (S245). He is not a separate child.",
    "sources": [
     "S8",
     "S17",
@@ -1027,7 +1031,8 @@
     "S209",
     "S210",
     "S242",
-    "S244"
+    "S244",
+    "S245"
    ]
   },
   {
