@@ -42,3 +42,5 @@ Children lists follow these rules:
 - Otherwise the list is sorted by birth date. `siblingOrder` breaks ties and orders children who have no date relative to each other.
 
 Families with no `siblingOrder` keep their previous birth-date order.
+
+Context photos (role "context", media/history/) are documented in docs/story-images.md; they are never used as a portrait or in the album.

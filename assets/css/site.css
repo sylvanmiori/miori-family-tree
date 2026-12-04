@@ -2815,3 +2815,7 @@ blockquote.quote cite {
 .story-img-credit { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
 .story-img-credit:hover { color: var(--text); }
 .story-img-license { color: var(--muted); border: 1px solid var(--line); padding: 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.04em; }
+
+/* person context photos (role "context") */
+.context-fig .photo-open { margin: 0 auto; }
+.context-fig img { width: 100%; height: auto; }

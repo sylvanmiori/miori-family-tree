@@ -193,6 +193,8 @@ def publish_people_photos():
             if "artifacts" in norm.split("/") or norm.startswith("artifacts/"):
                 errors.append(f"{label} points at artifacts/ and must not be published: {src}")
                 continue
+            if str(ph.get("role") or "").lower() == "context":
+                continue  # validated and published by publish_context_photos() from media/history/
             if not norm.startswith("media/people/") or "/../" in f"/{norm}/":
                 errors.append(f"{label} src is not under media/people/: {src}")
                 continue
@@ -238,17 +240,36 @@ def jpeg_has_metadata(path):
 
 
 def publish_story_images():
-    """Copy story images[] from site-content/media/history/ only (never artifacts/). Validate file, dims, credit, source; strip and verify metadata."""
+    """Story images[] from site-content/media/history/ only (never artifacts/)."""
     sp = os.path.join(DST, "data", "stories.json")
     if not os.path.isfile(sp):
         return
     data = json.load(open(sp, encoding="utf-8"))
     stories = data if isinstance(data, list) else data.get("stories", [])
+    items = [(f"story {s.get('id','?')} image {ph.get('id', i) if isinstance(ph, dict) else i}", ph)
+             for s in stories for i, ph in enumerate(s.get("images") or [])]
+    publish_history_images(items, "story images")
+
+
+def publish_context_photos():
+    """Person photos[] with role "context": same rules as story images, from site-content/media/history/ only."""
+    pp = os.path.join(DST, "data", "people.json")
+    if not os.path.isfile(pp):
+        return
+    data = json.load(open(pp, encoding="utf-8"))
+    people = data if isinstance(data, list) else data.get("people", [])
+    items = [(f"{p.get('id','?')} context photo {ph.get('id', i)}", ph)
+             for p in people for i, ph in enumerate(p.get("photos") or [])
+             if isinstance(ph, dict) and str(ph.get("role") or "").lower() == "context"]
+    publish_history_images(items, "context photos")
+
+
+def publish_history_images(items, kind):
+    """Validate file under media/history/, dims, caption, credit, http(s) source; copy, strip, and fail on leftover metadata."""
     from PIL import Image
     errors, refs, seen = [], [], set()
-    for s in stories:
-        for i, ph in enumerate(s.get("images") or []):
-            label = f"story {s.get('id','?')} image {ph.get('id', i) if isinstance(ph, dict) else i}"
+    if True:
+        for label, ph in items:
             if not isinstance(ph, dict):
                 errors.append(f"{label} is not an object"); continue
             src = str(ph.get("src") or "").strip().replace("\\", "/").lstrip("/")
@@ -274,8 +295,8 @@ def publish_story_images():
                 seen.add(src); refs.append((fn, srcp, (w, h)))
     if errors:
         for e in errors:
-            print("ERROR story images:", e)
-        raise SystemExit("Story image build failed: " + "; ".join(errors))
+            print(f"ERROR {kind}:", e)
+        raise SystemExit(f"{kind} build failed: " + "; ".join(errors))
     hdst = os.path.join(DST, "media", "history")
     if refs:
         os.makedirs(hdst, exist_ok=True)
@@ -296,8 +317,8 @@ def publish_story_images():
             if fn.lower().endswith((".jpg", ".jpeg")) and jpeg_has_metadata(fp):
                 bad.append(f"{fn} in media/history has metadata")
     if bad:
-        raise SystemExit("Story image metadata check failed: " + "; ".join(sorted(set(bad))))
-    print("published story images:", len(refs), "(metadata clean)")
+        raise SystemExit(f"{kind} metadata check failed: " + "; ".join(sorted(set(bad))))
+    print(f"published {kind}:", len(refs), "(metadata clean)")
 
 def main():
     if not os.path.isdir(SRC):
@@ -325,6 +346,7 @@ def main():
     # people photographs: auto-discover from people.json; only media/people/*.jpg (never artifacts/)
     publish_people_photos()
     publish_story_images()
+    publish_context_photos()
     # manifest slot: michele-1903/manifest/ (images + optional manifest.json) -> index.json the page reads
     msrc = os.path.join(SRC, "michele-1903", "manifest")
     mdst = os.path.join(DST, "michele-1903", "manifest")

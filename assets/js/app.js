@@ -65,7 +65,7 @@ function normPhotos(p){
     return {id:String(ph.id||("photo-"+i)),src,width:+ph.width||0,height:+ph.height||0,mime:text(ph.mime)||"image/jpeg",
       caption:text(ph.caption),credit:text(ph.credit)||"family-provided",source:text(ph.source),
       date:text(ph.date),dateConfidence:String(ph.dateConfidence||"").toLowerCase(),dateNote:text(ph.dateNote),role:text(ph.role),
-      added:text(first(ph,["added","addedDate","dateAdded","added_at"]))};
+      added:text(first(ph,["added","addedDate","dateAdded","added_at"])),license:text(ph.license)};
   }).filter(Boolean);
 }
 function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope)}; }); }
@@ -774,7 +774,7 @@ V.people=(q)=>{ setTitle("Directory of Relatives"); const params=new URLSearchPa
  </search>
  <p class="directory-count" id="pcount"></p>
  <div class="people-grid" id="plist"></div>`; };
-const portraitOf=p=>(p.photos||[]).find(ph=>ph.role==="portrait")||null;
+const portraitOf=p=>(p.photos||[]).find(ph=>ph.role==="portrait"&&String(ph.role)!=="context")||null;
 const pcard=p=>{ const th=portraitOf(p); const rel=toKids(p); const dim=(th&&th.width&&th.height)?` width="${th.width}" height="${th.height}"`:"";
   return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<span class="pcard-th-wrap"><img class="pcard-th" src="${esc(th.src)}" alt=""${dim} loading="lazy" decoding="async"></span>`:""}<div class="pcard-body"><div class="pcard-head"><b>${esc(p.name)}</b> ${badge(p.confidence)}</div>${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div></div></a>`; };
 V.peopleAfter=()=>{ const f=()=>{ const q=$("#pf").value.toLowerCase(), b=$("#pb").value, c=$("#pc").value, s=$("#ps").value;
@@ -824,8 +824,23 @@ function photoFigure(ph, personName, idx){
     </figcaption>
   </figure>`;
 }
+const isContext=ph=>!!ph&&String(ph.role||"").toLowerCase()==="context";
+const famPhotos=p=>(p.photos||[]).filter(ph=>!isContext(ph));
+const ctxPhotos=p=>(p.photos||[]).filter(isContext);
+const orderedPhotos=p=>[...famPhotos(p),...ctxPhotos(p)];
+function contextFigure(ph, idx){
+  const alt=ph.caption||"Place or record photograph";
+  return `<figure class="photo-fig context-fig">
+    <button type="button" class="photo-open" data-photo-index="${idx}" aria-label="Open photograph: ${esc(alt)}"${ph.width?` style="max-width:${ph.width}px"`:""}>
+      <img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}" style="aspect-ratio:${ph.width}/${ph.height}"`:""}>
+    </button>
+    <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption>
+  </figure>`; }
 function photosHTML(p){ if(!p.photos||!p.photos.length) return "";
-  return `<section class="section photos-section"><span class="eyebrow">Photographs</span><h2>Archival &amp; Family Plates</h2><div class="photo-grid ${p.photos.length===1?"single-photo":""}" data-gallery="person">${p.photos.map((ph,i)=>photoFigure(ph,p.name,i)).join("")}</div></section>`; }
+  const fam=famPhotos(p), ctx=ctxPhotos(p);
+  const famSec=fam.length?`<section class="section photos-section"><span class="eyebrow">Photographs</span><h2>Archival &amp; Family Plates</h2><div class="photo-grid ${fam.length===1?"single-photo":""}" data-gallery="person">${fam.map((ph,i)=>photoFigure(ph,p.name,i)).join("")}</div></section>`:"";
+  const ctxSec=ctx.length?`<section class="section photos-section context-section"><span class="eyebrow">Context</span><h2>Places and records</h2><div class="photo-grid ${ctx.length===1?"single-photo":""}" data-gallery="person">${ctx.map((ph,i)=>contextFigure(ph,fam.length+i)).join("")}</div></section>`:"";
+  return famSec+ctxSec; }
 
 function photoDecade(ph){
   const d=String(ph.date||"");
@@ -844,7 +859,7 @@ function buildAlbum(){
   let order=0;
   for(const p of D.people){
     for(const ph of (p.photos||[])){
-      if(!ph.src) continue;
+      if(!ph.src||isContext(ph)) continue;
       if(!seen.has(ph.src)){
         seen.set(ph.src, Object.assign(photoItem(ph,[p]), {sourceIndex:order++}));
       } else {
@@ -926,9 +941,9 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   const evs=D.timeline.filter(e=>e.people.includes(p));
   const sibs=[...new Set(p.parents.flatMap(x=>x.children))].filter(x=>x!==p);
   const isMichele=/michele/i.test(p.name)&&/miori/i.test(p.name);
-  const portraitObj=(p.photos||[]).find(x=>x.role==="portrait")||(p.photos||[])[0]||null;
+  const portraitObj=famPhotos(p).find(x=>x.role==="portrait")||famPhotos(p)[0]||null;
   const heroSrc=p.photo||(portraitObj&&portraitObj.src)||"";
-  const heroIdx=portraitObj?(p.photos||[]).indexOf(portraitObj):0;
+  const heroIdx=portraitObj?orderedPhotos(p).indexOf(portraitObj):0;
   const heroDim=(portraitObj&&portraitObj.width&&portraitObj.height)?` width="${portraitObj.width}" height="${portraitObj.height}"`:"";
 
   const facts=[];
@@ -969,7 +984,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
     </div>
     ${heroSrc?`
     <figure class="person-portrait">
-      ${(p.photos&&p.photos.length)?`<button type="button" class="photo-open" data-photo-index="${Math.max(0,heroIdx)}" aria-label="Enlarge portrait of ${esc(p.name)}"><img src="${esc(heroSrc)}" alt="${esc(p.name)}"${heroDim}></button>`:`<img src="${esc(heroSrc)}" alt="${esc(p.name)}">`}
+      ${portraitObj?`<button type="button" class="photo-open" data-photo-index="${Math.max(0,heroIdx)}" aria-label="Enlarge portrait of ${esc(p.name)}"><img src="${esc(heroSrc)}" alt="${esc(p.name)}"${heroDim}></button>`:`<img src="${esc(heroSrc)}" alt="${esc(p.name)}">`}
     </figure>`:""}
   </header>
 
@@ -1067,7 +1082,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
 
   <p style="margin-top:2rem"><a class="btn ghost" href="#/related?a=${encodeURIComponent(p.id)}">Trace Kinship with Another Relative →</a></p>`; };
 
-V.personAfter=()=>{ exhibitThumb($("[data-exhibit-img]")); const id=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const p=D.byId.get(id); bindPhotoLightbox(p?(p.photos||[]).map(ph=>{ const al=(D.album||[]).find(x=>x.src===ph.src); return photoItem(ph, al&&al.people&&al.people.length?al.people:[p]); }):[]); };
+V.personAfter=()=>{ exhibitThumb($("[data-exhibit-img]")); const id=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const p=D.byId.get(id); bindPhotoLightbox(p?orderedPhotos(p).map(ph=>{ if(isContext(ph)) return storyImageItem(ph); const al=(D.album||[]).find(x=>x.src===ph.src); return photoItem(ph, al&&al.people&&al.people.length?al.people:[p]); }):[]); };
 function miniPed(p){
   const heads=["Parents","Grandparents","Great-Grandparents"];
   const cols=[[p]];
@@ -1307,7 +1322,7 @@ function bindPhotoLightbox(items){
       let set=list;
       if(!set){
         const p=D.byId.get(decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""));
-        set=(p&&p.photos||[]).map(ph=>photoItem(ph,[p]));
+        set=(p?orderedPhotos(p):[]).map(ph=>isContext(ph)?storyImageItem(ph):photoItem(ph,[p]));
       }
       const idx=+(btn.getAttribute("data-photo-index")||0);
       openPhotoLb(set, idx, btn);

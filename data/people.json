@@ -5802,7 +5802,62 @@
    "bio": "From WikiTree.",
    "notes": null,
    "sources": [
-    "S101"
+    "S101",
+    "S301"
+   ],
+   "photos": [
+    {
+     "id": "coney-weston-st-mary-exterior",
+     "src": "media/history/coney-weston-st-mary-exterior.jpg",
+     "width": 1600,
+     "height": 900,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "St Mary's Church, Coney Weston, Suffolk, where Eustace Gates is recorded as dying in 1626. The nave, chancel and porch date from the 1300s and stood in his lifetime; the church then also had a west tower, which fell in 1690. Our family's link to Eustace is unproven. Modern photograph.",
+     "credit": "Sandy Gerrard, Geograph Britain and Ireland, CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Church_of_St_Mary,_Coney_Weston_-_geograph.org.uk_-_8229750.jpg",
+     "license": "CC BY-SA 2.0",
+     "date": "2025-05-26"
+    },
+    {
+     "id": "coney-weston-st-mary-font",
+     "src": "media/history/coney-weston-st-mary-font.jpg",
+     "width": 622,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "The 14th-century font at St Mary's, Coney Weston. It was already old when Stephen Gates, recorded as Eustace's son, was baptized in this parish on 26 December 1597. Whether he was baptized at this font is not recorded, and our family's link is unproven. Modern photograph.",
+     "credit": "John Salmon, Geograph Britain and Ireland, CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:St_Mary,_Coney_Weston_-_Font_-_geograph.org.uk_-_2980595.jpg",
+     "license": "CC BY-SA 2.0",
+     "date": "2012-06-05"
+    },
+    {
+     "id": "saxton-suffolk-map-1575",
+     "src": "media/history/saxton-suffolk-map-1575.jpg",
+     "width": 1600,
+     "height": 1193,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "Christopher Saxton's map of Suffolk, printed in 1575, when Eustace Gates was a child. A period map of the county, not a family record.",
+     "credit": "Christopher Saxton (1575); UCLA Library scan, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Saxton%27s_Map_of_Suffolk_1575.jpg",
+     "license": "Public domain",
+     "date": "1575"
+    },
+    {
+     "id": "hingham-st-andrew-church",
+     "src": "media/history/hingham-st-andrew-church.jpg",
+     "width": 640,
+     "height": 480,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "St Andrew's Church, Hingham, Norfolk, built 1319 to 1359. Stephen Gates's group left from Hingham in 1638 on the Diligent, which reached Boston on 10 August 1638. Our family's link is unproven. Modern photograph.",
+     "credit": "Evelyn Simak, Geograph Britain and Ireland, CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:St_Andrew%27s_Church,_Hingham,_Norfolk,_from_the_southeast.jpg",
+     "license": "CC BY-SA 2.0",
+     "date": "2008-02-25"
+    }
    ]
   },
   {
