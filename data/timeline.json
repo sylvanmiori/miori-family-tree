@@ -5,7 +5,7 @@
    "date": "1597-12-26",
    "year": 1597,
    "title": "Stephen Gates is baptized in England",
-   "detail": "At Coney Weston, Suffolk. He is the earliest-documented immigrant on Mom's Gates line.",
+   "detail": "At Coney Weston, Suffolk. He is the earliest-documented immigrant on Emmalie's Gates line.",
    "side": "patterson",
    "people": [
     "stephen-gates-sr"
@@ -230,7 +230,7 @@
    "date": "1878-03",
    "year": 1878,
    "title": "William Franklin Thomas is born in Mississippi",
-   "detail": "Mom's great-grandpa, and the kids' 2x-great-grandpa. The 1900 census gives March 1878.",
+   "detail": "Emmalie's great-grandfather. The 1900 census gives March 1878.",
    "side": "thomas",
    "people": [
     "william-franklin-thomas"
@@ -455,7 +455,7 @@
    "date": "1906-12-27",
    "year": 1906,
    "title": "Jessie Naomi LaGrone is born",
-   "detail": "Pauline's mother, and the kids' 2x-great-grandma. She grew up in Bibb County, Alabama.",
+   "detail": "Pauline's mother, and Emmalie's great-grandmother. She grew up in Bibb County, Alabama.",
    "side": "thomas",
    "people": [
     "jessie-naomi-lagrone"
@@ -536,7 +536,7 @@
    "date": "1922-06-27",
    "year": 1922,
    "title": "Robert Houston Thomas is born in Fulton, Mississippi",
-   "detail": "Mom's grandpa, and the kids' great-grandpa, was born in Itawamba County, Mississippi.",
+   "detail": "Emmalie's grandfather was born in Itawamba County, Mississippi.",
    "side": "thomas",
    "people": [
     "robert-houston-thomas"
@@ -597,7 +597,7 @@
    "date": "1927-02-13",
    "year": 1927,
    "title": "Pearl Pauline Reach is born",
-   "detail": "Mom's grandma, and the kids' great-grandma. Her stone gives this date.",
+   "detail": "Emmalie's grandmother. Her stone gives this date.",
    "side": "thomas",
    "people": [
     "pearl-pauline-reach"
@@ -824,7 +824,7 @@
    "date": "1958-01-23",
    "year": 1958,
    "title": "Louis Edgar Miori is born",
-   "detail": "Grandpa Louis, son of Sylvan and Betty.",
+   "detail": "Son of Sylvan and Betty.",
    "side": "miori",
    "people": [
     "louis"
@@ -839,7 +839,7 @@
    "date": "1960-07-09",
    "year": 1960,
    "title": "Michelle Gay Swindler is born",
-   "detail": "Grandma Michelle, daughter of E.J. and Marilyn.",
+   "detail": "Daughter of E.J. and Marilyn.",
    "side": "swindler",
    "people": [
     "michelle"
@@ -876,6 +876,21 @@
    "confidence": "confirmed",
    "sources": [
     "S2"
+   ]
+  },
+  {
+   "date": "1995-12-17",
+   "year": 1995,
+   "title": "Louis baptizes Steven at Champion Forest Baptist Church",
+   "detail": "At Champion Forest Baptist Church in Houston. A camera date stamp on the print reads 95 12 17.",
+   "side": "miori",
+   "people": [
+    "louis",
+    "steven"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S258"
    ]
   },
   {

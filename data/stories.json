@@ -1,5 +1,5 @@
 {
- "note": "Kid-friendly stories. Sensitive details are left out on purpose.",
+ "note": "Family stories. Sensitive details are left out on purpose.",
  "stories": [
   {
    "id": "miori-mountain-town-to-texas",
@@ -39,7 +39,7 @@
   },
   {
    "id": "sylvan-vampire",
-   "title": "Great-Grandpa Sylvan, the blood-drive vampire",
+   "title": "Sylvan Miori, the blood-drive vampire",
    "side": "miori",
    "people": [
     "sylvan"
@@ -85,7 +85,7 @@
    ],
    "confidence": "probable",
    "paragraphs": [
-    "George Washington Littlefield was the brother of Milly Littlefield, the kids' 4x-great-grandmother. He fought in the Civil War with Terry's Texas Rangers and was wounded in 1863. (S70, S71)",
+    "George Washington Littlefield was the brother of Milly Littlefield, Steven's 3x-great-grandmother. He fought in the Civil War with Terry's Texas Rangers and was wounded in 1863. (S70, S71)",
     "Afterward he became a cattle baron with big ranches, started a bank in Austin, owned the Driskill Hotel and gave generously to the University of Texas. The town of Littlefield, Texas is named for him, and Milly's grandson George Littlefield Cole was named for him too. (S71, S66)"
    ],
    "sources": [
@@ -126,7 +126,7 @@
    "confidence": "probable",
    "paragraphs": [
     "Family trees said Ella Swindler's father was John Hardin. But real records tell a different story. In the 1860 census, baby Ella is listed next to her mother, Martha, who was 22 and still using her maiden name, Wornell. (S117)",
-    "By 1870 Martha had married John Hardin, and Ella used his name. When Ella married in 1876, the record calls her Ella Carter, and a later record gives her father's last name as Carter. So John Hardin was her stepdad, and her real dad was a Carter whose first name nobody has found yet. Maybe you can solve it! (S118, S111, S110)"
+    "By 1870 Martha had married John Hardin, and Ella used his name. When Ella married in 1876, the record calls her Ella Carter, and a later record gives her father's last name as Carter. So John Hardin was her stepdad, and her real dad was a Carter whose first name nobody has found yet. (S118, S111, S110)"
    ],
    "sources": [
     "S110",
@@ -137,7 +137,7 @@
   },
   {
    "id": "nick-million-pines",
-   "title": "Great-Grandpa Nick's million pine trees",
+   "title": "Nick Patterson's million pine trees",
    "side": "patterson",
    "people": [
     "nick-patterson",
@@ -145,7 +145,7 @@
    ],
    "confidence": "confirmed",
    "paragraphs": [
-    "Nick Patterson, Mom's grandpa, grew up in Chilton County, Alabama. He was an Army lieutenant in Korea and later started Patterson Service Center in Selma. He brought the one-man chainsaw to Central Alabama in 1956 and planted a million pine trees! (S76, S77)",
+    "Nick Patterson, Emmalie's grandfather, grew up in Chilton County, Alabama. He was an Army lieutenant in Korea and later started Patterson Service Center in Selma. He brought the one-man chainsaw to Central Alabama in 1956 and planted a million pine trees! (S76, S77)",
     "His wife Cora was a telephone operator. Together they cared for foster children and hosted an exchange student from Switzerland. (S78)"
    ],
    "sources": [
@@ -212,7 +212,7 @@
   },
   {
    "id": "robert-purple-heart",
-   "title": "Great-Grandpa Robert's Purple Heart",
+   "title": "Robert Houston Thomas's Purple Heart",
    "side": "thomas",
    "people": [
     "robert-houston-thomas",
@@ -221,9 +221,9 @@
    ],
    "confidence": "probable",
    "paragraphs": [
-    "Great-Grandpa Robert Houston Thomas was born in 1922 in Fulton, a small town in Itawamba County, Mississippi. By the time he was eight, his family had moved to Lamar County, Alabama. (S154, S150)",
+    "Robert Houston Thomas was born in 1922 in Fulton, a small town in Itawamba County, Mississippi. By the time he was eight, his family had moved to Lamar County, Alabama. (S154, S150)",
     "In June 1942 he signed his World War II draft card in Centreville, Alabama. That October a man of the same name enlisted in the Army at Fort McClellan. His grave marker at Tuscaloosa Memorial Park says he served in the U.S. Army in World War II and received the Purple Heart, a medal given to those wounded or killed in the service. We have not yet found a record that says where he was hurt, so we are careful not to guess. (S152, S153, S143)",
-    "After the war he married Pauline Reach, in 1947, and they made their home in Vance, near Tuscaloosa. Pauline is the kids' great-grandma. (S156, S155, S144)"
+    "After the war he married Pauline Reach, in 1947, and they made their home in Vance, near Tuscaloosa. Pauline is Emmalie's grandmother. (S156, S155, S144)"
    ],
    "sources": [
     "S143",
@@ -235,6 +235,23 @@
     "S155",
     "S144"
    ]
+  },
+  {
+   "id": "louis-baptizes-steven",
+   "title": "Louis baptizes Steven",
+   "side": "miori",
+   "people": [
+    "louis",
+    "steven"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "On 17 December 1995, Louis Miori baptized his son Steven at Champion Forest Baptist Church in Houston. A date stamp on the photograph still reads 95 12 17. (S258)"
+   ],
+   "sources": [
+    "S258"
+   ],
+   "link": null
   }
  ]
 }

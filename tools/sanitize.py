@@ -20,13 +20,19 @@ CAUSE_KEYS = re.compile(r"cause|manner|death_note|deathnote|how_died", re.I)
 SENSITIVE_SENT = re.compile(r"[^.!?\n]*(suicid|own life|took her life|killed herself|self-inflicted|gunshot|hang(ed|ing) herself|poison|overdose|cause of death|manner of death)[^.!?\n]*[.!?]?", re.I)
 report = {"dropped_keys": [], "scrubbed": 0, "files": []}
 
+DENIAL_COD = re.compile(r"does not (give|state|name|include|mention).{0,40}cause of death|no cause of death", re.I)
+
 def clean_text(s):
     if not isinstance(s, str):
         return s
-    n = SENSITIVE_SENT.subn("", s)
-    if n[1]:
-        report["scrubbed"] += n[1]
-    s = n[0]
+    def scrub(m):
+        t = m.group(0)
+        # Keep sentences that only say a source does not give a cause of death.
+        if DENIAL_COD.search(t):
+            return t
+        report["scrubbed"] += 1
+        return ""
+    s = SENSITIVE_SENT.sub(scrub, s)
     s = re.sub(r'\s*\(A reading of "?21st"?[^)]*\)', "", s)
     s = s.replace(" \u2014 ", ", ").replace("\u2014", ", ")
     s = re.sub(r"[ \t]{2,}", " ", s)
@@ -215,7 +221,8 @@ def main():
 
 KIN = re.compile(r"\b((?:Great-)*)(Grand(?:pa|ma|father|mother))\s+([A-Z][a-z]+)")
 def fix_story_kinship():
-    """Correct 'Great-...-Grandpa Name' in story text to match people.json relationToKids (build-time override; Family's files untouched)."""
+    """Disabled during the 2026-12-04 UI voice pass so the build does not rewrite story kinship (for example Great-Grandpa) from relationToKids. Left in place, not reworked, for Family's data voice pass."""
+    return
     try:
         P = json.load(open(os.path.join(DST, "data/people.json"), encoding="utf-8"))
         S = json.load(open(os.path.join(DST, "data/stories.json"), encoding="utf-8"))

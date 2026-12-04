@@ -25,7 +25,7 @@ No em dashes are used anywhere in this file.
 
 [VERIFIED] On Tuesday, 10 February 1903, a French steamship named La Bretagne came into New York Harbor after crossing the Atlantic from Le Havre. She had left Le Havre ten days earlier, on Saturday, 31 January. On line 30 of one page of her passenger list, a clerk had written "Miori, Michele," 41 years old, married, last home Mori, nationality Austria, going to "Victoria (Texas)." (S136, S29; grade: confirmed)
 
-[VERIFIED] That man was Michele Giovanni Maria Miori, born on 9 December 1862 in Mori, a town in the mountains of Trentino, and baptized there the next day at the parish of Santo Stefano. He is the great-great-great-grandfather of Gibson, Pearson, Jamesyn and Ellisyn Miori. (S25, S32)
+[VERIFIED] That man was Michele Giovanni Maria Miori, born on 9 December 1862 in Mori, a town in the mountains of Trentino, and baptized there the next day at the parish of Santo Stefano. He is Steven Miori's 2x-great-grandfather. (S25, S32)
 
 [CONTEXT] Trentino was then the Italian-speaking southern corner of Tyrol, a province of the Austrian Empire. That is why an Italian-speaking man from an Italian town arrived in New York listed as Austrian. Mori did not become part of Italy until 1919. (C9, C12)
 
@@ -268,7 +268,7 @@ Original image: https://www.familysearch.org/ark:/61903/3:1:33S7-L16P-3TS (Natio
 
 [VERIFIED] Sylvan, Michele's grandson, served in the Navy in World War II, played college football at Texas A&I, became an assistant high school football coach in Wharton, and ran S.L. Miori Co. there from 1959 to 1993. In 1995 he started TAPS, Teens are People Savers, a student blood drive that collected more than 26,000 pints of blood. He sometimes dressed as a vampire to get people to donate: "I vant your blood!" (S2)
 
-[VERIFIED] Sylvan and Betty Brown married in Wharton in 1953. Their son is Louis Edgar Miori; Louis's son is Steven Miori; and Steven and Emmalie's children are Gibson Steven, Pearson Louis, Jamesyn Joy and Ellisyn Emma Miori. That makes Michele their great-great-great-grandfather: five generations link the baby baptized in Mori in December 1862 to the four children growing up today. (S2, S0, S1)
+[VERIFIED] Sylvan and Betty Brown married in Wharton in 1953. Their son is Louis Edgar Miori; Louis's son is Steven Miori; and Steven and Emmalie's children are Gibson Steven, Pearson Louis, Jamesyn Joy and Ellisyn Emma Miori. That makes Michele Steven's 2x-great-grandfather. Five generations link the baby baptized in Mori in December 1862 to Steven and Emmalie's children. (S2, S0, S1)
 
 [INFERENCE] Names carry the story forward. Giacomo, the name of Michele's father and of his son, became James in Texas. "Louis" runs from James Louis to Sylvan Louis to Louis Edgar to Pearson Louis. And the Miori name, which once filled the baptism books of one parish in the Trentino mountains, now fills the records of Victoria County, Texas.
 

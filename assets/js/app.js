@@ -205,9 +205,62 @@ function relate(a,b,depth){
   for(const s of b.spouses){ const r=relate(a,s,1); if(r&&r.da!=null) return {label:`${r.label} of ${b.given}'s ${g3(s.sex,"husband","wife","spouse")}`,path:[...r.path,b],inlaw:true}; }
   return null;
 }
-function kidsWho(){ const n=kidsNames(); return n.length>1?n.slice(0,-1).join(", ")+" and "+n[n.length-1]:n[0]; }
-function toKids(p){ if(!D.kids.length) return ""; if(D.kids.includes(p)) return "One of the kids at the center of our tree"; const r=relate(p,D.kids[0]); if(!r) return p.relToKids?`${kidsWho()}'s ${p.relToKids}`:""; return `${kidsWho()}'s ${r.label}`; }
 function kidsNames(){ return D.kids.length?D.kids.map(k=>k.given):["Gibson","Pearson","Jamesyn","Ellisyn"]; }
+function stevenOf(){ return D.father||D.people.find(p=>p.id==="steven")||null; }
+function emmalieOf(){ return D.mother||D.people.find(p=>p.id==="emmalie")||null; }
+function relDist(r){ if(!r) return Infinity; return (r.da??99)+(r.db??99); }
+function relNeutralFallback(s){
+  s=String(s||"").trim();
+  if(!s) return "";
+  // Bare kinship words like "great-grandaunt" are incomplete without a possessor, so we do not show them alone.
+  if(/\b(the kids|to the kids|your|you|dad|mom)\b/i.test(s)) return "";
+  if(/^(steven|emmalie)\b/i.test(s)) return s;
+  return "";
+}
+function throughSlot(p){
+  const n=D.slotOf.get(p.id);
+  if(!n||n<2) return null;
+  let x=n; while(x>3) x>>=1;
+  if(x===2) return "Steven";
+  if(x===3) return "Emmalie";
+  return null;
+}
+function pickRelAnchor(p){
+  const st=stevenOf(), em=emmalieOf();
+  const rs=st?relate(p,st):null, re=em?relate(p,em):null;
+  const slot=throughSlot(p);
+  // Prefer a blood path on the fan side when the person is an ancestor.
+  if(slot==="Steven"&&rs&&!rs.inlaw) return {who:"Steven",rel:rs,why:"fan-slot-steven"};
+  if(slot==="Emmalie"&&re&&!re.inlaw) return {who:"Emmalie",rel:re,why:"fan-slot-emmalie"};
+  const opts=[];
+  if(rs) opts.push({who:"Steven",rel:rs,inlaw:!!rs.inlaw,dist:relDist(rs)});
+  if(re) opts.push({who:"Emmalie",rel:re,inlaw:!!re.inlaw,dist:relDist(re)});
+  if(!opts.length) return null;
+  if(opts.length===1) return {...opts[0],why:opts[0].inlaw?"only-inlaw":"only-blood"};
+  // Related through both (or an in-law path on one side): prefer blood, then the shorter path.
+  opts.sort((a,b)=> (a.inlaw-b.inlaw)||(a.dist-b.dist)||a.who.localeCompare(b.who));
+  const tied=opts[0].inlaw===opts[1].inlaw&&opts[0].dist===opts[1].dist;
+  return {...opts[0],why:tied?"tied-shorter-or-name": (opts[0].inlaw!==opts[1].inlaw?"prefer-blood":"shorter-path"),alt:opts[1]};
+}
+function formatAnchoredRel(who, label){
+  label=String(label||"").trim();
+  if(!label) return "";
+  const poss=who+"'s ";
+  // In-law labels from relate() already name the anchor, e.g. "husband of Steven's aunt".
+  if(label.toLowerCase().includes(poss.toLowerCase())) return label;
+  return poss+label;
+}
+function toKids(p){
+  if(!p) return "";
+  if(D.kids.includes(p)){
+    const child=p.sex==="F"?"daughter":p.sex==="M"?"son":"child";
+    return "Steven and Emmalie's "+child;
+  }
+  if(p===stevenOf()||p===emmalieOf()||p.id==="steven"||p.id==="emmalie") return "";
+  const pick=pickRelAnchor(p);
+  if(pick) return formatAnchoredRel(pick.who, pick.rel.label);
+  return relNeutralFallback(p.relToKids);
+}
 
 /* ---------- search ---------- */
 let SI=[];
@@ -251,7 +304,7 @@ function dykList(){ const out=D.facts.map(t=>({t}));
   const yrs=D.people.filter(p=>p.birth.year).sort((a,b)=>a.birth.year-b.birth.year);
   if(yrs[0]) out.push({t:`The earliest birth year on our tree is ${yrs[0].birth.year}. That was ${new Date().getFullYear()-yrs[0].birth.year} years ago!`,p:yrs[0]});
   const pg=placeGroups(); if(pg.length>2) out.push({t:`Our family records point to ${pg.length} different places on the map, including ${pg.slice(0,3).map(g=>g.name).join(", ")}.`});
-  const mg=maxGen(); if(mg>2) out.push({t:`Our tree reaches back ${mg} generations from the kids. Every generation back doubles the number of ancestors, so generation ${mg} alone has room for ${2**mg} people!`});
+  const mg=maxGen(); if(mg>2) out.push({t:`Our tree reaches back ${mg} generations. Every generation back doubles the number of ancestors, so generation ${mg} alone has room for ${2**mg} people!`});
   return out; }
 function onThisDay(){ const t=new Date(), m=t.getMonth()+1, d=t.getDate(); const today=D.events.filter(e=>e.md&&e.md.m===m&&e.md.d===d);
   if(today.length) return {today:true,items:today};
@@ -267,9 +320,10 @@ function emptyState(msg){ return `<div class="empty-state">${msg||"The family re
 
 V.home=()=>{ setTitle(""); const pg=placeGroups(); const dyk=dykList(); const otd=onThisDay();
   const branches=["miori","swindler","patterson","thomas"].map(b=>{ const ps=D.people.filter(p=>p.branch===b); const old=ps.filter(p=>p.birth.year).sort((a,c)=>a.birth.year-c.birth.year)[0]; return {b,ps,old}; });
-  const explore=[["🌳","#/tree","Family tree","A giant fan chart with the four kids at the center."],["🧭","#/related","How are we related?","Pick any two people and find out."],["🗓️","#/timeline","Timeline","Centuries of family history, in order."],["🗺️","#/map","Map","Every place our family has lived."],["📖","#/stories","Stories","The best stories from our records and legends."],["🎮","#/play","Play","Quizzes, the great-great counter and a family passport."],["🔎","#/people","Everyone","Browse and filter every person."],["📷","#/album","Family Album","Every family photograph, in one place."],["📜","#/sources","Sources","Where every fact comes from."]];
+  const explore=[["🌳","#/tree","Steven and Emmalie's family","A giant fan chart of Steven and Emmalie's family."],["🧭","#/related","How are we related?","Pick any two people and find out."],["🗓️","#/timeline","Timeline","Centuries of family history, in order."],["🗺️","#/map","Map","Every place our family has lived."],["📖","#/stories","Stories","The best stories from our records and legends."],["🎮","#/play","Play","Quizzes and a family passport."],["🔎","#/people","Everyone","Browse and filter every person."],["📷","#/album","Family Album","Every family photograph, in one place."],["📜","#/sources","Sources","Where every fact comes from."]];
   return `<section class="hero reveal"><div class="eyebrow">Four branches, one family</div><h1>${esc(D.site.title||"Steven Miori's Family Tree")}</h1>
   <p class="lede">${esc(D.site.tagline||"From the mountains of Trentino to the Texas coast, from County Antrim to the pine woods of Alabama. This is where we come from.")}</p>
+  <p class="kids-caption">Steven and Emmalie's children</p>
   <div class="kids">${kidsNames().map(n=>`<span class="kid">${esc(n)}</span>`).join("")}</div>
   <p><a class="btn" href="#/tree">Explore the family tree</a> <a class="btn ghost" href="#/play">Play a game</a></p></section>
   <div class="stats reveal">
@@ -282,22 +336,22 @@ V.home=()=>{ setTitle(""); const pg=placeGroups(); const dyk=dykList(); const ot
   ${dyk.length?`<div class="dyk reveal"><div class="bulb" aria-hidden="true">💡</div><div><h3>Did you know?</h3><p id="dykText"></p><p class="small" style="margin-top:.5rem"><button class="btn ghost" id="dykNext" style="padding:.3rem .8rem;font-size:.8rem">Another one</button></p></div></div>`:""}
   <a class="card exhibit-card reveal" href="michele-1903/"><div class="txt"><div class="eyebrow">Special exhibit</div><h2>Michele Miori: The Journey to America, 1903</h2><p style="color:#cdbf9f">Step aboard the SS La Bretagne and follow the crossing from Le Havre to New York, with archival photographs, a route map and real 1903 film of immigrants arriving at Ellis Island.</p><p style="margin-top:1rem"><span class="btn">Enter the exhibit</span></p></div><div class="img" data-exhibit-img></div></a>
   <section class="section reveal"><div class="section-head"><h2>The four branches</h2><a href="#/tree">See them on the fan chart</a></div>
-  <div class="grid">${branches.map(x=>`<a class="card" href="#/people?branch=${x.b}" style="border-top:4px solid ${BRCOL[x.b]}"><h3>${BR[x.b]}</h3><p>${x.ps.length?`${x.ps.length} ${x.ps.length===1?"person":"people"} found so far`:"Still a mystery. Can you help solve it?"}${x.old?`<br>Earliest: ${esc(x.old.name)} (${x.old.birth.year})`:""}</p></a>`).join("")}</div></section>
+  <div class="grid">${branches.map(x=>`<a class="card" href="#/people?branch=${x.b}" style="border-top:4px solid ${BRCOL[x.b]}"><h3>${BR[x.b]}</h3><p>${x.ps.length?`${x.ps.length} ${x.ps.length===1?"person":"people"} found so far`:"Still a mystery."}${x.old?`<br>Earliest: ${esc(x.old.name)} (${x.old.birth.year})`:""}</p></a>`).join("")}</div></section>
   <section class="section reveal"><h2>${otd.today?"On this day in our family":"Coming up on the family calendar"}</h2>${otd.items.length?otd.items.map(e=>`<div class="otd"><b>${esc(fdate(e.date,false))}</b>${e.year?` ${esc(e.year)}`:""}: ${esc(e.title)}${e.place?` <span class="muted">in ${esc(e.place)}</span>`:""} ${e.people?.[0]?plink(e.people[0],"→"):""}</div>`).join(""):emptyState("No exact dates yet. As records come in, birthdays and anniversaries from our history will show up here.")}</section>
   <section class="section reveal"><h2>Explore</h2><div class="grid">${explore.map(([i,h,t,d])=>`<a class="card" href="${h}"><div class="icon" aria-hidden="true">${i}</div><h3>${t}</h3><p>${d}</p></a>`).join("")}</div></section>`; };
 V.homeAfter=()=>{ const list=dykList(); let i=Math.floor(Math.random()*Math.max(1,list.length)); const show=()=>{ const x=list[i%list.length]; if(!x) return; $("#dykText").innerHTML=esc(x.t)+(x.p?` ${plink(x.p,"Meet "+x.p.given+" →")}`:""); }; if($("#dykText")){ show(); $("#dykNext").onclick=()=>{i++;show();}; } exhibitThumb($("[data-exhibit-img]")); };
 
 /* ----- fan chart ----- */
 let fanMode=store.get("fanMode","branch");
-V.tree=()=>{ setTitle("Family tree"); if(!D.slots.size) return `<h1>Family tree</h1>${emptyState()}`;
- return `<div class="section-head"><div><h1>The family fan</h1><p class="muted">The four kids sit in the center. Each ring outward is one generation further back. Tap anyone to meet them. Drag to move, pinch or scroll to zoom.</p></div></div>
+V.tree=()=>{ setTitle("Steven and Emmalie's family"); if(!D.slots.size) return `<h1>Steven and Emmalie's family</h1>${emptyState()}`;
+ return `<div class="section-head"><div><h1>Steven and Emmalie's family</h1><p class="muted">The chart is centered on Steven and Emmalie's children. Each ring outward is one generation further back. Tap anyone to meet them. Drag to move, pinch or scroll to zoom.</p></div></div>
  <div class="legend">${["miori","swindler","patterson","thomas"].map(b=>`<span class="chip"><i class="dot-${b}"></i>${BR[b]} side</span>`).join("")}<span class="chip">Faded = less certain</span><span class="chip">? = not found yet</span></div>
  <div class="tree-wrap"><div class="tree-tools"><div class="seg" role="group" aria-label="Color by"><button data-mode="branch">Color by branch</button><button data-mode="confidence">Color by certainty</button></div><div class="seg"><button id="fanReset">Reset view</button></div></div><svg id="fan" role="img" aria-label="Fan chart of ancestors"></svg></div>
  ${D.people.some(portraitOf)?`<section class="section tree-portraits"><h2>Portraits</h2><p class="muted">A small portrait when Family has marked one. The fan chart itself stays text-only so names keep fitting.</p><div class="people-grid">${D.people.filter(portraitOf).map(pcard).join("")}</div></section>`:""}
  <section class="section"><h2>Generation counter</h2><p class="muted">Every generation back, the number of ancestors doubles. Here is how many we have found so far.</p><div id="genCounter"></div></section>`; };
 V.treeAfter=()=>{ if(!$("#fan")) return; drawFan(); $$(".seg button[data-mode]").forEach(b=>{ b.classList.toggle("on",b.dataset.mode===fanMode); b.onclick=()=>{ fanMode=b.dataset.mode; store.set("fanMode",fanMode); $$(".seg button[data-mode]").forEach(x=>x.classList.toggle("on",x.dataset.mode===fanMode)); drawFan(); }; });
-  const mg=maxGen(); const rows=[]; const labels=["the kids","parents","grandparents","great-grandparents"];
-  for(let g=1;g<=mg;g++){ let c=0; for(let n=2**g;n<2**(g+1);n++) if(D.slots.has(n)) c++; const tot=2**g; rows.push(`<div style="margin:.5rem 0"><div style="display:flex;justify-content:space-between;font-size:.9rem"><span>Generation ${g}: ${esc(labels[g]||greats(g-2)+"grandparents")}</span><span class="muted">${c} of ${tot} found</span></div><div style="height:10px;background:var(--card2);border-radius:99px;overflow:hidden"><div style="height:100%;width:${Math.max(2,100*c/tot)}%;background:linear-gradient(90deg,var(--gold),var(--gold2))"></div></div></div>`); }
+  const mg=maxGen(); const rows=[]; const labels=["Steven and Emmalie's children","parents","grandparents","great-grandparents"];
+  for(let g=0;g<=mg;g++){ let c=0,tot=0; if(g===0){ c=D.kids.length; tot=Math.max(c,4); } else { for(let n=2**g;n<2**(g+1);n++) if(D.slots.has(n)) c++; tot=2**g; } rows.push(`<div class="gen-row"><div class="gen-row-head"><span>Generation ${g}: ${esc(labels[g]||greats(g-2)+"grandparents")}</span><span class="muted">${c} of ${tot} found</span></div><div class="gen-bar"><div style="width:${Math.max(2,100*c/tot)}%"></div></div></div>`); }
   $("#genCounter").innerHTML=rows.join(""); };
 const confColor=c=>({confirmed:"#43d17a",probable:"#f2c14e",unproven:"#ef7a7a"}[c]||"#8d98ad");
 /* ----- fan chart: every label is measured and fitted inside its own wedge ----- */
@@ -382,7 +436,7 @@ function drawFan(){
     .attr("tabindex",d=>d.p?0:null).attr("role",d=>d.p?"link":null).attr("aria-label",d=>d.p?`${d.p.name} ${life(d.p)}`:null)
     .on("click",(e,d)=>go(d)).on("keydown",(e,d)=>{ if(e.key==="Enter") go(d); })
     .on("mousemove",(e,d)=>{ tip.hidden=false; tip.style.left=Math.min(innerWidth-300,e.clientX+14)+"px"; tip.style.top=(e.clientY+14)+"px";
-      tip.innerHTML=d.p?`<b>${esc(d.p.name)}</b><br>${esc(life(d.p))}${d.p.birth.place?`<br><span class="muted">Born in ${esc(d.p.birth.place)}</span>`:""}<br>${esc(toKids(d.p))} ${badge(d.p.confidence)}`:`<b>Not found yet</b><br><span class="muted">The ${d.n%2?"mother":"father"} of ${esc(D.slots.get(d.n>>1)?.name||"someone")}. A family mystery to solve!</span>`;
+      tip.innerHTML=d.p?`<b>${esc(d.p.name)}</b><br>${esc(life(d.p))}${d.p.birth.place?`<br><span class="muted">Born in ${esc(d.p.birth.place)}</span>`:""}<br>${badge(d.p.confidence)}`:`<b>Not found yet</b><br><span class="muted">The ${d.n%2?"mother":"father"} of ${esc(D.slots.get(d.n>>1)?.name||"someone")}. A family mystery to solve!</span>`;
       const chain=new Set(); let x=d.n; while(x>=2){chain.add(x); x=x>>1;} nodes.classed("dim",o=>!chain.has(o.n)); })
     .on("mouseleave",()=>{ tip.hidden=true; nodes.classed("dim",false); });
   nodes.append("title").text(d=>d.p?`${d.p.name}${life(d.p)?", "+life(d.p):""}`:"Not found yet");
@@ -417,8 +471,8 @@ V.people=(q)=>{ setTitle("Everyone"); const params=new URLSearchParams(q||"");
  <select id="pc" aria-label="Certainty"><option value="">Any certainty</option><option value="confirmed">Confirmed</option><option value="probable">Probable</option><option value="unproven">Unproven</option></select>
  <select id="ps" aria-label="Sort"><option value="gen">Sort by generation</option><option value="birth">Sort by birth year</option><option value="name">Sort by surname</option></select></div><div class="people-grid" id="plist"></div>`; };
 const portraitOf=p=>(p.photos||[]).find(ph=>ph.role==="portrait")||null;
-const pcard=p=>{ const th=portraitOf(p);
-  return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<img class="pcard-th" src="${esc(th.src)}" alt="" width="56" height="56" loading="lazy">`:""}<div class="pcard-body"><b>${esc(p.name)}</b> ${badge(p.confidence)}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div><div class="meta">${esc(toKids(p))}</div></div></a>`; };
+const pcard=p=>{ const th=portraitOf(p); const rel=toKids(p);
+  return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<img class="pcard-th" src="${esc(th.src)}" alt="" width="56" height="56" loading="lazy">`:""}<div class="pcard-body"><b>${esc(p.name)}</b> ${badge(p.confidence)}${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div></div></a>`; };
 V.peopleAfter=()=>{ const f=()=>{ const q=$("#pf").value.toLowerCase(), b=$("#pb").value, c=$("#pc").value, s=$("#ps").value;
   const l=D.people.filter(p=>(!b||p.branch===b)&&(!c||p.confidence===c)&&(!q||[p.name,p.birth.place,p.death.place,p.nickname,p.maiden].join(" ").toLowerCase().includes(q)));
   l.sort(s==="name"?(a,b)=>a.surname.localeCompare(b.surname)||a.name.localeCompare(b.name):s==="birth"?(a,b)=>(a.birth.year||9999)-(b.birth.year||9999):(a,b)=>(genFromKids(a)??(D.kids.includes(a)?0:99))-(genFromKids(b)??(D.kids.includes(b)?0:99))||(D.slotOf.get(a.id)||1e9)-(D.slotOf.get(b.id)||1e9));
@@ -630,8 +684,11 @@ V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState
 function curve(a,b){ const pts=[]; const mx=(a.lat+b.lat)/2+Math.abs(a.lng-b.lng)*0.12, my=(a.lng+b.lng)/2; for(let i=0;i<=40;i++){ const t=i/40; pts.push([(1-t)*(1-t)*a.lat+2*(1-t)*t*mx+t*t*b.lat,(1-t)*(1-t)*a.lng+2*(1-t)*t*my+t*t*b.lng]); } return pts; }
 
 /* ----- stories ----- */
+const STORY_ALIAS={"grandpa-baptized-dad":"louis-baptizes-steven"};
 V.stories=(id)=>{ setTitle("Stories"); if(!D.stories.length) return `<h1>Family stories</h1>${emptyState()}`;
- if(id){ const s=D.stories.find(x=>x.id===decodeURIComponent(id)); if(s){ setTitle(s.title); return `<p><a href="#/stories">← All stories</a></p><div class="prose" style="max-width:820px">${storyHTML(s,true)}</div>`; } }
+ if(id){ const raw=decodeURIComponent(id); const sid=STORY_ALIAS[raw]||raw;
+  if(sid!==raw&&location.hash!=="#/stories/"+encodeURIComponent(sid)) history.replaceState(null,"","#/stories/"+encodeURIComponent(sid));
+  const s=D.stories.find(x=>x.id===sid); if(s){ setTitle(s.title); return `<p><a href="#/stories">← All stories</a></p><div class="prose" style="max-width:820px">${storyHTML(s,true)}</div>`; } }
  return `<h1>Family stories</h1><p class="muted">Real stories from our records, plus family legends. Each one is tagged by how sure we are.</p>
   <div class="toolbar"><div class="chips" id="stb">${["all","miori","swindler","patterson","thomas"].map(b=>`<button data-b="${b}" class="${b==="all"?"on":""}">${b==="all"?"All":BR[b]}</button>`).join("")}</div></div><div class="story-grid" id="stl"></div>`; };
 V.storiesAfter=()=>{ if(!$("#stl")) return; const draw=b=>{ $("#stl").innerHTML=D.stories.filter(s=>b==="all"||s.branch===b||s.people.some(p=>p.branch===b)).map(s=>storyHTML(s,false)).join("")||emptyState("No stories for this branch yet."); };
@@ -646,15 +703,15 @@ function storyHTML(s,full){ const long=text(s.body).length>480; const body=full?
 /* ----- related ----- */
 V.related=()=>{ setTitle("How we're related"); if(D.people.length<2) return `<h1>How are we related?</h1>${emptyState()}`;
   const opts=D.people.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<option value="${esc(p.id)}">${esc(p.name)}${p.birth.year?` (${p.birth.year})`:""}</option>`).join("");
-  return `<h1>How are we related?</h1><p class="muted">Pick any two people. We will trace the family lines and tell you exactly how they connect.</p>
+  return `<h1>How are we related?</h1><p class="muted">Pick any two people. We will trace the family lines and show how they connect.</p>
   <div class="card"><div class="rel-pick"><label>Person one<br><select id="ra">${opts}</select></label><button class="btn ghost" id="rswap" aria-label="Swap the two people">⇄</button><label>Person two<br><select id="rb">${opts}</select></label></div><div class="rel-result" id="rres" aria-live="polite"></div></div>
   <section class="section"><h2>What do all those words mean?</h2><div class="grid">
-   <div class="card"><h3>Great-grandparents</h3><p>Your grandparents' parents. Add one more "great" for every generation further back. A great-great-grandfather is your grandpa's grandpa!</p></div>
-   <div class="card"><h3>First cousins</h3><p>You share grandparents. Your parent and their parent are brothers or sisters.</p></div>
-   <div class="card"><h3>Second cousins</h3><p>You share great-grandparents. Third cousins share great-great-grandparents, and so on.</p></div>
-   <div class="card"><h3>"Once removed"</h3><p>Removed means one generation apart. Your parent's first cousin is your first cousin once removed.</p></div>
-   <div class="card"><h3>Great-aunts and great-uncles</h3><p>Your grandparents' brothers and sisters. Some families call them grand-aunts and grand-uncles.</p></div>
-   <div class="card"><h3>In-laws</h3><p>People connected by marriage instead of by blood, like your uncle's wife.</p></div></div></section>`; };
+   <div class="card"><h3>Great-grandparents</h3><p>A person's grandparents' parents. Add one more "great" for every generation further back. A great-great-grandfather is a grandparent's grandfather.</p></div>
+   <div class="card"><h3>First cousins</h3><p>First cousins share grandparents. Their parents are siblings.</p></div>
+   <div class="card"><h3>Second cousins</h3><p>Second cousins share great-grandparents. Third cousins share great-great-grandparents, and so on.</p></div>
+   <div class="card"><h3>"Once removed"</h3><p>Removed means one generation apart. A parent's first cousin is a first cousin once removed.</p></div>
+   <div class="card"><h3>Great-aunts and great-uncles</h3><p>A grandparent's brothers and sisters. Some families call them grand-aunts and grand-uncles.</p></div>
+   <div class="card"><h3>In-laws</h3><p>People connected by marriage instead of by blood, like an uncle's wife.</p></div></div></section>`; };
 V.relatedAfter=(q)=>{ const params=new URLSearchParams(q||""); const a=$("#ra"),b=$("#rb"); if(!a) return;
   const mich=D.people.find(p=>/michele/i.test(p.name)&&/miori/i.test(p.name)); const has=v=>v&&D.byId.has(v);
   a.value=has(params.get("a"))?params.get("a"):(D.kids[0]?.id||D.people[0].id);
@@ -668,14 +725,8 @@ V.relatedAfter=(q)=>{ const params=new URLSearchParams(q||""); const a=$("#ra"),
 function stampVisit(p){ const s=store.get("passport",{}); for(const k of ["birth","death","burial"]){ const g=geocode(p[k].place); if(g) s[g.name]=true; } store.set("passport",s); }
 V.play=()=>{ setTitle("Play"); return `<h1>Family games</h1><p class="muted">For explorers of every age.</p>
  <section class="section card"><h2>🎯 Who am I?</h2><div class="quiz" id="quiz"></div></section>
- <section class="section card"><h2>🔢 How many greats?</h2><p class="muted">Pick an ancestor to see how they are related to ${esc(kidsWho())}.</p><select id="gsel" aria-label="Pick an ancestor" style="width:100%"></select><div id="gout" style="margin-top:1rem"></div></section>
- <section class="section card"><h2>🛂 Family passport</h2><p class="muted">Visit people's pages to collect a stamp for every place they were born, died or rest. How many can you collect?</p><div class="passport" id="pass"></div></section>`; };
+ <section class="section card"><h2>🛂 Family passport</h2><p class="muted">Visit people's pages to collect a stamp for every place they were born, died or rest.</p><div class="passport" id="pass"></div></section>`; };
 V.playAfter=()=>{
-  const anc=D.people.filter(p=>D.slotOf.has(p.id)).sort((a,b)=>D.slotOf.get(a.id)-D.slotOf.get(b.id));
-  $("#gsel").innerHTML=anc.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join("");
-  const gs=()=>{ const p=D.byId.get($("#gsel").value); if(!p){ $("#gout").innerHTML=emptyState(); return; } const g=genFromKids(p); const rel=D.kids[0]?relate(p,D.kids[0]):null;
-   $("#gout").innerHTML=`<div class="greats">${esc(p.given)} is your ${esc(rel?.label||"ancestor")}!</div><p>That is <b>${g}</b> generation${g>1?"s":""} back. ${g>=3?`Count the greats: <b>${g-2}</b>. `:""}${p.birth.year?`${esc(p.given)} was born in ${p.birth.year}, about ${new Date().getFullYear()-p.birth.year} years ago. `:""}You have room for ${2**g} ancestors in that generation.</p><p>${plink(p,"Meet "+p.given+" →")}</p>`; };
-  $("#gsel").onchange=gs; gs();
   const all=placeGroups().map(g=>g.name); const got=store.get("passport",{});
   $("#pass").innerHTML=all.length?all.map(n=>`<div class="stamp ${got[n]?"got":""}"><div><b>${got[n]?"✓":"?"}</b>${esc(n)}</div></div>`).join("")+`<p class="score" style="grid-column:1/-1">${all.filter(n=>got[n]).length} of ${all.length} stamps collected</p>`:emptyState();
   let score=store.get("score",0); const pool=D.people.filter(p=>p.birth.year&&!D.kids.includes(p));

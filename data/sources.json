@@ -2830,6 +2830,33 @@
    "detail": "Black-and-white studio portrait of an elderly woman with white hair, a white cardigan, and pearls. The print is not dated and has no place written on it. A date of about the 1990s or early 2000s is inference from her apparent age (born 1923, died 2012; she looks to be in her seventies or eighties). Research copy: artifacts/photo-genevieve-lee-miori-hall-aunt-lee.jpg. Web copy, 375 x 459, JPEG, EXIF stripped, not upscaled: site-content/media/people/genevieve-lee-miori-hall-aunt-lee-459.jpg. \"Oldest sister\" fits the birth order: two older brothers, James Mike (1918) and Reynold (1920); she was the oldest daughter.",
    "urls": [],
    "confidence": "family-provided"
+  },
+  {
+   "id": "S256",
+   "type": "family research",
+   "kind": "family-provided",
+   "title": "Steven Miori, family-provided identifications, 2026-12-04. Two aunts named Marsha are distinct: Marsha (Swindler) Hartman, later Crabtree, Michelle's sister, mother of Susan, Nikki, and CJ Hartman; and Marsha (Miori) Breeden Petter, Louis's sister, mother of Clay and Sean Breeden, wife of Doug Petter. Susan's Allen Dave notice was provided by Steven (see S257). Mr. Breeden's first name and the expansions Charles, Charles James, and Douglas James remain unproven.",
+   "detail": "Sylvan's obituary [S2] names Doug, Clay Breeden, Sean Breeden, and D.J. Petter, but not Mr. Breeden's first name.",
+   "urls": []
+  },
+  {
+   "id": "S257",
+   "type": "obituary",
+   "kind": "record",
+   "title": "Obituary notice for Susan Renee Hartman (31 Dec 1978 - 30 Jan 2025), Allen Dave Funeral Homes, Houston. The published text does not name family members or a place of birth or death, and does not give a cause of death. Identity confirmed by Steven Miori, 2026-12-04 [S256].",
+   "detail": "\"Ms. Susan Renee Hartman, aged 46, passed away on January 30, 2025. The life and legacy of Ms. Susan Renee Hartman will be cherished.\" Viewed 2026-12-04.",
+   "urls": [
+    "https://www.allendave.com/obituaries/susan-hartman",
+    "https://www.allendave.com/obituary/susan-hartman"
+   ]
+  },
+  {
+   "id": "S258",
+   "type": "photograph",
+   "kind": "family-provided",
+   "title": "Five photographs of Louis and Michelle Miori's immediate family, shared by Steven Miori, 2026-12-04, with his identifications.",
+   "detail": "Michelle with her three children, Jennifer, Steven and baby Michael, about 1991 to 1993 (inference). Jennifer, Steven and Michael with Easter baskets, about 1993 or 1994 (inference), and at Christmas, about 1992 or 1993 (inference). Louis and Steven Miori with a snake, about the mid to late 1990s (inference). Louis baptizing Steven at Champion Forest Baptist Church, Houston, 17 December 1995 (probable; camera date stamp 95 12 17 plus Steven's identification). Web copies are EXIF stripped. Originals stay in artifacts/.",
+   "urls": []
   }
  ]
 }
