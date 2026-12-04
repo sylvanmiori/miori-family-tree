@@ -422,6 +422,9 @@ function photoDateLine(ph){
   if(conf==="derived"){
     return `<span class="photo-est">Derived: ${esc(d)}</span>`;
   }
+  if(conf==="probable"){
+    return `<span class="photo-est">Probable: ${esc(d)}</span>`;
+  }
   return `<span class="photo-date">${esc(d)}</span>`;
 }
 function photoFigure(ph, personName, idx){

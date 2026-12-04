@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
  "generated": "2026-12-04",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori. Updated 2026-12-04: Swindler photo round. Family photographs of Edgar Joseph Swindler Sr. (late 1920s) and of E.J.'s family (about the mid-1930s) added as optional photos arrays on person records. Updated 2026-12-04 (later): Swindler photo round 2. Four family photographs of E.J. Swindler Jr. added (S248). The coaching-years portrait is his card thumbnail (role portrait).",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori. Updated 2026-12-04: Swindler photo round. Family photographs of Edgar Joseph Swindler Sr. (late 1920s) and of E.J.'s family (about the mid-1930s) added as optional photos arrays on person records. Updated 2026-12-04 (later): Swindler photo round 2. Four family photographs of E.J. Swindler Jr. added (S248). The coaching-years portrait is his card thumbnail (role portrait). Updated 2026-12-04 (later still): Swindler photo round 2 continued. Wedding, Christmas, car, family-portrait, and aisle photographs added. Steven explicitly OK'd showing living family. Debbie, Ronnie, and Marsha were added as living person records (no birth years in the file). Living set is now 12. Michelle's full birth date (1960-07-09) was already on the site and was left unchanged.",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -279,7 +279,169 @@
     "S0",
     "S1",
     "S34",
-    "S35"
+    "S35",
+    "S248"
+   ],
+   "photos": [
+    {
+     "id": "ej-marilyn-family-portrait",
+     "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
+     "width": 1200,
+     "height": 840,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn with their children Debbie, Ronnie, Marsha and Michelle, about the late 1970s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the late 1970s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven has not said who is sitting where.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-walks-michelle-down-aisle",
+     "src": "media/people/ej-walks-michelle-down-aisle-1200.jpg",
+     "width": 792,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": null,
+     "dateConfidence": null,
+     "dateNote": "The wedding date and place are not yet in the research file.",
+     "role": "wedding",
+     "added": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "debbie-swindler",
+   "name": "Debra \"Debbie\" Swindler",
+   "knownAs": "Debbie",
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "ej-swindler",
+   "motherId": "marilyn-dulin",
+   "generation": 3,
+   "ahnentafel": null,
+   "relationToKids": "great-aunt",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Debbie, the oldest child of E.J. and Marilyn Swindler. Aunt of Steven.",
+   "notes": null,
+   "sources": [
+    "S34",
+    "S35",
+    "S248"
+   ],
+   "photos": [
+    {
+     "id": "ej-marilyn-family-portrait",
+     "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
+     "width": 1200,
+     "height": 840,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn with their children Debbie, Ronnie, Marsha and Michelle, about the late 1970s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the late 1970s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven has not said who is sitting where.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "ronnie-swindler",
+   "name": "Ron \"Ronnie\" Swindler",
+   "knownAs": "Ronnie",
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "ej-swindler",
+   "motherId": "marilyn-dulin",
+   "generation": 3,
+   "ahnentafel": null,
+   "relationToKids": "great-uncle",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Ronnie, son of E.J. and Marilyn Swindler. Uncle of Steven.",
+   "notes": null,
+   "sources": [
+    "S34",
+    "S35",
+    "S248"
+   ],
+   "photos": [
+    {
+     "id": "ej-marilyn-family-portrait",
+     "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
+     "width": 1200,
+     "height": 840,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn with their children Debbie, Ronnie, Marsha and Michelle, about the late 1970s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the late 1970s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven has not said who is sitting where.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "marsha-crabtree",
+   "name": "Marsha (Swindler) Crabtree",
+   "knownAs": "Marsha",
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "ej-swindler",
+   "motherId": "marilyn-dulin",
+   "generation": 3,
+   "ahnentafel": null,
+   "relationToKids": "great-aunt",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Marsha, daughter of E.J. and Marilyn Swindler. Aunt of Steven.",
+   "notes": null,
+   "sources": [
+    "S34",
+    "S35",
+    "S248"
+   ],
+   "photos": [
+    {
+     "id": "ej-marilyn-family-portrait",
+     "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
+     "width": 1200,
+     "height": 840,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn with their children Debbie, Ronnie, Marsha and Michelle, about the late 1970s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the late 1970s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven has not said who is sitting where.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
    ]
   },
   {
@@ -496,6 +658,36 @@
      "added": "2026-12-04"
     },
     {
+     "id": "ej-marilyn-wedding",
+     "src": "media/people/ej-marilyn-wedding-1200.jpg",
+     "width": 884,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn on their wedding day, San Antonio, 1952.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "1952",
+     "dateConfidence": "probable",
+     "dateNote": "matches the 1952 marriage in E.J.'s obituary [S34]",
+     "role": "wedding",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-marilyn-car",
+     "src": "media/people/ej-marilyn-car-1200.jpg",
+     "width": 1200,
+     "height": 822,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn smiling from the back seat of a car, likely leaving their wedding in 1952.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "1952",
+     "dateConfidence": "inference",
+     "dateNote": "The print is not dated. It appears to be the couple leaving their wedding. The driver and the woman in the front seat are not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
      "id": "ej-jr-coaching-years",
      "src": "media/people/ej-jr-coaching-years-1200.jpg",
      "width": 894,
@@ -507,6 +699,35 @@
      "date": "about the 1970s",
      "dateConfidence": "inference",
      "role": "portrait",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-marilyn-family-portrait",
+     "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
+     "width": 1200,
+     "height": 840,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn with their children Debbie, Ronnie, Marsha and Michelle, about the late 1970s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the late 1970s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven has not said who is sitting where.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-marilyn-christmas",
+     "src": "media/people/ej-marilyn-christmas-1200.jpg",
+     "width": 815,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn at Christmas, about the early 1980s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the early 1980s",
+     "dateConfidence": "inference",
+     "role": "family",
      "added": "2026-12-04"
     },
     {
@@ -522,6 +743,21 @@
      "dateConfidence": "derived",
      "dateNote": "His 90th birthday was 26 Jul 2019, derived from his birth date. The party itself may have been on another day in 2019. The young portrait on the left is not separately dated.",
      "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-walks-michelle-down-aisle",
+     "src": "media/people/ej-walks-michelle-down-aisle-1200.jpg",
+     "width": 792,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": null,
+     "dateConfidence": null,
+     "dateNote": "The wedding date and place are not yet in the research file.",
+     "role": "wedding",
      "added": "2026-12-04"
     }
    ]
@@ -557,7 +793,84 @@
     "S35",
     "S36",
     "S105",
-    "S106"
+    "S106",
+    "S248"
+   ],
+   "photos": [
+    {
+     "id": "ej-marilyn-wedding",
+     "src": "media/people/ej-marilyn-wedding-1200.jpg",
+     "width": 884,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn on their wedding day, San Antonio, 1952.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "1952",
+     "dateConfidence": "probable",
+     "dateNote": "matches the 1952 marriage in E.J.'s obituary [S34]",
+     "role": "wedding",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-marilyn-car",
+     "src": "media/people/ej-marilyn-car-1200.jpg",
+     "width": 1200,
+     "height": 822,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn smiling from the back seat of a car, likely leaving their wedding in 1952.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "1952",
+     "dateConfidence": "inference",
+     "dateNote": "The print is not dated. It appears to be the couple leaving their wedding. The driver and the woman in the front seat are not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-marilyn-family-portrait",
+     "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
+     "width": 1200,
+     "height": 840,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn with their children Debbie, Ronnie, Marsha and Michelle, about the late 1970s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the late 1970s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven has not said who is sitting where.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-marilyn-christmas",
+     "src": "media/people/ej-marilyn-christmas-1200.jpg",
+     "width": 815,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. and Marilyn at Christmas, about the early 1980s.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": "about the early 1980s",
+     "dateConfidence": "inference",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-walks-michelle-down-aisle",
+     "src": "media/people/ej-walks-michelle-down-aisle-1200.jpg",
+     "width": 792,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "E.J. walking his daughter Michelle down the aisle on her wedding day.",
+     "credit": "family-provided",
+     "source": "S248",
+     "date": null,
+     "dateConfidence": null,
+     "dateNote": "The wedding date and place are not yet in the research file.",
+     "role": "wedding",
+     "added": "2026-12-04"
+    }
    ]
   },
   {
