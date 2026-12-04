@@ -2819,3 +2819,9 @@ blockquote.quote cite {
 /* person context photos (role "context") */
 .context-fig .photo-open { margin: 0 auto; }
 .context-fig img { width: 100%; height: auto; }
+
+/* update note (version.json mismatch) */
+.update-note { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); z-index: 60; display: flex; align-items: center; gap: 0.25rem; max-width: calc(100vw - 2rem); background: var(--card); border: 1px solid var(--line); color: var(--text); font: 500 0.8rem/1.3 var(--sans); box-shadow: 0 6px 24px rgba(0,0,0,.45); }
+.update-note button { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 0.6rem 0.8rem; }
+.update-note-go:hover { color: var(--accent, #d4af72); }
+.update-note-x { color: var(--muted); border-left: 1px solid var(--line) !important; }

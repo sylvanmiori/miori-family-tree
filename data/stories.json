@@ -35,7 +35,45 @@
     "S209",
     "S245"
    ],
-   "link": "michele-1903/"
+   "link": "michele-1903/",
+   "images": [
+    {
+     "id": "lake-loppio-mori-railway-1200",
+     "src": "media/history/lake-loppio-mori-railway-1200.jpg",
+     "width": 1200,
+     "height": 879,
+     "caption": "Background, not the Mioris. Lake Loppio, just west of Mori, with a train of the Mori-Arco-Riva railway, photographed in the 1890s. This is the countryside Michele's family knew.",
+     "credit": "Photoglob Zurich photochrom; Library of Congress",
+     "source": "https://commons.wikimedia.org/wiki/File:Lake_Loppio_Garda_Lake_of_Italy.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "about 1890 to 1900"
+    },
+    {
+     "id": "la-bretagne-1900-1915-1200",
+     "src": "media/history/la-bretagne-1900-1915-1200.jpg",
+     "width": 1200,
+     "height": 931,
+     "caption": "Background, not Michele's voyage. La Bretagne, the French steamship Michele sailed on in 1903, as she looked in those years.",
+     "credit": "Detroit Publishing Co.; Library of Congress",
+     "source": "https://commons.wikimedia.org/wiki/File:SS_La_Bretagne,_1900%E2%80%931915.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "between 1900 and 1915"
+    },
+    {
+     "id": "ellis-island-1903-1200",
+     "src": "media/history/ellis-island-1903-1200.jpg",
+     "width": 1200,
+     "height": 745,
+     "caption": "Background. Ellis Island across New York Harbor about 1903, the year Michele landed there.",
+     "credit": "Library of Congress",
+     "source": "https://commons.wikimedia.org/wiki/File:Ellis_Island,_New_York_Harbor_LCCN2004680468.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "about 1903"
+    }
+   ]
   },
   {
    "id": "sylvan-vampire",
@@ -77,6 +115,44 @@
    "sources": [
     "S34",
     "S35"
+   ],
+   "images": [
+    {
+     "id": "ej-marilyn-wedding-1200",
+     "src": "media/people/ej-marilyn-wedding-1200.jpg",
+     "width": 884,
+     "height": 1200,
+     "caption": "E.J. and Marilyn on their wedding day, 1952.",
+     "credit": "family-provided",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1952"
+    },
+    {
+     "id": "ej-jr-coaching-years-1200",
+     "src": "media/people/ej-jr-coaching-years-1200.jpg",
+     "width": 894,
+     "height": 1200,
+     "caption": "E.J. during his coaching years, about the 1970s.",
+     "credit": "family-provided",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about the 1970s"
+    },
+    {
+     "id": "ej-track-victory-960",
+     "src": "media/people/ej-track-victory-960.jpg",
+     "width": 960,
+     "height": 636,
+     "caption": "E.J. (center, in the white hat) holding up a team trophy with his track athletes, about the late 1970s to early 1980s.",
+     "credit": "family-provided",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about the late 1970s to early 1980s"
+    }
    ]
   },
   {
@@ -116,6 +192,20 @@
     "S50",
     "S55",
     "S113"
+   ],
+   "images": [
+    {
+     "id": "ej-family-078-1200",
+     "src": "media/people/ej-family-078-1200.jpg",
+     "width": 1200,
+     "height": 900,
+     "caption": "Arthur and Juanita's daughter Edwina with her family, about the mid-1930s. From top to bottom: Edgar, Edwina, Dot, Jerry and E.J. Names from the note on the back. No photo of Arthur or Juanita is known yet.",
+     "credit": "family-provided",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1935 to 1938"
+    }
    ]
   },
   {
@@ -161,6 +251,20 @@
     "S77",
     "S78",
     "S261"
+   ],
+   "images": [
+    {
+     "id": "patterson-extended-family-nick-cora-897",
+     "src": "media/people/patterson-extended-family-nick-cora-897.jpg",
+     "width": 897,
+     "height": 605,
+     "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
+     "credit": "family-provided",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 2004 to 2006"
+    }
    ]
   },
   {
@@ -184,6 +288,20 @@
     "S94",
     "S103",
     "S78"
+   ],
+   "images": [
+    {
+     "id": "patterson-extended-family-nick-cora-897",
+     "src": "media/people/patterson-extended-family-nick-cora-897.jpg",
+     "width": 897,
+     "height": 605,
+     "caption": "Cora Bauer Patterson, seated in the center beside Nick, with their family, about 2004 to 2006. Cora grew up in the Germantown community.",
+     "credit": "family-provided",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 2004 to 2006"
+    }
    ]
   },
   {
@@ -217,6 +335,44 @@
    ],
    "sources": [
     "S101"
+   ],
+   "images": [
+    {
+     "id": "coney-weston-st-mary-font",
+     "src": "media/history/coney-weston-st-mary-font.jpg",
+     "width": 622,
+     "height": 1000,
+     "caption": "The 14th-century font at St Mary's, Coney Weston. It was already old when Stephen Gates, recorded as Eustace's son, was baptized in this parish on 26 December 1597. Whether he was baptized at this font is not recorded, and our family's link is unproven. Modern photograph.",
+     "credit": "John Salmon, Geograph Britain and Ireland, CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:St_Mary,_Coney_Weston_-_Font_-_geograph.org.uk_-_2980595.jpg",
+     "license": "CC BY-SA 2.0",
+     "scope": "background",
+     "date": "2012-06-05"
+    },
+    {
+     "id": "saxton-suffolk-map-1575",
+     "src": "media/history/saxton-suffolk-map-1575.jpg",
+     "width": 1600,
+     "height": 1193,
+     "caption": "Christopher Saxton's map of Suffolk, printed in 1575, when Eustace Gates was a child. A period map of the county, not a family record.",
+     "credit": "Christopher Saxton (1575); UCLA Library scan, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Saxton%27s_Map_of_Suffolk_1575.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1575"
+    },
+    {
+     "id": "hingham-st-andrew-church",
+     "src": "media/history/hingham-st-andrew-church.jpg",
+     "width": 640,
+     "height": 480,
+     "caption": "St Andrew's Church, Hingham, Norfolk, built 1319 to 1359. Stephen Gates's group left from Hingham in 1638 on the Diligent, which reached Boston on 10 August 1638. Our family's link is unproven. Modern photograph.",
+     "credit": "Evelyn Simak, Geograph Britain and Ireland, CC BY-SA 2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:St_Andrew%27s_Church,_Hingham,_Norfolk,_from_the_southeast.jpg",
+     "license": "CC BY-SA 2.0",
+     "scope": "background",
+     "date": "2008-02-25"
+    }
    ]
   },
   {
@@ -357,14 +513,29 @@
     "louis",
     "steven"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "paragraphs": [
-    "On 17 December 1995, Louis Miori baptized his son Steven at Champion Forest Baptist Church in Houston. A date stamp on the photograph still reads 95 12 17. (S258)"
+    "On 17 December 1995, Louis Miori baptized his son Steven at Champion Forest Baptist Church in Houston. A date stamp on the photograph still reads 95 12 17. (S258, S304)"
    ],
    "sources": [
-    "S258"
+    "S258",
+    "S304"
    ],
-   "link": null
+   "link": null,
+   "images": [
+    {
+     "id": "louis-baptizes-steven-1995-12-17",
+     "src": "media/people/louis-baptizes-steven-1995-12-17-1600.jpg",
+     "width": 1600,
+     "height": 1127,
+     "caption": "Louis Miori baptizes his son Steven at Champion Forest Baptist Church, Houston, 17 December 1995. The print's date stamp reads 95 12 17.",
+     "credit": "Miori family photograph",
+     "source": null,
+     "license": "Family photograph, shared by Steven Miori",
+     "scope": "family",
+     "date": "1995-12-17"
+    }
+   ]
   }
  ]
 }

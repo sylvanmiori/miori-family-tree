@@ -70,7 +70,7 @@ function normPhotos(p){
 }
 function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope)}; }); }
 function storyImageItem(ph){ return {src:ph.src,id:ph.id,width:ph.width,height:ph.height,caption:ph.caption||"",alt:ph.caption||"Historical photograph",credit:ph.credit||"",extSource:ph.source||"",license:ph.license||"",dateHTML:"",dateNote:"",source:"",people:[]}; }
-function storyCreditHTML(ph){ return `<span class="photo-credit">${/^https?:\/\//i.test(ph.source||ph.extSource||"")?`<a class="story-img-credit" href="${esc(ph.source||ph.extSource)}" rel="noopener" target="_blank">${esc(ph.credit)}</a>`:esc(ph.credit)}</span>${ph.license?` <span class="story-img-license">${esc(ph.license)}</span>`:""}`; }
+function storyCreditHTML(ph){ return `<span class="photo-credit">${/^https?:\/\//i.test(ph.source||ph.extSource||"")?`<a class="story-img-credit" href="${esc(ph.source||ph.extSource)}" rel="noopener" target="_blank">${esc(photoCredit(ph))}</a>`:esc(photoCredit(ph))}</span>${ph.license?` <span class="story-img-license">${esc(ph.license)}</span>`:""}`; }
 function storyGalleryHTML(s){ if(!s.images||!s.images.length) return "";
   return `<section class="story-gallery" data-gallery="story" aria-label="Historical photographs">${s.images.map((ph,i)=>{ const alt=ph.caption||"Historical photograph"; const ar=(ph.width&&ph.height)?`aspect-ratio:${ph.width}/${ph.height};`:"";
     return `<figure class="story-fig"><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
@@ -1122,7 +1122,7 @@ V.map=()=>{ setTitle("Atlas of Places"); return `<header class="page-header"><sp
  <div class="legend">${["miori","swindler","patterson","thomas"].map(b=>`<span class="chip"><i class="dot-${b}"></i>${BR[b]}</span>`).join("")}<span class="chip"><i style="background:${BRCOL.center}"></i>Michele's 1903 route (overland leg inferred)</span><button type="button" class="btn ghost" id="mapPlay" style="padding:.4rem .9rem">Play Migration Arcs</button></div><div id="map" role="region" aria-label="Map of family places"></div>
  <section class="section"><span class="eyebrow">Gazetteer</span><h2>Recorded Locations</h2><div class="place-list" id="plc"></div></section>`; };
 V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState("The map library could not load."); return; } const groups=placeGroups(); const m=L.map("map",{worldCopyJump:true}).setView([38,-40],3);
-  fetch("assets/land-110m.geojson").then(r=>r.json()).then(g=>{ m.createPane("land"); m.getPane("land").style.zIndex=150; L.geoJSON(g,{pane:"land",interactive:false,style:{color:"#3c362c",weight:.6,fillColor:"#1e1b16",fillOpacity:1}}).addTo(m); }).catch(()=>{});
+  fetch("assets/land-110m.geojson?v=849110c35f").then(r=>r.json()).then(g=>{ m.createPane("land"); m.getPane("land").style.zIndex=150; L.geoJSON(g,{pane:"land",interactive:false,style:{color:"#3c362c",weight:.6,fillColor:"#1e1b16",fillOpacity:1}}).addTo(m); }).catch(()=>{});
   setTimeout(()=>m.invalidateSize(),60); setTimeout(()=>m.invalidateSize(),600); if("ResizeObserver" in window) new ResizeObserver(()=>m.invalidateSize()).observe($("#map"));
   L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",{attribution:"Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors · Land outline: Natural Earth",maxZoom:16,crossOrigin:true}).addTo(m);
   L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,pane:"overlayPane",opacity:.8}).addTo(m);
@@ -1373,5 +1373,16 @@ $("#searchInput").addEventListener("input",e=>renderSearch(e.target.value));
 $(".navtoggle").onclick=()=>{ const n=$("#nav"); n.classList.toggle("open"); $(".navtoggle").setAttribute("aria-expanded",n.classList.contains("open")); };
 document.addEventListener("click",e=>{ const n=$("#nav"); if(n&&n.classList.contains("open")&&!e.target.closest(".topbar")) closeNav(); });
 window.addEventListener("hashchange",route);
+/* ----- update check: version.json vs the build stamped into index.html (tools/stamp.py) ----- */
+(function updateCheck(){
+  const meta=document.querySelector('meta[name="site-build"]'); const mine=meta&&meta.content; if(!mine) return;
+  let last=0, shown=false;
+  const show=()=>{ if(shown) return; shown=true; const n=document.createElement("div"); n.className="update-note"; n.setAttribute("role","status");
+    n.innerHTML='<button type="button" class="update-note-go">Updated, tap to refresh</button><button type="button" class="update-note-x" aria-label="Dismiss">&times;</button>';
+    n.querySelector(".update-note-go").onclick=()=>location.reload(); n.querySelector(".update-note-x").onclick=()=>n.remove(); document.body.appendChild(n); };
+  const check=()=>{ const now=Date.now(); if(shown||now-last<300000) return; last=now;
+    fetch("version.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{ if(v&&v.build&&v.build!==mine) show(); }).catch(()=>{}); };
+  check(); document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") check(); }); window.addEventListener("focus",check);
+})();
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family archive."); });
 })();

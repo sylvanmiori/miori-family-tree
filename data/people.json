@@ -5620,7 +5620,7 @@
     "place": "County Antrim, Ireland"
    },
    "death": {
-    "date": "1790",
+    "date": "c. 1790",
     "place": "Sevier Co., Tennessee"
    },
    "fatherId": null,
@@ -5633,10 +5633,66 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Came as a toddler with Scots-Irish settlers to Boston and grew up in Londonderry, New Hampshire, before moving to Pennsylvania and then the Tennessee frontier (Fort Wear).",
+   "bio": "Came as a toddler with Scots-Irish settlers to Boston and grew up in Londonderry, New Hampshire, before moving to Pennsylvania and then the Tennessee frontier in Sevier County, where local histories say his son Col. Samuel Wear built Fort Wear about 1781 to 1783. The link between Robert and Col. Samuel Wear is unproven.",
    "notes": null,
    "sources": [
-    "S98"
+    "S98",
+    "S302",
+    "S303"
+   ],
+   "photos": [
+    {
+     "id": "tennessee-government-map-1795",
+     "src": "media/history/tennessee-government-map-1795.jpg",
+     "width": 1600,
+     "height": 964,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "Tennessee as mapped in 1795, about the time Robert Wear is said to have died in Sevier County. A period map, not a family record. Our family's link to Robert Wear is unproven.",
+     "credit": "John Reid, from surveys by Daniel Smith (1795); Library of Congress, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:A_map_of_the_Tennessee_government,_formerly_part_of_North_Carolina._LOC_99446175.jpg",
+     "license": "Public domain",
+     "date": "1795"
+    },
+    {
+     "id": "samuel-wear-monument-pigeon-forge",
+     "src": "media/history/samuel-wear-monument-pigeon-forge.jpg",
+     "width": 403,
+     "height": 505,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "Monument to Col. Samuel Wear (1753 to 1817), builder of Fort Wear, at Fort Wear Cemetery, Pigeon Forge. Some sources call him Robert's son; this is unproven, as is our family's link to Robert. Modern photograph.",
+     "credit": "Brian Stansberry, CC BY 2.5",
+     "source": "https://commons.wikimedia.org/wiki/File:Wearmonument2.jpg",
+     "license": "CC BY 2.5",
+     "date": "2007-07-02"
+    },
+    {
+     "id": "fort-marr-blockhouse-comparable",
+     "src": "media/history/fort-marr-blockhouse-comparable.jpg",
+     "width": 1600,
+     "height": 1202,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "A surviving Tennessee log blockhouse (Fort Marr, about 1814), shown for comparison only. It is not Fort Wear, which no known picture shows.",
+     "credit": "Wikimedia user JFLO217, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Fort_Marr.JPG",
+     "license": "Public domain",
+     "date": "2008"
+    },
+    {
+     "id": "wears-valley-cove-mountain",
+     "src": "media/history/wears-valley-cove-mountain.jpg",
+     "width": 1600,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "Wears Valley, named for Col. Samuel Wear by about 1900. Modern photograph.",
+     "credit": "Brian Stansberry, CC BY 3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Wears-valley-cove-mtn-tn3.jpg",
+     "license": "CC BY 3.0",
+     "date": "2009-10-10"
+    }
    ]
   },
   {

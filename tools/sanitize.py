@@ -248,7 +248,44 @@ def publish_story_images():
     stories = data if isinstance(data, list) else data.get("stories", [])
     items = [(f"story {s.get('id','?')} image {ph.get('id', i) if isinstance(ph, dict) else i}", ph)
              for s in stories for i, ph in enumerate(s.get("images") or [])]
-    publish_history_images(items, "story images")
+    fam = [(l, ph) for l, ph in items if isinstance(ph, dict) and str(ph.get("scope") or "").lower() == "family"]
+    publish_history_images([x for x in items if x not in fam], "story images")
+    validate_family_story_images(fam)
+
+
+def validate_family_story_images(items):
+    """Story images with scope "family": no source link needed, but only if the file is an already-published,
+    metadata-clean people photo in media/people/ (listed in people.json photos[]). Nothing is copied here."""
+    from PIL import Image
+    pp = os.path.join(DST, "data", "people.json")
+    data = json.load(open(pp, encoding="utf-8")) if os.path.isfile(pp) else []
+    people = data if isinstance(data, list) else data.get("people", [])
+    published = {str(ph.get("src") or "").lstrip("/") for p in people for ph in (p.get("photos") or [])
+                 if isinstance(ph, dict) and str(ph.get("role") or "").lower() != "context"}
+    errors = []
+    for label, ph in items:
+        src = str(ph.get("src") or "").strip().replace("\\", "/").lstrip("/")
+        for k in ("caption", "credit"):
+            if not str(ph.get(k) or "").strip():
+                errors.append(f"{label} is missing {k}")
+        if "artifacts" in src.split("/") or not src.startswith("media/people/") or "/../" in f"/{src}/" or src.count("/") != 2:
+            errors.append(f"{label} family-scope src must be media/people/<file>: {src}"); continue
+        if src not in published:
+            errors.append(f"{label} is not an already-published people photo: {src}"); continue
+        fp = os.path.join(DST, src)
+        if not os.path.isfile(fp):
+            errors.append(f"{label} file missing in published media/people/: {src}"); continue
+        with Image.open(fp) as im:
+            w, h = im.size
+        if (ph.get("width"), ph.get("height")) != (w, h):
+            errors.append(f"{label} width/height {ph.get('width')}x{ph.get('height')} != file {w}x{h}")
+        if jpeg_has_metadata(fp):
+            errors.append(f"{label} published file still has metadata: {src}")
+    if errors:
+        for e in errors:
+            print("ERROR family story images:", e)
+        raise SystemExit("family story images build failed: " + "; ".join(errors))
+    print("family story images validated:", len(items))
 
 
 def publish_context_photos():
