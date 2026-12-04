@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
  "generated": "2026-12-03",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Rebecca's link to Robert and Pauline is probable.",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates.",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -371,8 +371,8 @@
    "line": "thomas",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
-   "bio": "Mom's mom, from Alabama. Her parents were Robert Houston Thomas, a World War II Army veteran, and Pearl Pauline Reach of Vance, Alabama. A public record that names Rebecca as their daughter has not yet been found, so that last link is still marked probable.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mom's mom, from Alabama. Her parents were Robert Houston Thomas, a World War II Army veteran, and Pearl Pauline Reach of Vance, Alabama. Her mother's 2019 obituary names her as a daughter.",
    "notes": null,
    "sources": [
     "S0",
@@ -381,7 +381,8 @@
     "S143",
     "S144",
     "S155",
-    "S156"
+    "S156",
+    "S164"
    ]
   },
   {
@@ -1391,14 +1392,15 @@
    "line": "dulin",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "A country doctor. Buried at Olivia Cemetery.",
+   "parentLinkConfidence": "probable",
+   "bio": "A country doctor. Buried at Olivia Cemetery. The 1860 Rusk County census shows a one-year-old Robert in the Dulin household of Daniel and Dorcas, which fits his birth in late 1859.",
    "notes": null,
    "sources": [
     "S57",
     "S60",
     "S64",
-    "S104"
+    "S104",
+    "S175"
    ]
   },
   {
@@ -2063,7 +2065,8 @@
    "notes": null,
    "sources": [
     "S41",
-    "S42"
+    "S42",
+    "S176"
    ]
   },
   {
@@ -2116,12 +2119,16 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Ella's father. Her death certificate gives only his surname, Carter. A Granville Carter has been suggested, but nothing proves it.",
+   "bio": "Ella's father. Her death certificate gives only his surname, Carter. A Granville Carter has been suggested, but the records point away from him: in 1860 he was a married merchant living in Erath County. Ella's aunt Emily Wornell did marry into his family (to his son Hamilton) in 1858, so the Carters and Wornells knew each other. Nothing yet names Ella's father.",
    "notes": "First name unknown.",
    "sources": [
     "S110",
     "S111",
-    "S41"
+    "S41",
+    "S170",
+    "S171",
+    "S172",
+    "S173"
    ]
   },
   {
@@ -2155,7 +2162,8 @@
     "S110",
     "S117",
     "S118",
-    "S120"
+    "S120",
+    "S174"
    ]
   },
   {
@@ -2266,14 +2274,15 @@
    "side": "swindler",
    "line": "dulin",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "His government headstone marks Confederate service in Co. H, 19th Texas Infantry. His link to Dr. Robert Duff Dulin is not proven.",
+   "bio": "His government headstone marks Confederate service in Co. H, 19th Texas Infantry. The 1860 Rusk County census lists a farmer named Daniel Dulin, age 37 and born in South Carolina, with a wife Dorcas and a one-year-old Robert. The match to Dr. Robert Duff Dulin is probable, not yet confirmed by a record that names them as father and son.",
    "notes": null,
    "sources": [
     "S60",
     "S62",
-    "S64"
+    "S64",
+    "S175"
    ]
   },
   {
@@ -2294,11 +2303,12 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "From Find a Grave links only.",
+   "bio": "She appears in the 1860 Rusk County census as Dorcas, age 27, born in South Carolina. Her maiden name, McCall, comes from a family tree only.",
    "notes": null,
    "sources": [
     "S63",
-    "S64"
+    "S64",
+    "S175"
    ]
   },
   {
@@ -2852,10 +2862,12 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "From a compiled family tree. Married in Pointe Coupee Parish in 1815.",
+   "bio": "A planter in West Baton Rouge, Louisiana, according to a compiled family tree and a newspaper death index entry for 4 February 1828. Married in Pointe Coupee Parish in 1815. That he was the father of James Dorsey Swindler comes from the compiled tree only.",
    "notes": null,
    "sources": [
-    "S41"
+    "S41",
+    "S176",
+    "S178"
    ]
   },
   {
@@ -2882,11 +2894,13 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "From a compiled family tree.",
+   "bio": "From a compiled family tree, which names her father as Dr. Michel Mahier, a French doctor who laid out the town of St. Michel, the first settlement on the site of Port Allen, Louisiana. The doctor is documented by the West Baton Rouge Museum. That Elizabeth was his daughter is the tree's claim only.",
    "notes": null,
    "sources": [
     "S41",
-    "S1"
+    "S1",
+    "S176",
+    "S179"
    ]
   },
   {
@@ -2979,7 +2993,8 @@
    "notes": null,
    "sources": [
     "S47",
-    "S41"
+    "S41",
+    "S174"
    ]
   },
   {
@@ -3010,7 +3025,8 @@
    "notes": null,
    "sources": [
     "S47",
-    "S41"
+    "S41",
+    "S174"
    ]
   },
   {
@@ -3998,14 +4014,14 @@
    "knownAs": "Pauline",
    "death": {
     "date": "2019-06-17",
-    "place": "Alabama",
-    "note": "Date from her gravestone. An Ancestry tree said 2017, which is wrong."
+    "place": "Tuscaloosa, Alabama",
+    "note": "Date from her gravestone and her obituary. An Ancestry tree said 2017, which is wrong."
    },
    "notes": null,
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Mom's grandma, and the kids' great-grandma. She grew up in the Reach family of Vance, Alabama, and married Robert Thomas in 1947. Her stone gives her name as Pearl Pauline Reach Thomas.",
+   "bio": "Mom's grandma, and the kids' great-grandma. She grew up in the Reach family of Vance, Alabama, and married Robert Thomas in 1947. Her obituary says she was a faithful prayer warrior who hoped everyone would know Jesus. Her stone gives her name as Pearl Pauline Reach Thomas.",
    "id": "pearl-pauline-reach",
    "name": "Pearl Pauline (Reach) Thomas",
    "sex": "F",
@@ -4023,6 +4039,7 @@
    "line": "reach",
    "confidence": "confirmed",
    "sources": [
+    "S164",
     "S144",
     "S157",
     "S158",
@@ -4204,8 +4221,8 @@
   {
    "knownAs": null,
    "death": {
-    "date": "1908",
-    "place": null
+    "date": "1908-07-12",
+    "place": "Bibb Co., Alabama"
    },
    "notes": null,
    "living": false,
@@ -4216,8 +4233,9 @@
    "name": "Pearl (Stewart) Reach",
    "sex": "F",
    "birth": {
-    "date": "1881",
-    "place": null
+    "date": "1882-03-17",
+    "place": null,
+    "note": "Cemetery transcription says 17 Mar 1882; Find a Grave says 1881."
    },
    "fatherId": null,
    "motherId": null,
@@ -4229,24 +4247,28 @@
    "confidence": "probable",
    "sources": [
     "S149",
-    "S162"
+    "S162",
+    "S166"
    ]
   },
   {
    "knownAs": null,
-   "death": null,
+   "death": {
+    "date": "1923-01-14",
+    "place": "Bibb Co., Alabama",
+    "note": "From a transcription of the shared stone at Ada Chapel Cemetery."
+   },
    "notes": null,
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
-   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama. A link to the earlier Bibb County Reach family has not been proven.",
+   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama. He and Fereba share a stone at Ada Chapel Cemetery in Bibb County. His own parents have not been found.",
    "id": "jerry-reach",
-   "name": "Jerry Reach",
+   "name": "Jerry M. Reach",
    "sex": "M",
    "birth": {
-    "date": "1851",
-    "place": "Alabama",
-    "note": "About 1851; he was 49 in the 1900 census."
+    "date": "1851-01-16",
+    "place": "Alabama"
    },
    "fatherId": null,
    "motherId": null,
@@ -4257,24 +4279,28 @@
    "line": "reach",
    "confidence": "probable",
    "sources": [
-    "S160"
+    "S160",
+    "S166"
    ]
   },
   {
    "knownAs": null,
-   "death": null,
+   "death": {
+    "date": "1938-04-03",
+    "place": "Bibb Co., Alabama",
+    "note": "From a transcription of the shared stone."
+   },
    "notes": null,
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
-   "bio": "Osco's mother. A death index is reported to list her as Ferbia Hubbard, but that record has not been viewed.",
+   "bio": "Osco's mother. A death index is reported to list her as Ferbia Hubbard, so Hubbard may be her family name, but that record has not been viewed.",
    "id": "fereba-reach",
    "name": "Fereba C. Reach",
    "sex": "F",
    "birth": {
-    "date": "1851",
-    "place": "Alabama",
-    "note": "About 1851; she was 49 in the 1900 census."
+    "date": "1851-03-10",
+    "place": "Alabama"
    },
    "fatherId": null,
    "motherId": null,
@@ -4286,7 +4312,8 @@
    "confidence": "probable",
    "sources": [
     "S160",
-    "S161"
+    "S161",
+    "S166"
    ]
   }
  ]

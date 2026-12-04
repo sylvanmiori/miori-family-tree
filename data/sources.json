@@ -1944,6 +1944,128 @@
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:MKWZ-X3C"
    ]
+  },
+  {
+   "id": "S164",
+   "type": "obituary",
+   "kind": "record",
+   "title": "Obituary of Pauline Thomas (1927-2019), Tuscaloosa Memorial Park and Chapel. Names her parents, husband, sister and two daughters.",
+   "detail": null,
+   "urls": [
+    "https://www.tuscaloosamemorial.com/obituaries/Pauline-Thomas?obId=32146607"
+   ]
+  },
+  {
+   "id": "S166",
+   "type": "cemetery transcription",
+   "kind": "record",
+   "title": "Ada Chapel Bible Methodist (George J. Stewart) Cemetery, Bibb Co., AL, tombstone transcription (AlGenWeb). Reach and Stewart graves, with the dates for Jerry, Fereba, Osco and Pearl.",
+   "detail": null,
+   "urls": [
+    "https://www.algenweb.org/bibb/cemeteries/adachapelcem.html"
+   ]
+  },
+  {
+   "id": "S167",
+   "type": "family tree compilation",
+   "kind": "secondary",
+   "title": "Steele family page, Bibb County ALGenWeb First Families: Mary Caffee married Osco Reach in 1909.",
+   "detail": null,
+   "urls": [
+    "https://algenweb.org/bibb/firstfamilies/steelejas.html"
+   ]
+  },
+  {
+   "id": "S170",
+   "type": "census transcription",
+   "kind": "record",
+   "title": "US Census 1860, Erath County, Texas (USGenWeb transcription): the Carter household of Granville J. Carter, a merchant, with his wife Sarah, son Hamilton and Hamilton's wife Emily.",
+   "detail": null,
+   "urls": [
+    "https://www.us-census.org/pub/usgenweb/census/tx/erath/1860/pg00001.txt"
+   ]
+  },
+  {
+   "id": "S171",
+   "type": "census transcription",
+   "kind": "record",
+   "title": "US Census 1870, Erath County, Texas (USGenWeb transcription): Granville J. Carter, farmer, born Tennessee, with Nancy and children.",
+   "detail": null,
+   "urls": [
+    "https://www.us-census.org/pub/usgenweb/census/tx/erath/1870/pg0454a.txt"
+   ]
+  },
+  {
+   "id": "S172",
+   "type": "secondary",
+   "kind": "secondary",
+   "title": "WikiTree: Hamilton Washington Carter (son of Granville Jackson Carter), who married Emily Wornell on 2 December 1858 in Hill County, Texas.",
+   "detail": null,
+   "urls": [
+    "https://www.wikitree.com/wiki/Carter-53003",
+    "https://www.wikitree.com/wiki/Carter-55746"
+   ]
+  },
+  {
+   "id": "S173",
+   "type": "family tree compilation",
+   "kind": "secondary",
+   "title": "Hayden & Allied Families (compiled tree): Granville Carter listed as husband of Martha Wornell, married 1865. The date matches the Hardin marriage year, so this looks like a placeholder.",
+   "detail": null,
+   "urls": [
+    "https://www.hayden.org/genealogy/getperson.php?personID=I36309961919&tree=tree1"
+   ]
+  },
+  {
+   "id": "S174",
+   "type": "census transcription",
+   "kind": "record",
+   "title": "US Census 1850, Rusk County, Texas, p.633 (USGenWeb transcription): William R. Wornel and Judah (Middleton) with Isabella, 10, and Emily, 9, and a married daughter Amanda Hester.",
+   "detail": null,
+   "urls": [
+    "https://www.us-census.org/pub/usgenweb/census/tx/rusk/1850/pg00613.txt"
+   ]
+  },
+  {
+   "id": "S175",
+   "type": "census transcription",
+   "kind": "record",
+   "title": "US Census 1860, Rusk County, Texas (USGenWeb transcription): the household of Daniel and Dorcas Dulin with a one-year-old Robert.",
+   "detail": null,
+   "urls": [
+    "https://www.us-census.org/pub/usgenweb/census/tx/rusk/1860/pg0297b.txt"
+   ]
+  },
+  {
+   "id": "S176",
+   "type": "family tree compilation",
+   "kind": "secondary",
+   "title": "Hayden & Allied Families (compiled tree): Dorsey P. Swindler and Elizabeth Mahiers, James Dorsey Swindler and Marie Coralie Andre, with the Louisiana records the tree cites. Not yet checked against the original records.",
+   "detail": null,
+   "urls": [
+    "https://www.hayden.org/genealogy/getperson.php?personID=I36090734957&tree=tree1",
+    "https://hayden.org/genealogy/familygroup.php?familyID=F2015&tree=tree1"
+   ]
+  },
+  {
+   "id": "S178",
+   "type": "secondary",
+   "kind": "secondary",
+   "title": "Baton Rouge Gazette death index (RootsWeb): Dorsey P. Swindler, planter, West Baton Rouge, died 4 February 1828. Seen as a search snippet; to be re-checked.",
+   "detail": null,
+   "urls": [
+    "https://freepages.rootsweb.com/~brgazette/genealogy/deaths.htm"
+   ]
+  },
+  {
+   "id": "S179",
+   "type": "secondary",
+   "kind": "secondary",
+   "title": "West Baton Rouge Museum, \"New Settlements\": Dr. Michel Mahier and the town of St. Michel (now Port Allen).",
+   "detail": null,
+   "urls": [
+    "https://westbatonrougemuseum.org/957/New-Settlements"
+   ]
   }
  ]
 }
