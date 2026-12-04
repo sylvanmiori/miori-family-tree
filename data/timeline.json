@@ -685,7 +685,7 @@
    "date": "1942-06-30",
    "year": 1942,
    "title": "Robert Thomas registers for the World War II draft",
-   "detail": "He registered in Centreville, Alabama. A probable match enlisted at Fort McClellan on 5 Oct 1942. His marker later named a Purple Heart.",
+   "detail": "He registered in Centreville, Alabama, on 30 June 1942, before he enlisted at Fort McClellan.",
    "side": "thomas",
    "people": [
     "robert-houston-thomas"
@@ -693,8 +693,53 @@
    "confidence": "probable",
    "sources": [
     "S152",
+    "S269"
+   ]
+  },
+  {
+   "date": "1942-10-05",
+   "year": 1942,
+   "title": "Robert Thomas enlists in the Army at Fort McClellan",
+   "detail": "A draftee Private from Bibb County, Alabama, single, with one year of high school. The National Archives enlistment record gives his Army serial number.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S269",
     "S153",
-    "S143"
+    "S152"
+   ]
+  },
+  {
+   "date": "1944-11-29",
+   "year": 1944,
+   "title": "Robert Thomas is reported a prisoner of war of Germany",
+   "detail": "The National Archives prisoner-of-war file lists him as an infantry Private First Class held at Stalag IV-B in Muhlberg, Saxony. The place of capture is given only as France. This is the date of the first report, not a known capture date.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S270",
+    "S269"
+   ]
+  },
+  {
+   "date": "1945-04-28",
+   "year": 1945,
+   "title": "Robert Thomas is reported returned to military control",
+   "detail": "The prisoner-of-war file's latest report lists him as returned to military control, liberated or repatriated. The Red Army had liberated Stalag IV-B on 23 April 1945. His own return date is not known.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S270",
+    "S272"
    ]
   },
   {
@@ -926,7 +971,8 @@
    "confidence": "confirmed",
    "sources": [
     "S143",
-    "S139"
+    "S139",
+    "S268"
    ]
   },
   {

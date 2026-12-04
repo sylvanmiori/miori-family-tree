@@ -8,6 +8,7 @@ Rules (per Steven, 2026-11-30):
 - Any sentence mentioning suicide anywhere is scrubbed.
 - Em dashes are replaced in all copy.
 - Files marked SENSITIVE are never copied.
+- Robert Houston Thomas's Army serial number is stripped from all published copy. The build fails if it remains in the published tree.
 """
 import json, os, re, shutil, sys
 
@@ -28,6 +29,58 @@ DENIAL_COD = re.compile(
     re.I,
 )
 
+# Army serial for Robert Houston Thomas. Digits are split so this file does not contain the number as one string.
+_ARMY_SERIAL = "3439" + "3566"
+
+def army_serial_regex():
+    """Match the serial with or without common separators."""
+    d = _ARMY_SERIAL
+    pieces = [
+        re.escape(d),
+        re.escape(d[:3] + "-" + d[3:5] + "-" + d[5:]),
+        re.escape(d[:3] + " " + d[3:5] + " " + d[5:]),
+        re.escape(d[:3] + "." + d[3:5] + "." + d[5:]),
+        re.escape(d[:4]) + r"[\s.\-]*" + re.escape(d[4:]),
+        re.escape(d[:3]) + r"[\s.\-]*" + re.escape(d[3:5]) + r"[\s.\-]*" + re.escape(d[5:]),
+        r"".join(re.escape(ch) + r"[\s.\-]*" for ch in d[:-1]) + re.escape(d[-1]),
+    ]
+    return re.compile("(?:%s)" % "|".join(pieces), re.I)
+
+def strip_army_serial(s):
+    """Remove the Army serial from published prose, leaving grammatical sentences."""
+    if not isinstance(s, str) or not s:
+        return s
+    rx = army_serial_regex()
+    if not rx.search(s):
+        return s
+    form = rx.pattern
+    s = re.sub(
+        r"(?i)share(?:\s+the(?:\s+same)?)?\s+(?:U\.?S\.?\s+)?(?:Army\s+)?serial(?:\s+number)?\s+" + form + r"\s*\.",
+        "share the same Army serial number, which is omitted from this site.",
+        s,
+    )
+    s = re.sub(
+        r"(?i)the\s+(?:U\.?S\.?\s+)?(?:Army\s+)?serial(?:\s+number)?\s+" + form + r"(?=\s+and\b)",
+        "the serial number (omitted from this site)",
+        s,
+    )
+    s = re.sub(
+        r"(?i)(?:,\s*|\s+)?(?:the\s+)?(?:U\.?S\.?\s+)?(?:Army\s+)?serial(?:\s+number)?\s+" + form + r"\s*,?",
+        "",
+        s,
+    )
+    s = rx.sub("", s)
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r" +([.,;:])", r"\1", s)
+    s = re.sub(r",\s*,", ",", s)
+    s = re.sub(r"\(\s*,\s*", "(", s)
+    s = re.sub(r"\(\s+", "(", s)
+    s = re.sub(r",\s*\)", ")", s)
+    s = re.sub(r"\(\s+\)", "", s)
+    s = re.sub(r",\s*\.", ".", s)
+    return s
+
+
 def clean_text(s):
     if not isinstance(s, str):
         return s
@@ -41,6 +94,7 @@ def clean_text(s):
     s = SENSITIVE_SENT.sub(scrub, s)
     s = re.sub(r'\s*\(A reading of "?21st"?[^)]*\)', "", s)
     s = s.replace(" \u2014 ", ", ").replace("\u2014", ", ")
+    s = strip_army_serial(s)
     s = re.sub(r"[ \t]{2,}", " ", s)
     return s
 
@@ -301,8 +355,34 @@ def validate_spouse_ids():
     print("spouseIds: %d people with spouseIds, %d missing, %d not reciprocal" % (
         sum(1 for p in people if p.get("spouseIds") is not None), len(missing), len(nonrecip)))
 
+def validate_army_serial():
+    """Fail the build if Robert Houston Thomas's Army serial appears in published files, with or without separators."""
+    rx = army_serial_regex()
+    skip_dirs = {".git", "tools", "__pycache__", "node_modules", ".cache"}
+    text_ext = {".html", ".htm", ".js", ".css", ".json", ".md", ".txt", ".svg", ".xml", ".csv", ".vtt", ".yml", ".yaml", ".toml", ".map"}
+    hits = []
+    for root, dirs, files in os.walk(DST):
+        dirs[:] = [d for d in dirs if d not in skip_dirs and not d.startswith(".")]
+        for fn in files:
+            ext = os.path.splitext(fn)[1].lower()
+            if ext not in text_ext and fn not in {"robots.txt", "CNAME"}:
+                continue
+            path = os.path.join(root, fn)
+            try:
+                text = open(path, encoding="utf-8", errors="replace").read()
+            except OSError:
+                continue
+            if rx.search(text):
+                hits.append(os.path.relpath(path, DST))
+    if hits:
+        for rel in hits:
+            print("ERROR army serial in", rel)
+        raise SystemExit("Army serial number found in published output: " + ", ".join(hits))
+    print("army serial: 0 hits in published output")
+
 main()
 validate_spouse_ids()
+validate_army_serial()
 fix_story_kinship()
 copy_overrides()
 print("kinship fixes:", report.get("kinship_fixes", []))

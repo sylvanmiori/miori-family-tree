@@ -2950,6 +2950,66 @@
    "kind": "family-provided",
    "title": "Steven Miori, family-provided, 2026-12-04 (t94u): his grandparents Betty and E.J. are confirmed.",
    "detail": "Steven, their grandson, confirmed from personal knowledge the identities of his grandmother Betty Seward (Brown) Miori and his grandfather Edgar Joseph \"E.J.\" Swindler Jr. Person grades raised from probable to confirmed. Minor date conflicts in the records (such as Betty's death year, 2019 favored over 2018) remain noted on their records."
+  },
+  {
+   "id": "S268",
+   "type": "family-provided",
+   "kind": "family-provided",
+   "title": "Steven Miori, family-provided, 2026-12-04 (t97u): Robert Houston Thomas received the Purple Heart; Steven believes he was a prisoner of war, perhaps in Japan, in World War II.",
+   "detail": "Steven confirmed that his wife Emmalie's grandfather Robert Houston Thomas received the Purple Heart (family-confirmed; no award document seen, and the documentary grade stays separate: his marker, S143, says PURPLE HEART). Steven also said he believes Robert was a prisoner of war during World War II, \"maybe in Japan.\" That belief was checked against National Archives records (S269, S270). The records show a prisoner of Germany at Stalag IV-B, Muhlberg, not Japan, and no hit in the file of prisoners of the Japanese (S273). The Japan detail is therefore refuted; the POW fact itself is supported.",
+   "urls": []
+  },
+  {
+   "id": "S269",
+   "type": "record",
+   "kind": "record",
+   "title": "National Archives, Access to Archival Databases (AAD), World War II Army Enlistment Records, Electronic Army Serial Number Merged File (enlistment records), record for THOMAS ROBERT H. Viewed 2026-12-04.",
+   "detail": "Fields: residence Alabama, Bibb County; place of enlistment Fort McClellan, Alabama; date of enlistment 5 Oct 1942; grade Private; term \"duration of the War or other emergency, plus six months\"; source of Army personnel Civil Life; component Selectees (Enlisted Men); nativity Mississippi; year of birth 22 (1922); white citizen; education 1 year of high school; civilian occupation \"semiskilled warehousing, storekeeping, handling, loading, unloading\" (code 788); marital status single, without dependents; box 0793, film reel 3.215. This matches Robert Houston Thomas (born 27 Jun 1922 in Fulton, Mississippi; registered for the draft 30 Jun 1942 in Centreville, Bibb Co., Alabama, S152; the same 5 Oct 1942 date at Fort McClellan appears in the FamilySearch index, S153). Identity grade: CONFIRMED (name, county, birth year, birthplace and date all agree). The NARA series does not hold records of all enlistees. Other Robert H. Thomas records found in the same file are different men (Cullman Co., b. 1920; Tuscaloosa Co., enlisted 1946, b. 1927; Cincinnati, b. 1919). https://aad.archives.gov/aad/record-detail.jsp?dt=893&rid=4806770",
+   "urls": [
+    "https://aad.archives.gov/aad/record-detail.jsp?dt=893&rid=4806770",
+    "https://aad.archives.gov/aad/fielded-search.jsp?dt=893"
+   ]
+  },
+  {
+   "id": "S270",
+   "type": "record",
+   "kind": "record",
+   "title": "National Archives, AAD, Records of World War II Prisoners of War, World War II Prisoners of War Data File (12/7/1941 - 11/19/1946), record for THOMAS ROBERT H. Viewed 2026-12-04.",
+   "detail": "Fields: grade Private First Class; service Army; arm Infantry; date of report 29 Nov 1944 (the date the report on him was entered; it is NOT stated to be the capture date); parent unit number 0378, type \"Group/Regiment/Commands/System\" (organization code 740); area European Theatre: France (the series description says this field is the place of capture by theater of war); latest report date 28 Apr 1945; source of report \"reported through sources considered official\"; status \"Returned to Military Control, Liberated or Repatriated\"; detaining power GERMANY; camp \"Stalag 4B Muhlberg Sachsen 51-13\"; a field labeled REP reads \"POW TRANSPORT SHIPS\" (its meaning is not documented, so it is not used). State of residence is blank in this file. Identity: the serial number (omitted from this site) and the name match the enlistment record (S269) for the Bibb County man, so this is CONFIRMED as the same soldier. The POW record is the National Archives copy of Red Cross and War Department reports and can have errors; it does not give a capture date, a place of capture more exact than France, wounds, or a liberation date for him personally. The unit code 0378 at regiment level fits the 378th Infantry Regiment (95th Infantry Division), which was fighting in France in November 1944; that unit link is PROBABLE, not confirmed (no record names his company or division). https://aad.archives.gov/aad/record-detail.jsp?dt=3159&rid=82323",
+   "urls": [
+    "https://aad.archives.gov/aad/record-detail.jsp?dt=3159&rid=82323",
+    "https://aad.archives.gov/aad/fielded-search.jsp?dt=3159",
+    "https://aad.archives.gov/aad/series-description.jsp?s=644&cat=all&bc=sl"
+   ]
+  },
+  {
+   "id": "S271",
+   "type": "index",
+   "kind": "record",
+   "title": "IndianaMilitary.org transcription of the NARA World War II Prisoners of War data file, Stalag IV-B Muhlberg roster, page 163: THOMAS ROBERT H, Returned to Military Control, Liberated or Repatriated, Stalag 4B Muhlberg.",
+   "detail": "Same serial number, name, status and camp as S270. This is a copy of the same NARA data, not an independent record, so it adds no grade beyond confirming that the NARA row reads as transcribed. https://www.indianamilitary.org/106ID/Diaries/Stalag%20IV-B%20Mulberg/ROSTER/163.htm",
+   "urls": [
+    "https://www.indianamilitary.org/106ID/Diaries/Stalag%20IV-B%20Mulberg/ROSTER/163.htm"
+   ]
+  },
+  {
+   "id": "S272",
+   "type": "context",
+   "kind": "context",
+   "title": "Context for Stalag IV-B (Muhlberg, Saxony): Wikipedia \"Stalag IV-B\" and Guests of the Third Reich.",
+   "detail": "Both say the Red Army liberated Stalag IV-B on 23 Apr 1945, and that Americans and British there were held by the Soviets for some weeks before handover to U.S. forces (Wikipedia says about 7,500 Americans were there; many arrived at the end of Dec 1944). General history of the camp only; neither page names Robert Thomas. His own return date is not in the file; his record shows a latest report date of 28 Apr 1945. https://en.wikipedia.org/wiki/Stalag_IV-B ; https://guestsofthethirdreich.org/home/",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Stalag_IV-B",
+    "https://guestsofthethirdreich.org/home/"
+   ]
+  },
+  {
+   "id": "S273",
+   "type": "negative search",
+   "kind": "record",
+   "title": "Searches that did NOT find more on Robert Houston Thomas's service, 2026-12-04.",
+   "detail": "AAD \"World War II Prisoners of the Japanese File, 2007 Update\" (dt=2212, 29,879 records): no hit for THOMAS ROBERT H or THOMAS ROBERT ALABAMA. No Pacific or Japan prisoner record was found. NARA's current AAD address for the POW file is dt=3159 (the older dt=466 link returns \"page not found\"). Chronicling America (Library of Congress), 1944 to 1946: no hit. Fold3: the free search page returned no readable index entry. Find a Grave memorial 147183877 (S143): no biography text and no POW mention; the marker reads PURPLE HEART. Pauline Thomas's 2019 obituary (S164) does not mention service, POW status or the Purple Heart. No 2003 obituary for Robert has been found. VA BIRLS is not publicly searchable, and VA headstone applications on Fold3 or Ancestry stop in 1963, so neither could be checked. Not found: a Purple Heart award document, a discharge paper, a capture date, a unit roster naming him, a Bibb County or Tuscaloosa newspaper item.",
+   "urls": []
   }
  ]
 }

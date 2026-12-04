@@ -217,17 +217,20 @@
   },
   {
    "id": "robert-purple-heart",
-   "title": "Robert Houston Thomas's Purple Heart",
+   "title": "Robert Houston Thomas: Purple Heart and prisoner of war",
    "side": "thomas",
    "people": [
     "robert-houston-thomas",
     "pearl-pauline-reach",
     "rebecca-thomas"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "paragraphs": [
-    "Robert Houston Thomas was born in 1922 in Fulton, a small town in Itawamba County, Mississippi. By the time he was eight, his family had moved to Lamar County, Alabama. (S154, S150)",
-    "In June 1942 he signed his World War II draft card in Centreville, Alabama. That October a man of the same name enlisted in the Army at Fort McClellan. His grave marker at Tuscaloosa Memorial Park says he served in the U.S. Army in World War II and received the Purple Heart, a medal given to those wounded or killed in the service. We have not yet found a record that says where he was hurt, so we are careful not to guess. (S152, S153, S143)",
+    "Robert Houston Thomas, Emmalie's grandfather, was born in 1922 in Fulton, a small town in Itawamba County, Mississippi. By the time he was eight, his family had moved to Lamar County, Alabama. (S154, S150)",
+    "In June 1942 he signed his World War II draft card in Centreville, Alabama. On 5 October 1942 he enlisted at Fort McClellan as a draftee Private. The National Archives enlistment record lists him as single, with one year of high school, doing warehouse work in Bibb County. (S152, S269)",
+    "The National Archives prisoner-of-war file lists him as an infantry Private First Class held by Germany at Stalag IV-B, a large camp at Muhlberg in Saxony. It gives France as the place of capture. The first report is dated 29 November 1944, and the last, on 28 April 1945, lists him as returned to military control. The Red Army had liberated the camp on 23 April 1945. (S270, S272)",
+    "The family remembered that he was a prisoner of war and thought it might have been in Japan. The records point to Germany instead, and the file of prisoners of the Japanese has no entry for him. The record does not say when he was captured, where in France, or how he was hurt. (S268, S273, S270)",
+    "His family says he received the Purple Heart, a medal given to those wounded or killed in the service, and his grave marker at Tuscaloosa Memorial Park reads Purple Heart. We have not found an award record, so we do not know where he was hurt and we do not guess. (S268, S143)",
     "After the war he married Pauline Reach, in 1947, and they made their home in Vance, near Tuscaloosa. Pauline is Emmalie's grandmother. (S156, S155, S144)"
    ],
    "sources": [
@@ -238,7 +241,12 @@
     "S153",
     "S156",
     "S155",
-    "S144"
+    "S144",
+    "S268",
+    "S269",
+    "S270",
+    "S272",
+    "S273"
    ]
   },
   {
