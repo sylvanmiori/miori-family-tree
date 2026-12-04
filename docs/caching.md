@@ -15,3 +15,6 @@ GitHub Pages serves everything with `Cache-Control: max-age=600`. To make deploy
 - If `build` differs from the page's `site-build` meta, a small dismissible "Updated, tap to refresh" note appears (bottom center, dark style). Tapping calls `location.reload()` once; nothing reloads automatically, it is shown at most once per page load, and there is no service worker.
 
 Manual deploys: run `python3 tools/sanitize.py && python3 tools/stamp.py` before committing.
+
+## Custom domain
+The site is served at https://miorifamily.com/ (repo-root `CNAME` file, Pages custom domain). All paths are relative, so it works at the domain root and at the old /miori-family-tree/ path. sanitize.py, stamp.py and sync.sh never touch `CNAME`, `robots.txt` or the noindex meta.
