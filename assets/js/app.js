@@ -686,7 +686,7 @@ function fanArcFits(w,lines,fs,pad){ const bl=fanBlock(lines,fs); const mid=(w.a
 function fanArcMax(w,lines,lo,hi,pad){ if(!fanArcFits(w,lines,lo,pad)) return 0; if(fanArcFits(w,lines,hi,pad)) return hi; let a=lo,b=hi; for(let i=0;i<12;i++){ const m=(a+b)/2; if(fanArcFits(w,lines,m,pad)) a=m; else b=m; } return a; }
 function fanSplits(name){ const ws=name.split(/\s+/).filter(Boolean); const out=[[name]]; for(let i=1;i<ws.length;i++) out.push([ws.slice(0,i).join(" "),ws.slice(i).join(" ")]); return out; }
 const FANTITLE=/^(rev|dr|mr|mrs|ms|sgt|capt|col|lt|gen|hon|sir|st)\.?$/i;
-function fanFirst(p){ const ws=p.name.replace(/"[^"]*"/g,"").split(/\s+/).filter(w=>w&&!FANTITLE.test(w)); return p.knownAs&&p.knownAs.length<=10?p.knownAs:(ws[0]||p.name); }
+function fanFirst(p){ const ws=p.name.replace(/"[^"]*"/g,"").split(/\s+/).filter(w=>w&&!FANTITLE.test(w)); const k=String(p.nickname||p.knownAs||"").trim(); return k&&k.length<=10&&!/^(aunt|uncle|grand|granny|nana|papa|mama|mom|dad|pop)\b/i.test(k)?k:(ws[0]||p.name); }
 function fanInitials(p){ const ws=p.name.replace(/"[^"]*"|\([^)]*\)/g,"").split(/\s+/).filter(w=>w&&!FANTITLE.test(w)&&!/^(jr|sr|ii|iii|iv)\.?$/i.test(w)); return ws.length>1?ws[0][0]+ws[ws.length-1][0]:(ws[0]||"?").slice(0,2); }
 function fanLayout(d,w,u){ const pad=FAN.padPx*u; const mid=(w.a0+w.a1)/2, deg=mid*180/Math.PI, rm=(w.rIn+w.rOut)/2; const [cx,cy]=fanPolar(mid,rm);
   const rots=w.a1-w.a0>=2*Math.PI-1e-9?[0]:[(deg>90&&deg<270)?deg+180:deg,(deg>180)?deg+90:deg-90];

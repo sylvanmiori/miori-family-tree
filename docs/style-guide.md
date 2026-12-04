@@ -1,0 +1,48 @@
+# Style guide
+
+## Voice
+
+- Plain, warm English. Short sentences. Write so a ten-year-old can follow it and an aunt will enjoy it. Explain a foreign word in passing ("Giacomo is Italian for James").
+- Third person, always. The text is not spoken to a child and not spoken by a child.
+- Never use the kids' point of view or family pet names as labels: no "Mom's", "Dad's", "Grandpa", "Grandma", "Great-Grandpa", "your grandfather", "you". Quoting a name the family really used is fine inside a sentence ("Her grandchildren called her Grandmom").
+- Name the person first. Use a relationship only when it helps, and anchor it on Steven or Emmalie: "Emmalie's grandfather", "Steven's grandfather", "Emmalie's uncle Billy". Do not write "the kids' grandfather" or "Dad's father".
+- Automatic subtitles do this for you. `app.js` computes the relationship line from the parent and spouse links and anchors it on Steven or Emmalie. For in-laws it reads, for example, "Wife of Emmalie's uncle Billy" and "Husband of Steven's aunt Marsha". The name in that phrase is the relative's `knownAs`, or the first given name when there is none. So set `knownAs` for in-laws and for anyone the family calls by another name.
+- Do not write from the site's own point of view ("our tree", "we found") more than needed. Prefer facts.
+- Keep tone kind about hard topics. Say what the records show. Do not speculate about private lives.
+
+## Punctuation and format
+
+- No em dashes, ever. No en dashes either. Use a comma, a period, parentheses, or the word "to" for ranges: "1902 to 1970", "about 1935 to 1938".
+- Dates in prose: day month year ("17 December 1995", "5 Oct 1942" in compact notes). In data fields use `YYYY`, `YYYY-MM` or `YYYY-MM-DD`.
+- Grade words are lowercase in data (`confirmed`, `probable`, `unproven`) and capitalized in badges.
+- Names: nicknames in straight double quotes inside the name (`Nicole "Nikki" Hartman`). Keep a person's published spelling consistent across people, stories, captions and timeline text. Emmalie is spelled Emmalie.
+- Stories: a human hook in the title, 1 to 6 short paragraphs, citations at sentence ends as `(S12, S34)`. Start with the person, not with the research.
+- Do not pad. If a fact is unknown, leave it out or say it plainly once.
+
+## Design
+
+- Dark only. `color-scheme: dark`, no light theme, no `prefers-color-scheme` switch. Palette is in `:root` of `assets/css/site.css` (warm near-black `--bg #0e0d0b`, ink `--text #f2ece1`, gold accents `--gold #d4af72`).
+- Family line colors: Miori `#6eb39b`, Swindler `#d8955b`, Patterson `#7ba3cc`, Thomas `#b392c8`. Confidence colors: confirmed `#7ec495`, probable `#d9b468`, unproven `#cf867c`. Reuse the CSS variables; do not invent new colors for these meanings.
+- Fonts: Cormorant Garamond (display), Source Serif 4 (body), Inter (UI labels).
+- Mobile first. Everything must work at 390 px wide and at 1440 px wide, with no horizontal scroll, no overlapping text and no clipped labels. The fan chart measures every label to fit its wedge, so test it after any name change.
+- Keep the existing accessibility basics: skip link, labelled buttons, keyboard-operable lightbox (arrows, Escape), alt text from captions.
+- Match the local code style (vanilla JS in one IIFE, strict mode, CSS custom properties). Add scoped changes. Do not introduce a framework, a bundler or a package manager.
+
+## Images and captions
+
+- Real photographs and real historical images only. No AI-generated or "reconstructed" historical images, no stock art posing as our family.
+- Family photos are provided by Steven (`credit: family-provided`). Outside images need a verified license (public domain, CC0, CC BY, CC BY-SA) read from the source page, the creator or institution as credit, a link to the exact source page, and a license label. CC BY and CC BY-SA require the attribution line to be visible next to the image.
+- A caption says what the picture is, honestly. Use the pattern "Taken at X." or "General background, not X." when an image is not of our person or place. Examples in the data: "A surviving Tennessee log blockhouse (Fort Marr, about 1814), shown for comparison only. It is not Fort Wear." and "General background, not Robert's camp."
+- If the family connection to the subject is unproven, say so in the caption.
+- A map, church or landscape is never a portrait. Use `role: "context"` so it goes in "Places and records" and never becomes the hero picture.
+- Do not guess a place, school, event or year from how a photo looks. Do not say who is sitting where unless Steven said. If you estimate a date from clues (clothing, apparent ages), label it `inference` and explain in `dateNote`. A caption does not name a school or a place unless Steven did.
+- Never crop a photo. Publish the full frame at its natural aspect ratio (`width` and `height` set, `aspect-ratio`, `max-width` at natural size so small images are not stretched). The only crop allowed is the small round portrait thumbnail on cards.
+- Photos are resized to at most 1600 px on the long edge, saved as JPEG with all metadata removed, and named `<slug>-<longest edge>.jpg`. Do not overwrite a published file with different pixels; give the new file a new name.
+- Stories should include photos. Every story with a usable photo has an `images` list. If no photo exists, ask Steven for one and, if he agrees, add clearly labeled background images.
+- Never publish a labeled reference copy, a funeral program page, or anything from the private originals folder.
+
+## Words to avoid in copy
+
+- Kid-perspective labels (see Voice).
+- "Mystery", "legend" and "rumor" as decoration. Use them only when the grade is `unproven` and say why.
+- Claims of fame or heroism that a record does not state. A Purple Heart on a stone is a Purple Heart; do not invent the battle.

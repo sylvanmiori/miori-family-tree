@@ -1,0 +1,4 @@
+# private build config, never commit
+private-exclusions.json
+**/private-exclusions.json
+tools/__pycache__/

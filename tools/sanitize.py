@@ -1,16 +1,43 @@
 #!/usr/bin/env python3
 """Copy Family's site-content into the public site, applying privacy rules.
 
-Rules (per Steven, 2026-11-30):
+Generic rules (public):
 - Full names and dates are shown as written in the content files.
-- No home addresses (any key that looks like an address is dropped).
-- No cause-of-death detail for Grace Ella Swindler (fields dropped, sentences scrubbed).
-- Any sentence mentioning suicide anywhere is scrubbed.
-- Em dashes are replaced in all copy.
-- Files marked SENSITIVE are never copied.
-- Robert Houston Thomas's Army serial number is stripped from all published copy. The build fails if it remains in the published tree.
+- Keys that look like addresses are dropped.
+- Sentences about self-harm or a cause or manner of death are scrubbed, except sentences that only say a source gives no cause.
+- Sentences saying a cause of death is kept in the private research file are scrubbed too.
+- Em dashes are replaced in all copy. Files marked SENSITIVE are never copied.
+- The internal changelog `note` on the people.json package is not published.
+
+Person-specific rules (identifiers to strip, people whose cause fields are dropped, exact replacements,
+and terms that must never be published) live in a private JSON config outside this repo. Its path comes
+from MIORI_PRIVATE_EXCLUSIONS (set by tools/sync.sh). The build fails closed if it is missing or unreadable,
+and fails if any configured identifier or term survives in the published tree.
 """
 import json, os, re, shutil, sys
+
+PRIVATE_PATH = os.environ.get("MIORI_PRIVATE_EXCLUSIONS", "")
+
+def load_private():
+    """Load the private exclusions config. Fail closed: no config, no build."""
+    if not PRIVATE_PATH:
+        raise SystemExit("MIORI_PRIVATE_EXCLUSIONS is not set; refusing to build without the private exclusions config")
+    try:
+        cfg = json.load(open(PRIVATE_PATH, encoding="utf-8"))
+        cfg["_scrub"] = [re.compile(x) for x in cfg.get("scrub_patterns", [])]
+        cfg["_repl"] = [(re.compile(r["pattern"]), r["repl"]) for r in cfg.get("replacements", [])]
+        cfg["_forbid"] = [re.compile(re.escape(x), re.I) for x in cfg.get("forbidden_terms", [])] + \
+                         [re.compile(x) for x in cfg.get("forbidden_patterns", [])]
+        cfg["_serials"] = [str(s) for s in cfg.get("serials", [])]
+        if not isinstance(cfg.get("cause_fields_drop_people", []), list):
+            raise ValueError("cause_fields_drop_people must be a list")
+    except SystemExit:
+        raise
+    except Exception as e:
+        raise SystemExit(f"private exclusions config unreadable ({type(e).__name__}); refusing to build")
+    return cfg
+
+PRIV = load_private()
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/box/agent-data/shared/family-history/site-content"
 DST = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), "..")
@@ -23,34 +50,30 @@ report = {"dropped_keys": [], "scrubbed": 0, "files": []}
 
 DENIAL_COD = re.compile(
     r"does not (give|state|name|include|mention).{0,40}cause of death"
-    r"|no cause of death"
-    r"|cause of death.{0,100}(research file only|not (used )?on the (public )?site|must stay off|stays off)"
-    r"|(research file only|not used on the (public )?site|is not on the site).{0,80}cause of death",
+    r"|no cause of death",
     re.I,
 )
 
-# Army serial for Robert Houston Thomas. Digits are split so this file does not contain the number as one string.
-_ARMY_SERIAL = "3439" + "3566"
-
-def army_serial_regex():
-    """Match the serial with or without common separators."""
-    d = _ARMY_SERIAL
-    pieces = [
-        re.escape(d),
-        re.escape(d[:3] + "-" + d[3:5] + "-" + d[5:]),
-        re.escape(d[:3] + " " + d[3:5] + " " + d[5:]),
-        re.escape(d[:3] + "." + d[3:5] + "." + d[5:]),
-        re.escape(d[:4]) + r"[\s.\-]*" + re.escape(d[4:]),
-        re.escape(d[:3]) + r"[\s.\-]*" + re.escape(d[3:5]) + r"[\s.\-]*" + re.escape(d[5:]),
-        r"".join(re.escape(ch) + r"[\s.\-]*" for ch in d[:-1]) + re.escape(d[-1]),
-    ]
-    return re.compile("(?:%s)" % "|".join(pieces), re.I)
+def serial_regex():
+    """Match any configured identifier with or without common separators."""
+    pieces = []
+    for d in PRIV["_serials"]:
+        pieces += [
+            re.escape(d),
+            re.escape(d[:3] + "-" + d[3:5] + "-" + d[5:]),
+            re.escape(d[:3] + " " + d[3:5] + " " + d[5:]),
+            re.escape(d[:3] + "." + d[3:5] + "." + d[5:]),
+            re.escape(d[:4]) + r"[\s.\-]*" + re.escape(d[4:]),
+            re.escape(d[:3]) + r"[\s.\-]*" + re.escape(d[3:5]) + r"[\s.\-]*" + re.escape(d[5:]),
+            r"".join(re.escape(ch) + r"[\s.\-]*" for ch in d[:-1]) + re.escape(d[-1]),
+        ]
+    return re.compile("(?:%s)" % "|".join(pieces), re.I) if pieces else re.compile(r"(?!x)x")
 
 def strip_army_serial(s):
-    """Remove the Army serial from published prose, leaving grammatical sentences."""
+    """Remove configured identifiers from published prose, leaving grammatical sentences."""
     if not isinstance(s, str) or not s:
         return s
-    rx = army_serial_regex()
+    rx = serial_regex()
     if not rx.search(s):
         return s
     form = rx.pattern
@@ -90,22 +113,31 @@ def clean_text(s):
         if DENIAL_COD.search(t):
             return t
         report["scrubbed"] += 1
-        return ""
+        lead = re.match(r'^["\u201d\')\]]+', t)  # keep a closing quote or bracket that belongs to the previous sentence
+        return lead.group(0) if lead else ""
     s = SENSITIVE_SENT.sub(scrub, s)
-    s = re.sub(r'\s*\(A reading of "?21st"?[^)]*\)', "", s)
+    for rx in PRIV["_scrub"]:
+        s = rx.sub("", s)
+    for rx, repl in PRIV["_repl"]:
+        s = rx.sub(repl, s)
     s = s.replace(" \u2014 ", ", ").replace("\u2014", ", ")
     s = strip_army_serial(s)
     s = re.sub(r"[ \t]{2,}", " ", s)
     return s
 
-def is_grace(obj):
-    blob = json.dumps(obj, ensure_ascii=False).lower() if isinstance(obj, dict) else ""
-    name = " ".join(str(obj.get(k, "")) for k in ("name", "full_name", "fullName", "given", "given_name", "surname", "id")).lower() if isinstance(obj, dict) else ""
-    return "grace" in name and ("ella" in name or "swindler" in name)
+def drops_cause_fields(obj):
+    """True for a record matched by a cause_fields_drop_people rule in the private config."""
+    if not isinstance(obj, dict):
+        return False
+    name = " ".join(str(obj.get(k, "")) for k in ("name", "full_name", "fullName", "given", "given_name", "surname", "id")).lower()
+    for r in PRIV.get("cause_fields_drop_people", []):
+        if all(w in name for w in r.get("all", [])) and (not r.get("any") or any(w in name for w in r["any"])):
+            return True
+    return False
 
-def walk(o, path="", grace=False):
+def walk(o, path="", drop_cause=False):
     if isinstance(o, dict):
-        g = grace or is_grace(o)
+        g = drop_cause or drops_cause_fields(o)
         out = {}
         for k, v in o.items():
             if ADDR_KEYS.search(k):
@@ -115,7 +147,7 @@ def walk(o, path="", grace=False):
             out[k] = walk(v, path + "." + k, g)
         return out
     if isinstance(o, list):
-        return [walk(v, path + "[]", grace) for v in o]
+        return [walk(v, path + "[]", drop_cause) for v in o]
     return clean_text(o)
 
 def copy_json(src, dst):
@@ -125,6 +157,8 @@ def copy_json(src, dst):
         except Exception as e:
             print("WARN bad json", src, e); return
     data = walk(data, os.path.basename(src))
+    if os.path.basename(src) == "people.json" and isinstance(data, dict) and "note" in data:
+        data.pop("note"); report["dropped_keys"].append("people.json.note")
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     with open(dst, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
@@ -493,11 +527,11 @@ def validate_spouse_ids():
     print("spouseIds: %d people with spouseIds, %d missing, %d not reciprocal" % (
         sum(1 for p in people if p.get("spouseIds") is not None), len(missing), len(nonrecip)))
 
-def validate_army_serial():
-    """Fail the build if Robert Houston Thomas's Army serial appears in published files, with or without separators."""
-    rx = army_serial_regex()
+def validate_private_terms():
+    """Fail the build if any configured identifier or forbidden term appears in the published tree."""
+    rx = serial_regex()
     skip_dirs = {".git", "tools", "__pycache__", "node_modules", ".cache"}
-    text_ext = {".html", ".htm", ".js", ".css", ".json", ".md", ".txt", ".svg", ".xml", ".csv", ".vtt", ".yml", ".yaml", ".toml", ".map"}
+    text_ext = {".html", ".htm", ".js", ".css", ".json", ".md", ".txt", ".svg", ".xml", ".csv", ".vtt", ".yml", ".yaml", ".toml", ".map", ".py", ".sh"}
     hits = []
     for root, dirs, files in os.walk(DST):
         dirs[:] = [d for d in dirs if d not in skip_dirs and not d.startswith(".")]
@@ -510,17 +544,17 @@ def validate_army_serial():
                 text = open(path, encoding="utf-8", errors="replace").read()
             except OSError:
                 continue
-            if rx.search(text):
+            if rx.search(text) or any(f.search(text) for f in PRIV["_forbid"]):
                 hits.append(os.path.relpath(path, DST))
     if hits:
         for rel in hits:
-            print("ERROR army serial in", rel)
-        raise SystemExit("Army serial number found in published output: " + ", ".join(hits))
-    print("army serial: 0 hits in published output")
+            print("ERROR private term in", rel)
+        raise SystemExit("Private identifier or term found in published output: " + ", ".join(hits))
+    print("private terms: 0 hits in published output")
 
 main()
 validate_spouse_ids()
-validate_army_serial()
+validate_private_terms()
 fix_story_kinship()
 copy_overrides()
 print("kinship fixes:", report.get("kinship_fixes", []))
