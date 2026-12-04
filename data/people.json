@@ -1702,7 +1702,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
-   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). Lillian Lester stays off the site.",
+   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277).",
    "sources": [
     "S2",
     "S4",
@@ -1742,7 +1742,7 @@
    "parentLinkConfidence": "confirmed",
    "siblingOrder": 3,
    "bio": "Sylvan's older sister, so she is Steven's grandaunt. The family knew her as Aunt Lee, a nickname that probably comes from her middle name, Lee, which her 2012 obituary says family and friends used. She was the oldest daughter of James Louis and Victorina; two older brothers, James Mike and Reynold, were born before her. She lived in Victoria, was remembered as a generous cook, and is buried at Resurrection Catholic Cemetery, the same cemetery as her brother Sylvan.",
-   "notes": "Husbands, both deceased before her (S3): Arthur Hall and Prosper F. Dischinger. Find a Grave compiles Arthur William Hall (1919-2010, married 1946) and PVT Prosper Fredrick Dischinger (1918-1945, married 1941); those years are unproven until a marriage record is viewed. Children named in the obituary, listed here by name only: Donna Stewart (Mitch), Gwen Hall, and John W. Hall (Lori). They are living and are not given their own records here. The obituary also names grandchildren and great-grandchildren; those names stay in the research file, not on this public record, because some may have been young in 2012. A younger sister, Lillian Lester, was living in 2012 and 2014 and stays off the site. Birth-date conflict 10 Jun 1923 vs 12 May 1922 is kept in the birth note.",
+   "notes": "Husbands, both deceased before her (S3): Arthur Hall and Prosper F. Dischinger. Find a Grave compiles Arthur William Hall (1919-2010, married 1946) and PVT Prosper Fredrick Dischinger (1918-1945, married 1941); those years are unproven until a marriage record is viewed. Children named in the obituary, listed here by name only: Donna Stewart (Mitch), Gwen Hall, and John W. Hall (Lori). They are living and are not given their own records here. The obituary also names grandchildren and great-grandchildren; those names stay in the research file, not on this public record, because some may have been young in 2012. Birth-date conflict 10 Jun 1923 vs 12 May 1922 is kept in the birth note.",
    "sources": [
     "S3",
     "S20",
@@ -7295,7 +7295,7 @@
    "id": "charlie-hodges",
    "name": "Charlie Hodges",
    "knownAs": null,
-   "sex": null,
+   "sex": "M",
    "living": true,
    "birth": null,
    "death": null,
