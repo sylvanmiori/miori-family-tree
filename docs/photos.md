@@ -16,7 +16,7 @@ On a person object, `photos` is an optional array. Omit it when that person has 
 - `date`: a human date or range, such as `late 1920s` or `about 1935 to 1938`.
 - `dateConfidence`: `family-provided`, `inference`, `derived`, or `probable`. An inference date is shown as an estimate, for example "about 1935 to 1938". A derived date is labeled Derived. A probable date is labeled Probable.
 - `dateNote` (optional): a short note about how the date was judged. Do not name a school or place here.
-- `role`: a short label such as `portrait`, `family`, `childhood`, `military`, or `wedding`. Only `portrait` is used as the small thumbnail on person cards and on the tree page portrait list. Other role values are stored and shown with the photo, and future photos can use new role names without a code change. The fan chart stays text-only.
+- `role`: a short label such as `portrait`, `family`, `childhood`, `military`, `wedding`, or `career`. Only `portrait` is used as the small thumbnail on person cards and on the tree page portrait list. Any other value, including new or unknown roles like `career`, still appears as a normal gallery photograph (caption, credit, date, and lightbox). It is not treated as a portrait thumbnail. Future photos can use new role names without a code change. The fan chart stays text-only.
 - `added`: `YYYY-MM-DD`, the date the photo was added to the site data. The Family Album lists each file once, sorted by `added` newest first. When two photos share the same `added` date, the Album keeps a stable tie-break: the order they first appear when walking `people.json`.
 
 The same file may be listed on more than one person. Publish the JPEG once. The Album tags every person who has that `src`.

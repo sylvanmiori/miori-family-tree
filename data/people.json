@@ -1,7 +1,7 @@
 {
  "title": "Steven Miori's Family Tree",
  "generated": "2026-12-04",
- "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori. Updated 2026-12-04: Swindler photo round. Family photographs of Edgar Joseph Swindler Sr. (late 1920s) and of E.J.'s family (about the mid-1930s) added as optional photos arrays on person records. Updated 2026-12-04 (later): Swindler photo round 2. Four family photographs of E.J. Swindler Jr. added (S248). The coaching-years portrait is his card thumbnail (role portrait). Updated 2026-12-04 (later still): Swindler photo round 2 continued. Wedding, Christmas, car, family-portrait, and aisle photographs added. Steven explicitly OK'd showing living family. Debbie, Ronnie, and Marsha were added as living person records (no birth years in the file). Living set is now 12. Michelle's full birth date (1960-07-09) was already on the site and was left unchanged.",
+ "note": "Built from the family research file (people.md, sources.md). Confidence: confirmed = two or more independent sources agree, at least one a record; probable = one good record, a gravestone, or an indexed record whose image we have not viewed; unproven = family trees or hints only. Living family appear with full names and the birth dates the family chose to share; no home addresses. Updated 2026-12-03: Thomas and Reach ancestors added on Mom's mother's side. Updated 2026-12-03 (later): Rebecca's link to Robert and Pauline is now confirmed by Pauline's obituary; Jerry and Fereba Reach now have death dates. Updated 2026-12-03 (Round 7): James Thomas, Tabitha (Moore) Thomas, Sarah Garrett, and Robert Bruce and Marcella LaGrone added as probable 3x-great-grandparents; William Franklin Thomas's birth and death years confirmed; Michele's Zandonatti note updated. Updated 2026-12-03 (Miori round 2): Angela's maiden name Dallabona confirmed; her 1906 arrival and Mary Rossi added; Joe Miori added as a collateral relative. Pietro Miori was not added as Michele's father (the 1862 baptism still names Giacomo). Updated 2026-12-03 (late night): Swindler round 3. James Merrill's parents confirmed; William R. Wornell confirmed as Martha's father; Dorsey P. Swindler and Elizabeth Mahier confirmed as a couple. No new people. Updated later the same night (Round 7 follow-up): the 1947 marriage names both parent pairs; Fereba's maiden name Hubbard is confirmed; Jessie's exact dates were found; Cathleen Reach Hall was added as a great-grandaunt. Updated 2026-12-03 (Miori round 3): 1906 and 1903 manifest images filed; Joe confirmed as Michele's son; the 7-year-old on the 1906 list is probably James (not added as a separate child named Quirino). Pietro was not added. Updated 2026-12-04 (Miori round 4): James Louis's naturalization (S245) confirms he is the 7-year-old listed as Quirino on the 1906 Konigin Luise; Mori as his birthplace is confirmed; he became a United States citizen on 14 May 1928, when the court legally changed his name from Quirino Miori to James Louis Miori. Updated 2026-12-04: Swindler photo round. Family photographs of Edgar Joseph Swindler Sr. (late 1920s) and of E.J.'s family (about the mid-1930s) added as optional photos arrays on person records. Updated 2026-12-04 (later): Swindler photo round 2. Four family photographs of E.J. Swindler Jr. added (S248). The coaching-years portrait is his card thumbnail (role portrait). Updated 2026-12-04 (later still): Swindler photo round 2 continued. Wedding, Christmas, car, family-portrait, and aisle photographs added. Steven explicitly OK'd showing living family. Debbie, Ronnie, and Marsha were added as living person records (no birth years in the file). Living set is now 12. Michelle's full birth date (1960-07-09) was already on the site and was left unchanged. Updated 2026-12-04 (photo round 3): baby portrait of the four Swindler children, and E.J. with a track trophy, added as S249. Coaching sources S250-S253 document the 1978 Clear Lake boys cross-country state title and his Hall of Honor career record. No birth years were added for Debbie, Ronnie, or Marsha.",
  "confidenceKey": {
   "confirmed": "Real records agree on it.",
   "probable": "One good record or a gravestone says so, and nothing disagrees.",
@@ -280,9 +280,25 @@
     "S1",
     "S34",
     "S35",
-    "S248"
+    "S248",
+    "S249"
    ],
    "photos": [
+    {
+     "id": "swindler-kids-michelle-baby",
+     "src": "media/people/swindler-kids-michelle-baby-1200.jpg",
+     "width": 1052,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Michelle as a baby with her big sister Debbie (back), brother Ronnie and sister Marsha (left), about 1960 to 1961.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about 1960 to 1961",
+     "dateConfidence": "inference",
+     "dateNote": "Identifications confirmed by Steven, 2026-12-04. The date is inferred from Michelle's birth in 1960.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
     {
      "id": "ej-marilyn-family-portrait",
      "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
@@ -339,9 +355,25 @@
    "sources": [
     "S34",
     "S35",
-    "S248"
+    "S248",
+    "S249"
    ],
    "photos": [
+    {
+     "id": "swindler-kids-michelle-baby",
+     "src": "media/people/swindler-kids-michelle-baby-1200.jpg",
+     "width": 1052,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Michelle as a baby with her big sister Debbie (back), brother Ronnie and sister Marsha (left), about 1960 to 1961.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about 1960 to 1961",
+     "dateConfidence": "inference",
+     "dateNote": "Identifications confirmed by Steven, 2026-12-04. The date is inferred from Michelle's birth in 1960.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
     {
      "id": "ej-marilyn-family-portrait",
      "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
@@ -383,9 +415,25 @@
    "sources": [
     "S34",
     "S35",
-    "S248"
+    "S248",
+    "S249"
    ],
    "photos": [
+    {
+     "id": "swindler-kids-michelle-baby",
+     "src": "media/people/swindler-kids-michelle-baby-1200.jpg",
+     "width": 1052,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Michelle as a baby with her big sister Debbie (back), brother Ronnie and sister Marsha (left), about 1960 to 1961.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about 1960 to 1961",
+     "dateConfidence": "inference",
+     "dateNote": "Identifications confirmed by Steven, 2026-12-04. The date is inferred from Michelle's birth in 1960.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
     {
      "id": "ej-marilyn-family-portrait",
      "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
@@ -427,9 +475,25 @@
    "sources": [
     "S34",
     "S35",
-    "S248"
+    "S248",
+    "S249"
    ],
    "photos": [
+    {
+     "id": "swindler-kids-michelle-baby",
+     "src": "media/people/swindler-kids-michelle-baby-1200.jpg",
+     "width": 1052,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Michelle as a baby with her big sister Debbie (back), brother Ronnie and sister Marsha (left), about 1960 to 1961.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about 1960 to 1961",
+     "dateConfidence": "inference",
+     "dateNote": "Identifications confirmed by Steven, 2026-12-04. The date is inferred from Michelle's birth in 1960.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
     {
      "id": "ej-marilyn-family-portrait",
      "src": "media/people/ej-marilyn-family-portrait-1200.jpg",
@@ -606,14 +670,19 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "confirmed",
-   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. He coached football and track and taught art for decades; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big.\"",
+   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big.\"",
    "notes": null,
    "sources": [
     "S34",
     "S37",
     "S38",
     "S247",
-    "S248"
+    "S248",
+    "S249",
+    "S250",
+    "S251",
+    "S252",
+    "S253"
    ],
    "photos": [
     {
@@ -692,6 +761,21 @@
      "added": "2026-12-04"
     },
     {
+     "id": "swindler-kids-michelle-baby",
+     "src": "media/people/swindler-kids-michelle-baby-1200.jpg",
+     "width": 1052,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Michelle as a baby with her big sister Debbie (back), brother Ronnie and sister Marsha (left), about 1960 to 1961.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about 1960 to 1961",
+     "dateConfidence": "inference",
+     "dateNote": "Identifications confirmed by Steven, 2026-12-04. The date is inferred from Michelle's birth in 1960.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
      "id": "ej-jr-coaching-years",
      "src": "media/people/ej-jr-coaching-years-1200.jpg",
      "width": 894,
@@ -703,6 +787,21 @@
      "date": "about the 1970s",
      "dateConfidence": "inference",
      "role": "portrait",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "ej-track-victory",
+     "src": "media/people/ej-track-victory-960.jpg",
+     "width": 960,
+     "height": 636,
+     "mime": "image/jpeg",
+     "caption": "E.J. (center, in the white hat) holding up a team trophy with his track athletes, probably at Clear Lake High School, about the late 1970s to early 1980s.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about the late 1970s to early 1980s",
+     "dateConfidence": "inference",
+     "dateNote": "Steven identified E.J. in the white hat, celebrating a track and field victory. No source found in this pass ties the photograph to a specific meet.",
+     "role": "career",
      "added": "2026-12-04"
     },
     {
@@ -798,7 +897,8 @@
     "S36",
     "S105",
     "S106",
-    "S248"
+    "S248",
+    "S249"
    ],
    "photos": [
     {
@@ -828,6 +928,21 @@
      "date": "1952",
      "dateConfidence": "inference",
      "dateNote": "The print is not dated. It appears to be the couple leaving their wedding. The driver and the woman in the front seat are not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    },
+    {
+     "id": "swindler-kids-michelle-baby",
+     "src": "media/people/swindler-kids-michelle-baby-1200.jpg",
+     "width": 1052,
+     "height": 1200,
+     "mime": "image/jpeg",
+     "caption": "Michelle as a baby with her big sister Debbie (back), brother Ronnie and sister Marsha (left), about 1960 to 1961.",
+     "credit": "family-provided",
+     "source": "S249",
+     "date": "about 1960 to 1961",
+     "dateConfidence": "inference",
+     "dateNote": "Identifications confirmed by Steven, 2026-12-04. The date is inferred from Michelle's birth in 1960.",
      "role": "family",
      "added": "2026-12-04"
     },
