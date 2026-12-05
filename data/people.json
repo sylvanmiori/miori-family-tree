@@ -6009,7 +6009,7 @@
     "date": "2003-07-21",
     "place": "Tuscaloosa, Alabama"
    },
-   "notes": "Burial conflict: a Find a Grave Index entry says Tuscaloosa Cemetery, while BillionGraves and his memorial say Tuscaloosa Memorial Park in Cottondale. Memorial Park is favored. No 2003 obituary has been found. Service: the National Archives enlistment record (S269) and prisoner-of-war record (S270) share the same Army serial number, which is omitted from this site. The family recalled Japan (S268); the records say Germany, and the Japan prisoner file has no entry for him (S273). The first POW report date, 29 Nov 1944, is not a capture date. The Purple Heart is confirmed by family (S268) and read on his marker (S143); no award document has been found.",
+   "notes": "Burial conflict: a Find a Grave Index entry says Tuscaloosa Cemetery, while BillionGraves and his memorial say Tuscaloosa Memorial Park in Cottondale. Memorial Park is favored. No 2003 obituary has been found. Service: the National Archives enlistment record (S269) and prisoner-of-war record (S270) share the same Army serial number, which is omitted from this site. The first POW report date, 29 Nov 1944, is not a capture date. The Purple Heart is confirmed by family (S268) and read on his marker (S143); no award document has been found.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
@@ -6048,8 +6048,7 @@
     "S269",
     "S270",
     "S271",
-    "S272",
-    "S273"
+    "S272"
    ]
   },
   {
