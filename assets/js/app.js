@@ -755,8 +755,8 @@ function drawFan(){
   const mg=maxGen(); const G=Math.max(2,Math.min(mg,12));
   const ws=[]; let w=95; for(let i=1;i<=G;i++){ ws.push(w); w=Math.max(26,w*0.84); }
   const R0=Math.min(150,Math.max(70*490/(70+ws.reduce((a,b)=>a+b,0)),46*u0)); const sc=(490-R0)/ws.reduce((a,b)=>a+b,0); const R=[R0]; ws.forEach((x,i)=>R.push(R[i]+x*sc));
-  const tip=$("#tip"); const arc=d3.arc();
-  g.append("circle").attr("class","fan-center").attr("r",R0).attr("fill",BRCOL.center).append("title").text(kidsNames().join(", "));
+  const arc=d3.arc();
+  g.append("circle").attr("class","fan-center").attr("r",R0).attr("fill",BRCOL.center);
   const data=[]; for(let gen=1;gen<=G;gen++){ const cnt=2**gen; for(let k=0;k<cnt;k++){ const n=cnt+k; const p=D.slots.get(n); const listed=D.unknownSlots&&D.unknownSlots.has(n); const childKnown=gen===1||listed||(gen<=5&&D.slots.has(n>>1)); if(!p&&!childKnown) continue;
     data.push({n,gen,k,cnt,p,w:{a0:2*Math.PI*k/cnt,a1:2*Math.PI*(k+1)/cnt,rIn:R[gen-1]+1,rOut:R[gen]-1}}); } }
   const brOf=n=>{ const gen=Math.floor(Math.log2(n)); if(gen<2) return "center"; return ["miori","swindler","patterson","thomas"][(n>>(gen-2))-4]; };
@@ -769,11 +769,9 @@ function drawFan(){
     .attr("fill-opacity",d=>!d.p?1:fanMode==="confidence"?.92:({confirmed:1,probable:.78,unproven:.52}[d.p.confidence]??.82))
     .attr("tabindex",d=>d.p?0:null).attr("role",d=>d.p?"link":null).attr("aria-label",d=>d.p?`${d.p.name} ${life(d.p)}`:null)
     .on("click",(e,d)=>go(d)).on("keydown",(e,d)=>{ if(e.key==="Enter") go(d); })
-    .on("mousemove",(e,d)=>{ tip.hidden=false; tip.style.left=Math.min(innerWidth-300,e.clientX+14)+"px"; tip.style.top=(e.clientY+14)+"px";
-      tip.innerHTML=d.p?`<b>${esc(d.p.name)}</b><br>${esc(life(d.p))}${d.p.birth.place?`<br><span class="muted">Born in ${esc(d.p.birth.place)}</span>`:""}<br>${badge(d.p.confidence)}`:`<b>Not yet identified</b><br><span class="muted">The ${d.n%2?"mother":"father"} of ${esc(D.slots.get(d.n>>1)?.name||"an ancestor")}.</span>`;
+    .on("mousemove",(e,d)=>{
       const chain=new Set(); let x=d.n; while(x>=2){chain.add(x); x=x>>1;} nodes.classed("dim",o=>!chain.has(o.n)); })
-    .on("mouseleave",()=>{ tip.hidden=true; nodes.classed("dim",o=>!!(fanFocusBranch&&o.gen>=2&&((o.p&&o.p.branch)||brOf(o.n))!==fanFocusBranch)); });
-  nodes.append("title").text(d=>d.p?`${d.p.name}${life(d.p)?", "+life(d.p):""}`:"Not yet identified");
+    .on("mouseleave",()=>{ nodes.classed("dim",o=>!!(fanFocusBranch&&o.gen>=2&&((o.p&&o.p.branch)||brOf(o.n))!==fanFocusBranch)); });
   const labG=g.append("g").attr("class","fan-labels");
   const put=(sel,L,cx,cy,rot,fill)=>{ const t=sel.append("text").attr("class","lab").attr("transform",`translate(${cx.toFixed(2)},${cy.toFixed(2)}) rotate(${rot.toFixed(2)})`).attr("text-anchor","middle").attr("fill",fill);
     L.forEach(o=>t.append("tspan").attr("x",0).attr("y",o.base.toFixed(2)).attr("font-size",o.f.toFixed(2)).attr("font-weight",o.wt).text(o.t)); return t; };
