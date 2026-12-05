@@ -165,7 +165,7 @@
    ],
    "confidence": "probable",
    "paragraphs": [
-    "George Washington Littlefield was the brother of Milly Littlefield, Steven's 3x-great-grandmother. He fought in the Civil War with Terry's Texas Rangers and was wounded in 1863. (S70, S71)",
+    "George Washington Littlefield was the brother of Milly Littlefield, Steven's great-great-great-grandmother. He fought in the Civil War with Terry's Texas Rangers and was wounded in 1863. (S70, S71)",
     "Afterward he became a cattle baron with big ranches, started a bank in Austin, owned the Driskill Hotel and gave generously to the University of Texas. The town of Littlefield, Texas is named for him, and Milly's grandson George Littlefield Cole was named for him too. (S71, S66)"
    ],
    "sources": [
@@ -185,7 +185,7 @@
    "confidence": "confirmed",
    "paragraphs": [
     "Arthur Rudwick was born in Ireland in 1869. He married Juanita Outterside in Galveston in 1897 and worked as a carpenter in San Antonio. Their daughter Edwina was Coach E.J.'s mom. (S55, S113, S49)",
-    "Arthur died in 1915 after a fall at work. Juanita, whom the family called \"Ne Ne,\" lived to be 95. (S113, S50)"
+    "Arthur died in San Antonio in 1915. Juanita, whom the family called \"Ne Ne,\" lived to be 95. (S113, S50)"
    ],
    "sources": [
     "S49",
@@ -210,7 +210,7 @@
   },
   {
    "id": "ella-census-mystery",
-   "title": "The mystery of Ella's father",
+   "title": "Who was Ella's father?",
    "side": "swindler",
    "people": [
     "grace-ella-carter",

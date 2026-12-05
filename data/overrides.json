@@ -4,10 +4,92 @@
   "michele": {
    "birth": {
     "values": [
-     {"date": "1862-12-09", "label": "birth date in the Santo Stefano baptism record, which gives baptism on 10 Dec 1862", "sources": ["S32"]},
-     {"date": "1862-12-10", "label": "birth date on the Find a Grave memorial (died 6 Dec 1940, Victoria)", "sources": ["S7"]}
+     {
+      "date": "1862-12-09",
+      "label": "birth date in the Santo Stefano baptism record, which gives baptism on 10 Dec 1862",
+      "sources": [
+       "S32"
+      ]
+     },
+     {
+      "date": "1862-12-10",
+      "label": "birth date on the Find a Grave memorial (died 6 Dec 1940, Victoria)",
+      "sources": [
+       "S7"
+      ]
+     }
     ],
     "note": "10 Dec 1862 is also the baptism date in the baptism record. The site lists 9 Dec 1862 from the baptism record and shows both dates here."
+   }
+  },
+  "genevieve-miori-hall": {
+   "birth": {
+    "values": [
+     {
+      "date": "1923-06-10",
+      "label": "birth date in her 2012 obituary",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "date": "1922-05-12",
+      "label": "birth date for \"Genevive Miori\" in her father's 1928 naturalization petition",
+      "sources": [
+       "S245"
+      ]
+     }
+    ],
+    "note": "Her age of 6 in the 1930 census and the obituary's age of 89 both fit 1923, so the site shows 10 Jun 1923."
+   }
+  },
+  "james-merrill-swindler": {
+   "birth": {
+    "values": [
+     {
+      "date": "1852-03-21",
+      "label": "birth date in the Texas death index",
+      "sources": [
+       "S216"
+      ]
+     },
+     {
+      "date": "1853-03-31",
+      "label": "birth date on Find a Grave and his stone",
+      "sources": [
+       "S39"
+      ]
+     }
+    ],
+    "note": "His age of 8 in the 1860 census favors 1852, so the site shows 21 Mar 1852. The day of the month is still in conflict."
+   }
+  },
+  "mary-rossi": {
+   "birth": {
+    "values": [
+     {
+      "date": "1887-09-12",
+      "label": "birth date in the Mori baptism index",
+      "sources": [
+       "S25"
+      ]
+     },
+     {
+      "date": "1887-09-03",
+      "label": "birth date in the Texas death index",
+      "sources": [
+       "S209"
+      ]
+     },
+     {
+      "date": "1887-09-13",
+      "label": "birth date in a Find a Grave index, as cited in the death index source",
+      "sources": [
+       "S209"
+      ]
+     }
+    ],
+    "note": "The site shows 12 Sep 1887 from the baptism index until an image of the record is read."
    }
   }
  }

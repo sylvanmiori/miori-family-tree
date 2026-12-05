@@ -545,6 +545,24 @@
    "group": "thomas",
    "coordSource": "https://en.wikipedia.org/wiki/West_Blocton,_Alabama",
    "note": "Jessie Naomi LaGrone was a child in Blocton in the 1910 census."
+  },
+  {
+   "id": "kosciusko-co-in",
+   "name": "Kosciusko Co., Indiana",
+   "lat": 41.24,
+   "lon": -85.86,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Kosciusko_County,_Indiana",
+   "note": "County center; the records name only the county."
+  },
+  {
+   "id": "miller-co-ar",
+   "name": "Miller Co., Arkansas",
+   "lat": 33.3278,
+   "lon": -93.8772,
+   "group": "swindler",
+   "coordSource": "https://en.wikipedia.org/wiki/Miller_County,_Arkansas",
+   "note": "County center; the record names only the county."
   }
  ]
 }

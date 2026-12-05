@@ -650,7 +650,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "notes": "Parent not linked. The surname suggests he may be a son of Ronnie, but no source in the research file names the parent.",
+   "notes": "Parent not linked. The surname suggests he may be a son of Ronnie, but no source names the parent yet.",
    "photos": [
     {
      "id": "ej-marilyn-grandchildren-c1994",
@@ -691,7 +691,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "notes": "Parent not linked. The surname suggests she may be a daughter of Ronnie, but no source in the research file names the parent.",
+   "notes": "Parent not linked. The surname suggests she may be a daughter of Ronnie, but no source names the parent yet.",
    "photos": [
     {
      "id": "ej-marilyn-grandchildren-c1994",
@@ -1469,7 +1469,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Emmalie's father. He died in 2014, at 59, and was very special and loved. Buried at Klein Memorial Park, Tomball, Texas. His stone reads \"Jehovah Jireh, Genesis 22:14.\"",
-   "notes": "His father's and mother's obituaries call him Jimmy. Steven confirmed that Jim and Jimmy are the same man, James Garland \"Jim\" Patterson Jr., Emmalie's father (S265).",
+   "notes": "His father's and mother's obituaries call him Jimmy. Steven confirmed that Jim and Jimmy are the same man, James Garland \"Jim\" Patterson Jr., Emmalie's father (S265). Records differ on the day he died: Steven and his Find a Grave memorial give 6 March 2014 (S80, S265), the date shown here. His parents' obituaries say 3 March 2014 (S78, S261).",
    "sources": [
     "S76",
     "S77",
@@ -1740,8 +1740,8 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "siblingOrder": 3,
-   "bio": "Sylvan's older sister, so she is Steven's grandaunt. The family knew her as Aunt Lee, a nickname that probably comes from her middle name, Lee, which her 2012 obituary says family and friends used. She was the oldest daughter of James Louis and Victorina; two older brothers, James Mike and Reynold, were born before her. She lived in Victoria, was remembered as a generous cook, and is buried at Resurrection Catholic Cemetery, the same cemetery as her brother Sylvan.",
-   "notes": "Husbands, both deceased before her (S3): Arthur Hall and Prosper F. Dischinger. Find a Grave compiles Arthur William Hall (1919-2010, married 1946) and PVT Prosper Fredrick Dischinger (1918-1945, married 1941); those years are unproven until a marriage record is viewed. Children named in the obituary, listed here by name only: Donna Stewart (Mitch), Gwen Hall, and John W. Hall (Lori). They are living and are not given their own records here. The obituary also names grandchildren and great-grandchildren; those names stay in the research file, not on this public record, because some may have been young in 2012. Birth-date conflict 10 Jun 1923 vs 12 May 1922 is kept in the birth note.",
+   "bio": "Sylvan's older sister, so she is Steven's great-aunt. The family knew her as Aunt Lee, a nickname that probably comes from her middle name, Lee, which her 2012 obituary says family and friends used. She was the oldest daughter of James Louis and Victorina; two older brothers, James Mike and Reynold, were born before her. She lived in Victoria, was remembered as a generous cook, and is buried at Resurrection Catholic Cemetery, the same cemetery as her brother Sylvan.",
+   "notes": "Husbands, both deceased before her (S3): Arthur Hall and Prosper F. Dischinger. Find a Grave compiles Arthur William Hall (1919-2010, married 1946) and PVT Prosper Fredrick Dischinger (1918-1945, married 1941); those years are unproven until a marriage record is viewed. Children named in the obituary, listed here by name only: Donna Stewart (Mitch), Gwen Hall, and John W. Hall (Lori). They are living and are not given their own records here. The obituary also names grandchildren and great-grandchildren; those names are left off this public record because some may have been young in 2012. Records differ on her birth: her obituary gives 10 June 1923 (S3), and her father's 1928 naturalization petition gives 12 May 1922 (S245). Her age of 6 in the 1930 census (S27) and the obituary's age of 89 both fit 1923, so 10 June 1923 is shown.",
    "sources": [
     "S3",
     "S20",
@@ -1794,7 +1794,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 and attended Southwest Texas Teachers College in San Marcos. She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
-   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse.",
+   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), and Find a Grave says Wharton County (S11), probably where she grew up.",
    "sources": [
     "S11",
     "S2",
@@ -2297,12 +2297,13 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "A Bell Telephone operator in Selma. She and Nick married on 2 October 1953 at Central Baptist Church, Selma, fostered children and hosted a Swiss exchange student. They retired to her childhood home in Thach, Alabama.",
-   "notes": null,
+   "notes": "Records differ on the day she died: her obituary gives 29 November 2024 (S78), the date shown here, and the FamilySearch tree says 30 November (S129).",
    "sources": [
     "S78",
     "S79",
     "S102",
-    "S261"
+    "S261",
+    "S129"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -2437,7 +2438,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
    "bio": "Betty Brown's father, confirmed by family testimony (S279). He worked for Gulf Sulphur at Newgulf, Texas, the company town near Boling, and retired from there; he and his wife then moved to Wharton. He died a short time later. His birth and death years come from family trees.",
-   "notes": "Identity and the father-daughter link are confirmed by family testimony (S279). His own parents (John W. Brown and Mary McMahon) are still from trees only.",
+   "notes": "Identity and the father-daughter link are confirmed by family testimony (S279). His own parents (John W. Brown and Mary McMahon) are still from trees only. The trees differ on his birth year: one says 1902 and another says 1903 (S1, FST).",
    "sources": [
     "FST",
     "S1",
@@ -2471,7 +2472,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
    "bio": "Betty Brown's mother, confirmed by family testimony (S279). She and John Edgar Brown lived at Newgulf, where he worked for Gulf Sulphur, and later moved to Wharton. Her birth and death years come from family trees.",
-   "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Her own parents (William George Thornhill and Tassie Clay) are still from trees only.",
+   "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Her own parents (William George Thornhill and Tassie Clay) are still from trees only. The trees differ on her birth year: one says 1899 and another says 1900 (S1, FST).",
    "sources": [
     "FST",
     "S1",
@@ -2902,7 +2903,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "James Louis's older brother, so he is Steven's great-granduncle. Baptized in Mori in 1886. At 17 he sailed from Le Havre on La Touraine and landed at Ellis Island on 28 November 1903. The list names his father, Michele, already in Victoria, Texas, and says Joe was going to a cousin, Ortolan Germano, in Lodi, New Jersey, so he may have gone there first. He later married Rosie Magnia, Victorina's sister, and is buried in Victoria.",
+   "bio": "James Louis's older brother, so he is Steven's great-great-uncle. Baptized in Mori in 1886. At 17 he sailed from Le Havre on La Touraine and landed at Ellis Island on 28 November 1903. The list names his father, Michele, already in Victoria, Texas, and says Joe was going to a cousin, Ortolan Germano, in Lodi, New Jersey, so he may have gone there first. He later married Rosie Magnia, Victorina's sister, and is buried in Victoria.",
    "notes": "Identification as Michele's son is confirmed from the original 1903 manifest image (S243). A separate 1910 Ellis Island index for Giuseppe Miori (S16) is still unresolved and may be a later trip or another man.",
    "sources": [
     "S16",
@@ -2939,7 +2940,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "James Louis's older sister, so she is Steven's great-grandaunt. Baptized Maria Vittoria Anna in Mori. She sailed from Genoa with Michele and Angela on the Konigin Luise, listed as a daughter and servant, age 19, and landed at Ellis Island on 30 November 1906. She later married and was known as Mary Rossi. She died in Victoria in 1920, at 33. Her Texas death record names her parents as Mike Miori and Angelina Dalabona.",
+   "bio": "James Louis's older sister, so she is Steven's great-great-aunt. Baptized Maria Vittoria Anna in Mori. She sailed from Genoa with Michele and Angela on the Konigin Luise, listed as a daughter and servant, age 19, and landed at Ellis Island on 30 November 1906. She later married and was known as Mary Rossi. She died in Victoria in 1920, at 33. Her Texas death record names her parents as Mike Miori and Angelina Dalabona.",
    "notes": "Birth-date conflict: 12 Sep 1887 (baptism index, used here), 3 Sep 1887 (death index), 13 Sep 1887 (Find a Grave index). The baptism index is the best source until an image is read.",
    "sources": [
     "S25",
@@ -3161,7 +3162,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Grew up in a French-speaking Louisiana family, then moved to Texas. His death record names his parents as J. Dorsey Swindler and Coralie Andree, and gives his birth as 21 March 1852 in Louisiana. He married Ella Carter in DeWitt County on 26 October 1876 and raised eleven children. Buried at St. Mary's Catholic Cemetery, San Antonio.",
-   "notes": null,
+   "notes": "Records differ on his birth: the Texas death index gives 21 March 1852 (S216), and Find a Grave and his stone give 31 March 1853 (S39). His age of 8 in the 1860 census (S42) favors 1852, so 1852 is shown. The day of the month is still in conflict.",
    "sources": [
     "S39",
     "S42",
@@ -3462,7 +3463,7 @@
    "confidence": "probable",
    "parentLinkConfidence": "confirmed",
    "bio": "Daughter of a minister, Rev. W. M. Taylor.",
-   "notes": null,
+   "notes": "Records differ on her birth year: Find a Grave gives 27 July 1874 (S85), and the Alabama death index gives 1873 (S124).",
    "sources": [
     "S85",
     "S124",
@@ -3526,7 +3527,7 @@
    "confidence": "probable",
    "parentLinkConfidence": "confirmed",
    "bio": "Second wife of James H. Mitchell.",
-   "notes": null,
+   "notes": "Records differ on her birth year: Find a Grave gives 1865 (S87), and her age of 64 at her death in 1932 (S125) points to about 1867 or 1868.",
    "sources": [
     "S87",
     "S125"
@@ -3969,7 +3970,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
    "bio": "A carpenter in Pointe Coupee Parish, Louisiana. The 1860 census lists him with Coralie and eight children, including Meril, age 8. James Merrill's death record names him as the father, so that parent link is confirmed. The 1850 census lists a Dorsey Swindler, age 35, with a wife Mary, 25, and children whose ages fit this family; Mary may be Coralie, but that reading is unproven. That he was the son of Dorsey P. Swindler and Elizabeth Mahier is still unproven.",
-   "notes": null,
+   "notes": "Records differ on his birth year: a compiled tree says 1819 (S41), and his census ages of 35 in 1850 and 45 in 1860 point to about 1815 (S221, S42). His death date, 27 December 1868, comes only from a compiled tree (S41) and is unproven.",
    "sources": [
     "S41",
     "S42",
@@ -5404,7 +5405,7 @@
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
    "bio": "A Revolutionary War soldier in the North Carolina militia under Col. John Sevier. A historical marker says he fought at the Battle of Kings Mountain at age 14 and was among the first settlers of Clay, Alabama. A recognized DAR ancestor.",
-   "notes": null,
+   "notes": "Records differ on where he was born: some accounts say Bucks County, Pennsylvania, and others say Tennessee (S97). Neither is proven.",
    "sources": [
     "S97"
    ]
@@ -5963,7 +5964,7 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Milly Littlefield's brother, so he is Steven's 3x-great-granduncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him.",
+   "bio": "Milly Littlefield's brother, so he is Steven's great-great-great-great-uncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him.",
    "notes": null,
    "sources": [
     "S71"
@@ -6058,7 +6059,7 @@
     "place": "Tuscaloosa, Alabama",
     "note": "Date from her gravestone and her obituary. An Ancestry tree said 2017, which is wrong."
    },
-   "notes": null,
+   "notes": "Her death date, 17 June 2019, is from her gravestone and her obituary (S144, S164). An Ancestry tree gives 2017, which is wrong (S137).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
@@ -6115,7 +6116,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Pauline's younger sister, so she is Emmalie's grandaunt. She was born in Vance, Alabama, in 1930, and later married Herbert Hall. She is buried at Tuscaloosa Memorial Park.",
+   "bio": "Pauline's younger sister, so she is Emmalie's great-aunt. She was born in Vance, Alabama, in 1930, and later married Herbert Hall. She is buried at Tuscaloosa Memorial Park.",
    "notes": "The 1940 census lists her as Kathleen, age 9. A NUMIDENT record names her parents as Jessie Legrone and Earnest T Reach.",
    "sources": [
     "S148",
@@ -6361,7 +6362,7 @@
    "confidence": "probable",
    "parentLinkConfidence": null,
    "bio": "Martha's mother. In 1900 she was a widow in Itawamba County, Mississippi, living near the Thomas family with her daughters Archie, Lula and Martha. In 1910 she was still there, with her daughter Lula Lantrip. Martha's father's name has not been found.",
-   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. She is not linked as a parent on a second independent record yet.",
+   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. She is not linked as a parent on a second independent record yet. Records differ on her birth year: the 1900 census gives September 1862 (S195), and the 1910 census gives 1863 (S227).",
    "sources": [
     "S195",
     "S227"
@@ -6411,7 +6412,7 @@
     "date": "1908-07-12",
     "place": "Bibb Co., Alabama"
    },
-   "notes": null,
+   "notes": "Records differ on her birth year: a cemetery transcription gives 17 March 1882 (S166), and Find a Grave gives 1881 (S149).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
@@ -6504,7 +6505,7 @@
     "place": "Tuscaloosa, Alabama",
     "note": "The death index says Tuscaloosa. He is buried at Ada Chapel Cemetery in Bibb County."
    },
-   "notes": "His parents are not known. A death record names his father as Jerry Reach Sr. and his spouse as Sis Reach, which may be a nickname for Fereba. An 1860 census household of Bailey Reach with a Jeramiah, age 14, is a conflicting and unproven lead and is not attached.",
+   "notes": "His parents are not known. A death record names his father as Jerry Reach Sr. and his spouse as Sis Reach, which may be a nickname for Fereba. An 1860 census household of Bailey Reach with a Jeramiah, age 14, is a conflicting and unproven lead and is not attached. Records differ on his birth year: his stone and Find a Grave give 16 January 1851 (S166, S206), and the 1900 census agrees on January 1851 (S233). The Alabama death index says 1850 (S203).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
@@ -7100,7 +7101,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Jim's baby sister, the daughter of Nick and Cora. She died young, in 1961, and is buried at Germantown Cemetery in Thach, Alabama.",
-   "notes": "Birth 13 Oct 1959 is from her Find a Grave memorial (S266, probable; the stone photograph was not opened). The FamilySearch tree (S129) also has 1959. She was Jim's baby sister (S265). No cause of death is in the file.",
+   "notes": "Birth 13 Oct 1959 is from her Find a Grave memorial (S266, probable; the stone photograph was not opened). The FamilySearch tree (S129) also has 1959. She was Jim's baby sister (S265). Records differ on the day she died: Nick's and Cora's obituaries give 14 April 1961 (S77, S79), the date shown here, and Find a Grave gives 4 April 1961 (S266). The stone photograph could not be opened, so the day is still in conflict.",
    "sources": [
     "S77",
     "S79",
