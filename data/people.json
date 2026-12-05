@@ -1879,9 +1879,27 @@
     "S20",
     "S274",
     "S275",
-    "S277"
+    "S277",
+    "S309"
    ],
-   "siblingOrder": 5
+   "siblingOrder": 5,
+   "photos": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The James Miori family in a studio portrait. Sylvan, Steven's grandfather, is the boy at front left. The others are not yet named on this site.",
+     "credit": "Family photograph",
+     "source": "S309",
+     "date": "about 1938 to 1941",
+     "dateConfidence": "inference",
+     "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
+     "role": "family",
+     "added": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "genevieve-miori-hall",
@@ -2534,11 +2552,29 @@
     "S210",
     "S242",
     "S245",
-    "S275"
+    "S275",
+    "S309"
    ],
    "spouseIds": [
     "victorina",
     "irene-albrecht-miori"
+   ],
+   "photos": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The James Miori family in a studio portrait. Sylvan, Steven's grandfather, is the boy at front left. The others are not yet named on this site.",
+     "credit": "Family photograph",
+     "source": "S309",
+     "date": "about 1938 to 1941",
+     "dateConfidence": "inference",
+     "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
+     "role": "family",
+     "added": "2026-12-05"
+    }
    ]
   },
   {
@@ -2575,10 +2611,28 @@
     "S2",
     "S3",
     "S245",
-    "S275"
+    "S275",
+    "S309"
    ],
    "spouseIds": [
     "james-louis"
+   ],
+   "photos": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The James Miori family in a studio portrait. Sylvan, Steven's grandfather, is the boy at front left. The others are not yet named on this site.",
+     "credit": "Family photograph",
+     "source": "S309",
+     "date": "about 1938 to 1941",
+     "dateConfidence": "inference",
+     "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
+     "role": "family",
+     "added": "2026-12-05"
+    }
    ]
   },
   {
