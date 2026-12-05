@@ -5967,7 +5967,25 @@
    "bio": "Milly Littlefield's brother, so he is Steven's great-great-great-great-uncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him.",
    "notes": null,
    "sources": [
-    "S71"
+    "S71",
+    "S306"
+   ],
+   "photos": [
+    {
+     "id": "george-w-littlefield-1916",
+     "src": "media/people/george-w-littlefield-1916-1600.jpg",
+     "width": 1007,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "George W. Littlefield, from a studio portrait printed in the Book of Texas in 1916.",
+     "credit": "Jensen's Studio, in Book of Texas (1916), public domain",
+     "source": "S306",
+     "date": "1916 or earlier",
+     "dateConfidence": "derived",
+     "role": "portrait",
+     "added": "2026-12-05",
+     "dateNote": "Printed in a book published in 1916, so taken in 1916 or earlier."
+    }
    ]
   },
   {

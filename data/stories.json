@@ -171,7 +171,59 @@
    "sources": [
     "S70",
     "S71",
-    "S66"
+    "S66",
+    "S305",
+    "S306"
+   ],
+   "images": [
+    {
+     "id": "george-w-littlefield-1916",
+     "src": "media/history/george-w-littlefield-1916.jpg",
+     "width": 1007,
+     "height": 1600,
+     "caption": "George W. Littlefield himself, as printed in the Book of Texas in 1916, four years before he died. The book calls him a stockman and banker of Austin.",
+     "credit": "Jensen's Studio, in Benedict and Lomax, Book of Texas (1916), via Internet Archive",
+     "source": "https://commons.wikimedia.org/wiki/File:Book_of_Texas_(1916)_(14587021797).jpg",
+     "license": "Public domain",
+     "scope": "actual-person",
+     "date": "1916"
+    },
+    {
+     "id": "driskill-hotel-austin",
+     "src": "media/history/driskill-hotel-austin.jpg",
+     "width": 1600,
+     "height": 1099,
+     "caption": "The real Driskill Hotel in Austin, photographed in 2014. It opened in 1886, and George owned it from 1895 to 1903.",
+     "credit": "Carol M. Highsmith, Library of Congress",
+     "source": "https://commons.wikimedia.org/wiki/File:The_historic_Driskill_Hotel_in_downtown_Austin,_Texas._A_Romanesque-style_building_completed_in_1886,_the_Driskill_is_one_of_the_best-known_hotels_in_Texas_LCCN2014632495.tif",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "2014-04-19"
+    },
+    {
+     "id": "littlefield-house-austin",
+     "src": "media/history/littlefield-house-austin.jpg",
+     "width": 1600,
+     "height": 1342,
+     "caption": "The real Littlefield House in Austin, photographed in 2007. It was built in 1893 for George and his wife Alice, and it later passed to the University of Texas.",
+     "credit": "Larry D. Moore, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Littlefield_house_2007.jpg",
+     "license": "CC BY 4.0",
+     "scope": "actual-place",
+     "date": "2007-10-06"
+    },
+    {
+     "id": "littlefield-fountain-ut-austin",
+     "src": "media/history/littlefield-fountain-ut-austin.jpg",
+     "width": 1600,
+     "height": 1068,
+     "caption": "The Littlefield Fountain at the University of Texas, photographed in 2014. George's gift paid for it, and it was dedicated in 1933, after his death. The sculptor was Pompeo Coppini.",
+     "credit": "Carol M. Highsmith, Library of Congress",
+     "source": "https://commons.wikimedia.org/wiki/File:Littlefield_Fountain_at_the_University_of_Texas_at_Austin_LCCN2014632050.tif",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "2014-04-16"
+    }
    ]
   },
   {
