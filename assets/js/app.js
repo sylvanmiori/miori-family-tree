@@ -440,6 +440,21 @@ function pickHomePhotos(){
   return {hero,strip};
 }
 
+function homeHeroHTML(h){
+  const dim=h.width&&h.height?` width="${+h.width}" height="${+h.height}"`:"";
+  const set=(big,small)=>small?`${esc(small)} 1200w, ${esc(big)} ${+h.width||2400}w`:esc(big);
+  const img=`<picture>${h.webp?`<source type="image/webp" srcset="${set(h.webp,h.webpSmall)}" sizes="(max-width: 920px) 100vw, 50vw">`:""}<img src="${esc(h.srcSmall||h.src)}" srcset="${set(h.src,h.srcSmall)}" sizes="(max-width: 920px) 100vw, 50vw" alt="${esc(h.caption||"")}" fetchpriority="high" decoding="async"${dim}></picture>`;
+  const credit=h.credit?(/^https?:/.test(h.source||"")?`<a href="${esc(h.source)}" target="_blank" rel="noopener">${esc(h.credit)}</a>`:esc(h.credit))+(h.license?`, ${esc(h.license.toLowerCase())}`:""):"";
+  return `
+    <figure class="home-hero-photo">
+      ${h.link?`<a class="home-hero-photo-link" href="${esc(h.link)}" aria-label="${esc(h.linkLabel||"Open")}">${img}</a>`:img}
+      <figcaption>
+        <span class="home-hero-photo-caption">${esc(h.caption||"")}</span>
+        <span class="home-hero-photo-meta">${credit?`<span class="home-hero-photo-credit">${credit}</span>`:""}${h.link?`<a class="home-hero-photo-more" href="${esc(h.link)}">${esc(h.linkLabel||"Read more")} &rarr;</a>`:""}</span>
+      </figcaption>
+    </figure>`;
+}
+
 const ROMAN=["I","II","III","IV"];
 
 V.home=()=>{
@@ -485,7 +500,7 @@ V.home=()=>{
         <a class="btn ghost" href="#/album">Open the Family Album</a>
       </div>
     </div>
-    ${heroPh?`
+    ${D.site.homeHero&&D.site.homeHero.src?homeHeroHTML(D.site.homeHero):heroPh?`
     <figure class="home-frontispiece">
       <button type="button" class="photo-open" data-album-index="${heroIdx}" aria-label="Enlarge photograph: ${esc(heroPh.alt)}">
         <img src="${esc(heroPh.src)}" alt="${esc(heroPh.alt)}" fetchpriority="high" decoding="async"${heroPh.width&&heroPh.height?` width="${heroPh.width}" height="${heroPh.height}"`:""}>

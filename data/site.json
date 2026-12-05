@@ -1,1 +1,16 @@
-{}
+{
+ "homeHero": {
+  "src": "michele-1903/images/hine-italian-family-ferry-1905-2400.jpg",
+  "srcSmall": "michele-1903/images/hine-italian-family-ferry-1905-1200.jpg",
+  "webp": "michele-1903/images/hine-italian-family-ferry-1905-2400.webp",
+  "webpSmall": "michele-1903/images/hine-italian-family-ferry-1905-1200.webp",
+  "width": 2400,
+  "height": 1724,
+  "caption": "An Italian family on the ferry leaving Ellis Island in 1905. They are not the Mioris, but Michele Miori made the same crossing two years before them.",
+  "credit": "Lewis Wickes Hine, 1905. Library of Congress",
+  "source": "https://www.loc.gov/item/2022653374/",
+  "license": "Public domain",
+  "link": "michele-1903/",
+  "linkLabel": "Michele's journey, 1903"
+ }
+}
