@@ -775,6 +775,8 @@ main:focus {
 
 .home-hero-photo {
   margin: 0;
+  display: table;
+  justify-self: center;
 }
 
 .home-hero-photo-link {
@@ -784,8 +786,10 @@ main:focus {
 
 .home-hero-photo img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: min(68vh, 620px);
   box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.85);
   transition: filter 0.3s ease;
 }
@@ -796,9 +800,14 @@ main:focus {
 }
 
 .home-hero-photo figcaption {
+  display: table-caption;
+  caption-side: bottom;
   padding-top: 0.9rem;
-  display: grid;
-  gap: 0.45rem;
+}
+
+.home-hero-photo-caption {
+  display: block;
+  margin-bottom: 0.45rem;
 }
 
 .home-hero-photo-caption {
