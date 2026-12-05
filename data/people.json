@@ -77,7 +77,24 @@
    "notes": null,
    "sources": [
     "S0",
-    "S1"
+    "S1",
+    "S308"
+   ],
+   "photos": [
+    {
+     "id": "miori-family-bryce-canyon-2026-07-04",
+     "src": "media/people/miori-family-bryce-canyon-2026-07-04-1600.jpg",
+     "width": 1067,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie with their four children at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday. Left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    }
    ]
   },
   {
@@ -105,7 +122,38 @@
    "notes": null,
    "sources": [
     "S0",
-    "S1"
+    "S1",
+    "S308"
+   ],
+   "photos": [
+    {
+     "id": "miori-family-bryce-canyon-2026-07-04",
+     "src": "media/people/miori-family-bryce-canyon-2026-07-04-1600.jpg",
+     "width": 1067,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie with their four children at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday. Left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "gibson-steven-pearson-bryce-canyon-2026-07-04",
+     "src": "media/people/gibson-steven-pearson-bryce-canyon-2026-07-04-1500.jpg",
+     "width": 1500,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "caption": "Gibson, Steven and Pearson Miori (left to right) at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    }
    ]
   },
   {
@@ -134,7 +182,8 @@
    "sources": [
     "S0",
     "S1",
-    "S307"
+    "S307",
+    "S308"
    ],
    "photos": [
     {
@@ -147,6 +196,20 @@
      "credit": "Family photograph",
      "source": "S307",
      "date": "2026-05-10",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "miori-family-bryce-canyon-2026-07-04",
+     "src": "media/people/miori-family-bryce-canyon-2026-07-04-1600.jpg",
+     "width": 1067,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie with their four children at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday. Left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
@@ -178,7 +241,38 @@
    "notes": null,
    "sources": [
     "S0",
-    "S1"
+    "S1",
+    "S308"
+   ],
+   "photos": [
+    {
+     "id": "miori-family-bryce-canyon-2026-07-04",
+     "src": "media/people/miori-family-bryce-canyon-2026-07-04-1600.jpg",
+     "width": 1067,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie with their four children at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday. Left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "gibson-steven-pearson-bryce-canyon-2026-07-04",
+     "src": "media/people/gibson-steven-pearson-bryce-canyon-2026-07-04-1500.jpg",
+     "width": 1500,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "caption": "Gibson, Steven and Pearson Miori (left to right) at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    }
    ]
   },
   {
@@ -212,7 +306,8 @@
     "S258",
     "S274",
     "S275",
-    "S307"
+    "S307",
+    "S308"
    ],
    "photos": [
     {
@@ -330,6 +425,34 @@
      "credit": "Family photograph",
      "source": "S307",
      "date": "2026-05-10",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "miori-family-bryce-canyon-2026-07-04",
+     "src": "media/people/miori-family-bryce-canyon-2026-07-04-1600.jpg",
+     "width": 1067,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie with their four children at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday. Left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "gibson-steven-pearson-bryce-canyon-2026-07-04",
+     "src": "media/people/gibson-steven-pearson-bryce-canyon-2026-07-04-1500.jpg",
+     "width": 1500,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "caption": "Gibson, Steven and Pearson Miori (left to right) at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
@@ -779,7 +902,8 @@
     "S254",
     "S261",
     "S262",
-    "S265"
+    "S265",
+    "S308"
    ],
    "photos": [
     {
@@ -871,6 +995,20 @@
      "dateNote": "No camera date. Estimated from Emmalie's apparent age only; she married in 2008, so earlier is likely. No place is named.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "miori-family-bryce-canyon-2026-07-04",
+     "src": "media/people/miori-family-bryce-canyon-2026-07-04-1600.jpg",
+     "width": 1067,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie with their four children at Bryce Canyon, Utah, on 4 July 2026, America's 250th birthday. Left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie.",
+     "credit": "Family photograph",
+     "source": "S308",
+     "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
     }
    ],
    "spouseIds": [
