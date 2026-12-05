@@ -558,19 +558,22 @@
   },
   {
    "id": "louis-baptizes-steven",
-   "title": "Louis baptizes Steven",
+   "title": "Two baptisms at Champion Forest",
    "side": "miori",
    "people": [
     "louis",
-    "steven"
+    "steven",
+    "jamesyn"
    ],
    "confidence": "confirmed",
    "paragraphs": [
-    "On 17 December 1995, Louis Miori baptized his son Steven at Champion Forest Baptist Church in Houston. A date stamp on the photograph still reads 95 12 17. (S258, S304)"
+    "On 17 December 1995, Louis Miori baptized his son Steven at Champion Forest Baptist Church in Houston. A date stamp on the photograph still reads 95 12 17. (S258, S304)",
+    "On 10 May 2026, at the same church, Steven baptized his daughter Jamesyn, with family and friends gathered around to cheer. Father to son, then father to daughter. (S307)"
    ],
    "sources": [
     "S258",
-    "S304"
+    "S304",
+    "S307"
    ],
    "link": null,
    "images": [
@@ -585,6 +588,18 @@
      "license": "Family photograph, shared by Steven Miori",
      "scope": "family",
      "date": "1995-12-17"
+    },
+    {
+     "id": "steven-baptizes-jamesyn-2026-05-10",
+     "src": "media/people/steven-baptizes-jamesyn-2026-05-10-1500.jpg",
+     "width": 1500,
+     "height": 1000,
+     "caption": "Steven Miori baptizes his daughter Jamesyn at Champion Forest Baptist Church, Houston, 10 May 2026, as family and friends cheer.",
+     "credit": "Miori family photograph",
+     "source": null,
+     "license": "Family photograph, shared by Steven Miori",
+     "scope": "family",
+     "date": "2026-05-10"
     }
    ]
   }

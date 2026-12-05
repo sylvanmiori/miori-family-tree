@@ -133,7 +133,24 @@
    "notes": null,
    "sources": [
     "S0",
-    "S1"
+    "S1",
+    "S307"
+   ],
+   "photos": [
+    {
+     "id": "steven-baptizes-jamesyn-2026-05-10",
+     "src": "media/people/steven-baptizes-jamesyn-2026-05-10-1500.jpg",
+     "width": 1500,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "caption": "Steven Miori baptizes his daughter Jamesyn at Champion Forest Baptist Church, Houston, 10 May 2026, as family and friends cheer.",
+     "credit": "Family photograph",
+     "source": "S307",
+     "date": "2026-05-10",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    }
    ]
   },
   {
@@ -194,7 +211,8 @@
     "S254",
     "S258",
     "S274",
-    "S275"
+    "S275",
+    "S307"
    ],
    "photos": [
     {
@@ -301,6 +319,20 @@
      "dateNote": "Matches the wedding date already in the file [S0].",
      "role": "wedding",
      "added": "2026-12-04"
+    },
+    {
+     "id": "steven-baptizes-jamesyn-2026-05-10",
+     "src": "media/people/steven-baptizes-jamesyn-2026-05-10-1500.jpg",
+     "width": 1500,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "caption": "Steven Miori baptizes his daughter Jamesyn at Champion Forest Baptist Church, Houston, 10 May 2026, as family and friends cheer.",
+     "credit": "Family photograph",
+     "source": "S307",
+     "date": "2026-05-10",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
     }
    ],
    "spouseIds": [

@@ -1032,9 +1032,10 @@
     "louis",
     "steven"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
-    "S258"
+    "S258",
+    "S304"
    ]
   },
   {
@@ -1269,6 +1270,21 @@
    "sources": [
     "S0",
     "S1"
+   ]
+  },
+  {
+   "date": "2026-05-10",
+   "year": 2026,
+   "title": "Steven baptizes Jamesyn at Champion Forest Baptist Church",
+   "detail": "At Champion Forest Baptist Church in Houston, the same church where his father Louis baptized him in 1995.",
+   "side": "kids",
+   "people": [
+    "steven",
+    "jamesyn"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S307"
    ]
   }
  ]
