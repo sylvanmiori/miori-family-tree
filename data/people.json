@@ -903,7 +903,8 @@
     "S261",
     "S262",
     "S265",
-    "S308"
+    "S308",
+    "S310"
    ],
    "photos": [
     {
@@ -1006,6 +1007,20 @@
      "credit": "Family photograph",
      "source": "S308",
      "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "emmalie-jim-patterson-wedding-2008-03-29",
+     "src": "media/people/emmalie-jim-patterson-wedding-2008-03-29-900.jpg",
+     "width": 603,
+     "height": 900,
+     "mime": "image/jpeg",
+     "caption": "Emmalie with her dad, Jim Patterson, on her wedding day, 29 March 2008.",
+     "credit": "Family photograph",
+     "source": "S310",
+     "date": "2008-03-29",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
@@ -1650,7 +1665,8 @@
     "S129",
     "S261",
     "S262",
-    "S265"
+    "S265",
+    "S310"
    ],
    "spouseIds": [
     "rebecca-thomas"
@@ -1746,6 +1762,20 @@
      "dateNote": "Camera date stamp in the original file (7 Apr 2006, shortly before 1 a.m.), removed from the web copy; a camera clock can be wrong. No place is named, because nothing legible in the photograph names one.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "emmalie-jim-patterson-wedding-2008-03-29",
+     "src": "media/people/emmalie-jim-patterson-wedding-2008-03-29-900.jpg",
+     "width": 603,
+     "height": 900,
+     "mime": "image/jpeg",
+     "caption": "Emmalie with her dad, Jim Patterson, on her wedding day, 29 March 2008.",
+     "credit": "Family photograph",
+     "source": "S310",
+     "date": "2008-03-29",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
     }
    ]
   },
