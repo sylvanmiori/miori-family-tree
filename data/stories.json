@@ -108,22 +108,9 @@
    "sources": [
     "S2",
     "S275",
-    "S277",
-    "S309"
+    "S277"
    ],
-   "images": [
-    {
-     "id": "james-miori-family-studio-portrait",
-     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
-     "width": 1200,
-     "height": 1600,
-     "caption": "The James Miori family in a studio portrait. Sylvan, Steven's grandfather, is the boy at front left. The others are not yet named on this site. About 1938 to 1941, judging by Sylvan's age.",
-     "credit": "Miori family photograph",
-     "source": null,
-     "license": "Family photograph, shared by Steven Miori",
-     "scope": "family"
-    }
-   ]
+   "images": []
   },
   {
    "id": "coach-ej",
