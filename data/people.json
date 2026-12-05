@@ -307,7 +307,8 @@
     "S274",
     "S275",
     "S307",
-    "S308"
+    "S308",
+    "S311"
    ],
    "photos": [
     {
@@ -453,6 +454,20 @@
      "credit": "Family photograph",
      "source": "S308",
      "date": "2026-07-04",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "steven-emmalie-wedding-party-2008-03-29",
+     "src": "media/people/steven-emmalie-wedding-party-2008-03-29-900.jpg",
+     "width": 900,
+     "height": 598,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie (center) on their wedding day in Houston, Texas, 29 March 2008, with their wedding party.",
+     "credit": "Family photograph",
+     "source": "S311",
+     "date": "2008-03-29",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
@@ -904,7 +919,8 @@
     "S262",
     "S265",
     "S308",
-    "S310"
+    "S310",
+    "S311"
    ],
    "photos": [
     {
@@ -1020,6 +1036,20 @@
      "caption": "Emmalie with her dad, Jim Patterson, on her wedding day, 29 March 2008.",
      "credit": "Family photograph",
      "source": "S310",
+     "date": "2008-03-29",
+     "dateConfidence": "family-provided",
+     "role": "family",
+     "added": "2026-12-05"
+    },
+    {
+     "id": "steven-emmalie-wedding-party-2008-03-29",
+     "src": "media/people/steven-emmalie-wedding-party-2008-03-29-900.jpg",
+     "width": 900,
+     "height": 598,
+     "mime": "image/jpeg",
+     "caption": "Steven and Emmalie (center) on their wedding day in Houston, Texas, 29 March 2008, with their wedding party.",
+     "credit": "Family photograph",
+     "source": "S311",
      "date": "2008-03-29",
      "dateConfidence": "family-provided",
      "role": "family",
