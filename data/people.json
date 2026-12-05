@@ -2435,7 +2435,7 @@
    "line": "brown",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Betty Brown's father, confirmed by family testimony (S279). He worked for Gulf Sulphur at Newgulf, Texas, the company town near Boling, and retired from there; he and his wife then moved to Wharton. He died a short time later. His birth and death years come from family trees.",
    "notes": "Identity and the father-daughter link are confirmed by family testimony (S279). His own parents (John W. Brown and Mary McMahon) are still from trees only.",
    "sources": [
@@ -2469,7 +2469,7 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Betty Brown's mother, confirmed by family testimony (S279). She and John Edgar Brown lived at Newgulf, where he worked for Gulf Sulphur, and later moved to Wharton. Her birth and death years come from family trees.",
    "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Her own parents (William George Thornhill and Tassie Clay) are still from trees only.",
    "sources": [
@@ -3036,7 +3036,7 @@
    "line": "brown",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "From the FamilySearch family tree; not yet checked against records.",
    "notes": null,
    "sources": [
@@ -3096,7 +3096,7 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "From the family trees; not yet checked against records.",
    "notes": null,
    "sources": [
@@ -3127,7 +3127,7 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "From the family trees; not yet checked against records.",
    "notes": null,
    "sources": [
@@ -5339,7 +5339,7 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Probably Merrill Gates's father; the records do not settle it yet.",
    "notes": null,
    "sources": [
@@ -5462,7 +5462,7 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "From WikiTree.",
    "notes": null,
    "sources": [
@@ -5516,7 +5516,7 @@
    "line": "patterson",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Find a Grave says he served in the North Carolina militia at the siege of Yorktown.",
    "notes": null,
    "sources": [
@@ -5577,7 +5577,7 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "From WikiTree.",
    "notes": null,
    "sources": [
@@ -5744,7 +5744,7 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Came to New England as a child with his parents in 1638.",
    "notes": null,
    "sources": [
@@ -5799,7 +5799,7 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Sailed on the ship Diligent from Hingham, England, and reached Boston on 10 August 1638. Old records say he lost his constable's staff after quarreling with neighbors. The immigrant is well documented in print; the chain of generations down to Merrill Gates is not yet proven.",
    "notes": null,
    "sources": [
@@ -5962,7 +5962,7 @@
    "line": "cole",
    "directAncestor": false,
    "confidence": "probable",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "probable",
    "bio": "Milly Littlefield's brother, so he is Steven's 3x-great-granduncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him.",
    "notes": null,
    "sources": [
