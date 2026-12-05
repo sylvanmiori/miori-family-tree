@@ -1,1 +1,55 @@
-[]
+{
+ "note": "Short notes for the home page's Research Desk. Each one repeats a fact already published on the site, with its source ids; person links to that person's page. An optional label sets the name in the \"Meet ...\" link.",
+ "facts": [
+  {
+   "text": "Giacomo, the name James Louis Miori was baptized with in Mori in 1899, is Italian for James. (S25)",
+   "person": "james-louis"
+  },
+  {
+   "text": "In 1906 Michele Miori sailed from Genoa to Ellis Island on the Konigin Luise with his wife Angela, their daughter Maria and their 7-year-old son. (S242)",
+   "person": "michele"
+  },
+  {
+   "text": "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. (S19, S28)",
+   "person": "joe-miori"
+  },
+  {
+   "text": "Sylvan Miori put on a cape and plastic fangs to get students to give blood. His TAPS blood drive collected more than 26,000 pints. (S2, S277)",
+   "person": "sylvan"
+  },
+  {
+   "text": "The town of Littlefield, Texas is named for George W. Littlefield, the brother of Milly Littlefield, Steven's great-great-great-grandmother. (S71)",
+   "person": "george-w-littlefield",
+   "label": "George"
+  },
+  {
+   "text": "Nick Patterson's obituary says he was proud of having planted one million pine trees. (S261)",
+   "person": "nick-patterson"
+  },
+  {
+   "text": "Nick Patterson led Boy Scout Troop 29 as Scoutmaster for 17 years. (S261)",
+   "person": "nick-patterson"
+  },
+  {
+   "text": "Pleasant Wear's gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren. (S96)",
+   "person": "pleasant-wear"
+  },
+  {
+   "text": "Stephen Gates sailed from England on the ship Diligent and reached Boston on 10 August 1638. The family's link to him is still unproven. (S101)",
+   "person": "stephen-gates-sr"
+  },
+  {
+   "text": "E.J. Swindler loved singing a funny old song called \"Your Feet's Too Big.\" (S34)",
+   "person": "ej-swindler"
+  },
+  {
+   "text": "Juanita Outterside, whom the family called \"Ne Ne,\" lived to be 95. (S50)",
+   "person": "juanita-outterside",
+   "label": "Juanita"
+  },
+  {
+   "text": "Robert Houston Thomas was held as a prisoner of war at Stalag IV-B in Germany. The Red Army liberated the camp on 23 April 1945. (S270, S272)",
+   "person": "robert-houston-thomas"
+  }
+ ]
+}

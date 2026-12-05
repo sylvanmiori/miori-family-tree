@@ -194,7 +194,7 @@ Top level: `{note, sources: [...]}`. Source record:
 
 ## Small files
 
-- `facts.json`: array of short "Did you know" strings (currently empty).
+- `facts.json`: `{note, facts: [...]}`. Short notes for the home page's "From the Research Desk" box. Each is a plain string or `{text, person, label?}`: `text` repeats a fact already on the site and ends with its source ids, which become links; `person` is an id that adds a "Meet ..." link; `label` overrides the name in that link (otherwise a quoted nickname in the name, then the first given name). Use only deceased people.
 - `site.json`: optional settings object, for example `center_ids` (currently empty; the fan chart settings come from `people.json`).
 - `overrides.json`: written by the build from `tools/overrides.json`. Do not edit the copy in `data/`. Shape: `{conflicts: {<personId>: {birth: {values: [{date, label, sources}], note}}}}`. Only a `birth` conflict is supported. It adds a "Records differ" flag and box to the person page. For any other field, describe the conflict in `bio` or `notes`.
 
@@ -204,5 +204,5 @@ Top level: `{note, sources: [...]}`. Source record:
 
 ## Known gaps in the current data
 
-- 17 people who have parents on file have a null `parentLinkConfidence`: the four children and Steven (parents are certain, so null is acceptable there) and about twelve older ancestors (for example John Edgar Brown's parents link, which is from trees only). Those older ones should carry a grade, normally `unproven`.
-- The `note` field inside `birth` and `death` (26 each) is invisible on the site. Anything a reader needs belongs in `bio` or `notes`.
+- Every person with parents on file has a `parentLinkConfidence` except the four children and Steven, where the parents are certain and null is acceptable (graded 2026-12-04).
+- The `note` field inside `birth` and `death` is invisible on the site. Anything a reader needs belongs in `bio` or `notes`. As of 2026-12-04 every date conflict recorded in those notes is also stated in `notes` with its sources.

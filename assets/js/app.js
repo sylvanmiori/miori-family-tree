@@ -199,7 +199,7 @@ async function load(){
   D.sources=listFrom(sr,["sources"]).map(normSource); for(const s of D.sources){ D.srcById.set(s.id,s); D.srcById.set(s.id.toLowerCase(),s); }
   D.stories=listFrom(st,["stories"]).map(normStory);
   D.timeline=listFrom(tl,["events","timeline"]).map(normEvent);
-  D.facts=listFrom(fa,["facts"]).map(text).filter(Boolean);
+  D.facts=listFrom(fa,["facts"]).map(f=>({t:text(f),p:f&&typeof f==="object"&&f.person?D.byId.get(f.person)||null:null,l:f&&typeof f==="object"?text(f.label):""})).filter(f=>f.t);
   D.places=listFrom(pl,["places"]); D.route=pl&&!Array.isArray(pl)?(pl.michele1903Route||null):null;
   buildEvents(); buildAlbum(); buildSearch();
   _ready=true;
@@ -367,7 +367,7 @@ function placeGroups(){ if(_pg) return _pg; const m=new Map();
 
 /* ---------- archival desk notes / almanac / exhibit thumb ---------- */
 function maxGen(){ let m=0; for(const n of D.slots.keys()) m=Math.max(m,Math.floor(Math.log2(n))); return m; }
-function dykList(){ const out=D.facts.map(t=>({t}));
+function dykList(){ const out=D.facts.map(f=>f.p?{t:f.t,p:f.p,l:f.l}:{t:f.t});
   for(const p of D.people) for(const f of p.funFacts) out.push({t:f,p});
   for(const s of D.stories) if(s.funFact) out.push({t:s.funFact});
   const yrs=D.people.filter(p=>p.birth.year).sort((a,b)=>a.birth.year-b.birth.year);
@@ -647,7 +647,7 @@ V.homeAfter=()=>{
   let i=Math.floor(Math.random()*Math.max(1,list.length));
   const show=()=>{
     const x=list[i%list.length]; if(!x) return;
-    $("#dykText").innerHTML=esc(x.t)+(x.p?` <span class="small" style="font-style:normal;margin-left:.35rem">${plink(x.p,"Meet "+x.p.given+" →")}</span>`:"");
+    $("#dykText").innerHTML=srcLinks(esc(x.t))+(x.p?` <span class="small" style="font-style:normal;margin-left:.35rem">${plink(x.p,"Meet "+(x.l||(x.p.name.match(/"([^"]{1,12})"/)||[])[1]||x.p.given)+" →")}</span>`:"");
   };
   if($("#dykText")){ show(); $("#dykNext").onclick=()=>{ i++; show(); }; }
   exhibitThumb($("[data-exhibit-img]"));
