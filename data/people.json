@@ -1068,7 +1068,8 @@
     "S256",
     "S258",
     "S274",
-    "S275"
+    "S275",
+    "S313"
    ],
    "photos": [
     {
@@ -1100,6 +1101,36 @@
      "dateNote": "Estimated from Steven's age in the photo.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S313",
+     "dateConfidence": "inference",
+     "added": "2026-12-05",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "louis-and-marsha-miori-children",
+     "src": "media/people/louis-and-marsha-miori-children-1600.jpg",
+     "caption": "Louis and Marsha Miori as small children in a studio portrait. Louis is the little boy and Marsha the smiling girl.",
+     "date": "about 1959 to 1961",
+     "dateNote": "Estimated from the children's ages."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S313",
+     "dateConfidence": "inference",
+     "added": "2026-12-05",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "sylvan-and-louis-miori",
+     "src": "media/people/sylvan-and-louis-miori-1600.jpg",
+     "caption": "Sylvan Miori, Steven's grandfather, with his young son Louis, Steven's father.",
+     "date": "about 1960 to 1962",
+     "dateNote": "Estimated from Louis's age in the photo."
     }
    ]
   },
@@ -1113,7 +1144,23 @@
    "generation": 3,
    "ahnentafel": null,
    "siblingOrder": null,
-   "photos": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S313",
+     "dateConfidence": "inference",
+     "added": "2026-12-05",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "louis-and-marsha-miori-children",
+     "src": "media/people/louis-and-marsha-miori-children-1600.jpg",
+     "caption": "Louis and Marsha Miori as small children in a studio portrait. Louis is the little boy and Marsha the smiling girl.",
+     "date": "about 1959 to 1961",
+     "dateNote": "Estimated from the children's ages."
+    }
+   ],
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
@@ -1129,7 +1176,8 @@
     "S11",
     "S256",
     "S274",
-    "S275"
+    "S275",
+    "S313"
    ],
    "spouseIds": [
     "breeden",
@@ -1896,7 +1944,8 @@
     "S274",
     "S275",
     "S277",
-    "S309"
+    "S309",
+    "S313"
    ],
    "siblingOrder": 5,
    "photos": [
@@ -1914,6 +1963,21 @@
      "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S313",
+     "dateConfidence": "inference",
+     "added": "2026-12-05",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "sylvan-and-louis-miori",
+     "src": "media/people/sylvan-and-louis-miori-1600.jpg",
+     "caption": "Sylvan Miori, Steven's grandfather, with his young son Louis, Steven's father.",
+     "date": "about 1960 to 1962",
+     "dateNote": "Estimated from Louis's age in the photo."
     }
    ]
   },
