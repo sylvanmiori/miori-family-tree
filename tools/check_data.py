@@ -23,5 +23,20 @@ for owner, ph in images:
         if im.size != (ph["width"], ph["height"]): errs.append(f"{owner} {ph['id']}: size {im.size} != data")
         if im.getexif() or any(k in im.info for k in ("exif", "xmp", "photoshop", "iptc")): errs.append(f"{owner} {ph['id']}: metadata present")
     if not ph.get("caption"): errs.append(f"{owner} {ph['id']}: no caption")
+# Public copy must not carry internal research chatter (see docs/style-guide.md, "Public copy").
+import re
+CHATTER = re.compile(r"Steven (thinks|believes|guess|has not said|did not say)|Steven's guess|\bnot (yet )?in the file\b|\bDo not (mix|add|attach|publish|take|reply)|\bLeave off\b|\btreated as living\b|\bnot a child of\b|\bt\d+u\b|(artifacts|documents|site-content)/|\bsources/[\w-]+\.(txt|csv|png)|must (not|never) be (published|deployed)|research artifact|private research|(?<![\w.])/home/|\bTODO\b|\bFIXME\b")
+def scan(where, text):
+    m = isinstance(text, str) and CHATTER.search(text)
+    if m: errs.append(f"internal chatter in {where}: {m.group(0)!r}")
+for p in people:
+    for k in ("bio", "notes", "knownAs"): scan(f"{p['id']}.{k}", p.get(k))
+    if p.get("living") and p.get("notes"): errs.append(f"{p['id']}: living people carry no research notes (move them to the private notes)")
+for owner, ph in images:
+    for k in ("caption", "dateNote"): scan(f"{owner} {ph['id']}.{k}", ph.get(k))
+for s in stories: scan(f"story {s['id']}", json.dumps(s, ensure_ascii=False))
+for e in events: scan(f"event {e['date']}", (e.get("title") or "") + " " + (e.get("detail") or ""))
+for s in sources:
+    for k in ("title", "detail", "notes"): scan(f"{s['id']}.{k}", s.get(k))
 print(f"people {len(people)} living {sum(p['living'] for p in people)} | stories {len(stories)} | events {len(events)} | sources {len(sources)} | images {len(images)}")
 print("OK" if not errs else "\n".join(errs)); sys.exit(1 if errs else 0)

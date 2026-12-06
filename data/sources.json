@@ -13,8 +13,8 @@
    "id": "S1",
    "type": "family research",
    "kind": "compiled tree",
-   "title": "Steven Miori's Ancestry.com \"Miori Family Tree\", horizontal view screenshot, 2026-11-29 (artifacts/ancestry-tree-screenshot-2026-11-29.png). Compiled tree, not a primary...",
-   "detail": "Steven Miori's Ancestry.com \"Miori Family Tree\", horizontal view screenshot, 2026-11-29 (artifacts/ancestry-tree-screenshot-2026-11-29.png). Compiled tree, not a primary record. Blurred names = unaccepted Ancestry hints.",
+   "title": "Steven Miori's Ancestry.com \"Miori Family Tree\", horizontal view screenshot, 2026-11-29. Compiled tree, not a primary...",
+   "detail": "Steven Miori's Ancestry.com \"Miori Family Tree\", horizontal view screenshot, 2026-11-29. Compiled tree, not a primary record.",
    "urls": []
   },
   {
@@ -261,7 +261,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Nati in Trentino (1815-1923), free index of Trentino parish baptism registers, Provincia autonoma di Trento.",
-   "detail": "Nati in Trentino (1815-1923), free index of Trentino parish baptism registers, Provincia autonoma di Trento. https://www.natitrentino.mondotrentino.net/ . Queried directly 2026-11-29; CSV exports saved in sources/natitrentino_*.csv. Key rows (all parish \"Mori - S. Stefano\", comune Mori): Giacomo Giovanni Miori, b. 14/07/1899, father Michele, mother Angela Dallabona; siblings with same parents: Giuseppe Giacomo Maria 15/03/1886, Maria Vittoria Anna 12/09/1887 (mother written \"Dalla Bona\"), Giovanni Davide Giacomo 02/03/1892, Silvio Antonio Maria 24/09/1893, Luigi Giacomo 25/10/1895, Giovanni Silvio 13/02/1898, Agnese Rosalia 02/10/1901. Michele Giovanni Maria Miori b. 09/12/1862, father Giacomo, mother Vittoria Manzana; 12 other children of Giacomo Miori and Vittoria Manzana 1849-1872.",
+   "detail": "Nati in Trentino (1815-1923), free index of Trentino parish baptism registers, Provincia autonoma di Trento. https://www.natitrentino.mondotrentino.net/ . Queried directly 2026-11-29. Key rows (all parish \"Mori - S. Stefano\", comune Mori): Giacomo Giovanni Miori, b. 14/07/1899, father Michele, mother Angela Dallabona; siblings with same parents: Giuseppe Giacomo Maria 15/03/1886, Maria Vittoria Anna 12/09/1887 (mother written \"Dalla Bona\"), Giovanni Davide Giacomo 02/03/1892, Silvio Antonio Maria 24/09/1893, Luigi Giacomo 25/10/1895, Giovanni Silvio 13/02/1898, Agnese Rosalia 02/10/1901. Michele Giovanni Maria Miori b. 09/12/1862, father Giacomo, mother Vittoria Manzana; 12 other children of Giacomo Miori and Vittoria Manzana 1849-1872.",
    "urls": [
     "https://www.natitrentino.mondotrentino.net/"
    ]
@@ -450,7 +450,7 @@
    "type": "family research",
    "kind": "record",
    "title": "1860 US census, Pointe Coupee Parish, LA (NARA M653 roll 414), page 22 of USGenWeb transcription (enumerated 11 Jun 1860, Waterloo PO, sheet 766; transcribed by Cynthia Mayeux...",
-   "detail": "1860 US census, Pointe Coupee Parish, LA (NARA M653 roll 414), page 22 of USGenWeb transcription (enumerated 11 Jun 1860, Waterloo PO, sheet 766; transcribed by Cynthia Mayeux 2001): dwelling 221/family 251 Swindler, J. D. 45 M carpenter; Coralie 36; Eugene 18; Josephine 16; Bernard 13; Alexandre 11; Meril 8; Hermince 5; Celia 3; Alida 1; all b. Louisiana. https://web.archive.org/web/2020/http://files.usgwarchives.net/la/pointecoupee/census/1860/pg00022.txt (copy: sources/usgenweb_1860_pointecoupee_p22_swindler.txt)",
+   "detail": "1860 US census, Pointe Coupee Parish, LA (NARA M653 roll 414), page 22 of USGenWeb transcription (enumerated 11 Jun 1860, Waterloo PO, sheet 766; transcribed by Cynthia Mayeux 2001): dwelling 221/family 251 Swindler, J. D. 45 M carpenter; Coralie 36; Eugene 18; Josephine 16; Bernard 13; Alexandre 11; Meril 8; Hermince 5; Celia 3; Alida 1; all b. Louisiana. https://web.archive.org/web/2020/http://files.usgwarchives.net/la/pointecoupee/census/1860/pg00022.txt",
    "urls": [
     "https://web.archive.org/web/2020/http://files.usgwarchives.net/la/pointecoupee/census/1860/pg00022.txt"
    ]
@@ -470,7 +470,7 @@
    "type": "family research",
    "kind": "compiled tree",
    "title": "WikiTree: James Merrill Swindler (Swindler-184, no parents attached; sources only Find a Grave; links FamilySearch L7GN-3NK); Grace Ella (Hardin) Swindler (Hardin-5135; m. 26...",
-   "detail": "WikiTree: James Merrill Swindler (Swindler-184, no parents attached; sources only Find a Grave; links FamilySearch L7GN-3NK); Grace Ella (Hardin) Swindler (Hardin-5135; m. 26 Oct 1876 DeWitt Co.; FS L44S-PXN), parents Hardin-4676 + Wornell-234; ancestors pulled via api.wikitree.com getAncestors 2026-11-29 (copy: sources/wikitree_hardin-5135_ancestors_2026-11-29.txt). https://www.wikitree.com/wiki/Swindler-184 ; https://www.wikitree.com/wiki/Hardin-5135",
+   "detail": "WikiTree: James Merrill Swindler (Swindler-184, no parents attached; sources only Find a Grave; links FamilySearch L7GN-3NK); Grace Ella (Hardin) Swindler (Hardin-5135; m. 26 Oct 1876 DeWitt Co.; FS L44S-PXN), parents Hardin-4676 + Wornell-234; ancestors pulled via api.wikitree.com getAncestors 2026-11-29. https://www.wikitree.com/wiki/Swindler-184 ; https://www.wikitree.com/wiki/Hardin-5135",
    "urls": [
     "https://www.wikitree.com/wiki/Swindler-184",
     "https://www.wikitree.com/wiki/Hardin-5135"
@@ -581,7 +581,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Galveston County TXGenWeb Marriage Index \"O\": OUTTERSIDE JUANITA O x RUDWICK ARTHUR 1897-04-13 book N p.157; OUTTERSIDE WM. T x VABEL ANNA 1847-06-12 book A p.93; OUTTERSIDE...",
-   "detail": "Galveston County TXGenWeb Marriage Index \"O\": OUTTERSIDE JUANITA O x RUDWICK ARTHUR 1897-04-13 book N p.157; OUTTERSIDE WM. T x VABEL ANNA 1847-06-12 book A p.93; OUTTERSIDE CARRIE A MRS x DEATS WALLEN 1892-12-17 book K p.449. https://www.txgalveston.nmarchives.com/marriage/marriage-o.htm (copy: sources/galveston_marriage_index_outterside.txt)",
+   "detail": "Galveston County TXGenWeb Marriage Index \"O\": OUTTERSIDE JUANITA O x RUDWICK ARTHUR 1897-04-13 book N p.157; OUTTERSIDE WM. T x VABEL ANNA 1847-06-12 book A p.93; OUTTERSIDE CARRIE A MRS x DEATS WALLEN 1892-12-17 book K p.449. https://www.txgalveston.nmarchives.com/marriage/marriage-o.htm",
    "urls": [
     "https://www.txgalveston.nmarchives.com/marriage/marriage-o.htm"
    ]
@@ -751,7 +751,7 @@
    "type": "family research",
    "kind": "compiled tree",
    "title": "WikiTree Mildred Elizabeth (Cole) Dulin (Cole-21840) ancestors, api.wikitree.com getAncestors depth 10, 212 profiles, pulled 2026-11-29 (copy:...",
-   "detail": "WikiTree Mildred Elizabeth (Cole) Dulin (Cole-21840) ancestors, api.wikitree.com getAncestors depth 10, 212 profiles, pulled 2026-11-29 (copy: sources/wikitree_cole-21840_ancestors_2026-11-29.txt); Seth Singleton Cole (Cole-5398) bio cites only Find a Grave and a private family collection. Compiled tree, hints only. https://www.wikitree.com/wiki/Cole-21840 ; https://www.wikitree.com/wiki/Cole-5398",
+   "detail": "WikiTree Mildred Elizabeth (Cole) Dulin (Cole-21840) ancestors, api.wikitree.com getAncestors depth 10, 212 profiles, pulled 2026-11-29; Seth Singleton Cole (Cole-5398) bio cites only Find a Grave and a private family collection. Compiled tree, hints only. https://www.wikitree.com/wiki/Cole-21840 ; https://www.wikitree.com/wiki/Cole-5398",
    "urls": [
     "https://www.wikitree.com/wiki/Cole-21840",
     "https://www.wikitree.com/wiki/Cole-5398"
@@ -842,8 +842,8 @@
    "id": "S81",
    "type": "family research",
    "kind": "record",
-   "title": "Limestone Co., AL Probate Court, Estate of James G. Patterson Sr. a/k/a James Garland Patterson, case 32-224: Notice of Hearing (News Courier, Dec 2021) naming heirs Justin...",
-   "detail": "Limestone Co., AL Probate Court, Estate of James G. Patterson Sr. a/k/a James Garland Patterson, case 32-224: Notice of Hearing (News Courier, Dec 2021) naming heirs Justin Thomas Patterson, Jaime Rebecca Cochran, Emmalie Joy Miori, https://marketplace.enewscourier.com/athens-al/public-notices/probate-court-the-state-of-ala/AC1E0369163f41713EC2ES1DFC0D ; Notice to File Claims (letters 25 Jan 2022, William Aaron Patterson PR), https://marketplace.enewscourier.com/athens-al/public-notices/in-the-probate-court-for-limes/AC1E0369163f4186D9rgID48993A",
+   "title": "Limestone Co., AL Probate Court, Estate of James G. Patterson Sr. (James Garland Patterson), case 32-224: public notices in The News Courier, Dec 2021 and Jan 2022.",
+   "detail": "https://marketplace.enewscourier.com/athens-al/public-notices/probate-court-the-state-of-ala/AC1E0369163f41713EC2ES1DFC0D ; https://marketplace.enewscourier.com/athens-al/public-notices/in-the-probate-court-for-limes/AC1E0369163f4186D9rgID48993A",
    "urls": [
     "https://marketplace.enewscourier.com/athens-al/public-notices/probate-court-the-state-of-ala/AC1E0369163f41713EC2ES1DFC0D",
     "https://marketplace.enewscourier.com/athens-al/public-notices/in-the-probate-court-for-limes/AC1E0369163f4186D9rgID48993A"
@@ -1139,7 +1139,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Texas death certificate no. 42672, Edgar Joseph Swindler Sr., d. 18 Sep 1954 San Antonio; b. 1 Jul 1900 San Antonio; teacher; father James A. Swindler, b. \"France\"; mother Mary...",
-   "detail": "Texas death certificate no. 42672, Edgar Joseph Swindler Sr., d. 18 Sep 1954 San Antonio; b. 1 Jul 1900 San Antonio; teacher; father James A. Swindler, b. \"France\"; mother Mary Ellen Fortner, b. TX; informant wife Edwina B. Swindler; burial Mission Burial Park. Image read in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K3ZJ-8P7 (screenshot: artifacts/death-cert-1954-edgar-joseph-swindler-sr-tx42672.png)",
+   "detail": "Texas death certificate no. 42672, Edgar Joseph Swindler Sr., d. 18 Sep 1954 San Antonio; b. 1 Jul 1900 San Antonio; teacher; father James A. Swindler, b. \"France\"; mother Mary Ellen Fortner, b. TX; informant wife Edwina B. Swindler; burial Mission Burial Park. Image read in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K3ZJ-8P7",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:K3ZJ-8P7"
    ]
@@ -1149,7 +1149,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Texas death certificate, Grace Ella Swindler, d. 15 Nov 1929 San Antonio; b. 6 Jan 1860 TX; wife of J. M. Swindler (informant); father \"--- Carter\", mother Martha Hardin;...",
-   "detail": "Texas death certificate, Grace Ella Swindler, d. 15 Nov 1929 San Antonio; b. 6 Jan 1860 TX; wife of J. M. Swindler (informant); father \"--- Carter\", mother Martha Hardin; burial St. Mary's Cemetery. Read on FamilySearch with a login, 2026-11-29. (Some details on this record are kept in the private research file.)",
+   "detail": "Texas death certificate, Grace Ella Swindler, d. 15 Nov 1929 San Antonio; b. 6 Jan 1860 TX; wife of J. M. Swindler (informant); father \"--- Carter\", mother Martha Hardin; burial St. Mary's Cemetery. Read on FamilySearch with a login, 2026-11-29.",
    "urls": []
   },
   {
@@ -1179,7 +1179,7 @@
    "type": "family research",
    "kind": "record",
    "title": "Texas death certificate, Arthur Rudwick, d. 21 May 1915 San Antonio; b. 11 Apr 1869 Ireland; carpenter; father John Rudwick, b. Ireland;...",
-   "detail": "Texas death certificate, Arthur Rudwick, d. 21 May 1915 San Antonio; b. 11 Apr 1869 Ireland; carpenter; father John Rudwick, b. Ireland; mother unknown; burial Mission Burial Park South. Image read in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K7D8-B9N (screenshot: artifacts/death-cert-1915-arthur-rudwick.png)",
+   "detail": "Texas death certificate, Arthur Rudwick, d. 21 May 1915 San Antonio; b. 11 Apr 1869 Ireland; carpenter; father John Rudwick, b. Ireland; mother unknown; burial Mission Burial Park South. Image read in a logged-in FamilySearch check 2026-11-29. https://www.familysearch.org/ark:/61903/1:1:K7D8-B9N",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:K7D8-B9N"
    ]
@@ -2080,7 +2080,7 @@
    "type": "index",
    "kind": "record",
    "title": "Nati in Trentino (1815-1923) Miori baptism export: 1,745 Miori baptisms in the index (Arco 397, Riva del Garda 393, Vezzano 367, Mori 288, and smaller comunes). 1904 is slightly undercounted because of the export cap.",
-   "detail": "Queried one birth year at a time (export caps at about 29 rows per query; only 1904 hit the cap). Saved as sources/natitrentino_miori_all_1815-1923_by-year.csv. Reading: Miori is an old surname across the Alto Garda and Valle dei Laghi as well as Mori; Mori is about the fourth biggest cluster (16% of index baptisms).",
+   "detail": "Queried one birth year at a time (export caps at about 29 rows per query; only 1904 hit the cap). Reading: Miori is an old surname across the Alto Garda and Valle dei Laghi as well as Mori; Mori is about the fourth biggest cluster (16% of index baptisms).",
    "urls": [
     "https://www.natitrentino.mondotrentino.net/"
    ]
@@ -2090,7 +2090,7 @@
    "type": "index",
    "kind": "record",
    "title": "Nati in Trentino, Zandonati/Zandonatti baptisms (Mori, Rovereto, Nomi) and births with mother surname Leita, including Giuseppe Luigi (26 Jan 1859) and Beniamino Quirino (30 Jan 1892).",
-   "detail": "Mori, S. Stefano: children of Michele Zandonati and Margarita (Margherita) Leita: Domenico Giuseppe 15 Nov 1854, Giacomo Michele 16 Dec 1856, Giuseppe Luigi 26 Jan 1859, Antonio Michele 10 May 1860, Maria 20 Aug 1861 (indexed Zandonatti). Mori children of Giacomo Zandonati and Domenica Leita: Beniamino Quirino 30 Jan 1892, Angelo Francesco Rocco 13 Aug 1893, Maria Giustina 20 Jun 1895. Saved as sources/natitrentino_zandonati_1835-1900.csv.",
+   "detail": "Mori, S. Stefano: children of Michele Zandonati and Margarita (Margherita) Leita: Domenico Giuseppe 15 Nov 1854, Giacomo Michele 16 Dec 1856, Giuseppe Luigi 26 Jan 1859, Antonio Michele 10 May 1860, Maria 20 Aug 1861 (indexed Zandonatti). Mori children of Giacomo Zandonati and Domenica Leita: Beniamino Quirino 30 Jan 1892, Angelo Francesco Rocco 13 Aug 1893, Maria Giustina 20 Jun 1895.",
    "urls": [
     "https://www.natitrentino.mondotrentino.net/"
    ]
@@ -2351,7 +2351,7 @@
    "type": "death index",
    "kind": "record",
    "title": "Texas Deaths index: Mike Miori, age 77, married, d. 6 Dec 1940 Victoria; b. 10 Dec 1862 \"Trenta Mori, Austria\"; parents Pietro Miori and Angenia Delabong. Index only.",
-   "detail": "Certificate 57960 was not visible in the index text (earlier compiled sources already cite it). FamilySearch tree GQFC-P35. Find a Grave Index ark QV2S-FTHG, burial Catholic Cemetery #2, Victoria. FLAG: \"Angenia Delabong\" looks like his wife, Angela Dallabona, so those parents are unproven and likely informant confusion. Pietro conflicts with the 1862 baptism index, which names Giacomo Melchiorre Miori and Vittoria Manzana (S25, S32). Do not attach ark KSBX-L9L to Mike; S16 already uses it for Joseph Miori's 1963 death, certificate 38805.",
+   "detail": "Certificate 57960 was not visible in the index text (earlier compiled sources already cite it). FamilySearch tree GQFC-P35. Find a Grave Index ark QV2S-FTHG, burial Catholic Cemetery #2, Victoria. FLAG: \"Angenia Delabong\" looks like his wife, Angela Dallabona, so those parents are unproven and likely informant confusion. Pietro conflicts with the 1862 baptism index, which names Giacomo Melchiorre Miori and Vittoria Manzana (S25, S32).",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:K39S-275",
     "https://www.familysearch.org/ark:/61903/1:1:K39S-27P",
@@ -2708,7 +2708,7 @@
    "type": "record",
    "kind": "primary",
    "title": "Original image, S.S. Konigin Luise from Genoa, arrived New York 30 Nov 1906, NARA T715 roll 803, image 380 of 726, lines 22-25: Michele, Angela, Maria, and a 7-year-old son, last residence Mori, destination Victoria, Texas.",
-   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. CONFLICT: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old was later confirmed as James Louis (Giacomo Giovanni, b. 14 Jul 1899) by his Certificate of Arrival and petition (S245). No Quirino was baptized to this couple (S25). Do not add Quirino as a separate child. Viewed 2026-12-03. Credit: NARA, via FamilySearch. Public domain.",
+   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. CONFLICT: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old was later confirmed as James Louis (Giacomo Giovanni, b. 14 Jul 1899) by his Certificate of Arrival and petition (S245). No Quirino was baptized to this couple (S25). Viewed 2026-12-03. Credit: NARA, via FamilySearch. Public domain.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X9"
    ],
@@ -2740,7 +2740,7 @@
    "type": "record",
    "kind": "primary",
    "title": "Naturalization file of James Louis Miori (also Quirino Miori): Declaration of Intention No. 243 (7 Apr 1923) and Petition for Naturalization No. 206 (filed 16 Jan 1928, admitted 14 May 1928), U.S. District Court, Southern District of Texas, Victoria Division. Copies from NARA Fort Worth, 4 Dec 2026.",
-   "detail": "He swore he was born 14 July 1899 in Mori, Austria (the petition adds \"now Italy\"), emigrated from Genoa on or about 15 Nov 1906, and arrived at Ellis Island, New York, on 30 Nov 1906 on the Konigin Luise. A Certificate of Arrival (Form 145, Issue No. 406317, 17 Jun 1927) names the arriving alien \"Miori, Quirino.\" He petitioned and signed as Quirino Miori, known as James Louis Miori. On 14 May 1928 the court admitted him and legally changed his name to James Louis Miori; Certificate of Naturalization No. 2,758,317 was issued that day. Wife: Victorina Magnia Miori, born 8 Aug 1898 at Victoria, Texas. This confirms that the 7-year-old listed as Quirino on the 1906 Konigin Luise (S242) is James Louis. The papers do not name his father or mother. No Social Security number is in the file. Do not publish the PDF images on the site.",
+   "detail": "He swore he was born 14 July 1899 in Mori, Austria (the petition adds \"now Italy\"), emigrated from Genoa on or about 15 Nov 1906, and arrived at Ellis Island, New York, on 30 Nov 1906 on the Konigin Luise. A Certificate of Arrival (Form 145, Issue No. 406317, 17 Jun 1927) names the arriving alien \"Miori, Quirino.\" He petitioned and signed as Quirino Miori, known as James Louis Miori. On 14 May 1928 the court admitted him and legally changed his name to James Louis Miori; Certificate of Naturalization No. 2,758,317 was issued that day. Wife: Victorina Magnia Miori, born 8 Aug 1898 at Victoria, Texas. This confirms that the 7-year-old listed as Quirino on the 1906 Konigin Luise (S242) is James Louis. The papers do not name his father or mother.",
    "urls": [],
    "confidence": "confirmed"
   },
@@ -2748,7 +2748,7 @@
    "id": "S246",
    "type": "family photograph",
    "kind": "family-provided",
-   "title": "Family photograph of Edgar Joseph Swindler Sr., late 1920s. Handwritten on the back: \"Edgar Swindler / EJ's dad / Late 1920's.\" Fox Company, San Antonio, Border print stamp, copyright 1927 by Carl D. Newton. Web copy: media/people/edgar-swindler-sr-late1920s-1200.jpg. Originals stay in artifacts/ and must not be deployed.",
+   "title": "Family photograph of Edgar Joseph Swindler Sr., late 1920s. Handwritten on the back: \"Edgar Swindler / EJ's dad / Late 1920's.\" Fox Company, San Antonio, Border print stamp, copyright 1927 by Carl D. Newton. Web copy: media/people/edgar-swindler-sr-late1920s-1200.jpg.",
    "detail": null,
    "urls": []
   },
@@ -2756,7 +2756,7 @@
    "id": "S247",
    "type": "family photograph",
    "kind": "family-provided",
-   "title": "Family photograph labeled \"E.J.'s Family,\" stamped 078. The back lists Edgar, Edwina, Dot, Jerry and E.J. The front shows five people in a rock passage, top to bottom matching that list (probable). Date about 1935 to 1938 is an inference. Web copy: media/people/ej-family-078-1200.jpg. Originals stay in artifacts/ and must not be deployed.",
+   "title": "Family photograph labeled \"E.J.'s Family,\" stamped 078. The back lists Edgar, Edwina, Dot, Jerry and E.J. The front shows five people in a rock passage, top to bottom matching that list (probable). Date about 1935 to 1938 is an inference. Web copy: media/people/ej-family-078-1200.jpg.",
    "detail": null,
    "urls": []
   },
@@ -2764,7 +2764,7 @@
    "id": "S248",
    "type": "family photograph",
    "kind": "family-provided",
-   "title": "Photos of E.J. Swindler Jr. and his family, shared by Steven Miori, grandson, 2026-12-04; identifications by Steven. Includes E.J. as a boy, as a young soldier, a then-and-now with his 90th birthday in 2019, a studio portrait from his coaching years, Christmas and wedding photographs with Marilyn, a family portrait with their children Debbie, Ronnie, Marsha and Michelle, and E.J. walking Michelle down the aisle. Web copies are in media/people/. Originals stay in artifacts/ and must not be deployed.",
+   "title": "Photos of E.J. Swindler Jr. and his family, shared by Steven Miori, grandson, 2026-12-04; identifications by Steven. Includes E.J. as a boy, as a young soldier, a then-and-now with his 90th birthday in 2019, a studio portrait from his coaching years, Christmas and wedding photographs with Marilyn, a family portrait with their children Debbie, Ronnie, Marsha and Michelle, and E.J. walking Michelle down the aisle.",
    "detail": null,
    "urls": []
   },
@@ -2772,7 +2772,7 @@
    "id": "S249",
    "type": "family photograph",
    "kind": "family-provided",
-   "title": "Photographs shared by Steven Miori, grandson, 2026-12-04; identifications by Steven. A studio portrait of Michelle as a baby with Debbie, Ronnie, and Marsha (positions confirmed by Steven; date about 1960 to 1961 is inference), and a night photograph of E.J. holding a trophy with his track athletes. Web copies are in media/people/. Originals stay in artifacts/ and must not be deployed.",
+   "title": "Photographs shared by Steven Miori, grandson, 2026-12-04; identifications by Steven. A studio portrait of Michelle as a baby with Debbie, Ronnie, and Marsha (positions confirmed by Steven; date about 1960 to 1961 is inference), and a night photograph of E.J. holding a trophy with his track athletes.",
    "detail": null,
    "urls": []
   },
@@ -2823,7 +2823,7 @@
    "id": "S254",
    "type": "family photograph",
    "kind": "family-provided",
-   "title": "Photographs shared by Steven Miori, 2026-12-04, with his identifications and nicknames. Steven and Emmalie's wedding day, 29 March 2008, with E.J. and Marilyn; and E.J. and Marilyn with their grandchildren, about 1994 or 1995. Grandchildren called E.J. Poppa and Marilyn Honey. Web copies are in media/people/. Originals stay in artifacts/ and must not be deployed. A labeled reference copy of the grandchildren photograph is a research artifact only and must never be published.",
+   "title": "Photographs shared by Steven Miori, 2026-12-04, with his identifications and nicknames. Steven and Emmalie's wedding day, 29 March 2008, with E.J. and Marilyn; and E.J. and Marilyn with their grandchildren, about 1994 or 1995. Grandchildren called E.J. Poppa and Marilyn Honey.",
    "detail": null,
    "urls": []
   },
@@ -2832,7 +2832,7 @@
    "type": "family research",
    "kind": "photograph",
    "title": "Studio portrait of Genevieve Lee Miori Hall, identified by Steven Miori on 2026-12-04 as Sylvan's sister, known as Aunt Lee, and as Sylvan's oldest sister. Family-provided.",
-   "detail": "Black-and-white studio portrait of an elderly woman with white hair, a white cardigan, and pearls. The print is not dated and has no place written on it. A date of about the 1990s or early 2000s is inference from her apparent age (born 1923, died 2012; she looks to be in her seventies or eighties). Research copy: artifacts/photo-genevieve-lee-miori-hall-aunt-lee.jpg. Web copy, 375 x 459, JPEG, EXIF stripped, not upscaled: site-content/media/people/genevieve-lee-miori-hall-aunt-lee-459.jpg. \"Oldest sister\" fits the birth order: two older brothers, James Mike (1918) and Reynold (1920); she was the oldest daughter.",
+   "detail": "Black-and-white studio portrait of an elderly woman with white hair, a white cardigan, and pearls. The print is not dated and has no place written on it. A date of about the 1990s or early 2000s is inference from her apparent age (born 1923, died 2012; she looks to be in her seventies or eighties). \"Oldest sister\" fits the birth order: two older brothers, James Mike (1918) and Reynold (1920); she was the oldest daughter.",
    "urls": [],
    "confidence": "family-provided"
   },
@@ -2840,8 +2840,8 @@
    "id": "S256",
    "type": "family research",
    "kind": "family-provided",
-   "title": "Steven Miori, family-provided identifications, 2026-12-04. Two aunts named Marsha are distinct: Marsha (Swindler) Hartman, later Crabtree, Michelle's sister, mother of Susan, Nikki, and CJ Hartman; and Marsha (Miori) Breeden Petter, Louis's sister, mother of Clay and Sean Breeden, wife of Doug Petter. Susan's Allen Dave notice was provided by Steven (see S257). Mr. Breeden's first name and the expansions Charles, Charles James, and Douglas James remain unproven.",
-   "detail": "Sylvan's obituary [S2] names Doug, Clay Breeden, Sean Breeden, and D.J. Petter, but not Mr. Breeden's first name.",
+   "title": "Steven Miori, family identifications, 2026-12-04, for the Hartman, Crabtree, Breeden and Petter families.",
+   "detail": "Sylvan's obituary [S2] names Doug, Clay Breeden, Sean Breeden and D.J. Petter.",
    "urls": []
   },
   {
@@ -2860,15 +2860,15 @@
    "type": "photograph",
    "kind": "family-provided",
    "title": "Five photographs of Louis and Michelle Miori's immediate family, shared by Steven Miori, 2026-12-04, with his identifications.",
-   "detail": "Michelle with her three children, Jennifer, Steven and baby Michael, about 1991 to 1993 (inference). Jennifer, Steven and Michael with Easter baskets, about 1993 or 1994 (inference), and at Christmas, about 1992 or 1993 (inference). Louis and Steven Miori with a snake, about the mid to late 1990s (inference). Louis baptizing Steven at Champion Forest Baptist Church, Houston, 17 December 1995 (probable; camera date stamp 95 12 17 plus Steven's identification). Web copies are EXIF stripped. Originals stay in artifacts/.",
+   "detail": "Michelle with her three children, Jennifer, Steven and baby Michael, about 1991 to 1993 (inference). Jennifer, Steven and Michael with Easter baskets, about 1993 or 1994 (inference), and at Christmas, about 1992 or 1993 (inference). Louis and Steven Miori with a snake, about the mid to late 1990s (inference). Louis baptizing Steven at Champion Forest Baptist Church, Houston, 17 December 1995 (probable; camera date stamp 95 12 17 plus Steven's identification). Web copies are EXIF stripped.",
    "urls": []
   },
   {
    "id": "S259",
    "type": "archival reply",
    "kind": "record",
-   "title": "NARA Fort Worth (Stacey Wiens, 4 Dec 2026): no federal naturalization record for Michael/Michele Miori or Giuseppe/Joe Miori in the SDTX Victoria Division Index to Petitioners, ca. 1907-91.",
-   "detail": "Archives Specialist Stacey Wiens, Fort Worth Archives Mailbox, 4 Dec 2026, 11:06 AM CT (America/Chicago). They searched STX084T1 (Index to Petitioners, ca. 1907-91, U.S. District Court, Southern District of Texas, Victoria Division; they noted the index is digitized in the catalog). Negative for Michael/Michele/Michele Giovanni Maria/Mike/Michel Miori/Muori and Giuseppe/Joe Miori/Muori. They suggested state or local courts and TSLAC microfilm of some Victoria County naturalization records (S260). No fee. Do not reply and do not pay. Confirmed negative for that Victoria Division petitioner index only.",
+   "title": "National Archives at Fort Worth, email reply, 4 Dec 2026: no federal naturalization record for Michael/Michele Miori or Giuseppe/Joe Miori in the SDTX Victoria Division Index to Petitioners, ca. 1907-91.",
+   "detail": "Email reply from the National Archives at Fort Worth, 4 Dec 2026. The archives searched STX084T1 (Index to Petitioners, ca. 1907-91, U.S. District Court, Southern District of Texas, Victoria Division; they noted the index is digitized in the catalog). Negative for Michael/Michele/Michele Giovanni Maria/Mike/Michel Miori/Muori and Giuseppe/Joe Miori/Muori. They suggested state or local courts and TSLAC microfilm of some Victoria County naturalization records (S260). No fee. Confirmed negative for that Victoria Division petitioner index only.",
    "urls": []
   },
   {
@@ -2888,8 +2888,8 @@
    "id": "S261",
    "type": "obituary",
    "kind": "family-provided",
-   "title": "Obituary, James Garland \"Nick\" Patterson, 86, of Thach, Alabama (died 30 Oct 2017), full text as pasted by Steven Miori in chat on 2026-12-04 (t90u).",
-   "detail": "Saved as documents/obit-james-garland-nick-patterson-2017.txt. Steven did not name the publisher. It says services are by Spry Funeral Home, Athens, Alabama. The text matches the shorter News Courier version (S76) and the full Spry text that Find a Grave carries in its bio (S77). No online original of the full text could be opened: the Spry Funeral Home site returned server errors, the News Courier page is the abbreviated version, and Find a Grave blocks this computer. The closing paragraph (thanks and memorial gifts, which lists organization street addresses) is left out of the saved file. Facts used: born 3 Jul 1931 in Stanton, AL; Maplesville High School; US Army lieutenant over an anti-aircraft artillery battery in Korea; married Cora Bauer 2 Oct 1953 at Central Baptist Church, Selma; lived in Luverne, then Selma, then retired to Cora's childhood home in Thach; Tissier Hardware salesman, then Patterson Service Center (opened 1956; one-man chainsaw); cattle ranch; president of the Alabama Service Station Association and an officer in the Alabama Cattleman's Association; planted 1 million pine trees; with others chartered Boy Scout Troop 29 at Central Baptist and was Scoutmaster 17 years, both sons Eagle Scouts; survivors Cora, son William Aaron \"Billy\", five named grandchildren and eleven named great-grandchildren; predeceased by two children, James Garland \"Jimmy\" Patterson (March 3, 2014) and Cynthia Daphene \"Cindy\" Patterson (April 14, 1961), by his parents (William Earnest, June 23, 1986; Margaret Althea, June 16, 1985) and by siblings Ralph Vernon and Robert Earl Patterson; died Monday 30 Oct 2017, Tuscaloosa; celebration Friday 3 Nov 2017, visitation 1:00 pm and service 2:00 pm at Spry Funeral Home, Athens, burial at Germantown Cemetery, then a gathering at the Oak Grove Community Center; Revs. Robert Roseberry, Larry Hicks and Joe Teal officiating. NOTE: the \"predeceased\" line names a son \"Jimmy\" who died 3 Mar 2014. See open-questions.md (Jim versus Jimmy).",
+   "title": "Obituary, James Garland \"Nick\" Patterson, 86, of Thach, Alabama (died 30 Oct 2017), full text shared by Steven Miori, 2026-12-04.",
+   "detail": "Steven did not name the publisher. It says services are by Spry Funeral Home, Athens, Alabama. The text matches the shorter News Courier version (S76) and the full Spry text that Find a Grave carries in its bio (S77). Facts used: born 3 Jul 1931 in Stanton, AL; Maplesville High School; US Army lieutenant over an anti-aircraft artillery battery in Korea; married Cora Bauer 2 Oct 1953 at Central Baptist Church, Selma; lived in Luverne, then Selma, then retired to Cora's childhood home in Thach; Tissier Hardware salesman, then Patterson Service Center (opened 1956; one-man chainsaw); cattle ranch; president of the Alabama Service Station Association and an officer in the Alabama Cattleman's Association; planted 1 million pine trees; with others chartered Boy Scout Troop 29 at Central Baptist and was Scoutmaster 17 years, both sons Eagle Scouts; survivors Cora, son William Aaron \"Billy\", five named grandchildren and eleven named great-grandchildren; predeceased by two children, James Garland \"Jimmy\" Patterson (March 3, 2014) and Cynthia Daphene \"Cindy\" Patterson (April 14, 1961), by his parents (William Earnest, June 23, 1986; Margaret Althea, June 16, 1985) and by siblings Ralph Vernon and Robert Earl Patterson; died Monday 30 Oct 2017, Tuscaloosa; celebration Friday 3 Nov 2017, visitation 1:00 pm and service 2:00 pm at Spry Funeral Home, Athens, burial at Germantown Cemetery, then a gathering at the Oak Grove Community Center; Revs. Robert Roseberry, Larry Hicks and Joe Teal officiating. NOTE: the \"predeceased\" line names a son \"Jimmy\" who died 3 Mar 2014. See open-questions.md (Jim versus Jimmy).",
    "urls": [
     "https://obituaries.enewscourier.com/obituary/james-patterson-995751461",
     "https://www.findagrave.com/memorial/184806849"
@@ -2899,8 +2899,8 @@
    "id": "S262",
    "type": "photograph",
    "kind": "family-provided",
-   "title": "Six photographs of Jim and Rebecca Patterson's family, shared by Steven Miori, 2026-12-04, with his identifications (t90u).",
-   "detail": "Web copies in site-content/media/people/ are JPEG, EXIF stripped, long side at most 1600 px, not upscaled. Originals stay in artifacts/. (1) patterson-five-c2003-1193.jpg: Jim, Rebecca, Justin, Jaime and Emmalie (\"Patterson 5\"); Steven's guess \"probably taken around 2003\" (family-provided, approximate; no positions given). (2) emmalie-and-jim-dock-1600.jpg: Emmalie and Jim; original camera date stamp 21 Oct 2005 (derived; camera clock unverified). (3) patterson-extended-family-nick-cora-897.jpg: the extended family with Nick and Cora. Positions come from Steven's labeled reference copy (artifacts/photo-patterson-extended-family-LABELED-reference.png, a research artifact that must never be published). Back row, left to right: Billy, Beth (Billy's wife), Rebecca, Jim, Justin, Kristen (with baby Hudson in front of her). Middle: Robert Breland Roseberry (left), Cora and Nick seated in the center, Nick Cochran (Jaime's husband, right). Front, left to right: Elizabeth Heather (goes by Heather), Chad, Emmalie, Jaime (now Jaime Cochran). No camera date; dated by inference only. (4) emmalie-rebecca-jim-railing-1600.jpg: Emmalie with Rebecca and Jim; original camera date stamp 9 Apr 2006 (derived); the word \"Epcot\" is legible on a sign in the background, and that is the only reason the place is named. (5) jim-and-emmalie-red-wall-895.jpg: Jim and Emmalie; no camera date, dated by inference from Emmalie's apparent age; no place named. (6) rebecca-and-jim-stadium-1600.jpg: Rebecca and Jim; original camera date stamp 7 Apr 2006 (derived); no place named. Photos 2, 4 and 6 were taken on the same Canon PowerShot A85 (EXIF), which is why their dates are graded derived rather than inference; the original files carried no GPS data.",
+   "title": "Six photographs of Jim and Rebecca Patterson's family, shared by Steven Miori, 2026-12-04, with his identifications.",
+   "detail": "(1) Jim, Rebecca, Justin, Jaime and Emmalie (\"Patterson 5\"); about 2003 (family-provided, approximate). (2) Emmalie and Jim; original camera date stamp 21 Oct 2005 (derived; camera clock unverified). (3) the extended family with Nick and Cora. Positions are Steven's identifications. Back row, left to right: Billy, Beth (Billy's wife), Rebecca, Jim, Justin, Kristen (with baby Hudson in front of her). Middle: Robert Breland Roseberry (left), Cora and Nick seated in the center, Nick Cochran (Jaime's husband, right). Front, left to right: Elizabeth Heather (goes by Heather), Chad, Emmalie, Jaime (now Jaime Cochran). No camera date; dated by inference only. (4) Emmalie with Rebecca and Jim; original camera date stamp 9 Apr 2006 (derived); the word \"Epcot\" is legible on a sign in the background, and that is the only reason the place is named. (5) Jim and Emmalie; no camera date, dated by inference from Emmalie's apparent age; no place named. (6) Rebecca and Jim; original camera date stamp 7 Apr 2006 (derived); no place named. Photos 2, 4 and 6 were taken on the same Canon PowerShot A85 (EXIF), which is why their dates are graded derived rather than inference.",
    "urls": []
   },
   {
@@ -2908,7 +2908,7 @@
    "type": "newspaper announcement",
    "kind": "record",
    "title": "The Tuscaloosa News, \"Roseberry-Patterson\" (page dated 19 Feb 2006 in the URL; an index lists it as 18 Feb 2006). Contents NOT read.",
-   "detail": "Steven supplied this link in t90u as more on the Roseberry family: https://www.tuscaloosanews.com/story/news/2006/02/19/roseberry-patterson/27670359007/ . The page is behind a paywall (HTTP 402 from WebFetch and curl on 4 Dec 2026), and no archived copy could be opened (the Wayback Machine returned 502). Only the headline and date are known, so this source shows that a Roseberry-Patterson item ran in February 2006, nothing more. Do not take the names, the parents or a wedding date from it. A wedding announcement of this kind usually names the couple and both sets of parents, so reading it is the next step (subscription or a library copy).",
+   "detail": "Link supplied by Steven: https://www.tuscaloosanews.com/story/news/2006/02/19/roseberry-patterson/27670359007/ . The page is behind a paywall (checked 4 Dec 2026), and no archived copy could be opened. Only the headline and date are known, so this source shows that a Roseberry-Patterson item ran in February 2006, nothing more.",
    "urls": [
     "https://www.tuscaloosanews.com/story/news/2006/02/19/roseberry-patterson/27670359007/"
    ]
@@ -2918,7 +2918,7 @@
    "type": "obituary",
    "kind": "record",
    "title": "Obituary, Robert Clarence Roseberry (born 9 Jul 1953, died 5 Apr 2008), Greensboro, AL, The Tuscaloosa News, published 7 Apr 2008, on Legacy.com (guestbook entries dated 14 Apr 2008).",
-   "detail": "Survivors include \"his son, Robert Breland Roseberry and his wife Heather of Gulf Port, Florida.\" A guestbook entry signed Robert Breland Roseberry (14 Apr 2008) mentions his own wife and a new home in Florida. This shows a Robert Breland Roseberry married to a Heather by April 2008. It does not give her maiden name, so the tie to Heather Patterson rests on Nick's 2017 obituary (S261 lists Heather (Patterson) Roseberry as a grandchild, and Revs. Robert Roseberry officiated) plus Steven's identifications (S262). https://www.legacy.com/us/obituaries/tuscaloosa/name/robert-roseberry-obituary?id=23897930",
+   "detail": "Survivors include his son, Robert Breland Roseberry, and Robert's wife, Heather. This shows a Robert Breland Roseberry married to a Heather by April 2008. It does not give her maiden name, so the tie to Heather Patterson rests on Nick's 2017 obituary (S261 lists Heather (Patterson) Roseberry as a grandchild, and Revs. Robert Roseberry officiated) plus Steven's identifications (S262). https://www.legacy.com/us/obituaries/tuscaloosa/name/robert-roseberry-obituary?id=23897930",
    "urls": [
     "https://www.legacy.com/us/obituaries/tuscaloosa/name/robert-roseberry-obituary?id=23897930"
    ]
@@ -2927,8 +2927,8 @@
    "id": "S265",
    "type": "family-provided",
    "kind": "family-provided",
-   "title": "Steven Miori, family-provided answers, 2026-12-04 (t91u), on Jim Patterson, Cindy Patterson, and the extended family.",
-   "detail": "Steven confirmed that Jim and Jimmy are the same man: James Garland \"Jim\" Patterson Jr., Emmalie's father. He died on 6 Mar 2014, at 59. Steven also said he was \"very special and loved.\" Steven supplied Jim's Find a Grave memorial, already on file as S80; the memorial was viewed on 2026-12-04 and agrees: born 3 Aug 1954, died 6 Mar 2014 (aged 59) in Houston, Harris County, Texas, buried at Klein Memorial Park, Tomball, Texas; inscription \"Jehovah Jireh Genesis 22:14\"; parents James Garland \"Nick\" Patterson and Cora Belle Bauer Patterson linked; sibling Cynthia Daphene Patterson linked. https://www.findagrave.com/memorial/125956897/james_garland-patterson The 3 Mar 2014 date in Nick's and Cora's obituaries (S261, S78) is a conflict and is set aside. On Cindy, Steven said Emmalie's dad James had a baby sister who died young, and supplied Find a Grave memorial 23549452 (filed as S266). Confirmed by Steven: Kristen is Justin's wife; Hudson is Justin and Kristen's son; Nick Cochran is Jaime's husband; Beth is Billy's wife; Heather and Chad are Billy's children (mother not stated). Birth order of Jim's children is Justin 1, Jaime 2, Emmalie 3. Epcot is OK in the railing-photo caption.",
+   "title": "Steven Miori, family-provided answers, 2026-12-04, on Jim Patterson, Cindy Patterson, and the extended family.",
+   "detail": "Steven confirmed that Jim and Jimmy are the same man: James Garland \"Jim\" Patterson Jr., Emmalie's father. He died on 6 Mar 2014, at 59. Steven remembers him as \"very special and loved.\" Steven supplied Jim's Find a Grave memorial, already on file as S80; the memorial was viewed on 2026-12-04 and agrees: born 3 Aug 1954, died 6 Mar 2014 (aged 59) in Houston, Harris County, Texas, buried at Klein Memorial Park, Tomball, Texas; inscription \"Jehovah Jireh Genesis 22:14\"; parents James Garland \"Nick\" Patterson and Cora Belle Bauer Patterson linked; sibling Cynthia Daphene Patterson linked. https://www.findagrave.com/memorial/125956897/james_garland-patterson The 3 Mar 2014 date in Nick's and Cora's obituaries (S261, S78) is a conflict and is set aside. On Cindy, Steven said Emmalie's dad James had a baby sister who died young, and supplied Find a Grave memorial 23549452 (filed as S266). Confirmed by Steven: Kristen is Justin's wife; Hudson is Justin and Kristen's son; Nick Cochran is Jaime's husband; Beth is Billy's wife; Heather and Chad are Billy's children. Birth order of Jim's children is Justin 1, Jaime 2, Emmalie 3.",
    "urls": [
     "https://www.findagrave.com/memorial/125956897/james_garland-patterson",
     "https://www.findagrave.com/memorial/23549452/cynthia_daphene-patterson"
@@ -2948,14 +2948,14 @@
    "id": "S267",
    "type": "family-provided",
    "kind": "family-provided",
-   "title": "Steven Miori, family-provided, 2026-12-04 (t94u): his grandparents Betty and E.J. are confirmed.",
+   "title": "Steven Miori, family-provided, 2026-12-04: his grandparents Betty and E.J. are confirmed.",
    "detail": "Steven, their grandson, confirmed from personal knowledge the identities of his grandmother Betty Seward (Brown) Miori and his grandfather Edgar Joseph \"E.J.\" Swindler Jr. Person grades raised from probable to confirmed. Minor date conflicts in the records (such as Betty's death year, 2019 favored over 2018) remain noted on their records."
   },
   {
    "id": "S268",
    "type": "family-provided",
    "kind": "family-provided",
-   "title": "Steven Miori, family-provided, 2026-12-04 (t97u): Robert Houston Thomas received the Purple Heart.",
+   "title": "Steven Miori, family-provided, 2026-12-04: Robert Houston Thomas received the Purple Heart.",
    "detail": "Steven confirmed that his wife Emmalie's grandfather Robert Houston Thomas received the Purple Heart (family-confirmed; no award document seen, and the documentary grade stays separate: his marker, S143, says PURPLE HEART).",
    "urls": []
   },
@@ -2997,7 +2997,7 @@
    "type": "context",
    "kind": "context",
    "title": "Context for Stalag IV-B (Muhlberg, Saxony): Wikipedia \"Stalag IV-B\" and Guests of the Third Reich.",
-   "detail": "Both say the Red Army liberated Stalag IV-B on 23 Apr 1945, and that Americans and British there were held by the Soviets for some weeks before handover to U.S. forces (Wikipedia says about 7,500 Americans were there; many arrived at the end of Dec 1944). General history of the camp only; neither page names Robert Thomas. His own return date is not in the file; his record shows a latest report date of 28 Apr 1945. https://en.wikipedia.org/wiki/Stalag_IV-B ; https://guestsofthethirdreich.org/home/",
+   "detail": "Both say the Red Army liberated Stalag IV-B on 23 Apr 1945, and that Americans and British there were held by the Soviets for some weeks before handover to U.S. forces (Wikipedia says about 7,500 Americans were there; many arrived at the end of Dec 1944). General history of the camp only; neither page names Robert Thomas. His own return date is not known; his record shows a latest report date of 28 Apr 1945. https://en.wikipedia.org/wiki/Stalag_IV-B ; https://guestsofthethirdreich.org/home/",
    "urls": [
     "https://en.wikipedia.org/wiki/Stalag_IV-B",
     "https://guestsofthethirdreich.org/home/"
@@ -3016,7 +3016,7 @@
    "type": "funeral program",
    "kind": "family-provided",
    "title": "Funeral program for Betty Brown Miori (b. 1 Oct 1929, d. 10 Apr 2019), photographed and shared by Steven Miori, 2026-12-04.",
-   "detail": "Printed funeral program, \"Life Celebration of... Betty Miori, 10.1.1929 - 4.10.2019,\" three photographs (IMG_9349 cover, IMG_9350 obituary text, IMG_9351 Memorial Mass order of service) shared by Steven Miori on 2026-12-04 (t105u). Family-provided document; transcription in documents/obit-betty-miori.txt (street addresses omitted; none appear). Page images are research artifacts in artifacts/miori-obits-2026-12-04/ and must not be published. Facts: Betty Brown Miori b. 1 Oct 1929 in Gulf, Texas; moved shortly after to New Gulf, just outside Boling; Boling High School 1947; attended Southwest Texas Teachers College, San Marcos; moved to Wharton after college and met Sylvan Louis Miori (1927-2014); married 18 Jun 1953 in Wharton; 61 years of marriage; known to her family as \"Grandmom\"; loved Matagorda Beach and shell and sea glass hunting; \"natural talent for interior design.\" Survived by two children, Marsha Miori Breeden Petter (husband Doug) and Louis Miori (wife Michelle); six grandchildren: Clay Breeden; Sean Breeden (wife Lexie); D.J. Petter; Jennifer Miori Hodges (husband Ben); Steven Miori (wife Emmalie); Michael Miori; ten great-grandchildren: Raya and Reed Breeden; Franklin and Charlie Hodges; Gibson, Pearson and Jamesyn Miori; Emma, Isaac and Dominic Breeden. Memorial Mass order: readers and singers included Jennifer Miori Hodges, Michael Miori, Sean Breeden, Ben Hodges, Emmalie Miori, D.J. Petter, Lexie Breeden, Clay Breeden and Steven Miori; Gospel reading and priest: Father Robert E. Knippenberg; a family friend sang. The program gives no date, time or church for the Mass, no place of death, and no burial place. The cover date 10.1.1929 - 4.10.2019 is month.day.year, so the death date is 10 April 2019, which agrees with Find a Grave (S11) and settles WikiTree's 2018 (S21). The printed cover portrait shows an elderly woman with short white hair and a black and white patterned scarf; it is a reproduction on the program, not a standalone photograph, so it is not published.",
+   "detail": "Printed funeral program, \"Life Celebration of... Betty Miori, 10.1.1929 - 4.10.2019,\" three photographs shared by Steven Miori on 2026-12-04. Family-provided document. Facts: Betty Brown Miori b. 1 Oct 1929 in Gulf, Texas; moved shortly after to New Gulf, just outside Boling; Boling High School 1947; attended Southwest Texas Teachers College, San Marcos; moved to Wharton after college and met Sylvan Louis Miori (1927-2014); married 18 Jun 1953 in Wharton; 61 years of marriage; known to her family as \"Grandmom\"; loved Matagorda Beach and shell and sea glass hunting; \"natural talent for interior design.\" Survived by two children, Marsha Miori Breeden Petter (husband Doug) and Louis Miori (wife Michelle); six grandchildren: Clay Breeden; Sean Breeden (wife Lexie); D.J. Petter; Jennifer Miori Hodges (husband Ben); Steven Miori (wife Emmalie); Michael Miori; ten great-grandchildren: Raya and Reed Breeden; Franklin and Charlie Hodges; Gibson, Pearson and Jamesyn Miori; Emma, Isaac and Dominic Breeden. Memorial Mass order: readers and singers included Jennifer Miori Hodges, Michael Miori, Sean Breeden, Ben Hodges, Emmalie Miori, D.J. Petter, Lexie Breeden, Clay Breeden and Steven Miori; Gospel reading and priest: Father Robert E. Knippenberg; a family friend sang. The program gives no date, time or church for the Mass, no place of death, and no burial place. The cover date 10.1.1929 - 4.10.2019 is month.day.year, so the death date is 10 April 2019, which agrees with Find a Grave (S11) and settles WikiTree's 2018 (S21). The printed cover portrait shows an elderly woman with short white hair and a black and white patterned scarf; it is a reproduction on the program, not a standalone photograph, so it is not published.",
    "urls": []
   },
   {
@@ -3024,7 +3024,7 @@
    "type": "funeral program",
    "kind": "family-provided",
    "title": "Funeral program for Sylvan Louis Miori (13 Aug 1927 - 29 Jul 2014), Celebration of Life 9 Aug 2014, shared by Steven Miori, 2026-12-04.",
-   "detail": "Printed funeral program, \"A Celebration of Life, Sylvan Miori, August 13, 1927 - July 29, 2014,\" Saturday 9 Aug 2014, 10:00 a.m., Holy Family Catholic Church, Wharton, TX: six photographs (IMG_9352 cover, IMG_9353 Surviving Family page, IMG_9354 and IMG_9355 obituary text, IMG_9356 Celebration Service order, IMG_9357 closing page) shared by Steven Miori on 2026-12-04 (t105u). Family-provided document; transcription in documents/obit-sylvan-miori.txt (street addresses replaced by [address omitted]). Page images are research artifacts and must not be published. The text matches the Victoria Advocate notice of 5 Aug 2014 (S2) on family, dates and career. New in the program: the Surviving Family page lists two surviving sisters (one of them Clara Berkman, who died in 2019) and the preceded-in-death list (father James Louis Miori; mother Victorina Magnia Miori; stepmother Irene Miori; brothers James and Reynold Miori; sister Genevieve (Lee) Hall); grandchildren with their spouses named; four great-grandchildren (Raya and Reed Breeden; Gibson and Pearson Miori). Career and service beyond S2: AWOT president and board member, ASIA board, 1972-1982 Miller/Falstaff distributorship for Wharton and Matagorda counties, 1983 real estate investing in upstate New York (\"West, New York\" in the program), Wharton Rotary, Little League, WCJC Foundation and Advisory boards, Wharton Country Club, Gulf Coast Medical Foundation Board over 35 years, volunteer auctioneer over 35 years, 1998 Wharton Chamber Outstanding Citizen Award, Extraordinary Minister of the Holy Eucharist, men's choir, Knights of Columbus, Diocesan Fund Campaign, Diocese of Victoria Finance Council, invested into the Knights of St. Gregory the Great on 7 Sep 1986 by the Most Rev. Charles V. Grahmann. TAPS (Teens are People Savers) was begun in 1995 with the Gulf Coast Regional Blood Center, collected over 26,000 pints, and the program says it led to a Jefferson Award nomination and a CBS Evening News feature with Dan Rather (the Jefferson Award and CBS claims are not independently verified; see S277). Celebrant: Bishop David E. Fellhauer; concelebrants Rev. Dominic Antwi-Boasiako and Rev. Daniel Danso; Deacon Alvin Matthys. Readers and music included Emmalie Miori, D.J. Petter, Michael Miori, Jenn and Michelle Miori, Marsha and Doug Petter (gift bearers), Clay Breeden, Louis Miori (personal reflections) and Steven Miori with his cousins. A hospice nurse and a private caretaker are thanked by name for the last three weeks of his life (names in the transcription only). No burial place is given. The printed cover portrait shows a smiling older man with white hair and glasses, a dark suit and a colorful cartoon-print tie; it is a program reproduction, not a standalone photograph, so it is not published.",
+   "detail": "Printed funeral program, \"A Celebration of Life, Sylvan Miori, August 13, 1927 - July 29, 2014,\" Saturday 9 Aug 2014, 10:00 a.m., Holy Family Catholic Church, Wharton, TX: six photographs shared by Steven Miori on 2026-12-04. Family-provided document. The text matches the Victoria Advocate notice of 5 Aug 2014 (S2) on family, dates and career. New in the program: the Surviving Family page lists two surviving sisters (one of them Clara Berkman, who died in 2019) and the preceded-in-death list (father James Louis Miori; mother Victorina Magnia Miori; stepmother Irene Miori; brothers James and Reynold Miori; sister Genevieve (Lee) Hall); grandchildren with their spouses named; four great-grandchildren (Raya and Reed Breeden; Gibson and Pearson Miori). Career and service beyond S2: AWOT president and board member, ASIA board, 1972-1982 Miller/Falstaff distributorship for Wharton and Matagorda counties, 1983 real estate investing in upstate New York (\"West, New York\" in the program), Wharton Rotary, Little League, WCJC Foundation and Advisory boards, Wharton Country Club, Gulf Coast Medical Foundation Board over 35 years, volunteer auctioneer over 35 years, 1998 Wharton Chamber Outstanding Citizen Award, Extraordinary Minister of the Holy Eucharist, men's choir, Knights of Columbus, Diocesan Fund Campaign, Diocese of Victoria Finance Council, invested into the Knights of St. Gregory the Great on 7 Sep 1986 by the Most Rev. Charles V. Grahmann. TAPS (Teens are People Savers) was begun in 1995 with the Gulf Coast Regional Blood Center, collected over 26,000 pints, and the program says it led to a Jefferson Award nomination and a CBS Evening News feature with Dan Rather (the Jefferson Award and CBS claims are not independently verified; see S277). Celebrant: Bishop David E. Fellhauer; concelebrants Rev. Dominic Antwi-Boasiako and Rev. Daniel Danso; Deacon Alvin Matthys. Readers and music included Emmalie Miori, D.J. Petter, Michael Miori, Jenn and Michelle Miori, Marsha and Doug Petter (gift bearers), Clay Breeden, Louis Miori (personal reflections) and Steven Miori with his cousins. No burial place is given.",
    "urls": []
   },
   {
@@ -3151,7 +3151,7 @@
    "type": "obituary",
    "kind": "published",
    "title": "Obituary, Clara Miori Berkman (11 Jul 1925 to 21 Dec 2019), Victoria, Texas, Rosewood Funeral Chapel, on Dignity Memorial (viewed 2026-12-05).",
-   "detail": "Factual abstract (not a full reprint): born 11 Jul 1925 in Victoria to J. L. Miori and Victorina Magnia Miori, \"the fourth of six children\"; died 21 Dec 2019. Preceded in death by brothers Jimmy Miori, Reynold Miori and Sylvan Miori, sister Genevieve (Lee) Hall and infant sister Mary Virginia Miori. Survived by one sister (living; name kept in private research). Her own descendants are not recorded here. https://www.dignitymemorial.com/obituaries/victoria-tx/clara-berkman-8993189"
+   "detail": "Factual abstract (not a full reprint): born 11 Jul 1925 in Victoria to J. L. Miori and Victorina Magnia Miori, \"the fourth of six children\"; died 21 Dec 2019. Preceded in death by brothers Jimmy Miori, Reynold Miori and Sylvan Miori, sister Genevieve (Lee) Hall and infant sister Mary Virginia Miori. https://www.dignitymemorial.com/obituaries/victoria-tx/clara-berkman-8993189"
   }
  ]
 }

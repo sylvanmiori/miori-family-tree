@@ -10,6 +10,16 @@
 - Do not write from the site's own point of view ("our tree", "we found") more than needed. Prefer facts.
 - Keep tone kind about hard topics. Say what the records show. Do not speculate about private lives.
 
+## Public copy
+
+Everything in `bio`, `notes`, photo `caption` and `dateNote`, story text, timeline text, and source `title` and `detail` is public. Write every line as if the person, or their family, will read it.
+
+- Living relatives get one or two warm, plain sentences: who they are and how they connect. No `notes`. No guesses at what initials or nicknames stand for, no "not a child of", no "do not mix with", no "not in the file", no "treated as living", no reasoning about how a parent link was inferred. That reasoning goes in the private research notes; the source ids stay in `sources`.
+- No internal voice anywhere: no "Steven thinks", "Steven's guess", "Steven did not say who is sitting where", no instructions to ourselves ("Do not add", "Leave off"), no file paths (`artifacts/`, `documents/`, `sources/*.txt`), no conversation tags like `t93u`, no "must not be published".
+- Deceased ancestors may keep real genealogy notes (grades, conflicts, unproven leads), written for a reader, not for the researcher.
+- Photo date notes stay short: "Estimated from the children's ages", "From the camera's date stamp".
+- `tools/check_data.py` fails on the common chatter phrases, and on any `notes` for a living person.
+
 ## Punctuation and format
 
 - No em dashes, ever. No en dashes either. Use a comma, a period, parentheses, or the word "to" for ranges: "1902 to 1970", "about 1935 to 1938".
