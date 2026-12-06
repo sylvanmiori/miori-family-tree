@@ -1159,6 +1159,20 @@
      "caption": "Louis and Marsha Miori as small children in a studio portrait. Louis is the little boy and Marsha the smiling girl.",
      "date": "about 1959 to 1961",
      "dateNote": "Estimated from the children's ages."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S315",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "betty-and-marsha-miori-2017",
+     "src": "media/people/betty-and-marsha-miori-2017-1600.jpg",
+     "caption": "Betty Miori, Steven's grandmother, with her daughter Marsha, 2017.",
+     "date": "2017"
     }
    ],
    "directAncestor": false,
@@ -1177,7 +1191,8 @@
     "S256",
     "S274",
     "S275",
-    "S313"
+    "S313",
+    "S315"
    ],
    "spouseIds": [
     "breeden",
@@ -2087,7 +2102,24 @@
     "S274",
     "S275",
     "S276",
-    "S279"
+    "S279",
+    "S315"
+   ],
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S315",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "betty-and-marsha-miori-2017",
+     "src": "media/people/betty-and-marsha-miori-2017-1600.jpg",
+     "caption": "Betty Miori, Steven's grandmother, with her daughter Marsha, 2017.",
+     "date": "2017"
+    }
    ]
   },
   {
