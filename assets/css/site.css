@@ -2918,15 +2918,6 @@ blockquote.quote cite {
   color: var(--text);
 }
 
-.story-plate-num {
-  display: block;
-  font: 600 0.64rem/1.2 var(--sans);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin: 0 0 0.45rem;
-}
-
 .story-fig .photo-open {
   display: block;
   width: 100%;

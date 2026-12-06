@@ -71,7 +71,6 @@ function normPhotos(p){
 function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope)}; }); }
 function storyImageItem(ph){ return {src:ph.src,id:ph.id,width:ph.width,height:ph.height,caption:ph.caption||"",alt:ph.caption||"Historical photograph",credit:ph.credit||"",extSource:ph.source||"",license:ph.license||"",dateHTML:"",dateNote:"",source:"",people:[]}; }
 function storyCreditHTML(ph){ return `<span class="photo-credit">${/^https?:\/\//i.test(ph.source||ph.extSource||"")?`<a class="story-img-credit" href="${esc(ph.source||ph.extSource)}" rel="noopener" target="_blank">${esc(photoCredit(ph))}</a>`:esc(photoCredit(ph))}</span>${ph.license?` <span class="story-img-license">${esc(ph.license)}</span>`:""}`; }
-const ROMAN_PLATE=n=>{ const vals=[[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]]; let out="", v=n; for(const [num,sym] of vals){ while(v>=num){ out+=sym; v-=num; } } return out||String(n); };
 function storyLeadHTML(s){
   const ph=(s.images&&s.images[0])||(s.image?{src:s.image,caption:s.title,width:0,height:0}:null);
   if(!ph||!ph.src) return "";
@@ -81,9 +80,9 @@ function storyLeadHTML(s){
 }
 function storyGalleryHTML(s){ if(!s.images||!s.images.length) return "";
   const multi=s.images.length>=2;
-  return `<div class="story-gallery-head"><span class="eyebrow">Archival &amp; Historical Plates · ${s.images.length} ${s.images.length===1?"Plate":"Plates"}</span><h2>Photographs &amp; Context</h2></div>
+  return `<div class="story-gallery-head"><span class="eyebrow">${s.images.length} ${s.images.length===1?"Photo":"Photos"}</span><h2>Photographs &amp; Context</h2></div>
   <section class="story-gallery ${multi?"multi-plate":""}" data-gallery="story" aria-label="Historical photographs">${s.images.map((ph,i)=>{ const alt=ph.caption||"Historical photograph"; const ar=(ph.width&&ph.height)?`aspect-ratio:${ph.width}/${ph.height};`:"";
-    return `<figure class="story-fig"><span class="story-plate-num">Plate ${ROMAN_PLATE(i+1)}</span><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
+    return `<figure class="story-fig"><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
     <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption></figure>`; }).join("")}</section>`; }
 function normPerson(p,i){
   const given=text(first(p,["given","given_name","givenName","first","first_name","firstName"]));
@@ -569,7 +568,7 @@ V.home=()=>{
     <div class="home-stories">
       ${featuredStories.map(s=>`
       <article class="home-story">
-        <span class="eyebrow"><i class="branch-dot dot-${s.branch||s.people[0]?.branch||"other"}" style="display:inline-block;vertical-align:middle;margin-right:.4rem"></i>${esc(BR[s.branch||s.people[0]?.branch]||"Family")} Line${s.images&&s.images.length?` · ${s.images.length} ${s.images.length===1?"Plate":"Plates"}`:""}</span>
+        <span class="eyebrow"><i class="branch-dot dot-${s.branch||s.people[0]?.branch||"other"}" style="display:inline-block;vertical-align:middle;margin-right:.4rem"></i>${esc(BR[s.branch||s.people[0]?.branch]||"Family")} Line${s.images&&s.images.length?` · ${s.images.length} ${s.images.length===1?"Photo":"Photos"}`:""}</span>
         ${storyLeadHTML(s)}
         <h3><a href="#/stories/${encodeURIComponent(s.id)}">${esc(s.title)}</a></h3>
         <p>${esc(s.summary||truncate(text(s.body),190))}</p>
@@ -867,7 +866,7 @@ function contextFigure(ph, idx){
   </figure>`; }
 function photosHTML(p){ if(!p.photos||!p.photos.length) return "";
   const fam=famPhotos(p), ctx=ctxPhotos(p);
-  const famSec=fam.length?`<section class="section photos-section"><span class="eyebrow">Photographs</span><h2>Archival &amp; Family Plates</h2><div class="photo-grid ${fam.length===1?"single-photo":""}" data-gallery="person">${fam.map((ph,i)=>photoFigure(ph,p.name,i)).join("")}</div></section>`:"";
+  const famSec=fam.length?`<section class="section photos-section"><span class="eyebrow">Photographs</span><h2>Family Photographs</h2><div class="photo-grid ${fam.length===1?"single-photo":""}" data-gallery="person">${fam.map((ph,i)=>photoFigure(ph,p.name,i)).join("")}</div></section>`:"";
   const ctxSec=ctx.length?`<section class="section photos-section context-section"><span class="eyebrow">Historical Context</span><h2>Places and Records</h2><p class="muted small context-intro">Historical places, maps, and parish records illustrating the era and region, not likenesses of the individual.</p><div class="photo-grid ${ctx.length===1?"single-photo":""}" data-gallery="person">${ctx.map((ph,i)=>contextFigure(ph,fam.length+i)).join("")}</div></section>`:"";
   return famSec+ctxSec; }
 
@@ -1251,7 +1250,7 @@ function storyCardHTML(s){
   const long=text(s.body).length>440;
   const body=s.summary?`<p>${esc(s.summary)}</p>`:md(long?truncate(text(s.body),420):s.body);
   return `<article class="story-card">
-    <div class="story-card-kicker"><i class="branch-dot dot-${br}"></i><span>${esc(BR[br]||"Family")} Line</span>${s.year?`<span>· ${esc(s.year)}</span>`:""}${s.images&&s.images.length?`<span>· ${s.images.length} ${s.images.length===1?"Plate":"Plates"}</span>`:""} ${badge(s.confidence)}</div>
+    <div class="story-card-kicker"><i class="branch-dot dot-${br}"></i><span>${esc(BR[br]||"Family")} Line</span>${s.year?`<span>· ${esc(s.year)}</span>`:""}${s.images&&s.images.length?`<span>· ${s.images.length} ${s.images.length===1?"Photo":"Photos"}</span>`:""} ${badge(s.confidence)}</div>
     ${storyLeadHTML(s)}
     <h3><a href="#/stories/${encodeURIComponent(s.id)}">${esc(s.title)}</a></h3>
     <div class="prose">${body}</div>
@@ -1275,7 +1274,7 @@ function storyEssayHTML(s){
     <header class="essay-header">
       <div class="story-card-kicker"><i class="branch-dot dot-${br}"></i><span>${esc(BR[br]||"Family")} Line</span>${s.year?`<span>· ${esc(s.year)}</span>`:""} ${badge(s.confidence)}</div>
       <h1>${esc(s.title)}</h1>
-      <div class="essay-meta-line">${mins} min read${s.images&&s.images.length?` · ${s.images.length} archival ${s.images.length===1?"plate":"plates"}`:""}${srcl.length?` · ${srcl.length} ${srcl.length===1?"source":"sources"} cited`:""}</div>
+      <div class="essay-meta-line">${mins} min read${s.images&&s.images.length?` · ${s.images.length} ${s.images.length===1?"photo":"photos"}`:""}${srcl.length?` · ${srcl.length} ${srcl.length===1?"source":"sources"} cited`:""}</div>
     </header>
     ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" style="margin:0 0 1.75rem;border:1px solid var(--line)">`:""}
     <div class="prose dropcap">${md(s.body||s.summary)}</div>
