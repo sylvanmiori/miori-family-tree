@@ -6281,7 +6281,25 @@
     "S269",
     "S270",
     "S271",
-    "S272"
+    "S272",
+    "S314"
+   ],
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S314",
+     "dateConfidence": "inference",
+     "added": "2026-12-05",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "robert-thomas-army-unit",
+     "src": "media/people/robert-thomas-army-unit-1600.jpg",
+     "caption": "Robert Houston Thomas, Emmalie's grandfather, with his Army unit during World War II. He is in the middle row, second from left. Where it was taken and which unit this is are not known.",
+     "date": "about 1942 to 1944",
+     "dateNote": "Estimated from his Army service, between his enlistment in October 1942 and his capture in 1944."
+    }
    ]
   },
   {

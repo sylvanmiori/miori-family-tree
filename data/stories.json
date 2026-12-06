@@ -471,9 +471,22 @@
     "S269",
     "S270",
     "S272",
-    "S300"
+    "S300",
+    "S314"
    ],
    "images": [
+    {
+     "id": "robert-thomas-army-unit",
+     "src": "media/people/robert-thomas-army-unit-1600.jpg",
+     "width": 1600,
+     "height": 1200,
+     "caption": "Robert Houston Thomas, Emmalie's grandfather, with his Army unit during World War II. He is in the middle row, second from left. Where it was taken and which unit this is are not known. About 1942 to 1944.",
+     "credit": "Family photograph",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1942 to 1944"
+    },
     {
      "id": "metz-378th-infantry-1944-11-17",
      "src": "media/history/metz-378th-infantry-1944-11-17.jpg",
