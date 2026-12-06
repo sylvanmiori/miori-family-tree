@@ -121,7 +121,8 @@
    "sources": [
     "S0",
     "S1",
-    "S308"
+    "S308",
+    "S317"
    ],
    "photos": [
     {
@@ -151,6 +152,20 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
     }
    ]
   },
@@ -180,7 +195,8 @@
     "S0",
     "S1",
     "S307",
-    "S308"
+    "S308",
+    "S317"
    ],
    "photos": [
     {
@@ -210,6 +226,20 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
     }
    ]
   },
@@ -238,7 +268,8 @@
    "sources": [
     "S0",
     "S1",
-    "S308"
+    "S308",
+    "S317"
    ],
    "photos": [
     {
@@ -268,6 +299,20 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
     }
    ]
   },
@@ -7167,7 +7212,8 @@
    "sources": [
     "S261",
     "S262",
-    "S265"
+    "S265",
+    "S317"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -7186,6 +7232,184 @@
      "dateNote": "Estimated from the ages of the people in the photo.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
+    }
+   ]
+  },
+  {
+   "id": "julianne-patterson",
+   "name": "Julianne Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "justin-patterson",
+   "motherId": "kristen-patterson",
+   "generation": 1,
+   "ahnentafel": null,
+   "relationToKids": "first cousin",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Justin and Kristen Patterson, Hudson's sister, and Emmalie's niece.",
+   "sources": [
+    "S317"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
+    }
+   ]
+  },
+  {
+   "id": "addyson-cochran",
+   "name": "Addyson Cochran",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "nick-cochran",
+   "motherId": "jaime-cochran",
+   "generation": 1,
+   "ahnentafel": null,
+   "relationToKids": "first cousin",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Jaime and Nick Cochran, and Emmalie's niece.",
+   "sources": [
+    "S317"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
+    }
+   ]
+  },
+  {
+   "id": "latham-cochran",
+   "name": "Latham Cochran",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "nick-cochran",
+   "motherId": "jaime-cochran",
+   "generation": 1,
+   "ahnentafel": null,
+   "relationToKids": "first cousin",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Jaime and Nick Cochran, and Emmalie's nephew.",
+   "sources": [
+    "S317"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
+    }
+   ]
+  },
+  {
+   "id": "griffin-cochran",
+   "name": "Griffin Cochran",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "nick-cochran",
+   "motherId": "jaime-cochran",
+   "generation": 1,
+   "ahnentafel": null,
+   "relationToKids": "first cousin",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Jaime and Nick Cochran, and Emmalie's nephew.",
+   "sources": [
+    "S317"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
     }
    ]
   },
