@@ -3130,7 +3130,7 @@
    "type": "photograph",
    "kind": "family-provided",
    "title": "Steven Miori, studio portrait of the James Miori family, shared 2026-12-05 with his and his father's identifications.",
-   "detail": "Steven identified the photo as the James Miori family: James and Victorina seated in front, his grandfather Sylvan at front left, and Genevieve (Aunt Lee) second from left in the back row. Later the same day, Steven's father identified the rest: back row, left to right, Jimmy (Sylvan's brother, probably James), Aunt Lee, Clara and Reynold; the little girl at front right is the youngest, known in the family as \"Baby\" (her given name is not recorded here). This corrects an earlier note that the little girl was Clara. Clara is probably the sister Clara Berkman named in Sylvan's funeral program, who died in 2019. Studio print in a mat, photographed by phone; not cropped. Undated; date estimated from Sylvan's apparent age. Web copy is metadata stripped."
+   "detail": "Steven identified the photo as the James Miori family: James and Victorina seated in front, his grandfather Sylvan at front left, and Genevieve (Aunt Lee) second from left in the back row. Later the same day, Steven's father identified the rest: back row, left to right, Jimmy (Sylvan's brother, probably James), Aunt Lee, Clara and Reynold; the little girl at front right is the youngest, known in the family as \"Baby\" (her given name is not recorded here). This corrects an earlier note that the little girl was Clara. Clara's 2019 obituary (S312) names her brothers as Jimmy, Reynold and Sylvan, and Sylvan had only one brother named James, James Michael Miori (1918 to 1982; S12, S20, S22), so Jimmy is James Michael. The same obituary names only one other sister besides Lee, Clara and the infant Mary Virginia, still living in 2019, so \"Baby\" is probably that sister (inference). Her name is not shown here because she may be living. Clara is probably the sister Clara Berkman named in Sylvan's funeral program, who died in 2019. Studio print in a mat, photographed by phone; not cropped. Undated; date estimated from Sylvan's apparent age. Web copy is metadata stripped."
   },
   {
    "id": "S310",
@@ -3145,6 +3145,13 @@
    "kind": "family-provided",
    "title": "Steven Miori, photo of Steven and Emmalie with their wedding party, shared 2026-12-05.",
    "detail": "Steven identified the photo as his and Emmalie's wedding in Houston, Texas, on 29 March 2008, with their wedding party. The members of the wedding party are not named. Not cropped. Web copy is metadata stripped."
+  },
+  {
+   "id": "S312",
+   "type": "obituary",
+   "kind": "published",
+   "title": "Obituary, Clara Miori Berkman (11 Jul 1925 to 21 Dec 2019), Victoria, Texas, Rosewood Funeral Chapel, on Dignity Memorial (viewed 2026-12-05).",
+   "detail": "Factual abstract (not a full reprint): born 11 Jul 1925 in Victoria to J. L. Miori and Victorina Magnia Miori, \"the fourth of six children\"; died 21 Dec 2019. Preceded in death by brothers Jimmy Miori, Reynold Miori and Sylvan Miori, sister Genevieve (Lee) Hall and infant sister Mary Virginia Miori. Survived by one sister (living; name kept in private research). Her own descendants are not recorded here. https://www.dignitymemorial.com/obituaries/victoria-tx/clara-berkman-8993189"
   }
  ]
 }
