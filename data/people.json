@@ -991,7 +991,8 @@
     "S265",
     "S308",
     "S310",
-    "S311"
+    "S311",
+    "S318"
    ],
    "photos": [
     {
@@ -1046,9 +1047,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     },
@@ -1123,6 +1124,20 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S318",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 638,
+     "height": 930,
+     "id": "patterson-family-church-directory-1993",
+     "src": "media/people/patterson-family-church-directory-1993-930.jpg",
+     "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
+     "date": "1993"
     }
    ],
    "spouseIds": [
@@ -1843,7 +1858,8 @@
     "S261",
     "S262",
     "S265",
-    "S310"
+    "S310",
+    "S318"
    ],
    "spouseIds": [
     "rebecca-thomas"
@@ -1888,9 +1904,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     },
@@ -1952,6 +1968,20 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S318",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 638,
+     "height": 930,
+     "id": "patterson-family-church-directory-1993",
+     "src": "media/people/patterson-family-church-directory-1993-930.jpg",
+     "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
+     "date": "1993"
     }
    ]
   },
@@ -1983,7 +2013,8 @@
     "S155",
     "S156",
     "S164",
-    "S262"
+    "S262",
+    "S318"
    ],
    "spouseIds": [
     "jim-patterson"
@@ -2012,9 +2043,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     },
@@ -2047,6 +2078,20 @@
      "dateNote": "From the camera's date stamp.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S318",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 638,
+     "height": 930,
+     "id": "patterson-family-church-directory-1993",
+     "src": "media/people/patterson-family-church-directory-1993-930.jpg",
+     "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
+     "date": "1993"
     }
    ]
   },
@@ -2679,7 +2724,8 @@
     "S77",
     "S78",
     "S129",
-    "S261"
+    "S261",
+    "S319"
    ],
    "spouseIds": [
     "cora-bauer"
@@ -2695,11 +2741,26 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S319",
+     "dateConfidence": "inference",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1264,
+     "height": 945,
+     "id": "nick-patterson-mustang-keys-justin",
+     "src": "media/people/nick-patterson-mustang-keys-justin-1264.jpg",
+     "caption": "Nick Patterson, Emmalie's grandfather, hands the keys of his Mustang to his grandson Justin Patterson, Emmalie's brother.",
+     "date": "about 1995 to 1998",
+     "dateNote": "Estimated from Justin's age."
     }
    ]
   },
@@ -2750,9 +2811,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -6998,11 +7059,14 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Emmalie's older brother. He and his wife, Kristen, are the parents of Hudson.",
+   "bio": "Emmalie's older brother. He and his wife, Kristen, are the parents of Jacob, Julianne and Hudson.",
    "sources": [
     "S261",
     "S262",
-    "S265"
+    "S265",
+    "S318",
+    "S319",
+    "S317"
    ],
    "siblingOrder": 1,
    "spouseIds": [
@@ -7032,11 +7096,40 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S318",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 638,
+     "height": 930,
+     "id": "patterson-family-church-directory-1993",
+     "src": "media/people/patterson-family-church-directory-1993-930.jpg",
+     "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
+     "date": "1993"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S319",
+     "dateConfidence": "inference",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1264,
+     "height": 945,
+     "id": "nick-patterson-mustang-keys-justin",
+     "src": "media/people/nick-patterson-mustang-keys-justin-1264.jpg",
+     "caption": "Nick Patterson, Emmalie's grandfather, hands the keys of his Mustang to his grandson Justin Patterson, Emmalie's brother.",
+     "date": "about 1995 to 1998",
+     "dateNote": "Estimated from Justin's age."
     }
    ]
   },
@@ -7058,11 +7151,13 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Emmalie's older sister. She is married to Nick Cochran.",
+   "bio": "Emmalie's older sister. She and her husband, Nick Cochran, are the parents of Addyson, Latham and Griffin.",
    "sources": [
     "S261",
     "S262",
-    "S265"
+    "S265",
+    "S318",
+    "S317"
    ],
    "siblingOrder": 2,
    "spouseIds": [
@@ -7092,11 +7187,25 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S318",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 638,
+     "height": 930,
+     "id": "patterson-family-church-directory-1993",
+     "src": "media/people/patterson-family-church-directory-1993-930.jpg",
+     "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
+     "date": "1993"
     }
    ]
   },
@@ -7137,9 +7246,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -7163,10 +7272,11 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Justin's wife and Hudson's mother.",
+   "bio": "Justin's wife, and the mother of Jacob, Julianne and Hudson.",
    "sources": [
     "S262",
-    "S265"
+    "S265",
+    "S317"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -7182,9 +7292,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -7227,12 +7337,53 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S317",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 1600,
+     "height": 1200,
+     "id": "cousins-2017-05-16",
+     "src": "media/people/cousins-2017-05-16-1600.jpg",
+     "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
+     "date": "2017-05-16"
+    }
+   ]
+  },
+  {
+   "id": "jacob-patterson",
+   "name": "Jacob Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "justin-patterson",
+   "motherId": "kristen-patterson",
+   "generation": 1,
+   "ahnentafel": null,
+   "relationToKids": "first cousin",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Justin and Kristen Patterson, brother of Hudson and Julianne, and Emmalie's nephew.",
+   "sources": [
+    "S317"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
     {
      "mime": "image/jpeg",
      "credit": "Family photograph",
@@ -7267,7 +7418,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Justin and Kristen Patterson, Hudson's sister, and Emmalie's niece.",
+   "bio": "Daughter of Justin and Kristen Patterson, sister of Jacob and Hudson, and Emmalie's niece.",
    "sources": [
     "S317"
    ],
@@ -7453,9 +7604,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -7498,9 +7649,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -7546,9 +7697,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -7593,9 +7744,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
@@ -7637,9 +7788,9 @@
      "caption": "Nick and Cora Patterson with their family. Back row, left to right: Billy, Beth, Rebecca, Jim, Justin and Kristen with baby Hudson. Middle row: Robert Roseberry (left), Cora and Nick seated in the center, and Nick Cochran (right). Front row, left to right: Heather, Chad, Emmalie and Jaime.",
      "credit": "Family photograph",
      "source": "S262",
-     "date": "about 2004 to 2006",
+     "date": "about 2014",
      "dateConfidence": "inference",
-     "dateNote": "Estimated from the ages of the people in the photo.",
+     "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
     }
