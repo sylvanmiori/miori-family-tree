@@ -1490,5 +1490,7 @@ window.addEventListener("hashchange",route);
     fetch("version.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{ if(v&&v.build&&v.build!==mine) show(); }).catch(()=>{}); };
   check(); document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") check(); }); window.addEventListener("focus",check);
 })();
+// The contact address is put together here so it is not written out in the page source for scrapers.
+$$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family archive."); });
 })();
