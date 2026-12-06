@@ -303,7 +303,8 @@
     "S275",
     "S307",
     "S308",
-    "S311"
+    "S311",
+    "S316"
    ],
    "photos": [
     {
@@ -464,6 +465,21 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S316",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 686,
+     "height": 936,
+     "id": "louis-miori-family-church-directory-c1993",
+     "src": "media/people/louis-miori-family-church-directory-c1993-936.jpg",
+     "caption": "Louis and Michelle Miori with their children, Jennifer, Steven and Michael, in the Champion Forest Baptist Church photo directory. Louis stands at the back, Michelle is at front left, Jennifer is in the middle, Steven is at right, and Michael, the youngest, is in front.",
+     "date": "about 1993",
+     "dateNote": "Steven's estimate."
     }
    ],
    "spouseIds": [
@@ -543,6 +559,21 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S316",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 686,
+     "height": 936,
+     "id": "louis-miori-family-church-directory-c1993",
+     "src": "media/people/louis-miori-family-church-directory-c1993-936.jpg",
+     "caption": "Louis and Michelle Miori with their children, Jennifer, Steven and Michael, in the Champion Forest Baptist Church photo directory. Louis stands at the back, Michelle is at front left, Jennifer is in the middle, Steven is at right, and Michael, the youngest, is in front.",
+     "date": "about 1993",
+     "dateNote": "Steven's estimate."
     }
    ],
    "id": "michael-miori",
@@ -555,7 +586,8 @@
     "S254",
     "S258",
     "S274",
-    "S275"
+    "S275",
+    "S316"
    ]
   },
   {
@@ -631,6 +663,21 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S316",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 686,
+     "height": 936,
+     "id": "louis-miori-family-church-directory-c1993",
+     "src": "media/people/louis-miori-family-church-directory-c1993-936.jpg",
+     "caption": "Louis and Michelle Miori with their children, Jennifer, Steven and Michael, in the Champion Forest Baptist Church photo directory. Louis stands at the back, Michelle is at front left, Jennifer is in the middle, Steven is at right, and Michael, the youngest, is in front.",
+     "date": "about 1993",
+     "dateNote": "Steven's estimate."
     }
    ],
    "id": "jennifer-miori",
@@ -644,7 +691,8 @@
     "S258",
     "S274",
     "S275",
-    "S278"
+    "S278",
+    "S316"
    ],
    "spouseIds": [
     "ben-hodges"
@@ -1069,7 +1117,8 @@
     "S258",
     "S274",
     "S275",
-    "S313"
+    "S313",
+    "S316"
    ],
    "photos": [
     {
@@ -1131,6 +1180,21 @@
      "caption": "Sylvan Miori, Steven's grandfather, with his young son Louis, Steven's father.",
      "date": "about 1960 to 1962",
      "dateNote": "Estimated from Louis's age in the photo."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S316",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 686,
+     "height": 936,
+     "id": "louis-miori-family-church-directory-c1993",
+     "src": "media/people/louis-miori-family-church-directory-c1993-936.jpg",
+     "caption": "Louis and Michelle Miori with their children, Jennifer, Steven and Michael, in the Champion Forest Baptist Church photo directory. Louis stands at the back, Michelle is at front left, Jennifer is in the middle, Steven is at right, and Michael, the youngest, is in front.",
+     "date": "about 1993",
+     "dateNote": "Steven's estimate."
     }
    ]
   },
@@ -1381,7 +1445,8 @@
     "S248",
     "S249",
     "S254",
-    "S258"
+    "S258",
+    "S316"
    ],
    "photos": [
     {
@@ -1441,6 +1506,21 @@
      "dateNote": "Estimated from the children's ages.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S316",
+     "dateConfidence": "family",
+     "added": "2026-12-06",
+     "role": "family",
+     "width": 686,
+     "height": 936,
+     "id": "louis-miori-family-church-directory-c1993",
+     "src": "media/people/louis-miori-family-church-directory-c1993-936.jpg",
+     "caption": "Louis and Michelle Miori with their children, Jennifer, Steven and Michael, in the Champion Forest Baptist Church photo directory. Louis stands at the back, Michelle is at front left, Jennifer is in the middle, Steven is at right, and Michael, the youngest, is in front.",
+     "date": "about 1993",
+     "dateNote": "Steven's estimate."
     }
    ],
    "siblingOrder": 4
