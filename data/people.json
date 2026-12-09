@@ -7550,6 +7550,21 @@
     },
     {
      "mime": "image/jpeg",
+     "credit": "Family photograph, shared by Rebecca Patterson",
+     "source": "S325",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 900,
+     "height": 1600,
+     "id": "robert-thomas-army-snapshot",
+     "src": "media/people/robert-thomas-army-snapshot-1600.jpg",
+     "caption": "Robert Houston Thomas, grinning, in his full Army uniform outside a house during World War II. Where it was taken is not known.",
+     "date": "about 1942 to 1944",
+     "dateNote": "Estimated from his Army service, October 1942 to 1945."
+    },
+    {
+     "mime": "image/jpeg",
      "credit": "Family photograph",
      "source": "S314",
      "dateConfidence": "inference",
