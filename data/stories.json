@@ -359,7 +359,8 @@
     "S103",
     "S78",
     "S322",
-    "S323"
+    "S323",
+    "S325"
    ],
    "images": [
     {
@@ -385,6 +386,18 @@
      "license": "Family photo",
      "scope": "family",
      "date": "about 1950 to 1953"
+    },
+    {
+     "id": "bauer-family-reunion-c1960",
+     "src": "media/people/bauer-family-reunion-c1960-1600.jpg",
+     "width": 1600,
+     "height": 1280,
+     "caption": "The Bauer Family Reunion, with several generations gathered in front of a cinder-block building. Who is who, and the exact year and place, are not yet known.",
+     "credit": "Family photograph, shared by Rebecca Patterson",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1957 to 1965"
     },
     {
      "id": "patterson-extended-family-nick-cora-897",

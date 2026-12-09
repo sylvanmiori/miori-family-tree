@@ -2253,7 +2253,8 @@
     "S156",
     "S164",
     "S262",
-    "S318"
+    "S318",
+    "S325"
    ],
    "spouseIds": [
     "jim-patterson"
@@ -2331,6 +2332,19 @@
      "src": "media/people/patterson-family-church-directory-1993-930.jpg",
      "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
      "date": "1993"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph, shared by Rebecca Patterson",
+     "source": "S325",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1502,
+     "height": 1600,
+     "id": "rebecca-thomas-senior-year",
+     "src": "media/people/rebecca-thomas-senior-year-1600.jpg",
+     "caption": "Rebecca Thomas, Emmalie's mother, in her senior year of high school.",
+     "date": null
     }
    ]
   },
