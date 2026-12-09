@@ -7483,9 +7483,25 @@
     "S270",
     "S271",
     "S272",
-    "S314"
+    "S314",
+    "S325"
    ],
    "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph, shared by Rebecca Patterson",
+     "source": "S325",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "portrait",
+     "width": 1200,
+     "height": 1600,
+     "id": "robert-thomas-army-portrait-cap",
+     "src": "media/people/robert-thomas-army-portrait-cap-1600.jpg",
+     "caption": "Robert Houston Thomas, Emmalie's grandfather, in his Army uniform during World War II.",
+     "date": "about 1942 to 1944",
+     "dateNote": "Estimated from his Army service, October 1942 to 1945."
+    },
     {
      "mime": "image/jpeg",
      "credit": "Family photograph",
