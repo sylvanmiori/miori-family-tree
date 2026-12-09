@@ -3270,7 +3270,7 @@
    "type": "photograph",
    "kind": "family-provided",
    "title": "Steven Miori, family photograph shared 2026-12-08: a Miori family gathering at Marsha and Doug Petter's home in Texas, 27 June 2026, with his identifications (dictated).",
-   "detail": "Date and place from Steven. Steven also identified Michael Miori's wife Alexis and their son Jacob. Sean and Lexie Breeden's children in the photo are not named individually and are not tagged. Web copy is metadata stripped."
+   "detail": "Date and place from Steven. Steven also identified Michael Miori's wife Alexis and their son Jacob. All five of Sean and Lexie Breeden's children are in the photo (S332); which child stands where is not stated. Web copy is metadata stripped."
   },
   {
    "id": "S330",
@@ -3285,6 +3285,13 @@
    "kind": "family-provided",
    "title": "Steven Miori, family photograph shared 2026-12-08: Sean Breeden's graduation day with Doug, Marsha, Betty and Sylvan, with his identifications.",
    "detail": "Undated, and the school is not named. Date estimated from Sean's age and Sylvan's death in 2014. Web copy is metadata stripped."
+  },
+  {
+   "id": "S332",
+   "type": "family testimony",
+   "kind": "family-provided",
+   "title": "Steven Miori, message of 2026-12-08: Sean and Lexie Breeden have five children, Emma, Isaac, Dominic, Jack and Noah.",
+   "detail": "Birth order not given. Steven's identifications of the 27 June 2026 gathering photo (S329) account for all five children, so they are linked to it; which child stands where is not stated."
   }
  ]
 }
