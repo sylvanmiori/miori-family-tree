@@ -3058,7 +3058,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "A Bell Telephone operator in Selma. She and Nick married on 2 October 1953 at Central Baptist Church, Selma, fostered children and hosted a Swiss exchange student. They retired to her childhood home in Thach, Alabama.",
+   "bio": "One of the eight children of Fredrick and Emma Bauer. She graduated from high school and moved to Selma in 1949, where she worked as a Bell Telephone operator. She and Nick married on 2 October 1953 at Central Baptist Church, Selma, fostered children and hosted a Swiss exchange student. They retired to her childhood home in Thach, Alabama. She is buried at Germantown Cemetery. (S322)",
    "notes": "Records differ on the day she died: her obituary gives 29 November 2024 (S78), the date shown here, and the FamilySearch tree says 30 November (S129).",
    "sources": [
     "S78",
@@ -3066,7 +3066,8 @@
     "S102",
     "S261",
     "S129",
-    "S320"
+    "S320",
+    "S322"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -3101,6 +3102,321 @@
      "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
      "date": "2012",
      "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "jeanette-bauer",
+   "name": "Jeanette",
+   "knownAs": "Net",
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "alma-bauer",
+   "name": "Alma Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "2022",
+    "place": null
+   },
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. She kept the family's old glass-plate negatives safe for many years. Buried at Germantown Cemetery in 2022. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "nora-bauer",
+   "name": "Nora",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "annie-lee-bauer",
+   "name": "Annie Lee",
+   "knownAs": null,
+   "sex": "F",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "artie-bauer",
+   "name": "Artie",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "carl-bauer",
+   "name": "Carl Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "2013",
+    "place": null
+   },
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    }
+   ]
+  },
+  {
+   "id": "paul-bauer",
+   "name": "Paul",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "fredrick-aron-bauer",
+   "motherId": "emma-boesswetter",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
     }
    ]
   },
@@ -3560,12 +3876,13 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III. Buried at Germantown Cemetery.",
+   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III. A typed family tree kept by the family says he married Emma Boesswetter on 5 March 1916. Buried at Germantown Cemetery. (S78, S323)",
    "sources": [
     "S78",
     "S88",
     "S102",
-    "S126"
+    "S126",
+    "S323"
    ]
   },
   {
@@ -3592,10 +3909,263 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Mother of eight children, including Cora. Buried at Germantown Cemetery.",
+   "bio": "Daughter of Adolph and Ida Boesswetter, born in 1895; she is the baby on her mother's lap in the family's 1896 portrait. She married Fredrick Bauer and was the mother of eight children: Cora, Jeanette (\"Net\"), Alma, Nora, Annie Lee, Artie, Carl and Paul. Her family gathered at her house every December for a Christmas supper, a tradition the family still keeps as the Emma Bauer Family Christmas. Buried at Germantown Cemetery. (S322, S323)",
    "sources": [
     "S89",
-    "S94"
+    "S94",
+    "S322",
+    "S323"
+   ],
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 469,
+     "height": 456,
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
+     "date": "about 1950 to 1953",
+     "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family glass-plate negative, kept by Alma Bauer; scanned by Billy Patterson and Trish Griffin",
+     "source": "S322",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1344,
+     "height": 1600,
+     "id": "emma-glass-negative-c1916",
+     "src": "media/people/emma-glass-negative-c1916-1600.jpg",
+     "caption": "A young woman from the Bauer family's old glass-plate negatives. Billy Patterson thinks this is Emma Boesswetter around the time she married in 1916, but that is not certain.",
+     "date": "about 1916",
+     "dateNote": "Billy Patterson's estimate."
+    }
+   ]
+  },
+  {
+   "id": "annie-boesswetter",
+   "name": "Annie Boesswetter",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "adolph-boesswetter",
+   "motherId": "ida-john",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
+   ]
+  },
+  {
+   "id": "dora-boesswetter",
+   "name": "Dora Boesswetter",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "adolph-boesswetter",
+   "motherId": "ida-john",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
+   ]
+  },
+  {
+   "id": "mary-boesswetter",
+   "name": "Mary Boesswetter",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "adolph-boesswetter",
+   "motherId": "ida-john",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
+   ]
+  },
+  {
+   "id": "otto-boesswetter",
+   "name": "Otto Boesswetter",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "adolph-boesswetter",
+   "motherId": "ida-john",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older brother of Emma Bauer. He is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
+   ]
+  },
+  {
+   "id": "hattie-boesswetter",
+   "name": "Hattie Boesswetter",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "adolph-boesswetter",
+   "motherId": "ida-john",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "sources": [
+    "S322"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
    ]
   },
   {
@@ -4342,8 +4912,8 @@
     "date": "1903-04-30",
     "place": "Limestone Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
    "generation": 6,
    "ahnentafel": 52,
    "relationToKids": "great-great-great-grandparent",
@@ -4351,12 +4921,75 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. His German hometown is still unknown.",
+   "parentLinkConfidence": "unproven",
+   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. Records have not yet shown his German hometown. A typed family tree kept by his descendants says he was born in \"Whittenburg\" (probably Wittenberg) and married Elizabeth Gates in 1885, while another cousin remembered the family living in northern Germany near Hamburg. Neither has been checked against a record. (S323, S322)",
    "sources": [
     "S88",
-    "S90"
+    "S90",
+    "S322",
+    "S323"
    ]
+  },
+  {
+   "id": "frederick-bauer-1817",
+   "name": "Frederick Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1817-12-14",
+    "place": "Germany"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 104,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named as Frederick A. Bauer's father in a typed Bauer family tree kept by the family, which says he was born in \"Whittenburg\", Germany, probably Wittenberg. No record has been found yet. (S323)",
+   "sources": [
+    "S323"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "frederike-bauer",
+   "name": "Frederike Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1823-04",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1882-10-03",
+    "place": "Germany"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 105,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named as Frederick A. Bauer's mother in a typed Bauer family tree kept by the family. Her maiden name is not known. The tree says she died in Germany. No record has been found yet. (S323)",
+   "sources": [
+    "S323"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
   },
   {
    "id": "sarah-elizabeth-gates",
@@ -4382,11 +5015,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Buried at Germantown Cemetery.",
+   "bio": "Buried at Germantown Cemetery. The records used here give her death as 11 January 1907; a typed family tree kept by the family gives 14 January 1907. (S91, S101, S126, S323)",
    "sources": [
     "S91",
     "S101",
-    "S126"
+    "S126",
+    "S323"
    ]
   },
   {
@@ -4416,7 +5050,24 @@
    "bio": "Born in Germany. Married Ida John in Manhattan, New York, on 30 July 1883, then settled in Alabama.",
    "sources": [
     "S92",
-    "S94"
+    "S94",
+    "S322"
+   ],
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
    ]
   },
   {
@@ -4446,7 +5097,24 @@
    "bio": "Born in Germany; married Adolph in New York City.",
    "sources": [
     "S93",
-    "S94"
+    "S94",
+    "S322"
+   ],
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": "S322",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1112,
+     "height": 1600,
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "date": "1896"
+    }
    ]
   },
   {

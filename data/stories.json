@@ -340,11 +340,16 @@
     "frederick-a-bauer",
     "adolph-boesswetter",
     "ida-john",
-    "cora-bauer"
+    "cora-bauer",
+    "emma-boesswetter",
+    "fredrick-aron-bauer"
    ],
    "confidence": "probable",
    "paragraphs": [
-    "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)"
+    "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)",
+    "Emma Boesswetter, Cora's mother, was born in 1895. A year later the whole Boesswetter family sat for a portrait in Athens: Adolph and Ida with baby Emma, and her older sisters and brother, Annie, Dora, Mary, Hattie and Otto. (S322)",
+    "Emma married Fredrick Bauer, and they raised eight children: Cora, Jeanette, Alma, Nora, Annie Lee, Artie, Carl and Paul. The family still gathers every July for the Bauer Family Reunion, which began in the 1950s, and every December for the Emma Bauer Family Christmas, a supper once held at Emma's own house. (S322)",
+    "Where in Germany the Bauers came from is still an open question. A typed family tree kept by the family says \"Whittenburg\", probably Wittenberg, while one cousin remembered the family living near Hamburg. A cousin, Dee Verle Bauer, wrote a book about the family's journey from Germany, which may hold the answer. (S323, S322)"
    ],
    "sources": [
     "S90",
@@ -352,9 +357,35 @@
     "S93",
     "S94",
     "S103",
-    "S78"
+    "S78",
+    "S322",
+    "S323"
    ],
    "images": [
+    {
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "width": 1112,
+     "height": 1600,
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1896"
+    },
+    {
+     "id": "bauer-family-c1951",
+     "src": "media/people/bauer-family-c1951-469.jpg",
+     "width": 469,
+     "height": 456,
+     "caption": "Emma Bauer's grown children at the family home, about 1950 to 1953, before Cora married. Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma.",
+     "credit": "Bauer family photograph, shared by Trish Griffin",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1950 to 1953"
+    },
     {
      "id": "patterson-extended-family-nick-cora-897",
      "src": "media/people/patterson-extended-family-nick-cora-897.jpg",
