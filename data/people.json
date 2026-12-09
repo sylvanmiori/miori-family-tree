@@ -80,7 +80,8 @@
     "S308",
     "S320",
     "S321",
-    "S329"
+    "S329",
+    "S333"
    ],
    "photos": [
     {
@@ -153,6 +154,76 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-steven-jamesyn-ellisyn",
+     "src": "media/people/colorado-2025-steven-jamesyn-ellisyn-1600.jpg",
+     "caption": "Steven Miori with his daughters Jamesyn and Ellisyn on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-emmalie-jamesyn-ellisyn",
+     "src": "media/people/colorado-2025-emmalie-jamesyn-ellisyn-1600.jpg",
+     "caption": "Emmalie Miori laughing with her daughters Jamesyn and Ellisyn on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-miori-family",
+     "src": "media/people/colorado-2025-miori-family-1600.jpg",
+     "caption": "Steven and Emmalie Miori with Gibson, Pearson, Jamesyn and Ellisyn by a mountain lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-miori-family-close",
+     "src": "media/people/colorado-2025-miori-family-close-1600.jpg",
+     "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
+     "date": "2025-07"
     }
    ]
   },
@@ -186,7 +257,8 @@
     "S320",
     "S321",
     "S327",
-    "S329"
+    "S329",
+    "S333"
    ],
    "photos": [
     {
@@ -329,6 +401,76 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-grandsons-log",
+     "src": "media/people/colorado-2025-grandsons-log-1600.jpg",
+     "caption": "Rebecca Patterson's six grandsons holding up a log at the lakeshore on the family's Colorado vacation, July 2025: Gibson and Pearson Miori, Jacob and Hudson Patterson, and Latham and Griffin Cochran.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-steven-gibson-pearson",
+     "src": "media/people/colorado-2025-steven-gibson-pearson-1600.jpg",
+     "caption": "Steven Miori with his sons Gibson and Pearson by the lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-miori-family",
+     "src": "media/people/colorado-2025-miori-family-1600.jpg",
+     "caption": "Steven and Emmalie Miori with Gibson, Pearson, Jamesyn and Ellisyn by a mountain lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-miori-family-close",
+     "src": "media/people/colorado-2025-miori-family-close-1600.jpg",
+     "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
+     "date": "2025-07"
     }
    ]
   },
@@ -363,7 +505,8 @@
     "S320",
     "S321",
     "S327",
-    "S329"
+    "S329",
+    "S333"
    ],
    "photos": [
     {
@@ -463,6 +606,76 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-steven-jamesyn-ellisyn",
+     "src": "media/people/colorado-2025-steven-jamesyn-ellisyn-1600.jpg",
+     "caption": "Steven Miori with his daughters Jamesyn and Ellisyn on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-emmalie-jamesyn-ellisyn",
+     "src": "media/people/colorado-2025-emmalie-jamesyn-ellisyn-1600.jpg",
+     "caption": "Emmalie Miori laughing with her daughters Jamesyn and Ellisyn on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-miori-family",
+     "src": "media/people/colorado-2025-miori-family-1600.jpg",
+     "caption": "Steven and Emmalie Miori with Gibson, Pearson, Jamesyn and Ellisyn by a mountain lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-miori-family-close",
+     "src": "media/people/colorado-2025-miori-family-close-1600.jpg",
+     "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
+     "date": "2025-07"
     }
    ]
   },
@@ -496,7 +709,8 @@
     "S320",
     "S321",
     "S327",
-    "S329"
+    "S329",
+    "S333"
    ],
    "photos": [
     {
@@ -596,6 +810,76 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-grandsons-log",
+     "src": "media/people/colorado-2025-grandsons-log-1600.jpg",
+     "caption": "Rebecca Patterson's six grandsons holding up a log at the lakeshore on the family's Colorado vacation, July 2025: Gibson and Pearson Miori, Jacob and Hudson Patterson, and Latham and Griffin Cochran.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-steven-gibson-pearson",
+     "src": "media/people/colorado-2025-steven-gibson-pearson-1600.jpg",
+     "caption": "Steven Miori with his sons Gibson and Pearson by the lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-miori-family",
+     "src": "media/people/colorado-2025-miori-family-1600.jpg",
+     "caption": "Steven and Emmalie Miori with Gibson, Pearson, Jamesyn and Ellisyn by a mountain lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-miori-family-close",
+     "src": "media/people/colorado-2025-miori-family-close-1600.jpg",
+     "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
+     "date": "2025-07"
     }
    ]
   },
@@ -635,7 +919,8 @@
     "S316",
     "S321",
     "S327",
-    "S329"
+    "S329",
+    "S333"
    ],
    "photos": [
     {
@@ -853,6 +1138,62 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-steven-jamesyn-ellisyn",
+     "src": "media/people/colorado-2025-steven-jamesyn-ellisyn-1600.jpg",
+     "caption": "Steven Miori with his daughters Jamesyn and Ellisyn on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-steven-gibson-pearson",
+     "src": "media/people/colorado-2025-steven-gibson-pearson-1600.jpg",
+     "caption": "Steven Miori with his sons Gibson and Pearson by the lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-miori-family",
+     "src": "media/people/colorado-2025-miori-family-1600.jpg",
+     "caption": "Steven and Emmalie Miori with Gibson, Pearson, Jamesyn and Ellisyn by a mountain lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-miori-family-close",
+     "src": "media/people/colorado-2025-miori-family-close-1600.jpg",
+     "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
+     "date": "2025-07"
     }
    ],
    "spouseIds": [
@@ -1471,7 +1812,8 @@
     "S320",
     "S321",
     "S327",
-    "S329"
+    "S329",
+    "S333"
    ],
    "photos": [
     {
@@ -1689,6 +2031,62 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-emmalie-jamesyn-ellisyn",
+     "src": "media/people/colorado-2025-emmalie-jamesyn-ellisyn-1600.jpg",
+     "caption": "Emmalie Miori laughing with her daughters Jamesyn and Ellisyn on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1065,
+     "height": 1600,
+     "id": "colorado-2025-miori-family",
+     "src": "media/people/colorado-2025-miori-family-1600.jpg",
+     "caption": "Steven and Emmalie Miori with Gibson, Pearson, Jamesyn and Ellisyn by a mountain lake on the family's Colorado vacation, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-miori-family-close",
+     "src": "media/people/colorado-2025-miori-family-close-1600.jpg",
+     "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-and-children",
+     "src": "media/people/colorado-2025-rebecca-and-children-1600.jpg",
+     "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
+     "date": "2025-07"
     }
    ],
    "spouseIds": [
@@ -2925,7 +3323,8 @@
     "S164",
     "S262",
     "S318",
-    "S325"
+    "S325",
+    "S333"
    ],
    "spouseIds": [
     "jim-patterson"
@@ -3016,6 +3415,34 @@
      "src": "media/people/rebecca-thomas-senior-year-1600.jpg",
      "caption": "Rebecca Thomas, Emmalie's mother, in her senior year of high school.",
      "date": null
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-and-children",
+     "src": "media/people/colorado-2025-rebecca-and-children-1600.jpg",
+     "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
+     "date": "2025-07"
     }
    ]
   },
@@ -8877,7 +9304,8 @@
     "S265",
     "S318",
     "S319",
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": 1,
    "spouseIds": [
@@ -8941,6 +9369,20 @@
      "caption": "Nick Patterson, Emmalie's grandfather, hands the keys of his Mustang to his grandson Justin Patterson, Emmalie's brother.",
      "date": "about 1995 to 1998",
      "dateNote": "Estimated from Justin's age."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-and-children",
+     "src": "media/people/colorado-2025-rebecca-and-children-1600.jpg",
+     "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
+     "date": "2025-07"
     }
    ]
   },
@@ -8968,7 +9410,8 @@
     "S262",
     "S265",
     "S318",
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": 2,
    "spouseIds": [
@@ -9017,6 +9460,20 @@
      "src": "media/people/patterson-family-church-directory-1993-930.jpg",
      "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
      "date": "1993"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-and-children",
+     "src": "media/people/colorado-2025-rebecca-and-children-1600.jpg",
+     "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
+     "date": "2025-07"
     }
    ]
   },
@@ -9134,7 +9591,8 @@
     "S261",
     "S262",
     "S265",
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9152,6 +9610,34 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-grandsons-log",
+     "src": "media/people/colorado-2025-grandsons-log-1600.jpg",
+     "caption": "Rebecca Patterson's six grandsons holding up a log at the lakeshore on the family's Colorado vacation, July 2025: Gibson and Pearson Miori, Jacob and Hudson Patterson, and Latham and Griffin Cochran.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
     }
    ]
   },
@@ -9177,7 +9663,8 @@
    "sources": [
     "S317",
     "S262",
-    "S265"
+    "S265",
+    "S333"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9210,6 +9697,34 @@
      "dateNote": "Estimated from the ages of the people in the photo.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-grandsons-log",
+     "src": "media/people/colorado-2025-grandsons-log-1600.jpg",
+     "caption": "Rebecca Patterson's six grandsons holding up a log at the lakeshore on the family's Colorado vacation, July 2025: Gibson and Pearson Miori, Jacob and Hudson Patterson, and Latham and Griffin Cochran.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
     }
    ]
   },
@@ -9233,7 +9748,8 @@
    "parentLinkConfidence": "confirmed",
    "bio": "Daughter of Justin and Kristen Patterson, sister of Jacob and Hudson, and Emmalie's niece.",
    "sources": [
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9251,6 +9767,20 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
     }
    ]
   },
@@ -9274,7 +9804,8 @@
    "parentLinkConfidence": "confirmed",
    "bio": "Daughter of Jaime and Nick Cochran, and Emmalie's niece.",
    "sources": [
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9292,6 +9823,20 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
     }
    ]
   },
@@ -9315,7 +9860,8 @@
    "parentLinkConfidence": "confirmed",
    "bio": "Son of Jaime and Nick Cochran, and Emmalie's nephew.",
    "sources": [
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9333,6 +9879,34 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-grandsons-log",
+     "src": "media/people/colorado-2025-grandsons-log-1600.jpg",
+     "caption": "Rebecca Patterson's six grandsons holding up a log at the lakeshore on the family's Colorado vacation, July 2025: Gibson and Pearson Miori, Jacob and Hudson Patterson, and Latham and Griffin Cochran.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
     }
    ]
   },
@@ -9356,7 +9930,8 @@
    "parentLinkConfidence": "confirmed",
    "bio": "Son of Jaime and Nick Cochran, and Emmalie's nephew.",
    "sources": [
-    "S317"
+    "S317",
+    "S333"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9374,6 +9949,34 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-grandsons-log",
+     "src": "media/people/colorado-2025-grandsons-log-1600.jpg",
+     "caption": "Rebecca Patterson's six grandsons holding up a log at the lakeshore on the family's Colorado vacation, July 2025: Gibson and Pearson Miori, Jacob and Hudson Patterson, and Latham and Griffin Cochran.",
+     "date": "2025-07"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S333",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1065,
+     "id": "colorado-2025-rebecca-grandchildren",
+     "src": "media/people/colorado-2025-rebecca-grandchildren-1600.jpg",
+     "caption": "Rebecca Patterson, in the center, with all ten of her grandchildren by a mountain lake on the family's Colorado vacation, July 2025. They are the children of her son Justin and her daughters Jaime and Emmalie.",
+     "date": "2025-07"
     }
    ]
   },
