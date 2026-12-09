@@ -1918,9 +1918,9 @@
      "height": 1490,
      "id": "betty-and-marsha-miori-dressed-up",
      "src": "media/people/betty-and-marsha-miori-dressed-up-1490.jpg",
-     "caption": "Betty Miori (left) and her daughter Marsha, dressed up for a special occasion. The print was cut out around the two of them long ago.",
-     "date": "about 1995 to 2005",
-     "dateNote": "Estimated from their appearance; the family is not sure of the year."
+     "caption": "Betty Miori (left) and her daughter Marsha on the day Marsha married Doug Petter. The print was cut out around the two of them long ago.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Same day as Marsha and Doug's wedding photo, matched by Marsha's dress and jewelry. Estimated from the photographs; the family has not given the year."
     },
     {
      "mime": "image/jpeg",
@@ -1935,6 +1935,21 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S330",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "wedding",
+     "width": 1600,
+     "height": 1200,
+     "id": "marsha-and-doug-petter-wedding",
+     "src": "media/people/marsha-and-doug-petter-wedding-1600.jpg",
+     "caption": "Marsha Miori and Doug Petter on their wedding day, at the altar of the church. Left to right: Marsha's sons Clay and Sean Breeden, Marsha, Doug, and Doug's son D.J. Petter.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
    "directAncestor": false,
@@ -1958,7 +1973,8 @@
     "S326",
     "S327",
     "S328",
-    "S329"
+    "S329",
+    "S330"
    ],
    "spouseIds": [
     "breeden",
@@ -2037,6 +2053,21 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S330",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "wedding",
+     "width": 1600,
+     "height": 1200,
+     "id": "marsha-and-doug-petter-wedding",
+     "src": "media/people/marsha-and-doug-petter-wedding-1600.jpg",
+     "caption": "Marsha Miori and Doug Petter on their wedding day, at the altar of the church. Left to right: Marsha's sons Clay and Sean Breeden, Marsha, Doug, and Doug's son D.J. Petter.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
    "directAncestor": false,
@@ -2055,7 +2086,8 @@
     "S274",
     "S275",
     "S327",
-    "S329"
+    "S329",
+    "S330"
    ],
    "spouseIds": [
     "marsha-miori"
@@ -2085,6 +2117,21 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S330",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "wedding",
+     "width": 1600,
+     "height": 1200,
+     "id": "marsha-and-doug-petter-wedding",
+     "src": "media/people/marsha-and-doug-petter-wedding-1600.jpg",
+     "caption": "Marsha Miori and Doug Petter on their wedding day, at the altar of the church. Left to right: Marsha's sons Clay and Sean Breeden, Marsha, Doug, and Doug's son D.J. Petter.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
    "directAncestor": false,
@@ -2102,7 +2149,8 @@
     "S256",
     "S274",
     "S275",
-    "S329"
+    "S329",
+    "S330"
    ]
   },
   {
@@ -2143,6 +2191,21 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S330",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "wedding",
+     "width": 1600,
+     "height": 1200,
+     "id": "marsha-and-doug-petter-wedding",
+     "src": "media/people/marsha-and-doug-petter-wedding-1600.jpg",
+     "caption": "Marsha Miori and Doug Petter on their wedding day, at the altar of the church. Left to right: Marsha's sons Clay and Sean Breeden, Marsha, Doug, and Doug's son D.J. Petter.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
    "directAncestor": false,
@@ -2161,7 +2224,8 @@
     "S274",
     "S275",
     "S327",
-    "S329"
+    "S329",
+    "S330"
    ],
    "spouseIds": [
     "lexie-breeden"
@@ -2205,6 +2269,21 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S330",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "wedding",
+     "width": 1600,
+     "height": 1200,
+     "id": "marsha-and-doug-petter-wedding",
+     "src": "media/people/marsha-and-doug-petter-wedding-1600.jpg",
+     "caption": "Marsha Miori and Doug Petter on their wedding day, at the altar of the church. Left to right: Marsha's sons Clay and Sean Breeden, Marsha, Doug, and Doug's son D.J. Petter.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
    "directAncestor": false,
@@ -2223,7 +2302,8 @@
     "S274",
     "S275",
     "S327",
-    "S329"
+    "S329",
+    "S330"
    ]
   },
   {
@@ -3112,9 +3192,9 @@
      "height": 1490,
      "id": "betty-and-marsha-miori-dressed-up",
      "src": "media/people/betty-and-marsha-miori-dressed-up-1490.jpg",
-     "caption": "Betty Miori (left) and her daughter Marsha, dressed up for a special occasion. The print was cut out around the two of them long ago.",
-     "date": "about 1995 to 2005",
-     "dateNote": "Estimated from their appearance; the family is not sure of the year."
+     "caption": "Betty Miori (left) and her daughter Marsha on the day Marsha married Doug Petter. The print was cut out around the two of them long ago.",
+     "date": "about 2003 to 2008",
+     "dateNote": "Same day as Marsha and Doug's wedding photo, matched by Marsha's dress and jewelry. Estimated from the photographs; the family has not given the year."
     }
    ]
   },
