@@ -3067,7 +3067,8 @@
     "S261",
     "S129",
     "S320",
-    "S322"
+    "S322",
+    "S324"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -3117,6 +3118,21 @@
      "caption": "Emma Bauer's grown children at the family home, before Cora married in 1953. The cousins who shared it say Alma stands at back right and Jeanette (\"Net\") sits at front right; the older woman seated in the center is probably Emma herself. The others are not yet named.",
      "date": "about 1950 to 1953",
      "dateNote": "The family says it was taken before Cora, Net and Alma married."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S324",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1133,
+     "height": 1600,
+     "id": "cora-bauer-pettus-bridge-selma",
+     "src": "media/people/cora-bauer-pettus-bridge-selma-1600.jpg",
+     "caption": "Cora Bauer, whom the family called Granny, on the Edmund Pettus Bridge in Selma, Alabama, the town she moved to after high school in 1949. Years later, in 1965, the bridge became a landmark of the civil rights movement.",
+     "date": "about 1949 to 1953",
+     "dateNote": "Estimated from her age; she moved to Selma in 1949 and married in 1953."
     }
    ]
   },
