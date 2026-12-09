@@ -1511,6 +1511,20 @@
     {
      "mime": "image/jpeg",
      "credit": "Family photograph",
+     "source": "S326",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "childhood",
+     "width": 1600,
+     "height": 1200,
+     "id": "marsha-miori-class-photo-1964-65",
+     "src": "media/people/marsha-miori-class-photo-1964-65-1600.jpg",
+     "caption": "Marsha Miori's third-grade class photo from Wharton Intermediate School, 1964 to 1965. Marsha is in the third row, third from the right.",
+     "date": "1964 to 1965"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
      "source": "S313",
      "dateConfidence": "inference",
      "added": "2026-12-05",
@@ -1555,7 +1569,8 @@
     "S274",
     "S275",
     "S313",
-    "S315"
+    "S315",
+    "S326"
    ],
    "spouseIds": [
     "breeden",
