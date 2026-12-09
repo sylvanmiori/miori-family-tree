@@ -1684,6 +1684,21 @@
      "src": "media/people/miori-family-gathering-2018-11-1080.jpg",
      "caption": "Betty Miori, seated in the center, with her family in November 2018. Left to right: Ben Hodges, Franklin Hodges, Jennifer (Miori) Hodges, Pearson, Emmalie, Gibson and Steven Miori, Jamesyn Miori, Michelle and Louis Miori, Charlie Hodges, Betty holding one of Sean and Lexie Breeden's children, Marsha (Miori) Petter, Doug Petter, another of Sean and Lexie's children, Lexie Breeden, Michael Miori (kneeling), Sean and Lexie's oldest child, Sean Breeden, and D.J. Petter (in front).",
      "date": "2018-11"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S328",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1116,
+     "height": 1490,
+     "id": "betty-and-marsha-miori-dressed-up",
+     "src": "media/people/betty-and-marsha-miori-dressed-up-1490.jpg",
+     "caption": "Betty Miori (left) and her daughter Marsha, dressed up for a special occasion. The print was cut out around the two of them long ago.",
+     "date": "about 1995 to 2005",
+     "dateNote": "Estimated from their appearance; the family is not sure of the year."
     }
    ],
    "directAncestor": false,
@@ -1705,7 +1720,8 @@
     "S313",
     "S315",
     "S326",
-    "S327"
+    "S327",
+    "S328"
    ],
    "spouseIds": [
     "breeden",
@@ -2740,7 +2756,8 @@
     "S276",
     "S279",
     "S315",
-    "S327"
+    "S327",
+    "S328"
    ],
    "photos": [
     {
@@ -2770,6 +2787,21 @@
      "src": "media/people/miori-family-gathering-2018-11-1080.jpg",
      "caption": "Betty Miori, seated in the center, with her family in November 2018. Left to right: Ben Hodges, Franklin Hodges, Jennifer (Miori) Hodges, Pearson, Emmalie, Gibson and Steven Miori, Jamesyn Miori, Michelle and Louis Miori, Charlie Hodges, Betty holding one of Sean and Lexie Breeden's children, Marsha (Miori) Petter, Doug Petter, another of Sean and Lexie's children, Lexie Breeden, Michael Miori (kneeling), Sean and Lexie's oldest child, Sean Breeden, and D.J. Petter (in front).",
      "date": "2018-11"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S328",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1116,
+     "height": 1490,
+     "id": "betty-and-marsha-miori-dressed-up",
+     "src": "media/people/betty-and-marsha-miori-dressed-up-1490.jpg",
+     "caption": "Betty Miori (left) and her daughter Marsha, dressed up for a special occasion. The print was cut out around the two of them long ago.",
+     "date": "about 1995 to 2005",
+     "dateNote": "Estimated from their appearance; the family is not sure of the year."
     }
    ]
   },
