@@ -77,7 +77,8 @@
    "sources": [
     "S0",
     "S1",
-    "S308"
+    "S308",
+    "S320"
    ],
    "photos": [
     {
@@ -93,6 +94,35 @@
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-05"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "miori-kids-meet-ellisyn-2020-10",
+     "src": "media/people/miori-kids-meet-ellisyn-2020-10-1600.jpg",
+     "caption": "Gibson, Pearson and Jamesyn meet their new baby sister, Ellisyn, for the first time, October 2020.",
+     "date": "2020-10"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "derived",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "emmalie-newborn-ellisyn-2020-10",
+     "src": "media/people/emmalie-newborn-ellisyn-2020-10-1600.jpg",
+     "caption": "Emmalie holding her newborn daughter, Ellisyn, October 2020.",
+     "date": "2020-10",
+     "dateNote": "From Ellisyn's birth date."
     }
    ]
   },
@@ -122,7 +152,8 @@
     "S0",
     "S1",
     "S308",
-    "S317"
+    "S317",
+    "S320"
    ],
    "photos": [
     {
@@ -166,6 +197,63 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "miori-kids-meet-ellisyn-2020-10",
+     "src": "media/people/miori-kids-meet-ellisyn-2020-10-1600.jpg",
+     "caption": "Gibson, Pearson and Jamesyn meet their new baby sister, Ellisyn, for the first time, October 2020.",
+     "date": "2020-10"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1066,
+     "height": 1600,
+     "id": "nick-patterson-holds-gibson-2012",
+     "src": "media/people/nick-patterson-holds-gibson-2012-1600.jpg",
+     "caption": "Nick Patterson, Emmalie's grandfather, holding his great-grandson Gibson, 2012.",
+     "date": "2012"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1066,
+     "height": 1600,
+     "id": "pauline-thomas-holds-gibson-2012",
+     "src": "media/people/pauline-thomas-holds-gibson-2012-1600.jpg",
+     "caption": "Pauline Thomas, Emmalie's grandmother, whom the family called Mimi, holding her great-grandson Gibson, 2012.",
+     "date": "2012"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1066,
+     "id": "cora-nick-emmalie-gibson-2012",
+     "src": "media/people/cora-nick-emmalie-gibson-2012-1600.jpg",
+     "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
+     "date": "2012",
+     "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
     }
    ]
   },
@@ -196,7 +284,8 @@
     "S1",
     "S307",
     "S308",
-    "S317"
+    "S317",
+    "S320"
    ],
    "photos": [
     {
@@ -240,6 +329,20 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "miori-kids-meet-ellisyn-2020-10",
+     "src": "media/people/miori-kids-meet-ellisyn-2020-10-1600.jpg",
+     "caption": "Gibson, Pearson and Jamesyn meet their new baby sister, Ellisyn, for the first time, October 2020.",
+     "date": "2020-10"
     }
    ]
   },
@@ -269,7 +372,8 @@
     "S0",
     "S1",
     "S308",
-    "S317"
+    "S317",
+    "S320"
    ],
    "photos": [
     {
@@ -313,6 +417,20 @@
      "src": "media/people/cousins-2017-05-16-1600.jpg",
      "caption": "Cousins together, 16 May 2017. Kneeling in front are Gibson (left) and Griffin (right). Pearson sits on the arm of the couch at left. On the couch, left to right: Jacob, Julianne holding baby Jamesyn, Addyson and Latham. Hudson stands at back right.",
      "date": "2017-05-16"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "miori-kids-meet-ellisyn-2020-10",
+     "src": "media/people/miori-kids-meet-ellisyn-2020-10-1600.jpg",
+     "caption": "Gibson, Pearson and Jamesyn meet their new baby sister, Ellisyn, for the first time, October 2020.",
+     "date": "2020-10"
     }
    ]
   },
@@ -992,7 +1110,8 @@
     "S308",
     "S310",
     "S311",
-    "S318"
+    "S318",
+    "S320"
    ],
    "photos": [
     {
@@ -1138,6 +1257,36 @@
      "src": "media/people/patterson-family-church-directory-1993-930.jpg",
      "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
      "date": "1993"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "derived",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1200,
+     "height": 1600,
+     "id": "emmalie-newborn-ellisyn-2020-10",
+     "src": "media/people/emmalie-newborn-ellisyn-2020-10-1600.jpg",
+     "caption": "Emmalie holding her newborn daughter, Ellisyn, October 2020.",
+     "date": "2020-10",
+     "dateNote": "From Ellisyn's birth date."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1066,
+     "id": "cora-nick-emmalie-gibson-2012",
+     "src": "media/people/cora-nick-emmalie-gibson-2012-1600.jpg",
+     "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
+     "date": "2012",
+     "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
     }
    ],
    "spouseIds": [
@@ -2725,7 +2874,8 @@
     "S78",
     "S129",
     "S261",
-    "S319"
+    "S319",
+    "S320"
    ],
    "spouseIds": [
     "cora-bauer"
@@ -2761,6 +2911,35 @@
      "caption": "Nick Patterson, Emmalie's grandfather, hands the keys of his Mustang to his grandson Justin Patterson, Emmalie's brother.",
      "date": "about 1995 to 1998",
      "dateNote": "Estimated from Justin's age."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1066,
+     "height": 1600,
+     "id": "nick-patterson-holds-gibson-2012",
+     "src": "media/people/nick-patterson-holds-gibson-2012-1600.jpg",
+     "caption": "Nick Patterson, Emmalie's grandfather, holding his great-grandson Gibson, 2012.",
+     "date": "2012"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1066,
+     "id": "cora-nick-emmalie-gibson-2012",
+     "src": "media/people/cora-nick-emmalie-gibson-2012-1600.jpg",
+     "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
+     "date": "2012",
+     "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
     }
    ]
   },
@@ -2796,7 +2975,8 @@
     "S79",
     "S102",
     "S261",
-    "S129"
+    "S129",
+    "S320"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -2816,6 +2996,21 @@
      "dateNote": "Estimated from baby Hudson's age.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "inference",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1066,
+     "id": "cora-nick-emmalie-gibson-2012",
+     "src": "media/people/cora-nick-emmalie-gibson-2012-1600.jpg",
+     "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
+     "date": "2012",
+     "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
     }
    ]
   },
@@ -6556,7 +6751,24 @@
     "S155",
     "S156",
     "S137",
-    "S229"
+    "S229",
+    "S320"
+   ],
+   "photos": [
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S320",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1066,
+     "height": 1600,
+     "id": "pauline-thomas-holds-gibson-2012",
+     "src": "media/people/pauline-thomas-holds-gibson-2012-1600.jpg",
+     "caption": "Pauline Thomas, Emmalie's grandmother, whom the family called Mimi, holding her great-grandson Gibson, 2012.",
+     "date": "2012"
+    }
    ]
   },
   {
