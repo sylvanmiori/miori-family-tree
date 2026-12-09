@@ -78,7 +78,8 @@
     "S0",
     "S1",
     "S308",
-    "S320"
+    "S320",
+    "S321"
    ],
    "photos": [
     {
@@ -123,6 +124,20 @@
      "caption": "Emmalie holding her newborn daughter, Ellisyn, October 2020.",
      "date": "2020-10",
      "dateNote": "From Ellisyn's birth date."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S321",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1068,
+     "id": "miori-family-2020-10-23",
+     "src": "media/people/miori-family-2020-10-23-1600.jpg",
+     "caption": "Steven and Emmalie with their four children, Gibson, Pearson, Jamesyn and newborn Ellisyn, 23 October 2020.",
+     "date": "2020-10-23"
     }
    ]
   },
@@ -153,7 +168,8 @@
     "S1",
     "S308",
     "S317",
-    "S320"
+    "S320",
+    "S321"
    ],
    "photos": [
     {
@@ -254,6 +270,20 @@
      "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
      "date": "2012",
      "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S321",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1068,
+     "id": "miori-family-2020-10-23",
+     "src": "media/people/miori-family-2020-10-23-1600.jpg",
+     "caption": "Steven and Emmalie with their four children, Gibson, Pearson, Jamesyn and newborn Ellisyn, 23 October 2020.",
+     "date": "2020-10-23"
     }
    ]
   },
@@ -285,7 +315,8 @@
     "S307",
     "S308",
     "S317",
-    "S320"
+    "S320",
+    "S321"
    ],
    "photos": [
     {
@@ -343,6 +374,20 @@
      "src": "media/people/miori-kids-meet-ellisyn-2020-10-1600.jpg",
      "caption": "Gibson, Pearson and Jamesyn meet their new baby sister, Ellisyn, for the first time, October 2020.",
      "date": "2020-10"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S321",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1068,
+     "id": "miori-family-2020-10-23",
+     "src": "media/people/miori-family-2020-10-23-1600.jpg",
+     "caption": "Steven and Emmalie with their four children, Gibson, Pearson, Jamesyn and newborn Ellisyn, 23 October 2020.",
+     "date": "2020-10-23"
     }
    ]
   },
@@ -373,7 +418,8 @@
     "S1",
     "S308",
     "S317",
-    "S320"
+    "S320",
+    "S321"
    ],
    "photos": [
     {
@@ -431,6 +477,20 @@
      "src": "media/people/miori-kids-meet-ellisyn-2020-10-1600.jpg",
      "caption": "Gibson, Pearson and Jamesyn meet their new baby sister, Ellisyn, for the first time, October 2020.",
      "date": "2020-10"
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S321",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1068,
+     "id": "miori-family-2020-10-23",
+     "src": "media/people/miori-family-2020-10-23-1600.jpg",
+     "caption": "Steven and Emmalie with their four children, Gibson, Pearson, Jamesyn and newborn Ellisyn, 23 October 2020.",
+     "date": "2020-10-23"
     }
    ]
   },
@@ -467,7 +527,8 @@
     "S307",
     "S308",
     "S311",
-    "S316"
+    "S316",
+    "S321"
    ],
    "photos": [
     {
@@ -643,6 +704,20 @@
      "caption": "Louis and Michelle Miori with their children, Jennifer, Steven and Michael, in the Champion Forest Baptist Church photo directory. Louis stands at the back, Michelle is at front left, Jennifer is in the middle, Steven is at right, and Michael, the youngest, is in front.",
      "date": "about 1993",
      "dateNote": "Steven's estimate."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S321",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1068,
+     "id": "miori-family-2020-10-23",
+     "src": "media/people/miori-family-2020-10-23-1600.jpg",
+     "caption": "Steven and Emmalie with their four children, Gibson, Pearson, Jamesyn and newborn Ellisyn, 23 October 2020.",
+     "date": "2020-10-23"
     }
    ],
    "spouseIds": [
@@ -1111,7 +1186,8 @@
     "S310",
     "S311",
     "S318",
-    "S320"
+    "S320",
+    "S321"
    ],
    "photos": [
     {
@@ -1287,6 +1363,20 @@
      "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
      "date": "2012",
      "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
+    },
+    {
+     "mime": "image/jpeg",
+     "credit": "Family photograph",
+     "source": "S321",
+     "dateConfidence": "family",
+     "added": "2026-12-08",
+     "role": "family",
+     "width": 1600,
+     "height": 1068,
+     "id": "miori-family-2020-10-23",
+     "src": "media/people/miori-family-2020-10-23-1600.jpg",
+     "caption": "Steven and Emmalie with their four children, Gibson, Pearson, Jamesyn and newborn Ellisyn, 23 October 2020.",
+     "date": "2020-10-23"
     }
    ],
    "spouseIds": [
