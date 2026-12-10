@@ -3139,6 +3139,16 @@ blockquote.quote cite {
   color: var(--text);
 }
 
+/* Map layer toggles: a hidden layer's chip is dimmed */
+.legend button.chip.map-tog.off {
+  opacity: 0.45;
+  border-style: dashed;
+}
+
+.legend button.chip.map-tog.off i {
+  filter: grayscale(1);
+}
+
 /* Timeline Era Quick-Jump Strip */
 .era-rail {
   display: flex;
