@@ -41,15 +41,7 @@
    "thomas": "Thomas (Mississippi and Alabama)",
    "reach": "Reach and LaGrone (Bibb and Tuscaloosa, Alabama)"
   },
-  "unknownSlots": [
-   {
-    "ahnentafel": 58,
-    "generation": 6,
-    "side": "thomas",
-    "label": "Martha's father (not found yet)",
-    "sex": "M"
-   }
-  ]
+  "unknownSlots": []
  },
  "people": [
   {
@@ -8877,11 +8869,11 @@
     "date": "1990",
     "place": null
    },
-   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application) vs Garrette (1947 marriage index); middle initial C (1930 census) vs E (1940 census and Social Security). Rebecca's tree gives her birth year as 1890 (S334); the 1900 census gives February 1894 (S195), and her grave memorial agrees with 1894 (S146). Rebecca's tree names her parents as William Garrett and Sara Massengill (S334); no record of William has been found yet (S344).",
+   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application) vs Garrette (1947 marriage index); middle initial C (1930 census) vs E (1940 census and Social Security). Rebecca's tree gives her birth year as 1890 (S334); the 1900 census gives February 1894 (S195), and her grave memorial and her 1943 marriage record agree with 1894 (S146, S352). Her 1943 marriage record names her parents as Wm. N. Garrett and Sara Jane Massengale (S352).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "probable",
-   "bio": "Robert's mother. She was born in February 1894 in Mississippi and married William Thomas in 1909, when she was still a teenager. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E.",
+   "bio": "Robert's mother. She was born in February 1894 in Mississippi and married William Thomas in 1909, when she was still a teenager. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E. After William died in 1933, she married William A. Langford in Marion County, Alabama, in 1943.",
    "id": "martha-eliza-garrett",
    "name": "Martha Eliza (Garrett) Thomas",
    "sex": "F",
@@ -8890,7 +8882,7 @@
     "place": "Mississippi",
     "note": "February 1894 from the 1900 census (index)."
    },
-   "fatherId": null,
+   "fatherId": "william-n-garrett",
    "motherId": "sarah-garrett",
    "generation": 5,
    "ahnentafel": 29,
@@ -8908,8 +8900,46 @@
     "S196",
     "S197",
     "S229",
-    "S334"
+    "S334",
+    "S352"
    ]
+  },
+  {
+   "id": "william-n-garrett",
+   "name": "William N. Garrett",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "Alabama",
+    "note": "Birthplace from the 1900 census of his daughters, which says their father was born in Alabama."
+   },
+   "death": {
+    "date": null,
+    "place": null,
+    "note": "He had died by 1900, when Sarah was a widow."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": 58,
+   "relationToKids": "great-great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Martha's father. He married Sarah Jane Massengill in Itawamba County, Mississippi, on 3 January 1889. He had died by 1900, when Sarah was raising their daughters there as a widow. (S352, S195)",
+   "notes": "His marriage is in the Mississippi marriage index as W. N. Garrett (S352). Two of his daughters' marriage records name him as their father: Martha's in 1943 (Wm. N. Garrett) and Lula's (Will Garrett) (S352). Rebecca's tree calls him William Garrett (S334). A FamilySearch tree gives 1859 to 1900, which has not been checked.",
+   "sources": [
+    "S352",
+    "S195",
+    "S334"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
   },
   {
    "knownAs": null,
@@ -9051,7 +9081,7 @@
   },
   {
    "id": "sarah-garrett",
-   "name": "Sarah J. Garrett",
+   "name": "Sarah Jane (Massengill) Garrett",
    "knownAs": null,
    "sex": "F",
    "living": false,
@@ -9071,13 +9101,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Martha's mother. In 1900 she was a widow in Itawamba County, Mississippi, living near the Thomas family with her daughters Archie, Lula and Martha. In 1910 she was still there, with her daughter Lula Lantrip. Martha's father's name has not been found.",
-   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. She is not linked as a parent on a second independent record yet. Records differ on her birth year: the 1900 census gives September 1862 (S195), and the 1910 census gives 1863 (S227). Rebecca's tree calls her Sara Massengill, which would be her maiden name, and names her husband as William Garrett (S334). Neither has been found in a record yet (S344).",
+   "bio": "Martha's mother. She was born Sarah Jane Massengill in Mississippi about 1862 and married William N. Garrett in Itawamba County on 3 January 1889. By 1900 she was a widow there, living near the Thomas family with her daughters Archie, Lula and Martha. In 1910 she was still there, with her daughter Lula Lantrip. (S352, S195, S227)",
+   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. Records differ on her birth year: the 1900 census gives September 1862 (S195), and the 1910 census gives 1863 (S227). Her maiden name is spelled Massengill on her marriage record and Massengale on her daughters' marriage records (S352). Rebecca's tree gives Sara Massengill (S334).",
    "sources": [
     "S195",
     "S227",
     "S334",
-    "S344"
+    "S344",
+    "S352"
    ]
   },
   {
@@ -9124,10 +9155,10 @@
     "date": "1908-07-12",
     "place": "Bibb Co., Alabama"
    },
-   "notes": "Records differ on her birth year: a cemetery transcription gives 17 March 1882 (S166), and Find a Grave gives 1881 (S149). Rebecca's tree calls her Mary Pearl Stewart (S334), and her baby son's stone calls his mother M. P. (S166), so Mary was probably her first name. Her parents, Nathaniel Edward Stewart and Sarah Amanda Wood, come only from Rebecca's tree so far (S334, S343).",
+   "notes": "Records differ on her birth year: a cemetery transcription gives 17 March 1882 (S166) and the 1900 census gives March 1882 (S350), while Find a Grave gives 1881 (S149). In 1900 she was Mary P. Stewart, 18, living with her parents, Nathaniel E. and Sarah A. Stewart, near Scottsville (S350), so Mary was her first name and Pearl her middle name. Her baby son's stone calls his mother M. P. (S166). Another Pearl Stewart, born in 1881 and died in 1901, lived in Bibb County at the same time and is a different person (S350).",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": "unproven",
+   "parentLinkConfidence": "confirmed",
    "bio": "Earnest's mother. She died when he was about six years old. She is not the same person as Osco's younger sister Pearl, who appears in the 1900 census.",
    "id": "pearl-stewart",
    "name": "Mary Pearl (Stewart) Reach",
@@ -9135,7 +9166,7 @@
    "birth": {
     "date": "1882-03-17",
     "place": null,
-    "note": "Cemetery transcription says 17 Mar 1882; Find a Grave says 1881."
+    "note": "Cemetery transcription says 17 Mar 1882 and the 1900 census says March 1882; Find a Grave says 1881."
    },
    "fatherId": "nathaniel-stewart",
    "motherId": "sarah-amanda-wood",
@@ -9151,7 +9182,8 @@
     "S166",
     "S232",
     "S334",
-    "S343"
+    "S343",
+    "S350"
    ]
   },
   {
@@ -9163,7 +9195,7 @@
    "birth": {
     "date": "1880-04-27",
     "place": "Bibb Co., Alabama",
-    "note": "Find a Grave gives 27 Apr 1880; the 1910 and 1920 census ages fit 1880."
+    "note": "Find a Grave gives 27 Apr 1880; the 1880 census, taken in June, lists him as 1 month old."
    },
    "death": {
     "date": "1920-07-15",
@@ -9179,15 +9211,18 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "Jessie's father. The 1910 census calls him Robert B. Lagrone and the 1920 census calls him Bruce Legrone, almost certainly the same man. The family lived in Blocton and later Eoline, in Bibb County, Alabama. He died in July 1920, at about 40, and is buried in an unmarked grave at Haysop Baptist Church Cemetery near Eoline. His parents were most likely Nicholas C. LaGrone and Elizabeth Frances Miller, who are buried there too. (S335, S337)",
-   "notes": "No marriage or death record has yet named him as Jessie's father, so that link stays probable. His birth and death dates (27 April 1880 to 15 July 1920) are from Find a Grave, where the grave is unmarked and the source of the dates is not given (S335); Rebecca's tree agrees on 1880 to 1920 (S334). His own parents come from Rebecca's tree and Find a Grave links (S334, S337); a census naming him in their household has not been checked yet.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Jessie's father. He was born in April 1880 in Bibb County, Alabama, the son of Nicholas C. LaGrone and Elizabeth Frances Miller, and the 1880 census lists him there as a baby one month old. In January 1906 he married Marcella Hubbard in Centreville. The 1910 census calls him Robert B. Lagrone and the 1920 census calls him Bruce Legrone, almost certainly the same man. The family lived in Blocton and later Eoline, in Bibb County. He died in July 1920, at about 40, and is buried in an unmarked grave at Haysop Baptist Church Cemetery near Eoline, where his parents are buried too. (S345, S347, S335, S337)",
+   "notes": "No marriage or death record has yet named him as Jessie's father, so that link stays probable. His birth and death dates (27 April 1880 to 15 July 1920) are from Find a Grave, where the grave is unmarked and the source of the dates is not given (S335); Rebecca's tree agrees on 1880 to 1920 (S334). His parents are confirmed by the 1880 census, which lists him as Nicolas C. Lagrone's son (S345), and by his brothers' death records, which name their parents as Nicholas LaGrone and Fannie Miller (S346). The marriage index gives 28 January 1906, with one entry dated 26 January (S347).",
    "sources": [
     "S198",
     "S199",
     "S335",
     "S337",
-    "S334"
+    "S334",
+    "S345",
+    "S346",
+    "S347"
    ]
   },
   {
@@ -9215,16 +9250,19 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "Jessie's mother. She was born Marcella Hubbard in 1879. The 1910 census spells her name Marsefler, and the 1920 census spells it Marcella. Her first husband, Robert Bruce LaGrone, died in 1920, and in 1923 she married Henry C. Horton. She died in 1966 and is buried at Haysop Baptist Church Cemetery near Eoline in Bibb County. (S198, S199, S336, S342)",
-   "notes": "Her maiden name, Hubbard, and her dates (14 October 1879 to 7 October 1966) come from Find a Grave (S336) and agree with Rebecca's tree (S334). Her parents, Simon Peter Hubbard and Sarah Caroline Stamps, come from the same two compilations. The link to Jessie is probable, from the 1910 and 1920 censuses (S198, S199).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Jessie's mother. She was born Marcella Hubbard in October 1879 in Bibb County, Alabama, the daughter of Simon Peter Hubbard and Sarah Caroline Stamps, and grew up on their farm near Scottsville. In January 1906 she married Robert Bruce LaGrone in Centreville. The 1910 census spells her name Marsefler, and the 1920 census spells it Marcella. Bruce died in 1920, and in 1923 she married Henry C. Horton. She died in 1966 and is buried at Haysop Baptist Church Cemetery near Eoline. (S348, S347, S198, S199, S336, S342)",
+   "notes": "Her dates (14 October 1879 to 7 October 1966) come from Find a Grave (S336) and agree with Rebecca's tree (S334). The 1880 census lists her as Marilla, 6 months old, in Simon Hubbard's household, and the 1900 census lists her as Marcellar, 21, his daughter (S348). Her sisters' death records name their parents as S. P. Hubbard and Sarah Stamps (S349). The link to Jessie is probable, from the 1910 and 1920 censuses (S198, S199).",
    "sources": [
     "S198",
     "S199",
     "S336",
     "S334",
     "S338",
-    "S342"
+    "S342",
+    "S348",
+    "S347",
+    "S349"
    ]
   },
   {
@@ -10908,7 +10946,7 @@
    "living": false,
    "birth": {
     "date": "1829-03-28",
-    "place": null
+    "place": "Alabama"
    },
    "death": {
     "date": "1890-07-14",
@@ -10922,14 +10960,16 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Robert Bruce LaGrone's father. He and his wife, Elizabeth Frances, raised a large family in western Bibb County, Alabama, and both are buried at Haysop Baptist Church Cemetery near Eoline. (S337, S342)",
-   "notes": "His dates are from his gravestone (S342, S337). The transcription reads his middle name as Cristo; Rebecca's family tree gives Nicholas C. (S334). Two separate family compilations, Rebecca's tree and the Find a Grave family links, both make him Robert Bruce's father, and his son Walter's stone names his parents as N. G. [N. C.] and E. F. No census or other record naming Robert Bruce as his son has been checked yet, so that link stays unproven.",
+   "bio": "Robert Bruce LaGrone's father. He was a farmer in Scottsville, in western Bibb County, Alabama, where the 1880 census shows him with his wife, Elizabeth Frances, and six children, the youngest being baby Robert. Both he and Elizabeth are buried at Haysop Baptist Church Cemetery near Eoline. (S345, S337, S342)",
+   "notes": "His dates are from his gravestone (S342, S337). The transcription reads his middle name as Cristo; the census and Rebecca's family tree give Nicholas C. (S345, S334). The 1880 census says he was born in Alabama and that both his parents were born in South Carolina (S345). Two of his sons' death records name their parents as Nicholas LaGrone and Fannie Miller (S346).",
    "sources": [
     "S337",
     "S342",
-    "S334"
+    "S334",
+    "S345",
+    "S346"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -10957,15 +10997,18 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "Robert Bruce LaGrone's mother, the wife of Nicholas C. LaGrone. Her stone at Haysop Baptist Church Cemetery reads \"wife of N. C.\" She was born on 11 February 1842 and died on her 51st birthday. (S337, S342)",
-   "notes": "Names vary: her stone gives E. F., Find a Grave gives Elizabeth Francis, Rebecca's tree gives Frances E., and her daughter Laura's memorial calls her Fannie Miller (S342, S337, S334). Her parents, Jesse Miller and Edith Kornegay, come from Rebecca's tree and Find a Grave links only.",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Robert Bruce LaGrone's mother, the wife of Nicholas C. LaGrone. As a girl of eight she was living with Jesse and Edy Miller in Bibb County in 1850. Her stone at Haysop Baptist Church Cemetery reads \"wife of N. C.\" She was born on 11 February 1842 and died on her 51st birthday. (S351, S337, S342)",
+   "notes": "Names vary: her stone gives E. F., Find a Grave gives Elizabeth Francis, Rebecca's tree gives Frances E., and her children's records call her Fannie Miller (S342, S337, S334, S346). The 1880 census lists her as Elizabeth F., age 38, wife of Nicolas C. (S345). Her parents are Jesse Miller and Edith Kornegay according to Rebecca's tree and Find a Grave; the 1850 census supports it, listing Elizabeth, 8, in their household, though that census does not state relationships (S351).",
    "sources": [
     "S337",
     "S342",
     "S334",
-    "S339"
+    "S339",
+    "S345",
+    "S346",
+    "S351"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -10993,14 +11036,16 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Marcella's father. He married Sarah Caroline Stamps in Bibb County, Alabama, in December 1876, and both are buried at Haysop Baptist Church Cemetery. (S338, S342)",
-   "notes": "Dates from his stone (S342, S338). The marriage date, 17 December 1876, is from a marriage index quoted on Find a Grave, which we have not viewed (S338). Rebecca's tree (S334) and Find a Grave both make him Marcella's father; a census naming her in his household has not been checked yet.",
+   "bio": "Marcella's father. He farmed near Scottsville in Bibb County, Alabama, where he and Sarah Caroline Stamps raised their children. They married in December 1876, and both are buried at Haysop Baptist Church Cemetery. (S348, S338, S342)",
+   "notes": "His stone gives 5 December 1853 (S342, S338); the 1900 census gives December 1854 (S348). The marriage date, 17 December 1876, is from a marriage index quoted on Find a Grave (S338); the 1900 census says they had been married 23 years, which fits. His children's death records name him as S. P. Hubbard (S349).",
    "sources": [
     "S338",
     "S342",
-    "S334"
+    "S334",
+    "S348",
+    "S349"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -11028,14 +11073,16 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
    "bio": "Marcella's mother, the wife of Simon Peter Hubbard. Her stone at Haysop Baptist Church Cemetery reads \"wife of S. P., age 73 years.\" (S338, S342)",
-   "notes": "Dates from her stone (S342, S338). Rebecca's tree gives her as Sarah Stamps (S334).",
+   "notes": "Her stone gives 7 October 1850 (S342, S338). The 1880 census gives her age as 26, which would mean about 1854, and the 1900 census gives 51, which fits 1849 or 1850 (S348). Three of her children's death records give her maiden name as Stamps (S349). Rebecca's tree agrees (S334).",
    "sources": [
     "S338",
     "S342",
-    "S334"
+    "S334",
+    "S348",
+    "S349"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -11063,13 +11110,14 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Elizabeth Frances's father. He married Edith \"Eady\" Kornegay in Bibb County, Alabama, on 28 October 1840. His grave has not been found. (S339, S334)",
-   "notes": "His birth (about 1805, Georgia) and marriage date come from a Find a Grave contributor's note (S339); his death year, 1878, comes from Rebecca's tree (S334). A different, younger Jesse Miller (1829 to 1894) is buried at Haysop and is not him.",
+   "bio": "Elizabeth Frances's father. He was born in Georgia about 1805 and married Edith \"Eady\" Kornegay in Bibb County, Alabama, on 28 October 1840. In 1850 he was farming in Bibb County with Edy and their children. His grave has not been found. (S351, S339)",
+   "notes": "His birth (about 1805, Georgia) is from the 1850 census (S351) and agrees with a Find a Grave contributor's note (S339). The marriage is in the Alabama marriage index (S351). His death year, 1878, comes from Rebecca's tree only (S334). Joab, 13, in his 1850 household was born before the 1840 marriage, so Jesse was probably married before. A different, younger Jesse Miller (1829 to 1894) is buried at Haysop and is not him.",
    "sources": [
     "S334",
-    "S339"
+    "S339",
+    "S351"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -11097,14 +11145,15 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
    "bio": "Elizabeth Frances's mother. She was a daughter of the Kornegay family that settled near Haysop Creek in Bibb County, Alabama, and her stone there reads \"Eady Miller.\" (S339, S342)",
-   "notes": "Dates from her stone (S342, S339). Her place as Elizabeth Frances's mother and as Felix Barney Kornegay's daughter rests on Rebecca's tree and Find a Grave links (S334, S339).",
+   "notes": "Dates from her stone (S342, S339). Her marriage to Jesse Miller on 28 October 1840 is in the Alabama marriage index, and the 1850 census lists her as Edy, 26 (S351). Her place as Felix Barney Kornegay's daughter rests on Rebecca's tree and Find a Grave links only (S334, S339).",
    "sources": [
     "S339",
     "S342",
-    "S334"
+    "S334",
+    "S351"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -11390,14 +11439,15 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Pearl's father, according to Rebecca's family tree. He married Sarah Amanda Wood in Bibb County in 1876, and both are buried at Ada Chapel in Bibb County, where Pearl is buried too. (S343, S166, S334)",
-   "notes": "His dates are from his stone (S166, S343). Only Rebecca's tree names him as Pearl's father (S334). Two clues support it: Pearl is buried in the same cemetery, and her baby son, who died in 1907, was named Myrtie Nathaniel (S166). A census with Pearl in his household has not been checked yet.",
+   "bio": "Pearl's father. He was born in Bibb County, Alabama, in 1854, married Sarah Amanda Wood there on 29 August 1876, and raised a large family near Scottsville. He died at West Blocton in 1940, and he and Sarah are buried at Ada Chapel, where Pearl is buried too. (S350, S343, S166)",
+   "notes": "His dates are from his stone (S166, S343); the 1900 census gives October 1854 (S350). The 1900 census lists Mary P., born March 1882, as his daughter (S350). His death record names his parents as George Stewart and Elizabeth Steele (S350); they are not added here yet. Pearl's baby son, who died in 1907, was named Myrtie Nathaniel (S166).",
    "sources": [
     "S343",
     "S166",
-    "S334"
+    "S334",
+    "S350"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -11425,14 +11475,15 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Pearl's mother, according to Rebecca's family tree. She married Nathaniel Edward Stewart in 1876 and is buried beside him at Ada Chapel in Bibb County. (S343, S166, S334)",
-   "notes": "Dates from her stone (S166, S343). Rebecca's tree gives her as Sarah Wood (S334).",
+   "bio": "Pearl's mother. She married Nathaniel Edward Stewart in Bibb County, Alabama, on 29 August 1876, and is buried beside him at Ada Chapel. (S350, S343, S166)",
+   "notes": "Dates from her stone (S166, S343). The marriage index gives her name as Sarah A. Wood (S350); Rebecca's tree gives Sarah Wood (S334).",
    "sources": [
     "S343",
     "S166",
-    "S334"
+    "S334",
+    "S350"
    ],
    "siblingOrder": null,
    "spouseIds": null,

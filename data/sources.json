@@ -3411,6 +3411,98 @@
    "title": "Find a Grave searches, 2026-12-10: no memorial found for James William Thomas (1836 to 1879), William Garrett (Martha's father) or Sara Massengill Garrett. FamilySearch census indexes could not be searched in this pass (sign-in needed).",
    "detail": null,
    "urls": []
+  },
+  {
+   "id": "S345",
+   "type": "census",
+   "kind": "record",
+   "title": "1880 U.S. census, Scottsville, Bibb Co., AL: Nicolas C Lagrone 51, wife Elizabeth F 38, sons Rufus C 17, Albert 11, Jessie 2 and Robert B, 1 month, daughters Effie 8 and Lura 5. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M4N1-K96"
+   ]
+  },
+  {
+   "id": "S346",
+   "type": "death index",
+   "kind": "record",
+   "title": "Alabama Deaths index: Albert Conrad La Grone (died 1934, born 1869 Bibb Co.), parents Nicholas Lagrone and Fannie Miller; Jessee Edgar Lagrone (died 1949, born 1878), parents N. C. Lagrone and Miller. Both are brothers of Robert Bruce. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JD5C-RYD",
+    "https://www.familysearch.org/ark:/61903/1:1:J6SL-T9M"
+   ]
+  },
+  {
+   "id": "S347",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Alabama County Marriages index: Bruce Lagrone and Marcella Hubbard, 28 Jan 1906, Centreville, Bibb Co., AL (one entry gives 26 Jan, likely the license, and reads the name as La Grove). Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XTWG-6XZ",
+    "https://www.familysearch.org/ark:/61903/1:1:XTW5-Z5S",
+    "https://www.familysearch.org/ark:/61903/1:1:XT4P-TMV"
+   ]
+  },
+  {
+   "id": "S348",
+   "type": "census",
+   "kind": "record",
+   "title": "U.S. census, Scottsville, Bibb Co., AL: 1880, Simon Hubbard 25, Sarah 26, Isabel 2 and Marilla, 6 months; 1900, Simon P Hubbard (born Dec 1854, married 23 years), Sarah C 51, daughter Marcellar 21, Theophilus Z 18, James K 15 and Nancy C 13. Index only.",
+   "detail": "The 1880 index does not state relationships; the 1900 index does.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M4N1-6Q2",
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-9B2"
+   ]
+  },
+  {
+   "id": "S349",
+   "type": "death index",
+   "kind": "record",
+   "title": "Alabama Deaths index: three children of Simon P. Hubbard and Sarah Stamps, Marcella's brother and sisters: Isabelle Medders, Nancy Caroline Horton and James Carry Lee Hubbard. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:JD2N-2GM",
+    "https://www.familysearch.org/ark:/61903/1:1:JD2P-GSM",
+    "https://www.familysearch.org/ark:/61903/1:1:JK9P-DW1"
+   ]
+  },
+  {
+   "id": "S350",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Precinct 2 Scottsville, Bibb Co., AL: Nathaniel E Stewart (born Oct 1854, married 1876), wife Sarah A 43, and children including Mary P Stewart, daughter, born March 1882. Also: Alabama marriage index, Nathaniel E. Stewart and Sarah A. Wood, 29 Aug 1876, Bibb Co.; Alabama Deaths index, Nathaniel Edward Stewart, died 1940, West Blocton, parents George Stewart and Elizabeth Steele. Index only.",
+   "detail": "A different Pearl Stewart (born Sep 1881, died Dec 1901, buried at Mount Gilead), daughter of William T. and Rachel Stewart, lived in Bibb County at the same time. She is not Earnest's mother.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-ZJB",
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-ZV3",
+    "https://www.familysearch.org/ark:/61903/1:1:QKZ9-G9D2",
+    "https://www.familysearch.org/ark:/61903/1:1:JDYL-WV5"
+   ]
+  },
+  {
+   "id": "S351",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, Bibb Co., AL, house 217: Jesse Miller 45 (born Georgia), Edy 26, Joab 13, Elizabeth 8, Theophilus 6 and Jepe 2. Also: Alabama County Marriages index, Jesse Miller and Edith Kornegay, 28 Oct 1840, Bibb Co. Index only.",
+   "detail": "The 1850 census does not state relationships.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-FCL",
+    "https://www.familysearch.org/ark:/61903/1:1:XTWG-236"
+   ]
+  },
+  {
+   "id": "S352",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Garrett marriages: Mississippi Marriages index, W. N. Garrett and S. J. Massengill, 3 Jan 1889, Itawamba Co., MS; Alabama County Marriages index, William A Langford and Martha E Thomas, 49, 17 Jun 1943, Marion Co., AL, naming her parents Wm N Garrett and Sara Jane Massengale; Washington County Marriages index, Lula E Eastus, naming her parents Will Garrett and Sarah Massengale. Index only.",
+   "detail": null,
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:V2ZC-WCP",
+    "https://www.familysearch.org/ark:/61903/1:1:QKMT-1HRR",
+    "https://www.familysearch.org/ark:/61903/1:1:QPM8-KB4F"
+   ]
   }
  ]
 }
