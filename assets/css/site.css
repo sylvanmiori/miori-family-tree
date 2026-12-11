@@ -2303,10 +2303,19 @@ body.photo-lb-open .topbar {
    Map & Gazetteer (#/map)
    ========================================================================== */
 #map {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
   height: min(70dvh, 680px);
   border-radius: var(--r);
   border: 1px solid var(--line-strong);
   background: #0c0b09;
+}
+
+@media (max-width: 640px) {
+  #map {
+    height: min(56dvh, 400px);
+  }
 }
 
 #map .leaflet-tile-pane {
