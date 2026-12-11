@@ -8939,7 +8939,17 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "marriage": {
+    "spouseId": "sarah-garrett",
+    "spouse": "Sarah Jane Massengill",
+    "date": "1889-01-03",
+    "place": "Itawamba Co., Mississippi",
+    "confidence": "probable",
+    "sources": [
+     "S352"
+    ]
+   }
   },
   {
    "knownAs": null,
@@ -9223,7 +9233,17 @@
     "S345",
     "S346",
     "S347"
-   ]
+   ],
+   "marriage": {
+    "spouseId": "marcella-lagrone",
+    "spouse": "Marcella Hubbard",
+    "date": "1906-01-28",
+    "place": "Centreville, Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S347"
+    ]
+   }
   },
   {
    "id": "marcella-lagrone",
@@ -11121,7 +11141,17 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "marriage": {
+    "spouseId": "edith-kornegay",
+    "spouse": "Edith Kornegay",
+    "date": "1840-10-28",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S351"
+    ]
+   }
   },
   {
    "id": "edith-kornegay",
@@ -11451,7 +11481,17 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "marriage": {
+    "spouseId": "sarah-amanda-wood",
+    "spouse": "Sarah A. Wood",
+    "date": "1876-08-29",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S350"
+    ]
+   }
   },
   {
    "id": "sarah-amanda-wood",

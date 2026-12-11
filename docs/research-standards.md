@@ -63,3 +63,19 @@ Anything uncertain goes into the private research notes as an open question with
 - Reading free public records and indexes is fine.
 - Do not edit the FamilySearch tree, any other public tree, or any account, and do not email, message or call a relative, an archive or a stranger, unless Steven explicitly says to. Draft the request and give it to Steven.
 - Record what you looked at and what you did not find. A negative search is a useful source entry.
+
+## How to check a tree against records (worked method)
+
+This is how the Thomas side was checked against Rebecca's Ancestry tree in December 2026 (S334 to S352). Repeat it for any line that rests on someone else's tree.
+
+1. List every link in the tree that the site uses, and its current grade.
+2. For each couple, look for the records that name relationships, in this order:
+   - A census where the child is listed in the parents' household (1850 onward names everyone; 1880 onward gives the relationship to the head of household).
+   - The child's death index or certificate, which often names both parents.
+   - The parents' marriage index, which ties the couple together and gives the wife's maiden name.
+   - A sibling's death record or marriage record that names the same parents. This works when the person's own record is missing. Martha Garrett's father was proved by her second marriage in 1943, which named her parents.
+3. Search FamilySearch historical records (free with a sign-in): `https://www.familysearch.org/search/record/results?q.givenName=...&q.surname=...&q.residencePlace=...` and add `q.spouseSurname`, `q.fatherGivenName` or `q.motherSurname` to narrow it. Results take a few seconds to load. Each record has a stable link of the form `https://www.familysearch.org/ark:/61903/1:1:XXXX-XXX`; put that in the source's `url`.
+4. Watch for look-alikes. Two people with the same name in the same county at the same time is common (there were two Pearl Stewarts in Bibb County). Match on at least two of: birth year, parents' names, spouse, household members.
+5. Grade what you found: an index you did not view the image of counts as one record, so one index makes a link `probable`; two independent records that agree (for example a census plus a death index) make it `confirmed`. Say "Index only" in the source title.
+6. Write the result into `bio` or `notes` in plain words, including any disagreement (a different date in a second index entry, a misspelled name), and add a `marriage` field to the husband's record when you find a marriage date, so it shows on the timeline and person page.
+7. Record what you searched and did not find in the notes, so the next person does not repeat it.
