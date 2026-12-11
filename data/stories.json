@@ -301,7 +301,9 @@
    "people": [
     "nick-patterson",
     "cora-bauer",
-    "billy-patterson"
+    "billy-patterson",
+    "cindy-patterson",
+    "jim-patterson"
    ],
    "confidence": "confirmed",
    "paragraphs": [
@@ -315,9 +317,22 @@
     "S76",
     "S77",
     "S78",
-    "S261"
+    "S261",
+    "S353"
    ],
    "images": [
+    {
+     "id": "patterson-family-olan-mills-1960",
+     "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
+     "width": 1600,
+     "height": 1236,
+     "caption": "Nick and Cora with their three children, about 1960. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "credit": "Family photograph",
+     "source": "S353",
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1960"
+    },
     {
      "id": "patterson-extended-family-nick-cora-897",
      "src": "media/people/patterson-extended-family-nick-cora-897.jpg",

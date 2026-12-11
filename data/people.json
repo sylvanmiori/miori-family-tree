@@ -3159,7 +3159,8 @@
     "S262",
     "S265",
     "S310",
-    "S318"
+    "S318",
+    "S353"
    ],
    "spouseIds": [
     "rebecca-thomas"
@@ -3282,6 +3283,21 @@
      "src": "media/people/patterson-family-church-directory-1993-930.jpg",
      "caption": "Jim and Rebecca Patterson with their children, Justin, Jaime and Emmalie, in the Champion Forest Baptist Church photo directory, 1993. Jim stands at the back with Rebecca at right. Jaime is at left, Justin at right, and Emmalie, the youngest, is in front with a pink bow.",
      "date": "1993"
+    },
+    {
+     "id": "patterson-family-olan-mills-1960",
+     "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
+     "width": 1600,
+     "height": 1236,
+     "mime": "image/jpeg",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "credit": "Family photograph",
+     "source": "S353",
+     "date": "about 1960",
+     "dateConfidence": "inference",
+     "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
     }
    ]
   },
@@ -4133,7 +4149,8 @@
     "S261",
     "S319",
     "S320",
-    "S325"
+    "S325",
+    "S353"
    ],
    "spouseIds": [
     "cora-bauer"
@@ -4213,6 +4230,21 @@
      "caption": "Cora and Nick Patterson, Emmalie's grandparents, with Emmalie and their great-grandson Gibson, 2012. The family called Cora Granny.",
      "date": "2012",
      "dateNote": "Same visit as the photo of Nick holding Gibson, 2012."
+    },
+    {
+     "id": "patterson-family-olan-mills-1960",
+     "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
+     "width": 1600,
+     "height": 1236,
+     "mime": "image/jpeg",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "credit": "Family photograph",
+     "source": "S353",
+     "date": "about 1960",
+     "dateConfidence": "inference",
+     "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
     }
    ]
   },
@@ -4251,7 +4283,8 @@
     "S129",
     "S320",
     "S322",
-    "S324"
+    "S324",
+    "S353"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -4316,6 +4349,21 @@
      "caption": "Cora Bauer, whom the family called Granny, on the Edmund Pettus Bridge in Selma, Alabama, the town she moved to after high school in 1949. Years later, in 1965, the bridge became a landmark of the civil rights movement.",
      "date": "about 1949 to 1953",
      "dateNote": "Estimated from her age; she moved to Selma in 1949 and married in 1953."
+    },
+    {
+     "id": "patterson-family-olan-mills-1960",
+     "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
+     "width": 1600,
+     "height": 1236,
+     "mime": "image/jpeg",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "credit": "Family photograph",
+     "source": "S353",
+     "date": "about 1960",
+     "dateConfidence": "inference",
+     "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
     }
    ]
   },
@@ -10086,7 +10134,8 @@
     "S78",
     "S261",
     "S262",
-    "S265"
+    "S265",
+    "S353"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -10107,6 +10156,21 @@
      "dateNote": "Estimated from the ages of the people in the photo.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "patterson-family-olan-mills-1960",
+     "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
+     "width": 1600,
+     "height": 1236,
+     "mime": "image/jpeg",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "credit": "Family photograph",
+     "source": "S353",
+     "date": "about 1960",
+     "dateConfidence": "inference",
+     "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
     }
    ]
   },
@@ -10326,11 +10390,28 @@
     "S79",
     "S261",
     "S265",
-    "S266"
+    "S266",
+    "S353"
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": [
+    {
+     "id": "patterson-family-olan-mills-1960",
+     "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
+     "width": 1600,
+     "height": 1236,
+     "mime": "image/jpeg",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "credit": "Family photograph",
+     "source": "S353",
+     "date": "about 1960",
+     "dateConfidence": "inference",
+     "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
+    }
+   ]
   },
   {
    "id": "ralph-vernon-patterson",
