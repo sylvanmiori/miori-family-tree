@@ -4378,7 +4378,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in Stanton, Alabama, and a graduate of Maplesville High School. He served in the Army as a lieutenant over an anti-aircraft artillery battery in Korea. After he returned he and Cora lived in Luverne and then Selma. He sold hardware at Tissier Hardware before founding Patterson Service Center in Selma, which opened in 1956 and brought the one-man chainsaw to Central Alabama. The business grew from timber and lawn equipment into a service station, motor scooters and motorcycles. The family also ran a cattle ranch. He was president of the Alabama Service Station Association, an officer in the Alabama Cattleman's Association, and proud of having planted a million pine trees. With other members of Central Baptist Church he chartered Boy Scout Troop 29 and led it as Scoutmaster for 17 years; both of his sons reached Eagle Scout. He and Cora retired to her childhood home in Thach. He died in Tuscaloosa and is buried at Germantown Cemetery.",
+   "bio": "Born in Stanton, Alabama, and a graduate of Maplesville High School. He served in the Army as a lieutenant over an anti-aircraft artillery battery in Korea. After he returned he and Cora lived in Luverne and then Selma. He sold hardware at Tissier Hardware before founding Patterson Service Center in Selma, which opened in 1956 and brought the one-man chainsaw to Central Alabama. The business grew from timber and lawn equipment into a service station, motor scooters and motorcycles. The family also ran a cattle ranch. He was president of the Alabama Service Station Association, an officer in the Alabama Cattleman's Association, and proud of having planted a million pine trees. With other members of Central Baptist Church he chartered Boy Scout Troop 29 and led it as Scoutmaster for 17 years; both of his sons reached Eagle Scout. He and Cora retired to her childhood home in Thach. He died in Tuscaloosa and is buried at Germantown Cemetery.\n\nLater in life he went looking for his roots on his grandmother Lula Lenoir's side. He bought a copy of Barbara LeNoir Ellison's family history and put it on display at the Mitchell family reunion in 2002. Cousins who saw it there got in touch with her, and their help led to the book's revised edition in 2007, which thanks Nick by name. (S358)",
    "notes": "His obituary lists his parents' names as William Ernest and Margaret Althea; Find a Grave has Altha for his mother. It names two brothers, Ralph Vernon and Robert Earl, who predeceased him.",
    "sources": [
     "S76",
@@ -4390,7 +4390,8 @@
     "S320",
     "S325",
     "S353",
-    "S357"
+    "S357",
+    "S358"
    ],
    "spouseIds": [
     "cora-bauer"
@@ -5371,14 +5372,24 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Nick Patterson's father. Married in 1919. Buried at Alpine Baptist Church Cemetery.",
-   "notes": "His death is 23 Jun 1986 in Nick's obituary and 24 Jun 1986 on Find a Grave.",
+   "bio": "Nick Patterson's father. He married Margaret Mitchell on 6 July 1919, the date the LeNoir family book gives. Buried at Alpine Baptist Church Cemetery. (S358)",
+   "notes": "His death is 23 Jun 1986 in Nick's obituary and 24 Jun 1986 on Find a Grave. The LeNoir family book calls him J. Earnest Patterson.",
    "sources": [
     "S76",
     "S77",
     "S82",
-    "S261"
-   ]
+    "S261",
+    "S358"
+   ],
+   "marriage": {
+    "spouseId": "margaret-mitchell",
+    "spouse": "Margaret Altha Mitchell",
+    "date": "1919-07-06",
+    "confidence": "unproven",
+    "sources": [
+     "S358"
+    ]
+   }
   },
   {
    "id": "margaret-mitchell",
@@ -5404,13 +5415,269 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Nick Patterson's mother, from Stanton in Chilton County.",
-   "notes": "Nick's obituary spells her middle name Althea; Find a Grave has Altha. Her death date, 16 Jun 1985, agrees in both.",
+   "bio": "Nick Patterson's mother, from Stanton in Chilton County. She was the seventh of the ten children of James and Lula Mitchell. (S358)",
+   "notes": "Nick's obituary spells her middle name Althea; Find a Grave has Altha. Her death date, 16 Jun 1985, agrees in both. The LeNoir family book calls her Maggie Altha Mitchell and gives her wedding date as 6 July 1919 (S358).",
    "sources": [
     "S76",
     "S77",
     "S83",
-    "S261"
+    "S261",
+    "S358"
+   ]
+  },
+  {
+   "id": "winnie-mae-mitchell",
+   "name": "Winnie Mae (Mitchell) Gregg",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1884-05-26",
+    "place": null
+   },
+   "death": {
+    "date": "1972-09-16",
+    "place": null
+   },
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "The oldest of the ten children of James H. Mitchell and Lula Lenoir. She married Charles Thomas Gregg (1887 to 1945). (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "william-t-mitchell",
+   "name": "William T. Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1886",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A son of James H. Mitchell and Lula Lenoir. He married a woman named Mary. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "eva-jane-mitchell",
+   "name": "Eva Jane (Mitchell) Walker",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1891-05-09",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A daughter of James H. Mitchell and Lula Lenoir. She married George Walker on 1 May 1910. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "eugenia-mitchell",
+   "name": "Eugenia Armsteed (Mitchell) Sewell",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1894-04-24",
+    "place": null
+   },
+   "death": {
+    "date": "1936-04-02",
+    "place": null
+   },
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A daughter of James H. Mitchell and Lula Lenoir. She married Will Sewell on 12 October 1919. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "charles-james-mitchell",
+   "name": "Charles James Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1898-01-08",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A son of James H. Mitchell and Lula Lenoir. He married Mattie Belle Tant on 13 August 1918. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "clifford-merrit-mitchell",
+   "name": "Clifford Merrit Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1898-11-17",
+    "place": null
+   },
+   "death": {
+    "date": "1901-09-18",
+    "place": null
+   },
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A son of James H. Mitchell and Lula Lenoir. He died as a little boy, two months before his third birthday. (S358)",
+   "notes": "The book's birth dates for Clifford and his brother Charles James are only ten months apart, so one of them may be wrong. (S358)",
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "jessie-elly-mitchell",
+   "name": "Jessie Elly Mitchell",
+   "knownAs": null,
+   "sex": null,
+   "living": false,
+   "birth": {
+    "date": "1906-06-13",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A child of James H. Mitchell and Lula Lenoir, born in 1906. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "willie-herald-mitchell",
+   "name": "Willie Herald Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1909-08-08",
+    "place": null
+   },
+   "death": {
+    "date": "1997-07-11",
+    "place": null
+   },
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "A son of James H. Mitchell and Lula Lenoir. He married Alive J. Turner (1902 to 1959). (S358)",
+   "notes": "The book prints his wife's first name as \"Alive\" both times it appears; it may be a misprint for Alice. (S358)",
+   "sources": [
+    "S358"
+   ]
+  },
+  {
+   "id": "lucile-mitchell",
+   "name": "Lucile Lenoir Mitchell",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1912-09-21",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "james-h-mitchell",
+   "motherId": "lula-lenoir",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "The youngest of the ten children of James H. Mitchell and Lula Lenoir, given her mother's maiden name as a middle name. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
    ]
   },
   {
@@ -6462,11 +6729,21 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "A farmer at Stanton. Buried at Ebenezer Baptist Church Cemetery.",
+   "bio": "A farmer at Stanton. Buried at Ebenezer Baptist Church Cemetery. The LeNoir family book gives his middle name as Hardy and says his first wife was named Mary. He married Lula Lenoir on 18 November 1882. (S358)",
    "sources": [
     "S86",
-    "S123"
-   ]
+    "S123",
+    "S358"
+   ],
+   "marriage": {
+    "spouseId": "lula-lenoir",
+    "spouse": "Lula Rivers Lenoir",
+    "date": "1882-11-18",
+    "confidence": "unproven",
+    "sources": [
+     "S358"
+    ]
+   }
   },
   {
    "id": "lula-lenoir",
@@ -6493,11 +6770,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "confirmed",
-   "bio": "Second wife of James H. Mitchell.",
-   "notes": "Records differ on her birth year: Find a Grave gives 1865 (S87), and her age of 64 at her death in 1932 (S125) points to about 1867 or 1868.",
+   "bio": "The daughter of Tom Lenoir and Rebecca Latham. She was about five when her father died, and in 1880 she was one of his children living with their mother in Chilton County. (S359) On 18 November 1882 she married James H. Mitchell, ten years her senior, and they raised their family at Stanton: ten children born between 1884 and 1912, Margaret among them. The LeNoir family book calls her Lula R. and Lou Rivers. (S358)",
+   "notes": "Records differ on her birth year: Find a Grave gives 1865 (S87), and her age of 64 at her death in 1932 (S125) points to about 1867 or 1868. The LeNoir family book also gives 1865, with her age at death as 67 (S358).",
    "sources": [
     "S87",
-    "S125"
+    "S125",
+    "S359",
+    "S358"
    ]
   },
   {
@@ -7642,8 +7921,8 @@
     "date": "1871-01",
     "place": "Chilton Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "william-lenoir-sr",
+   "motherId": "ann-lenoir",
    "generation": 7,
    "ahnentafel": 102,
    "relationToKids": "great-great-great-great-grandparent",
@@ -7651,12 +7930,15 @@
    "line": "mitchell",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Married Rebecca Latham on 19 December 1861 in Bibb County. Buried at Pilgrim Rest Church Cemetery, Maplesville.",
+   "parentLinkConfidence": "probable",
+   "bio": "The son of William and Ann Lenoir, named for his father, and raised near Maplesville in Bibb County. In 1861 his mother and her second husband, Elijah Parnell, deeded him land. He married Rebecca Latham on 19 December 1861 in Bibb County. He died in January 1871, on the 12th according to the Bibb County history, and is buried at Pilgrim Rest Church Cemetery in Maplesville, beside the fenced Goodwin family plot; that history calls the burial ground the Goodwin Family Cemetery. (S100, S359)\n\nIn 1880 a Chilton County court petition named his children, all still under 21 and living with their mother, then Rebecca A. Ross: Robert, Josephine, Lula, Willie, Ida and Wilder R., with one more name that cannot be read. Family histories give their fuller names: Robert Clinton (born 1861 or 1863, died 1935), Josephine (1864 to 1904), Lula Rivers (1865 to 1932), William Clayton \"Willie\" (1867 to 1926), Ida Viola (1868 to 1941) and Wilda Latham \"Wilder\" (1870 to 1905). (S359, S358, S100)",
    "sources": [
     "S100",
-    "S125"
-   ]
+    "S125",
+    "S359",
+    "S358"
+   ],
+   "notes": "His marker gives 1835 for his birth, but the 1850 census lists him as 18, which points to about 1832. (S100, S359)"
   },
   {
    "id": "rebecca-latham",
@@ -7672,8 +7954,8 @@
     "date": "1893",
     "place": "Chilton Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "rolly-latham",
+   "motherId": "mary-ann-smitherman",
    "generation": 7,
    "ahnentafel": 103,
    "relationToKids": "great-great-great-great-grandparent",
@@ -7681,11 +7963,130 @@
    "line": "mitchell",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Married three times. The name Latham still turns up in the family today.",
+   "parentLinkConfidence": "unproven",
+   "bio": "The daughter of Rolly Latham and Mary Ann Smitherman, according to the Bibb County history, which cites her father's estate papers. She married Tom Lenoir on 19 December 1861 in Bibb County and was left a widow with young children when he died in 1871. She married John Ross in 1876, and their daughter Donie was born the next year. In 1880, as Rebecca A. Ross, she was raising Tom's children in Chilton County. She married W. A. Weaver on 2 February 1883 and died in 1893. She is buried at Pilgrim Rest Church Cemetery in Maplesville. The name Latham still turns up in the family today. (S100, S359, S358)",
    "sources": [
     "S100",
-    "S125"
+    "S125",
+    "S359",
+    "S358"
+   ],
+   "notes": "Her birth year differs: Find a Grave gives 1835 (S100), while the LeNoir family book gives 1846 in one place and 1847 in another (S358)."
+  },
+  {
+   "id": "william-lenoir-sr",
+   "name": "William Lenoir Sr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1795",
+    "place": null,
+    "note": "Between 1790 and 1800 per the 1830 and 1840 censuses (S359)."
+   },
+   "death": {
+    "date": "1849",
+    "place": "Bibb Co., Alabama",
+    "note": "Estate appraised 3 Feb 1849; S359 takes that as his death date."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 204,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known. He was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22. He had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
+   "notes": "His parents are not known. Margie Nell Smitherman's Bibb County history says so plainly, and warns that a second William Lenoir, William R. Lenoir (1791 to 1856) of neighboring Dallas County, lived nearby at the same time. The LeNoir family book's charts name Isaac Lenoir Sr. (1743 to 1808) and Martha English as his parents, and carry the line back to a Huguenot preacher of Nantes, France, whose family is said to have fled to America after 1685. No records are given for those links, so they are left off the tree for now. (S359, S358)",
+   "sources": [
+    "S359",
+    "S358"
+   ]
+  },
+  {
+   "id": "ann-lenoir",
+   "name": "Ann Lenoir Parnell Goodwin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1798",
+    "place": "North Carolina",
+    "note": "1850 census age 52, born NC; 1870 census age 66 (S359)."
+   },
+   "death": {
+    "date": "about 1880",
+    "place": null,
+    "note": "Estate entered for probate Oct 1880 (S359)."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 205,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Tom Lenoir's mother. Her maiden name is not known. The 1850 census gives her age as 52 and her birthplace as North Carolina. After her husband William died she kept the farm going, and in 1853 she paid to build a new house. She married Elijah Parnell on 10 January 1856 and Y. G. Goodwin on 26 June 1866, both in Bibb County. In 1870 she was keeping house in Baker County (now Chilton County) with her granddaughter Evaline. In October 1880 her children and grandchildren, Tom's children among them, were named as the heirs of William's land, so she probably died about then. (S359, S358)",
+   "notes": "The 1830 and 1840 censuses put her birth between 1790 and 1800, the 1850 census at about 1798, and her age of 66 in 1870 at about 1804. (S359)",
+   "sources": [
+    "S359",
+    "S358"
+   ]
+  },
+  {
+   "id": "rolly-latham",
+   "name": "Rolly Latham",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 206,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named as Rebecca Latham's father by Margie Nell Smitherman's Bibb County history, which cites his estate papers in Chilton County, Alabama, and by the Find a Grave memorial she wrote for Rebecca. Nothing more is known of him yet. (S359, S100)",
+   "notes": null,
+   "sources": [
+    "S359",
+    "S100"
+   ]
+  },
+  {
+   "id": "mary-ann-smitherman",
+   "name": "Mary Ann (Smitherman) Latham",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 207,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named as Rebecca Latham's mother by Margie Nell Smitherman's Bibb County history, which cites Rolly Latham's estate papers in Chilton County, Alabama, and by the Find a Grave memorial she wrote for Rebecca. Nothing more is known of her yet. (S359, S100)",
+   "notes": null,
+   "sources": [
+    "S359",
+    "S100"
    ]
   },
   {

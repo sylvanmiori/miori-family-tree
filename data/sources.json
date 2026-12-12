@@ -1042,7 +1042,7 @@
    "type": "family research",
    "kind": "grave memorial",
    "title": "Find a Grave memorials 112783862 (William Thomas \"Tom\" Lenoir, 1835-1871) and 112783718 (Rebecca Latham Weaver, 1835-1893), Pilgrim Rest Church Cemetery, Maplesville, AL.",
-   "detail": "Find a Grave memorials 112783862 (William Thomas \"Tom\" Lenoir, 1835-1871) and 112783718 (Rebecca Latham Weaver, 1835-1893), Pilgrim Rest Church Cemetery, Maplesville, AL. https://www.findagrave.com/memorial/112783862 , https://www.findagrave.com/memorial/112783718",
+   "detail": "Find a Grave memorials 112783862 (William Thomas \"Tom\" Lenoir, 1835-1871) and 112783718 (Rebecca Latham Weaver, 1835-1893), Pilgrim Rest Church Cemetery, Maplesville, AL. https://www.findagrave.com/memorial/112783862 , https://www.findagrave.com/memorial/112783718 Both memorials were created by Margie Smitherman, who also wrote S359. The photo caption on Tom's memorial says his marker stands just outside the fenced Goodwin family plot.",
    "urls": [
     "https://www.findagrave.com/memorial/112783862",
     "https://www.findagrave.com/memorial/112783718"
@@ -3543,6 +3543,24 @@
    "title": "Dee Verle Bauer, \"Bauer: A Brief Family History\", a privately printed booklet, undated (the latest date in it is November 1993). Steven Miori's copy, photographed 2026-12-12.",
    "detail": "Written by a grandson of Frederick A. Bauer and Elizabeth Gates. The author says his facts about Germany came from an old family ledger, translated in Germany, and his facts about Alabama from talking with older relatives; he cites no records. It tells of the family's life in Germany, Frederick's leaving at 16, and the arrival of his father, brother and two sisters at Athens in December 1885, and ends with a list of descendants with dates. A compiled family history: facts that rest only on it are unproven. Some slips: it gives the elder Frederick's birth as 1819 in the text and 1817 in the list; it says the 1885 travelers passed through Ellis Island, which opened only in 1892 (the copy holds an Ellis Island Foundation certificate registering Frederick Bauer \"from Whittenburg Germany\", a commemorative registration made by the family, not an immigration record); and a few dates in the list differ from records, as noted on each person's page. Four of its family photographs are shown on the site with Steven's OK (2026-12-12); its text is not reproduced.",
    "urls": []
+  },
+  {
+   "id": "S358",
+   "type": "family history",
+   "kind": "compiled tree",
+   "title": "Barbara LeNoir Ellison, \"The History of the LeNoir Family\", Revised Edition (1645 through 2007), privately printed, Athens, Georgia, 2007. Photographed by Steven Miori 2026-12-12.",
+   "detail": "A revision of the author's 1997 family history (which we do not have), with charts of twelve generations and a section of family photographs. The author, a great-granddaughter of Tom Lenoir through his son Robert Clinton Lenoir, gathered it from relatives, letters, records and the work of other researchers, and she thanks Nick Patterson among her helpers. It reproduces Margie Nell Smitherman's Bibb County account of William and Ann Lenoir (S359) and adds the descendants of Lula Lenoir and James Hardy Mitchell sent in by cousins. A compiled family history: facts that rest only on it are unproven. Some slips: one list puts Nick Patterson a generation too low, Rebecca Latham's birth is 1846 in one place and 1847 in another, and two of Lula's sons are given birth dates only ten months apart. The charts carry the Lenoir line back to a Huguenot family of Nantes, France, without records for the early links. Its text is not reproduced, and its details about living people and private family matters stay off the site.",
+   "urls": []
+  },
+  {
+   "id": "S359",
+   "type": "family research",
+   "kind": "compiled tree",
+   "title": "Margie Nell Smitherman, \"William & Ann Lenoir\", Bibb County ALGenWeb, First Families.",
+   "detail": "A careful compiled account by a descendant of Martha Ann (Lenoir) Hicks. It transcribes the February 1849 appraisal of William Lenoir's estate, the executors' resignation of 13 February 1856, and an October 1880 Chilton County probate petition (Probate Record Book pages 179 to 183, \"R C Lenoir etals Joint Owners\") that names William and Ann's children and grandchildren as joint heirs of their land, and it lists the couple's ten children from census, marriage and cemetery records. We have not seen the original records. The same compiler created the Find a Grave memorials for Tom Lenoir and Rebecca Latham (S100), so the two are not independent of each other.",
+   "urls": [
+    "https://www.algenweb.org/bibb/firstfamilies/lenoirwmann.html"
+   ]
   }
  ]
 }
