@@ -4013,8 +4013,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. He started at A&I as a freshman in the fall of 1946 and played right guard that season in jersey 62, though he did not letter (S379). The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) The 1949 yearbook lists him among the seniors, studying agricultural education, and shows him boxing Hoyt Reese in the \"T\" Fights, the bouts through which A&I athletes earned membership in the \"T\" Association; Reese won the decision. (S368) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
-   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). The 1948 yearbook lists him with the Class of '50 (S367), but the 1949 yearbook lists him among the seniors (S368), which fits his obituary's 1949 degree (S2).",
+   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. He started at A&I as a freshman in the fall of 1946 and played right guard that season in jersey 62, though he did not letter (S379). The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) The 1949 yearbook lists him among the seniors, studying agricultural education, and shows him boxing Hoyt Reese in the \"T\" Fights, the bouts through which A&I athletes earned membership in the \"T\" Association; Reese won the decision. (S368) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on the Wharton city council and on many Wharton boards, was president of the Rotary Club and of Little League (S401), and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. In 2001, when the company that owned First Victoria National Bank voted to go private to fend off a takeover, he raised his shares from 132 to 4,000 so he could stay in. His father had left shares in the bank to him and his brothers and sisters, and he told the Houston Chronicle, \"For sentimental reasons, I didn't want to sell out my stock.\" (S404) On 18 July 2003 the Texas House of Representatives adopted House Resolution 48 congratulating him and Betty on their 50th wedding anniversary (S402, S403). The Plaza Theatre in Wharton named Betty and Sylvan its Lamplighters of the Year for 2004 to 2005, thanking them for underwriting shows such as Evita, Grease and Steel Magnolias (S401). He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
+   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). The 1948 yearbook lists him with the Class of '50 (S367), but the 1949 yearbook lists him among the seniors (S368), which fits his obituary's 1949 degree (S2). The Plaza Theatre's tribute, written while he was living, also says he received a Jefferson Award from the American Institute for Public Service (S401); that is still not confirmed in the award's own lists. The 2001 Houston Chronicle story says his father died in 1975 (S404); his father's grave and the Social Security index say December 1973 (S5, S22).",
    "sources": [
     "S2",
     "S4",
@@ -4028,7 +4028,11 @@
     "S331",
     "S367",
     "S368",
-    "S379"
+    "S379",
+    "S401",
+    "S402",
+    "S403",
+    "S404"
    ],
    "siblingOrder": 5,
    "photos": [
@@ -4241,6 +4245,32 @@
      "caption": "Sean Breeden in his cap and gown on his graduation day, with his family. Left to right: Doug Petter, Marsha (Miori) Petter, Sean, and his grandparents Betty and Sylvan Miori.",
      "date": "about 2009 to 2010",
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
+    },
+    {
+     "id": "texas-house-resolution-48-2003",
+     "src": "media/history/texas-house-resolution-48-2003-1600.jpg",
+     "width": 1245,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "House Resolution 48 of the Texas House of Representatives, congratulating Sylvan and Betty Miori on their 50th wedding anniversary. It names their children, Marsha and Louis, and their five grandchildren. The House adopted it on 18 July 2003 and ordered an official copy made for the couple.",
+     "credit": "Texas House of Representatives, 78th Legislature, 1st Called Session, H.R. No. 48 (enrolled version), Texas Legislature Online",
+     "source": "https://capitol.texas.gov/tlodocs/781/billtext/html/HR00048F.htm",
+     "license": "Public domain (state legislative record)",
+     "date": "2003-07-18"
+    },
+    {
+     "id": "texas-house-journal-2003-07-18-p577",
+     "src": "media/history/texas-house-journal-2003-07-18-p577-1600.jpg",
+     "width": 1129,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "The Texas House Journal for Friday, 18 July 2003, page 577. Eighth in the list: \"HR 48 (by Hegar), Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\" The last line reads, \"The resolutions were adopted without objection.\"",
+     "credit": "Journal of the House of Representatives of Texas, 78th Legislature, 1st Called Session, 7th Day",
+     "source": "https://journals.house.texas.gov/hjrnl/781/pdf/day07c1final.pdf#page=13",
+     "license": "Public domain (state legislative record)",
+     "date": "2003-07-18"
     }
    ]
   },
@@ -4340,7 +4370,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos. The 1950 yearbook shows her as a junior and a member of the Shakespeare Literary Society (S377), and the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369) She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
+   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos. The 1950 yearbook shows her as a junior and a member of the Shakespeare Literary Society (S377), and the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369) She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. She volunteered as a caregiver for the Houston Hospice Care Center and said her patients gave her far more than she could give them. She and Sylvan helped underwrite shows at Wharton's Plaza Theatre, among them Evita, The King and I, Beauty and the Beast, Grease and Steel Magnolias, and the theater named them its Lamplighters of the Year for 2004 to 2005 (S401). For their 50th wedding anniversary the Texas House of Representatives adopted House Resolution 48 in their honor on 18 July 2003 (S402, S403). Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
    "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), and Find a Grave says Wharton County (S11), probably where she grew up. Boling High School's Class of 1947 list gives her full name as Betty Seward Brown (S371), and her college yearbook calls her Betty S. Brown (S369).",
    "sources": [
     "S11",
@@ -4357,7 +4387,10 @@
     "S331",
     "S369",
     "S371",
-    "S377"
+    "S377",
+    "S401",
+    "S402",
+    "S403"
    ],
    "photos": [
     {
@@ -4447,6 +4480,32 @@
      "caption": "Sean Breeden in his cap and gown on his graduation day, with his family. Left to right: Doug Petter, Marsha (Miori) Petter, Sean, and his grandparents Betty and Sylvan Miori.",
      "date": "about 2009 to 2010",
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
+    },
+    {
+     "id": "texas-house-resolution-48-2003",
+     "src": "media/history/texas-house-resolution-48-2003-1600.jpg",
+     "width": 1245,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "House Resolution 48 of the Texas House of Representatives, congratulating Sylvan and Betty Miori on their 50th wedding anniversary. It names their children, Marsha and Louis, and their five grandchildren. The House adopted it on 18 July 2003 and ordered an official copy made for the couple.",
+     "credit": "Texas House of Representatives, 78th Legislature, 1st Called Session, H.R. No. 48 (enrolled version), Texas Legislature Online",
+     "source": "https://capitol.texas.gov/tlodocs/781/billtext/html/HR00048F.htm",
+     "license": "Public domain (state legislative record)",
+     "date": "2003-07-18"
+    },
+    {
+     "id": "texas-house-journal-2003-07-18-p577",
+     "src": "media/history/texas-house-journal-2003-07-18-p577-1600.jpg",
+     "width": 1129,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "The Texas House Journal for Friday, 18 July 2003, page 577. Eighth in the list: \"HR 48 (by Hegar), Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\" The last line reads, \"The resolutions were adopted without objection.\"",
+     "credit": "Journal of the House of Representatives of Texas, 78th Legislature, 1st Called Session, 7th Day",
+     "source": "https://journals.house.texas.gov/hjrnl/781/pdf/day07c1final.pdf#page=13",
+     "license": "Public domain (state legislative record)",
+     "date": "2003-07-18"
     }
    ],
    "avatar": {
@@ -6070,8 +6129,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He came to America as a 7-year-old, sailing from Genoa on the Konigin Luise with Angela and Maria and landing at Ellis Island on 30 November 1906. The passenger list and his later arrival certificate give his name as Quirino. By the 1910 census he was James, age 10, in his parents' Victoria County household. He married Victorina Magnia on 23 November 1917 and farmed near Victoria. On 14 May 1928 he became a United States citizen, and the court legally changed his name from Quirino Miori to James Louis Miori. Buried at Catholic Cemetery #2, Victoria.",
-   "notes": "The boy listed as Quirino on the 30 Nov 1906 Konigin Luise (S242) is confirmed as James Louis by his Certificate of Arrival and petition (S245). He is not a separate child. The naturalization papers do not name his father or mother. The parent link is confirmed by a chain: the 14 Jul 1899 Mori baptism of Giacomo Giovanni to Michele and Angela (S25), his own sworn birth date and place (S245), the arrival certificate matching that 1906 list (S245, S242), and James, age 10, in Michael's 1910 household (S26). The 1928 petition gives some of his children's birth dates that disagree with their birth records; the dates shown here follow the birth records. A 1973 death attached to Michele's FamilySearch tree profile GQFC-P35 is probably this James Louis record, mis-attached. Sylvan's 2014 program names his father James Louis, his mother Victorina and his stepmother Irene as having died before him, and calls his father an Italian immigrant farmer or rancher (S275).",
+   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He came to America as a 7-year-old, sailing from Genoa on the Konigin Luise with Angela and Maria and landing at Ellis Island on 30 November 1906. The passenger list and his later arrival certificate give his name as Quirino. By the 1910 census he was James, age 10, in his parents' Victoria County household. He married Victorina Magnia on 23 November 1917 and farmed near Victoria. On 14 May 1928 he became a United States citizen, and the court legally changed his name from Quirino Miori to James Louis Miori. He left shares in First Victoria National Bank to his children (S404). Buried at Catholic Cemetery #2, Victoria.",
+   "notes": "The boy listed as Quirino on the 30 Nov 1906 Konigin Luise (S242) is confirmed as James Louis by his Certificate of Arrival and petition (S245). He is not a separate child. The naturalization papers do not name his father or mother. The parent link is confirmed by a chain: the 14 Jul 1899 Mori baptism of Giacomo Giovanni to Michele and Angela (S25), his own sworn birth date and place (S245), the arrival certificate matching that 1906 list (S245, S242), and James, age 10, in Michael's 1910 household (S26). The 1928 petition gives some of his children's birth dates that disagree with their birth records; the dates shown here follow the birth records. A 1973 death attached to Michele's FamilySearch tree profile GQFC-P35 is probably this James Louis record, mis-attached. Sylvan's 2014 program names his father James Louis, his mother Victorina and his stepmother Irene as having died before him, and calls his father an Italian immigrant farmer or rancher (S275). A 2001 Houston Chronicle story says he left bank shares to Sylvan and his five siblings and gives his death as 1975 (S404). His grave and the Social Security index give December 1973 (S5, S22), which is the date used here.",
    "sources": [
     "S5",
     "S13",
@@ -6084,7 +6143,8 @@
     "S242",
     "S245",
     "S275",
-    "S309"
+    "S309",
+    "S404"
    ],
    "spouseIds": [
     "victorina",
@@ -6309,6 +6369,101 @@
      "role": "family",
      "added": "2026-12-04"
     }
+   ]
+  },
+  {
+   "id": "eugene-rudwick",
+   "name": "Eugene Arthur Rudwick",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1898-01-22",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1955-01-01",
+    "place": "Bexar County, Texas"
+   },
+   "fatherId": "arthur-rudwick",
+   "motherId": "juanita-outterside",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Arthur and Juanita's first child, born in Texas on 22 January 1898, while his father was working as a fireman in Galveston (S391). His Find a Grave memorial says he married Dora Bormann. He died on New Year's Day 1955 and is buried at Mission Burial Park South in San Antonio, where his parents are buried too. (S398, S49, S50)",
+   "notes": "The parent link rests on Find a Grave family links and his memorial's bio (S398). A birth or death record naming his parents would confirm it.",
+   "sources": [
+    "S398",
+    "S391",
+    "S49",
+    "S50"
+   ]
+  },
+  {
+   "id": "lurella-rudwick",
+   "name": "Lurella Corie (Rudwick) Hay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1900-01-31",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1966-11-26",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "arthur-rudwick",
+   "motherId": "juanita-outterside",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Arthur and Juanita's daughter, born in Texas on 31 January 1900, seven months before the great Galveston storm, while her father was listed as a fireman at the Galveston Bagging Factory (S392). She married Walter Allen Hay (1887 to 1966); her memorial links two daughters, Myra Lee and Margie Louise. She died in San Antonio on 26 November 1966 and is buried at Chapel Hill Memorial Gardens in Converse. (S399)",
+   "notes": "The parent link rests on Find a Grave family links (S399). Her memorial says only \"Texas\" for her birthplace; whether she was born in Galveston is not known.",
+   "sources": [
+    "S399",
+    "S392"
+   ]
+  },
+  {
+   "id": "thomas-rudwick",
+   "name": "Thomas Wallan Rudwick",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1902-01-26",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "1984-11-06",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "arthur-rudwick",
+   "motherId": "juanita-outterside",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Born in San Antonio on 26 January 1902, the first of Arthur and Juanita's children born there after their Galveston years. He married Edna Mae Galle (1909 to 1990). He died in San Antonio on 6 November 1984 and is buried at Mission Burial Park South. (S400)",
+   "notes": "The parent link rests on Find a Grave family links (S400). His middle name, Wallan, is close to the name of Juanita's stepfather, Wallen Deats, who married her mother in Galveston in 1892 (S55). Whether Thomas was named for him is not known.",
+   "sources": [
+    "S400",
+    "S55"
    ]
   },
   {
@@ -7553,14 +7708,52 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "An Irish-born carpenter. He married Juanita Outterside in Galveston on 13 April 1897 and lived in San Antonio.",
-   "notes": "Find a Grave says he was born in Clough, County Antrim (unproven). A FamilySearch Ireland birth index has an Arthur Rudwick born 11 Apr 1870 in Clough, County Down, to Thomas Rudwick and Mary O'Brien. Same month and day, year off by one, and the father's name (Thomas) conflicts with John on the Texas death certificate. That Irish birth is an unproven possible lead; Thomas and Mary are not attached as his parents. Find a Grave gives his marriage as 3 Apr 1897; the Galveston County index says 13 Apr 1897, which is the date used here.",
+   "bio": "Born in Ireland in 1869. Before he was a carpenter in San Antonio, he spent the late 1890s in Galveston as a fireman, the man who kept the fires going under a steam boiler. The 1896 to 1897 city directory lists him at the street railway's power house, the 1898 directory as a fireman, and the 1899 to 1900 directory as a fireman at the Galveston Bagging Factory, a big jute mill (S390, S391, S392). He married Juanita Outterside in Galveston on 13 April 1897 (S55). Their son Eugene was born in January 1898 and their daughter Lurella in January 1900 (S398, S399). He is not in the 1901 to 1902 Galveston directory (S393), and their son Thomas was born in San Antonio in January 1902 (S400). He worked as a carpenter in San Antonio and died there on 21 May 1915. (S113)",
+   "notes": "Find a Grave says he was born in Clough, County Antrim (unproven). A FamilySearch Ireland birth index has an Arthur Rudwick born 11 Apr 1870 in Clough, County Down, to Thomas Rudwick and Mary O'Brien. Same month and day, year off by one, and the father's name (Thomas) conflicts with John on the Texas death certificate. That Irish birth is an unproven possible lead; Thomas and Mary are not attached as his parents. Find a Grave gives his marriage as 3 Apr 1897; the Galveston County index says 13 Apr 1897, which is the date used here. Where Arthur, Juanita and their two small children were during the Galveston storm of 8 September 1900 is not known. None of them is on the Rosenberg Library's list of storm dead (S395), Arthur is missing from the first directory after the storm (S393), and the family was in San Antonio by January 1902 (S400). The 1900 census, taken that June, would show where they were living a few months before the storm; it has not been checked yet. The 1896 to 1897 directory lists a Camillo Rudwick, a doctor's clerk, right after Arthur (S390); nothing connects them.",
    "sources": [
     "S49",
     "S55",
     "S113",
     "S114",
-    "S223"
+    "S223",
+    "S390",
+    "S391",
+    "S392",
+    "S393",
+    "S394",
+    "S395",
+    "S396",
+    "S398",
+    "S399",
+    "S400"
+   ],
+   "photos": [
+    {
+     "id": "galveston-directory-1899-rudwick",
+     "src": "media/history/galveston-directory-1899-rudwick.jpg",
+     "width": 571,
+     "height": 32,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "Arthur's line in the Galveston city directory for 1899 to 1900: \"Rudwick Arthur, fireman Galv. bagging fcty,\" meaning a fireman at the Galveston Bagging Factory. The home address that follows on the page is left off here.",
+     "credit": "Morrison & Fourmy's General Directory of the City of Galveston, 1899 to 1900, page 195; Rosenberg Library, via The Portal to Texas History",
+     "source": "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/235/",
+     "license": "Public domain (published 1899)",
+     "date": "1899 to 1900"
+    },
+    {
+     "id": "galveston-bagging-factory-1967",
+     "src": "media/history/galveston-bagging-factory-1967-1600.jpg",
+     "width": 1600,
+     "height": 1289,
+     "mime": "image/jpeg",
+     "role": "context",
+     "caption": "The actual building, not a family photo. The Galveston Bagging Factory on Winnie Street, photographed for the Historic American Buildings Survey in 1967, long after Arthur's time and when it was used to store cotton. Arthur is listed as a fireman here in 1899 to 1900. The boiler room was at the back of the block. The building has since been torn down.",
+     "credit": "Allen Stross, Historic American Buildings Survey (HABS TX-3319-1); Library of Congress",
+     "source": "https://www.loc.gov/item/tx0005/",
+     "license": "Public domain",
+     "date": "1967"
+    }
    ]
   },
   {
@@ -7587,10 +7780,20 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Called \"Ne Ne.\" She lived to 95.",
+   "bio": "Called \"Ne Ne.\" Born in Galveston County in 1879, she married Arthur Rudwick in Galveston on 13 April 1897, when she was 18 (S50, S55). Her grandfather William Outterside had been a tinsmith in Galveston (S54, S56), and her father, Edward, is buried there (S51). Her first two children, Eugene and Lurella, were born in Texas in 1898 and 1900, while Arthur worked as a fireman in Galveston (S398, S399, S392). By 1902 the family was in San Antonio, where Thomas and Edwina were born (S400, S38). She lived to 95.",
    "sources": [
     "S50",
-    "S55"
+    "S55",
+    "S38",
+    "S51",
+    "S54",
+    "S56",
+    "S392",
+    "S393",
+    "S395",
+    "S398",
+    "S399",
+    "S400"
    ]
   },
   {

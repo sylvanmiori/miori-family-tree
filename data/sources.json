@@ -3859,6 +3859,164 @@
    "urls": [
     "https://archive.org/details/classmates-yearbook-8614-1957-refugio-high-school"
    ]
+  },
+  {
+   "id": "S390",
+   "type": "publication",
+   "kind": "record",
+   "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1896-1897 (Morrison & Fourmy, with M. Strickland & Co.), from the Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries.",
+   "detail": "Printed page 262 (the Portal's page 340): \"Rudwick Arthur, fireman St. Ry powerhouse,\" that is, the street railway's power house, rooming at an address in Galveston (left out here). The next entry is a Camillo Rudwick, a clerk for a doctor; nothing in the directory connects the two men. Found 2026-12-12.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth894025/m1/340/"
+   ]
+  },
+  {
+   "id": "S391",
+   "type": "publication",
+   "kind": "record",
+   "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1898 (Morrison & Fourmy, with M. Strickland & Co.), from the Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries.",
+   "detail": "Printed page 188 (the Portal's page 237): \"Rudwick Arthur, fireman,\" with a home address in Galveston (left out here). Found 2026-12-12.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth894031/m1/237/"
+   ]
+  },
+  {
+   "id": "S392",
+   "type": "publication",
+   "kind": "record",
+   "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1899-1900 (Morrison & Fourmy, with M. Strickland & Co.), from the Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries.",
+   "detail": "Printed page 195 (the Portal's page 235): \"Rudwick Arthur, fireman Galv. bagging fcty,\" that is, the Galveston Bagging Factory, with a home address in Galveston (left out here). The same page lists Agnes Rowley and Carl Rothe as working at the bagging factory, so the mill was running then. This was the last Galveston directory before the storm of 8 September 1900. Found 2026-12-12.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/235/"
+   ]
+  },
+  {
+   "id": "S393",
+   "type": "negative search",
+   "kind": "record",
+   "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1901-1902 (Morrison & Fourmy, with M. Strickland & Co.), from the Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries. Searched for Arthur Rudwick; not listed.",
+   "detail": "Printed page 216 (the Portal's page 254): the R names run Rudnick, Rudolph, Rudy, Ruenbuhl, with no Rudwick, and no Rudwick appears on the pages before or after. This is the first directory after the 1900 storm. A missing name can mean a move, a death or simply a miss by the canvasser, so this is evidence, not proof, that the family had left Galveston. Searched 2026-12-12.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth894024/m1/254/"
+   ]
+  },
+  {
+   "id": "S394",
+   "type": "historical context",
+   "kind": "record",
+   "title": "Historic American Buildings Survey HABS TX-3319, Galveston Bagging and Cordage Factory, Winnie Street between 38th and 39th Streets, Galveston (now demolished); Library of Congress, Prints and Photographs Division.",
+   "detail": "Two photographs by Allen Stross (1967), five measured drawings (1967), and data pages prepared by John C. Garner, Jr., March 1967. The data pages say the factory was built in 1888, was the only bagging mill in Texas, and made woven jute bagging for wrapping baled cotton, enough for the whole Texas crop; the company imported its jute directly. The east room at the back of the factory \"housed the engine and steam boiler.\" The pages also say the factory closed in 1896; Galveston directories of 1899 to 1900 still list people working there (S392). The Library of Congress says there are no known restrictions on images made by the U.S. Government. Checked 2026-12-12.",
+   "urls": [
+    "https://www.loc.gov/item/tx0005/"
+   ]
+  },
+  {
+   "id": "S395",
+   "type": "negative search",
+   "kind": "record",
+   "title": "Galveston and Texas History Center, Rosenberg Library: the list of 1900 Storm victims, searched for Rudwick, Outterside, Deats and Michau. None found.",
+   "detail": "The library's alphabetical list of the storm dead (5,132 names) was compiled from printed sources and checked against the 1899 to 1900 city directory. No Rudwick, Outterside, Deats or Michau is on it. The library says more than 8,000 people died in Galveston city and county and not every victim could be identified, so the list is not complete. Searched 2026-12-12.",
+   "urls": [
+    "https://www.galvestonhistorycenter.org/archive/exhibits/storms/1900/victims/stormvic.htm",
+    "https://www.galvestonhistorycenter.org/archive/exhibits/storms/1900/victims/vicR.htm",
+    "https://www.galvestonhistorycenter.org/archive/exhibits/storms/1900/victims/vicO.htm",
+    "https://www.galvestonhistorycenter.org/archive/exhibits/storms/1900/victims/vicD.htm",
+    "https://www.galvestonhistorycenter.org/research/recorded-deaths"
+   ]
+  },
+  {
+   "id": "S396",
+   "type": "historical context",
+   "kind": "record",
+   "title": "Galveston and Texas History Center, Rosenberg Library: the map of 1900 Storm damage, and the photograph \"39 & Winnie. Wreck of the Bagging Mills\" (E. D. Aiken, September 1900, accession G-1771FF6.4-6).",
+   "detail": "Linked here, not copied: the library asks that copies of its images be requested from it. The photograph shows the bagging mill roofless and broken after the storm. Checked 2026-12-12.",
+   "urls": [
+    "https://www.galvestonhistorycenter.org/research/map-of-the-1900-storm-damage",
+    "https://www.galvestonhistorycenter.org/archive/exhibits/storms/1900/photosstorm/business/G-1771FF6.4-6.htm"
+   ]
+  },
+  {
+   "id": "S397",
+   "type": "historical context",
+   "kind": "record",
+   "title": "Album of Galveston the Day Before and the Day After the Great Storm (Galveston: W. W. Dexter and the Galveston Tribune, 1900); Library of Congress, digitized on the Internet Archive.",
+   "detail": "A book of photographs of the city before and after the storm of 8 September 1900. Page 45 shows four views of storm wreckage. The Library of Congress says it is unaware of any copyright restrictions on this item, and it was published in 1900. Checked 2026-12-12.",
+   "urls": [
+    "https://www.loc.gov/item/01029419/",
+    "https://archive.org/details/albumofgalveston00unse"
+   ]
+  },
+  {
+   "id": "S398",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 131149105, Eugene Arthur Rudwick (22 Jan 1898 Texas to 1 Jan 1955 Bexar County, Texas), Mission Burial Park South, San Antonio.",
+   "detail": "Find a Grave memorial 131149105, Eugene Arthur Rudwick, born 22 Jan 1898 in Texas, died 1 Jan 1955 in Bexar County, buried at Mission Burial Park South, San Antonio. The bio says he was the son of Arthur Rudwick and Juanita Orleana and married Dora Bormann. Family links: parents Arthur Rudwick (1869 to 1915) and Wanetta Orleana Outterside Rudwick (1879 to 1974); siblings Lurella Corie Rudwick Hay, Thomas Wallan Rudwick and Edwina Besse Rudwick Swindler. Checked 2026-12-12.",
+   "urls": [
+    "https://www.findagrave.com/memorial/131149105"
+   ]
+  },
+  {
+   "id": "S399",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 102730505, Lurella Corie Rudwick Hay (31 Jan 1900 Texas to 26 Nov 1966 San Antonio), Chapel Hill Memorial Gardens, Converse, Texas.",
+   "detail": "Find a Grave memorial 102730505, Lurella Corie Rudwick Hay, born 31 Jan 1900 in Texas, died 26 Nov 1966 in San Antonio, buried at Chapel Hill Memorial Gardens, Converse, Bexar County. \"Wife of Walter Allen Hay.\" Family links: parents Arthur Rudwick and Wanetta Orleana Outterside Rudwick; spouse Walter Allen Hay (1887 to 1966); siblings Eugene, Thomas and Edwina; children Myra Lee Hay Eubanks (1920 to 1994) and Margie Louise Hay Elmore (1921 to 1999). Checked 2026-12-12.",
+   "urls": [
+    "https://www.findagrave.com/memorial/102730505"
+   ]
+  },
+  {
+   "id": "S400",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 220602183, Thomas Wallan Rudwick (26 Jan 1902 San Antonio to 6 Nov 1984 San Antonio), Mission Burial Park South, San Antonio.",
+   "detail": "Find a Grave memorial 220602183, Thomas Wallan Rudwick, born 26 Jan 1902 in San Antonio, died 6 Nov 1984 in San Antonio, buried at Mission Burial Park South. Family links: parents Arthur Rudwick and Wanetta Orleana Outterside Rudwick; spouse Edna Mae Galle Rudwick (1909 to 1990); siblings Eugene, Lurella and Edwina. Checked 2026-12-12.",
+   "urls": [
+    "https://www.findagrave.com/memorial/220602183"
+   ]
+  },
+  {
+   "id": "S401",
+   "type": "web",
+   "kind": "secondary",
+   "title": "The Plaza Theatre, Inc. (Wharton, Texas), \"Lamplighters\" page: Betty and Sylvan Miori, 2004-2005 Lamplighters of the Year.",
+   "detail": "The tribute says Betty and Sylvan Miori were honored as the 2004-2005 Lamplighters of the Year at the third annual Lamplighter Gala, \"Broadway Comes to Wharton,\" at the Wharton County Historical Museum on November 6, and that they underwrote productions of Evita, The King and I, Nine, Disney's Beauty and the Beast, To Kill A Mockingbird, Grease and Steel Magnolias. It says Sylvan was a past member of the Wharton city council, past president of the Rotary Club and of Little League, founded TAPS (Teens are People Savers), was named a Knight of the Order of Saint Gregory, and received a Jefferson Award from the American Institute for Public Service. It says Betty volunteered as a caregiver for the Houston Hospice Care Center and that the patients gave her far more than she could give them. The page also carries a photograph of the two of them, which is not copied here because its rights are not known. Written while they were living, in the present tense. Checked 2026-12-12.",
+   "urls": [
+    "https://whartonplazatheatre.org/lamplighters/"
+   ]
+  },
+  {
+   "id": "S402",
+   "type": "record",
+   "kind": "primary",
+   "title": "Texas House of Representatives, 78th Legislature, 1st Called Session, H.R. No. 48 (by Hegar), enrolled version: congratulating Sylvan and Betty Miori on their 50th wedding anniversary; adopted 18 July 2003.",
+   "detail": "The resolution says that on 18 June 2003 Sylvan and Betty Miori marked their 50th wedding anniversary; that Sylvan married the former Betty Seward Brown at Holy Family Catholic Church in Wharton; names their two children, Marsha and Louis Edgar, and five grandchildren; and resolves that an official copy be prepared for Mr. and Mrs. Miori. The chief clerk certifies it was adopted by the House on 18 July 2003 by a non-record vote. Texas legislative text is a public record and not subject to copyright. Checked 2026-12-12.",
+   "urls": [
+    "https://capitol.texas.gov/tlodocs/781/billtext/html/HR00048F.htm",
+    "https://capitol.texas.gov/tlodocs/781/billtext/pdf/HR00048F.pdf",
+    "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=781&Bill=HR48"
+   ]
+  },
+  {
+   "id": "S403",
+   "type": "record",
+   "kind": "primary",
+   "title": "Journal of the House of Representatives of Texas, 78th Legislature, 1st Called Session, 7th Day, Friday, 18 July 2003, page 577.",
+   "detail": "Among the congratulatory resolutions: \"HR 48 (by Hegar), Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\" The list ends, \"The resolutions were adopted without objection.\" Page 577 is page 13 of the day's PDF. Checked 2026-12-12.",
+   "urls": [
+    "https://journals.house.texas.gov/hjrnl/781/pdf/day07c1final.pdf#page=13"
+   ]
+  },
+  {
+   "id": "S404",
+   "type": "news article",
+   "kind": "record",
+   "title": "Shannon Buggs, \"Victoria bank going private to avoid buyout,\" Houston Chronicle, 7 Aug 2001.",
+   "detail": "Shareholders of FVNB Corp., which owned the 134-year-old First Victoria National Bank, voted to take the company private rather than accept a takeover offer from Prosperity Bancshares; investors needed at least 2,000 shares to stay in. The article says Sylvan Miori \"increased his FVNB shares from 132 to 4,000 last week\" and quotes him: \"For sentimental reasons, I didn't want to sell out my stock.\" It says his father \"left him and his five siblings shares in the company when he died in 1975.\" His father's grave and the Social Security index give December 1973 (S5, S22). Checked 2026-12-12.",
+   "urls": [
+    "https://www.chron.com/business/article/victoria-bank-going-private-to-avoid-buyout-2030522.php"
+   ]
   }
  ]
 }

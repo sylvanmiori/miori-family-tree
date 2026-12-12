@@ -99,7 +99,7 @@
     "Sylvan Miori served in the Navy in World War II, played football at Texas A&I, coached in Wharton and ran his own business for more than 30 years. (S2)",
     "After the Navy he went to Texas A&I on a football scholarship, finished a degree in Vocational Agriculture in 1949, and moved to Wharton in 1951 to coach. He met Betty Brown there and they married in 1953. In 1959 he bought the auto parts and sporting goods store where he had worked and renamed it S.L. Miori Company. (S2, S275) The 1948 A&I yearbook shows him at right guard, wearing number 62, for a team that won 7 games, tied 1 and lost 1. (S367) The next year's yearbook shows him in the boxing ring at the \"T\" Fights, trading punches with Hoyt Reese. (S368)",
     "In 1995 he started TAPS, Teens are People Savers, a student blood drive that collected more than 26,000 pints. To make it fun, he dressed up as a vampire and told people, \"I vant your blood!\" (S2)",
-    "A news story from 1999 found him at Boling High School in a tuxedo, a cape and plastic fangs, asking students whether they were old enough to give blood. By then the program had spread across 10 Texas counties. (S277) His funeral program says he was nominated for a Jefferson Award and appeared on the CBS Evening News with Dan Rather. We have not been able to confirm that. (S275)"
+    "A news story from 1999 found him at Boling High School in a tuxedo, a cape and plastic fangs, asking students whether they were old enough to give blood. By then the program had spread across 10 Texas counties. (S277) His funeral program says he was nominated for a Jefferson Award and appeared on the CBS Evening News with Dan Rather. The Plaza Theatre's 2004 tribute also says he received a Jefferson Award (S401). We have not been able to confirm either one in the award's own lists. (S275)"
    ],
    "quote": {
     "text": "I vant your blood!",
@@ -110,7 +110,8 @@
     "S275",
     "S277",
     "S367",
-    "S368"
+    "S368",
+    "S401"
    ],
    "images": [
     {
@@ -184,6 +185,55 @@
      "license": "Family photo",
      "scope": "family",
      "date": "about 1960 to 1962"
+    }
+   ]
+  },
+  {
+   "id": "betty-sylvan-wharton",
+   "title": "Betty and Sylvan: a theater, a bank and fifty years",
+   "side": "miori",
+   "people": [
+    "sylvan",
+    "betty-brown",
+    "james-louis"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "Betty and Sylvan Miori spent their married life in Wharton, and they gave a lot of it back to the town. Sylvan served on the Wharton city council and was president of the Rotary Club and of Little League. Betty volunteered as a caregiver for the Houston Hospice Care Center, and she said her patients gave her far more than she could give them. (S401)",
+    "They were steady friends of the Plaza Theatre, Wharton's old movie house, which the town's theater group was working to restore. They helped pay for productions of Evita, The King and I, Nine, Beauty and the Beast, To Kill a Mockingbird, Grease and Steel Magnolias. For 2004 to 2005 the theater named them its Lamplighters of the Year, at its third Lamplighter Gala, held at the Wharton County Historical Museum. (S401)",
+    "In 2001 Sylvan stood up for his hometown bank. The company that owned First Victoria National Bank, then 134 years old, voted to go private rather than be bought by a bigger bank, and anyone who wanted to stay in needed at least 2,000 shares. Sylvan raised his holdings from 132 shares to 4,000. His father had left bank shares to him and his brothers and sisters. \"For sentimental reasons, I didn't want to sell out my stock,\" he told the Houston Chronicle. (S404)",
+    "On 18 June 2003 Betty and Sylvan marked 50 years of marriage. A month later, on 18 July, the Texas House of Representatives adopted House Resolution 48, filed by Representative Hegar, congratulating them on their golden anniversary. It remembers their wedding at Holy Family Catholic Church in Wharton, names their children, Marsha and Louis, counts five grandchildren, and orders an official copy made for the couple. (S402, S403)"
+   ],
+   "sources": [
+    "S401",
+    "S402",
+    "S403",
+    "S404"
+   ],
+   "images": [
+    {
+     "id": "texas-house-resolution-48-2003",
+     "src": "media/history/texas-house-resolution-48-2003-1600.jpg",
+     "width": 1245,
+     "height": 1600,
+     "caption": "House Resolution 48 of the Texas House of Representatives, congratulating Sylvan and Betty Miori on their 50th wedding anniversary. It names their children, Marsha and Louis, and their five grandchildren. The House adopted it on 18 July 2003 and ordered an official copy made for the couple.",
+     "credit": "Texas House of Representatives, 78th Legislature, 1st Called Session, H.R. No. 48 (enrolled version), Texas Legislature Online",
+     "source": "https://capitol.texas.gov/tlodocs/781/billtext/html/HR00048F.htm",
+     "license": "Public domain (state legislative record)",
+     "scope": "actual-record",
+     "date": "2003-07-18"
+    },
+    {
+     "id": "texas-house-journal-2003-07-18-p577",
+     "src": "media/history/texas-house-journal-2003-07-18-p577-1600.jpg",
+     "width": 1129,
+     "height": 1600,
+     "caption": "The Texas House Journal for Friday, 18 July 2003, page 577. Eighth in the list: \"HR 48 (by Hegar), Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\" The last line reads, \"The resolutions were adopted without objection.\"",
+     "credit": "Journal of the House of Representatives of Texas, 78th Legislature, 1st Called Session, 7th Day",
+     "source": "https://journals.house.texas.gov/hjrnl/781/pdf/day07c1final.pdf#page=13",
+     "license": "Public domain (state legislative record)",
+     "scope": "actual-record",
+     "date": "2003-07-18"
     }
    ]
   },
@@ -378,14 +428,15 @@
    ],
    "confidence": "confirmed",
    "paragraphs": [
-    "Arthur Rudwick was born in Ireland in 1869. He married Juanita Outterside in Galveston in 1897 and worked as a carpenter in San Antonio. Their daughter Edwina was Coach E.J.'s mom. (S55, S113, S49)",
+    "Arthur Rudwick was born in Ireland in 1869. He married Juanita Outterside in Galveston in 1897, while he was working there as a fireman, and later worked as a carpenter in San Antonio. Their daughter Edwina was Coach E.J.'s mom. (S55, S392, S113, S49)",
     "Arthur died in San Antonio in 1915. Juanita, whom the family called \"Ne Ne,\" lived to be 95. (S113, S50)"
    ],
    "sources": [
     "S49",
     "S50",
     "S55",
-    "S113"
+    "S113",
+    "S392"
    ],
    "images": [
     {
@@ -399,6 +450,96 @@
      "license": "Family photo",
      "scope": "family",
      "date": "about 1935 to 1938"
+    }
+   ]
+  },
+  {
+   "id": "rudwicks-galveston-storm",
+   "title": "Arthur and Juanita in Galveston, before the Great Storm",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside",
+    "eugene-rudwick",
+    "lurella-rudwick",
+    "thomas-rudwick"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "Before Arthur Rudwick was a carpenter in San Antonio, he lived in Galveston, the busy cotton port on the Texas coast. The city directory for 1896 to 1897 lists him as a fireman at the street railway's power house. A fireman in a plant like that fed and watched the fires under the steam boilers that ran the machinery. (S390)",
+    "On 13 April 1897 Arthur married Juanita Outterside in Galveston. She was 18. Her grandfather William Outterside had been a tinsmith in the city, and her father, Edward, is buried there. Their son Eugene was born in January 1898, and the 1898 directory still lists Arthur as a fireman in Galveston. (S55, S54, S51, S398, S391)",
+    "In the directory for 1899 to 1900, Arthur is a fireman at the Galveston Bagging Factory. Built in 1888, it was the only bagging mill in Texas. Its workers turned imported jute into the coarse cloth wrapped around bales of cotton, and its steam boiler and engine room sat at the back of a brick building that filled a whole city block, with three tall towers along Winnie Street. Arthur and Juanita's daughter Lurella was born in January 1900. (S392, S394, S399)",
+    "On 8 September 1900 a great hurricane struck Galveston. More than 8,000 people died in Galveston city and county. A photograph taken soon after shows the bagging mill roofless and broken. (S395, S396)",
+    "Where Arthur, Juanita, little Eugene and baby Lurella were that day is not known. None of their names is on the Rosenberg Library's list of the storm dead. Arthur is not in the next Galveston directory, for 1901 to 1902, and by January 1902 the family was living in San Antonio, where their son Thomas was born. Whether they rode out the storm on the island or had already moved away is still an open question. (S395, S393, S400)",
+    "In San Antonio Arthur worked as a carpenter, and in 1904 Edwina was born there; she grew up to be Coach E.J.'s mom. Arthur died in 1915, and Juanita lived to be 95. (S113, S38, S50)"
+   ],
+   "sources": [
+    "S38",
+    "S50",
+    "S51",
+    "S54",
+    "S55",
+    "S390",
+    "S391",
+    "S392",
+    "S393",
+    "S394",
+    "S395",
+    "S396",
+    "S397",
+    "S398",
+    "S399",
+    "S400",
+    "S113"
+   ],
+   "images": [
+    {
+     "id": "galveston-directory-1899-rudwick",
+     "src": "media/history/galveston-directory-1899-rudwick.jpg",
+     "width": 571,
+     "height": 32,
+     "caption": "Arthur's line in the Galveston city directory for 1899 to 1900: \"Rudwick Arthur, fireman Galv. bagging fcty,\" meaning a fireman at the Galveston Bagging Factory. The home address that follows on the page is left off here.",
+     "credit": "Morrison & Fourmy's General Directory of the City of Galveston, 1899 to 1900, page 195; Rosenberg Library, via The Portal to Texas History",
+     "source": "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/235/",
+     "license": "Public domain (published 1899)",
+     "scope": "actual-record",
+     "date": "1899 to 1900"
+    },
+    {
+     "id": "galveston-bagging-factory-1967",
+     "src": "media/history/galveston-bagging-factory-1967-1600.jpg",
+     "width": 1600,
+     "height": 1289,
+     "caption": "The actual building, not a family photo. The Galveston Bagging Factory on Winnie Street, photographed for the Historic American Buildings Survey in 1967, long after Arthur's time and when it was used to store cotton. Arthur is listed as a fireman here in 1899 to 1900. The boiler room was at the back of the block. The building has since been torn down.",
+     "credit": "Allen Stross, Historic American Buildings Survey (HABS TX-3319-1); Library of Congress",
+     "source": "https://www.loc.gov/item/tx0005/",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1967"
+    },
+    {
+     "id": "galveston-bagging-factory-habs-sheet",
+     "src": "media/history/galveston-bagging-factory-habs-sheet-1600.jpg",
+     "width": 1600,
+     "height": 1264,
+     "caption": "The first of five survey drawings of the Galveston Bagging Factory, made in 1967. The small map shows the factory filling a whole city block on Winnie Street, and the notes say it was built in 1888 to make jute bagging for wrapping bales of cotton.",
+     "credit": "Historic American Buildings Survey (HABS TX-3319), sheet 1 of 5, measured and drawn in 1967; Library of Congress",
+     "source": "https://www.loc.gov/item/tx0005/",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1967"
+    },
+    {
+     "id": "galveston-album-1900-storm-page45",
+     "src": "media/history/galveston-album-1900-storm-page45-1600.jpg",
+     "width": 1600,
+     "height": 1272,
+     "caption": "Background, not the Rudwicks. A page from an album of photographs published in Galveston just after the storm of 8 September 1900: the wrecked gas plant, the corner of Market and 33rd Street, the Bath Avenue school and the wharf.",
+     "credit": "W. W. Dexter and the Galveston Tribune, Album of Galveston (1900); Library of Congress, via the Internet Archive",
+     "source": "https://archive.org/details/albumofgalveston00unse",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1900"
     }
    ]
   },

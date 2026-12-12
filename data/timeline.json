@@ -415,6 +415,20 @@
    ]
   },
   {
+   "date": "1896",
+   "year": 1896,
+   "title": "Arthur Rudwick works as a fireman in Galveston",
+   "detail": "The 1896 to 1897 city directory lists him at the street railway's power house.",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S390"
+   ]
+  },
+  {
    "date": "1897-04-13",
    "year": 1897,
    "title": "Arthur Rudwick marries Juanita Outterside",
@@ -428,6 +442,22 @@
    "sources": [
     "S55",
     "S113"
+   ]
+  },
+  {
+   "date": "1899",
+   "year": 1899,
+   "title": "Arthur Rudwick is a fireman at the Galveston Bagging Factory",
+   "detail": "So says the 1899 to 1900 city directory, the last one before the storm. The mill made jute bagging for wrapping cotton bales.",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S392",
+    "S394"
    ]
   },
   {
@@ -445,6 +475,24 @@
     "S5",
     "S22",
     "S245"
+   ]
+  },
+  {
+   "date": "1900-09-08",
+   "year": 1900,
+   "title": "The Great Storm strikes Galveston",
+   "detail": "More than 8,000 people died in Galveston city and county. Arthur and Juanita had been living in Galveston with two small children; where they were that day is not known, and none of them is on the list of the dead.",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside",
+    "eugene-rudwick",
+    "lurella-rudwick"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S395",
+    "S396"
    ]
   },
   {
@@ -1163,6 +1211,20 @@
    ]
   },
   {
+   "date": "2001-08",
+   "year": 2001,
+   "title": "Sylvan keeps his stake in First Victoria National Bank",
+   "detail": "When the bank's parent company went private to avoid a takeover, he raised his shares from 132 to 4,000 so he could stay in.",
+   "side": "miori",
+   "people": [
+    "sylvan"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S404"
+   ]
+  },
+  {
    "date": "2002",
    "year": 2002,
    "title": "Nick Patterson shares the LeNoir family history at the Mitchell reunion",
@@ -1175,6 +1237,22 @@
    "confidence": "probable",
    "sources": [
     "S358"
+   ]
+  },
+  {
+   "date": "2003-07-18",
+   "year": 2003,
+   "title": "The Texas House congratulates Sylvan and Betty on 50 years of marriage",
+   "detail": "House Resolution 48 was adopted without objection, a month after their golden anniversary.",
+   "side": "miori",
+   "people": [
+    "sylvan",
+    "betty-brown"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S402",
+    "S403"
    ]
   },
   {
@@ -1205,6 +1283,21 @@
    "confidence": "probable",
    "sources": [
     "S34"
+   ]
+  },
+  {
+   "date": "2004",
+   "year": 2004,
+   "title": "Betty and Sylvan are the Plaza Theatre's Lamplighters of the Year",
+   "detail": "Wharton's Plaza Theatre honored them for 2004 to 2005 for underwriting shows and helping restore the theater.",
+   "side": "miori",
+   "people": [
+    "sylvan",
+    "betty-brown"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S401"
    ]
   },
   {
