@@ -1,0 +1,160 @@
+/* Family tree view (#/family/<person id>).
+   An hourglass centered on one person: their parents and grandparents above, brothers and sisters beside them,
+   children below, and aunts, uncles and cousins hanging under their own parents. The father's relatives fan out
+   to the left and the mother's to the right, so no line ever crosses another family.
+   Uses the helpers app.js shares on window.MFT, so it must load right after app.js. */
+(()=>{
+"use strict";
+if(!window.MFT) return;
+const {D,V,store,esc,life,toKids,portraitOf,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$}=window.MFT;
+const W=196,H=86,CG=16,SG=26,VG=60,RH=H+VG,PAD=60,MAXROW=2,DUR=420;
+const UPS=[[1,"Parents"],[2,"Grandparents"],[3,"Great-grandparents"]];
+let up=Math.min(3,Math.max(1,+store.get("ftUp",2)||2));
+
+/* ---------- layout ---------- */
+let placed;
+const newF=()=>({items:[],fams:[],couples:[]});
+function add(F,p,row){ placed.add(p.id); const it={p,row,x:0}; F.items.push(it); return it; }
+function merge(a,b){ a.items.push(...b.items); a.fams.push(...b.fams); a.couples.push(...b.couples); return a; }
+function shift(F,d){ if(d) for(const i of F.items) i.x+=d; }
+function contour(F){ const L={},R={}; for(const i of F.items){ if(!(i.row in L)||i.x<L[i.row]) L[i.row]=i.x; if(!(i.row in R)||i.x+W>R[i.row]) R[i.row]=i.x+W; } return {L,R}; }
+/* how far B must move right so that, in every row both use, it starts at least `gap` after A ends */
+function need(A,B,gap,gapAt){ const a=contour(A),b=contour(B); let d=-Infinity; for(const r in b.L) if(r in a.R) d=Math.max(d,a.R[r]+(gapAt&&gapAt.row==r?gapAt.gap:gap)-b.L[r]); return d; }
+function packAll(fs){ let acc=null; for(const f of fs){ if(!acc){ acc=f; continue; } const d=need(acc,f,SG); shift(f,d===-Infinity?0:d); merge(acc,f); } return acc||newF(); }
+
+/* a person with their spouses, and (when allowed) their descendants down to MAXROW */
+function down(p,row,allow){
+  const F=newF(); const me=add(F,p,row);
+  const unit=[me,...p.spouses.filter(s=>!placed.has(s.id)).map(s=>add(F,s,row))];
+  unit.forEach((it,i)=>it.x=i*(W+CG));
+  for(let i=1;i<unit.length;i++) F.couples.push([unit[i-1],unit[i]]);
+  if(!allow||row+1>MAXROW) return F;
+  const kids=p.children.filter(c=>!placed.has(c.id)); if(!kids.length) return F;
+  const subs=kids.map(c=>down(c,row+1,true)); const kidItems=subs.map(s=>s.items[0]);
+  const C=packAll(subs);
+  const cc=(kidItems[0].x+kidItems[kidItems.length-1].x+W)/2, uw=unit.length*W+(unit.length-1)*CG;
+  unit.forEach((it,i)=>it.x=cc-uw/2+i*(W+CG));
+  merge(F,C);
+  const groups=new Map();
+  for(const k of kidItems){ const other=k.p.father===p?k.p.mother:k.p.mother===p?k.p.father:null; const oi=other&&unit.find(u=>u.p===other); const key=oi?oi.p.id:"";
+    if(!groups.has(key)) groups.set(key,{parents:oi?[me,oi]:[me],kids:[]}); groups.get(key).kids.push(k); }
+  F.fams.push(...groups.values());
+  return F;
+}
+/* adds X's parents above X, X's brothers and sisters beside X, and (recursively) the parents' own families.
+   side "L": X is a husband, so his family goes left and X sits at its right edge; "R" is the mirror image.
+   allow=false hides collateral descendants on the inner side, where they would sit under a marriage line. */
+function block(X,r,DX,side,allow){
+  const f=X.father&&!placed.has(X.father.id)?X.father:null, m=X.mother&&!placed.has(X.mother.id)?X.mother:null;
+  if(r<=0||(!f&&!m)) return DX;
+  const xi=DX.items.find(i=>i.p===X), row=xi.row;
+  const S=newF(); const fi=f?add(S,f,row-1):null, mi=m?add(S,m,row-1):null;
+  const sibs=[...new Set([...(f?f.children:[]),...(m?m.children:[])])].filter(s=>s!==X&&!placed.has(s.id));
+  const order=side==="L"?[...sortChildrenList(sibs),X]:side==="R"?[X,...sortChildrenList(sibs)]:sortChildrenList([...sibs,X]);
+  const subs=order.map(s=>s===X?DX:down(s,row,allow));
+  const kidItems=subs.map(s=>s===DX?xi:s.items[0]);
+  const M=packAll(subs);
+  const c0=Math.min(...kidItems.map(k=>k.x)), c1=Math.max(...kidItems.map(k=>k.x))+W, cc=(c0+c1)/2;
+  const FB=fi?(()=>{ const B=newF(); B.items.push(fi); return block(f,r-1,B,"L",allow&&side!=="R"); })():null;
+  const MB=mi?(()=>{ const B=newF(); B.items.push(mi); return block(m,r-1,B,"R",allow&&side!=="L"); })():null;
+  if(FB&&MB){ shift(FB,cc-CG/2-W-fi.x); shift(MB,cc+CG/2-mi.x); }
+  else if(FB) shift(FB,cc-W/2-fi.x); else shift(MB,cc-W/2-mi.x);
+  if(FB){ const d=need(FB,M,SG); if(d>0) shift(FB,-d); merge(M,FB); }
+  if(MB){ const d=need(M,MB,SG,FB?{row:row-1,gap:CG}:null); if(d>0) shift(MB,d); merge(M,MB); }
+  if(fi&&mi) M.couples.push([fi,mi]);
+  M.fams.push({parents:[fi,mi].filter(Boolean),kids:kidItems});
+  return M;
+}
+function layout(focus){ placed=new Set(); return block(focus,up,down(focus,0,true),null,true); }
+
+/* ---------- drawing ---------- */
+let S=null; /* live view state */
+const nameOf=p=>p.name.replace(/"([^"]+)"/g,"“$1”");
+const colorOf=p=>BRCOL[p.branch]||(D.kids.includes(p)||p===D.father||p===D.mother?BRCOL.center:BRCOL.other);
+const initials=p=>(p.name.replace(/\([^)]*\)|"[^"]*"/g," ").trim().split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)&&!/^(Jr|Sr|II|III)\.?$/.test(w)).map(w=>w[0]).filter((c,i,a)=>i===0||i===a.length-1).join("")||"?").toUpperCase();
+function cardHTML(p){ const th=portraitOf(p); const rel=toKids(p), yrs=life(p);
+  return `${th?`<img class="ft-th" src="${esc(th.src)}" alt="" loading="lazy" decoding="async">`:`<span class="ft-ini" aria-hidden="true">${esc(initials(p))}</span>`}<span class="ft-txt"><span class="ft-name">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
+function makeCard(p){ const b=document.createElement("button"); b.type="button"; b.className="ft-card"+(p.confidence==="probable"||p.confidence==="unproven"?" unc":""); b.dataset.id=p.id; b.style.setProperty("--bc",colorOf(p)); b.innerHTML=cardHTML(p); b.title=[p.name,life(p),toKids(p)].filter(Boolean).join(" · "); return b; }
+
+function draw(focus,animate){
+  const F=layout(focus); const shown=new Set(F.items.map(i=>i.p.id));
+  let minX=Infinity,maxX=-Infinity,minR=Infinity,maxR=-Infinity;
+  for(const i of F.items){ minX=Math.min(minX,i.x); maxX=Math.max(maxX,i.x+W); minR=Math.min(minR,i.row); maxR=Math.max(maxR,i.row); }
+  for(const i of F.items){ i.px=i.x-minX+PAD; i.py=(i.row-minR)*RH+PAD; }
+  const bw=maxX-minX+2*PAD, bh=(maxR-minR)*RH+H+2*PAD;
+  /* direct line: the focus, their ancestors and descendants */
+  const direct=new Set([focus.id]); const upw=p=>{ for(const q of p.parents) if(!direct.has(q.id)){ direct.add(q.id); upw(q); } }; const dnw=p=>{ for(const c of p.children) if(!direct.has(c.id)){ direct.add(c.id); dnw(c); } }; upw(focus); dnw(focus);
+  /* cards: reuse by id so they glide to their new places */
+  const seen=new Set(); const frag=document.createDocumentFragment();
+  for(const it of F.items){ const p=it.p; seen.add(p.id); let el=S.cards.get(p.id); const fresh=!el;
+    if(fresh){ el=makeCard(p); S.cards.set(p.id,el); if(animate) el.classList.add("ft-new"); }
+    el.classList.remove("ft-gone"); el.style.transform=`translate(${it.px}px,${it.py}px)`;
+    el.classList.toggle("focus",p===focus); el.classList.toggle("direct",direct.has(p.id)&&p!==focus);
+    el.classList.toggle("more-up",p.parents.some(q=>!shown.has(q.id))); el.classList.toggle("more-down",p.children.some(c=>!shown.has(c.id)));
+    el.setAttribute("aria-label",p===focus?`${p.name}, in the middle. Open their page.`:`${p.name}${life(p)?", "+life(p):""}. Put them in the middle.`);
+    if(fresh) frag.appendChild(el); }
+  S.stage.appendChild(frag);
+  if(animate) requestAnimationFrame(()=>requestAnimationFrame(()=>S.stage.querySelectorAll(".ft-new").forEach(e=>e.classList.remove("ft-new"))));
+  for(const [id,el] of S.cards) if(!seen.has(id)){ S.cards.delete(id); if(animate){ el.classList.add("ft-gone"); setTimeout(()=>el.remove(),DUR); } else el.remove(); }
+  /* lines */
+  const n=v=>Math.round(v*10)/10; let dl="",dh="";
+  const seg=(hl,s)=>{ if(hl) dh+=s; else dl+=s; };
+  for(const [a0,b0] of F.couples){ const [a,b]=a0.px<b0.px?[a0,b0]:[b0,a0]; seg(direct.has(a.p.id)&&direct.has(b.p.id),`M${n(a.px+W)} ${n(a.py+H/2)}H${n(b.px)}`); }
+  for(const f of F.fams){ if(!f.kids.length) continue; const ps=[...f.parents].sort((a,b)=>a.px-b.px), py=ps[0].py, by=py+H+VG/2;
+    const kx=f.kids.map(k=>k.px+W/2), cc=(Math.min(...kx)+Math.max(...kx))/2;
+    let dx,dy; if(ps.length===2){ const aR=ps[0].px+W,bL=ps[1].px; dx=bL-aR>24?Math.min(bL-10,Math.max(aR+10,cc)):(aR+bL)/2; dy=py+H/2; } else { dx=ps[0].px+W/2; dy=py+H; }
+    const pd=ps.every(q=>direct.has(q.p.id)), lo=Math.min(dx,...kx), hi=Math.max(dx,...kx);
+    seg(false,`M${n(dx)} ${n(dy)}V${n(by)}M${n(lo)} ${n(by)}H${n(hi)}`);
+    for(const k of f.kids){ const x=k.px+W/2; seg(false,`M${n(x)} ${n(by)}V${n(k.py)}`); if(pd&&direct.has(k.p.id)) seg(true,`M${n(dx)} ${n(dy)}V${n(by)}H${n(x)}V${n(k.py)}`); } }
+  const setLines=()=>{ S.svg.setAttribute("width",bw); S.svg.setAttribute("height",bh); S.svg.style.width=bw+"px"; S.svg.style.height=bh+"px"; S.stage.style.width=bw+"px"; S.stage.style.height=bh+"px"; S.pl.setAttribute("d",dl); S.ph.setAttribute("d",dh); S.svg.classList.remove("fading"); };
+  clearTimeout(S.lineT); if(animate){ S.svg.classList.add("fading"); S.lineT=setTimeout(setLines,DUR-60); } else setLines();
+  /* the open-page link travels with the focus card */
+  const fi=F.items.find(i=>i.p===focus); S.open.href=`#/person/${encodeURIComponent(focus.id)}`; S.open.style.transform=`translate(${fi.px}px,${fi.py+H+5}px)`; S.open.innerHTML=`<span>Read ${esc(focus.nickname||focus.given||focus.name.split(" ")[0])}'s story →</span>`;
+  S.box={w:bw,h:bh}; S.focusPt={x:fi.px+W/2,y:fi.py+H/2}; S.focus=focus;
+  const cap=$("#ftCap"); if(cap) cap.textContent=`${F.items.length} relatives shown`;
+  setTitle(`${focus.name} · Family Tree`);
+}
+
+/* ---------- camera ---------- */
+const small=()=>S.view.clientWidth<640;
+function centerOn(pt,k,ms){ const vw=S.view.clientWidth, vh=S.view.clientHeight; const ty=S.box.h*k<=vh*0.94?(vh-S.box.h*k)/2:vh*(small()?0.42:0.45)-pt.y*k; const t=d3.zoomIdentity.translate(vw/2-pt.x*k,ty).scale(k);
+  const sel=d3.select(S.view); if(ms) sel.transition().duration(ms).ease(d3.easeCubicInOut).call(S.zoom.transform,t); else sel.call(S.zoom.transform,t); }
+function fitK(){ const vw=S.view.clientWidth, vh=S.view.clientHeight; return Math.min(1.1,Math.max(0.12,Math.min(vw/S.box.w,vh/S.box.h)*0.96)); }
+function fit(ms){ const k=fitK(); const vw=S.view.clientWidth, vh=S.view.clientHeight; const t=d3.zoomIdentity.translate((vw-S.box.w*k)/2,(vh-S.box.h*k)/2).scale(k); const sel=d3.select(S.view); (ms?sel.transition().duration(ms).ease(d3.easeCubicInOut):sel).call(S.zoom.transform,t); }
+function startK(){ const fk=fitK(); if(small()) return Math.max(fk,0.72); return fk>=0.68?fk:0.8; }
+
+function focusOn(p,push){ if(!p||!S) return; if(p===S.focus){ return; } const k=S.k||startK();
+  if(push) history.pushState(null,"",`#/family/${encodeURIComponent(p.id)}`);
+  draw(p,true); centerOn(S.focusPt,k,DUR); }
+
+function defaultFocus(){ return D.kids[0]||D.father||D.people[0]; }
+
+V.family=(id)=>{ setTitle("Family Tree"); if(!D.people.length) return `<h1>Family Tree</h1>${emptyState()}`;
+  const names=D.people.map(p=>`<option value="${esc(p.name)}">${esc(life(p)||"")}</option>`).join("");
+  return `<header class="page-header"><span class="eyebrow">Family Tree</span><h1>Steven and Emmalie's Family</h1><p class="lede">Aunts, uncles and cousins, all in one place. Tap anyone to bring them to the middle, and tap the person in the middle to read their story.</p></header>
+  <nav class="tree-tabs" aria-label="Tree views"><a href="#/tree">Fan Chart</a><a href="#/family" class="on" aria-current="page">Family Tree</a></nav>
+  <div class="ft-bar">
+    <div class="seg ft-gen" role="group" aria-label="Generations shown above">${UPS.map(([n,l])=>`<button type="button" data-up="${n}" class="${n===up?"on":""}" aria-pressed="${n===up}">${l}</button>`).join("")}</div>
+    <input class="ft-find" id="ftFind" type="search" list="ftNames" placeholder="Find a relative" aria-label="Find a relative and put them in the middle" autocomplete="off"><datalist id="ftNames">${names}</datalist>
+  </div>
+  <div class="ft-view" id="ftView" aria-label="Family tree"><div class="seg ft-ctrl" role="group" aria-label="View"><button type="button" id="ftHome" title="Back to Steven and Emmalie's children">Our Family</button><button type="button" id="ftFit" title="Show the whole tree">Fit</button><button type="button" id="ftOut" aria-label="Zoom out">−</button><button type="button" id="ftIn" aria-label="Zoom in">+</button></div><div class="ft-stage" id="ftStage"><svg class="ft-lines" aria-hidden="true"><path class="l"/><path class="hl"/></svg><a class="ft-open" id="ftOpen" href="#/people"></a></div><div class="ft-cap" id="ftCap" aria-live="polite"></div><div class="ft-hint">Drag or scroll to move · pinch to zoom</div></div>
+  <div class="legend ft-legend">${["miori","swindler","patterson","thomas"].map(b=>`<span class="chip"><i class="dot-${b}"></i>${BR[b]} line</span>`).join("")}<span class="chip"><i class="ft-key-gold"></i>Gold lines: straight up and down the family</span><span class="chip"><i class="ft-key-dash"></i>Dashed edge: probable or unproven</span><span class="chip"><i class="ft-key-more"></i>Small tab: more relatives that way</span></div>`; };
+
+V.familyAfter=(id)=>{ const view=$("#ftView"); if(!view) return;
+  const stage=$("#ftStage"), svg=stage.querySelector("svg");
+  S={view,stage,svg,pl:svg.querySelector(".l"),ph:svg.querySelector(".hl"),open:$("#ftOpen"),cards:new Map(),k:null};
+  const zoom=d3.zoom().scaleExtent([0.12,2.2]).filter(e=>(e.type==="wheel"?e.ctrlKey:!e.ctrlKey)&&!e.button&&!(e.target.closest&&e.target.closest(".ft-ctrl"))).on("zoom",e=>{ const t=e.transform; S.k=t.k; stage.style.transform=`translate(${t.x}px,${t.y}px) scale(${t.k})`; });
+  S.zoom=zoom; d3.select(view).call(zoom).on("dblclick.zoom",null);
+  /* two-finger scroll moves around the tree; pinch (which browsers report as ctrl + wheel) zooms */
+  view.addEventListener("wheel",e=>{ if(e.ctrlKey) return; e.preventDefault(); const m=e.deltaMode===1?16:e.deltaMode===2?view.clientHeight:1; d3.select(view).call(zoom.translateBy,-e.deltaX*m/S.k,-e.deltaY*m/S.k); },{passive:false});
+  stage.addEventListener("click",e=>{ const c=e.target.closest(".ft-card"); if(!c) return; const p=D.byId.get(c.dataset.id); if(!p) return; if(p===S.focus) location.hash=`#/person/${encodeURIComponent(p.id)}`; else focusOn(p,true); });
+  $$("[data-up]").forEach(b=>b.onclick=()=>{ up=+b.dataset.up; store.set("ftUp",up); $$("[data-up]").forEach(x=>{ const on=+x.dataset.up===up; x.classList.toggle("on",on); x.setAttribute("aria-pressed",on); }); const k=S.k; draw(S.focus,true); centerOn(S.focusPt,k,DUR); });
+  $("#ftHome").onclick=()=>{ const p=defaultFocus(); if(p===S.focus) centerOn(S.focusPt,startK(),DUR); else focusOn(p,true); };
+  $("#ftFit").onclick=()=>fit(450);
+  $("#ftIn").onclick=()=>d3.select(view).transition().duration(250).call(zoom.scaleBy,1.3);
+  $("#ftOut").onclick=()=>d3.select(view).transition().duration(250).call(zoom.scaleBy,1/1.3);
+  const find=$("#ftFind"); const go=()=>{ const v=find.value.trim().toLowerCase(); if(!v) return; const p=D.people.find(x=>x.name.toLowerCase()===v)||D.people.find(x=>x.name.toLowerCase().includes(v)); if(p){ focusOn(p,true); find.value=""; find.blur(); } };
+  find.addEventListener("change",go); find.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); go(); } });
+  const p=(id&&D.byId.get(decodeURIComponent(id)))||defaultFocus();
+  draw(p,false); centerOn(S.focusPt,startK(),0); };
+})();

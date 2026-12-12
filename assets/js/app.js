@@ -679,6 +679,7 @@ let fanMode=store.get("fanMode","branch");
 let fanFocusBranch="";
 V.tree=()=>{ setTitle("Steven and Emmalie's family"); if(!D.slots.size) return `<h1>Steven and Emmalie's family</h1>${emptyState()}`;
  return `<header class="page-header"><span class="eyebrow">Ancestral Pedigree</span><h1>Steven and Emmalie's Family</h1><p class="lede">Centered on Steven and Emmalie's four children, each outward ring steps back one generation. Select any ancestor to read their biography, click a family line below to spotlight a quarter, or zoom in to inspect outer generations.</p></header>
+ <nav class="tree-tabs" aria-label="Tree views"><a href="#/tree" class="on" aria-current="page">Fan Chart</a><a href="#/family">Family Tree</a></nav>
  <div class="legend">${["miori","swindler","patterson","thomas"].map(b=>`<button type="button" class="chip${fanFocusBranch===b?" on":""}" data-fan-branch="${b}" aria-pressed="${fanFocusBranch===b?"true":"false"}"><i class="dot-${b}"></i>${BR[b]} line</button>`).join("")}<span class="chip">Translucent = probable or unproven</span><span class="chip">? = not yet identified</span></div>
  <div class="tree-wrap"><div class="tree-tools"><div class="seg" role="group" aria-label="Color by"><button type="button" data-mode="branch">By Family Line</button><button type="button" data-mode="confidence">By Certainty</button></div><div class="seg" role="group" aria-label="Zoom controls"><button type="button" id="fanZoomOut" aria-label="Zoom out">−</button><button type="button" id="fanZoomIn" aria-label="Zoom in">+</button><button type="button" id="fanReset">Reset View</button></div></div><svg id="fan" role="img" aria-label="Fan chart of ancestors"></svg></div>
  ${D.people.some(portraitOf)?`<section class="section tree-portraits"><div class="section-head"><div><span class="eyebrow">Archival Likenesses</span><h2>Relatives with Portraits</h2></div><a class="link-arrow" href="#/album">Open Full Album →</a></div><p class="muted">Portrait photographs linked to relatives on the tree. The fan chart itself remains typographic so every name stays legible.</p><div class="people-grid">${D.people.filter(portraitOf).map(pcard).join("")}</div></section>`:""}
@@ -1140,6 +1141,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   </section>
 
   <div class="person-actions">
+    <a class="btn ghost" href="#/family/${encodeURIComponent(p.id)}">See ${esc(p.nickname||p.given||p.name.split(" ")[0])} in the Family Tree →</a>
     <a class="btn ghost" href="#/related?a=${encodeURIComponent(p.id)}">Trace Kinship with Another Relative →</a>
     <button type="button" class="btn ghost" data-print-page>Print Monograph</button>
   </div>`; };
@@ -1374,7 +1376,7 @@ function route(){
   const h=location.hash.replace(/^#\/?/,"");
   const [path,query]=h.split("?");
   const [view,arg]=path.split("/");
-  const name=({"":"home",tree:"tree",people:"people",person:"person",album:"album",timeline:"timeline",map:"map",stories:"stories",related:"related",play:"play",sources:"sources"})[view]||"home";
+  const name=({"":"home",tree:"tree",people:"people",person:"person",album:"album",timeline:"timeline",map:"map",stories:"stories",related:"related",play:"play",sources:"sources",family:"family"})[view]||"home";
   if(typeof closePhotoLb==="function") closePhotoLb();
   closeSearch();
   closeNav();
@@ -1382,7 +1384,7 @@ function route(){
   const main=$("#main");
   main.innerHTML=V[name](a);
   $("#tip").hidden=true;
-  $$(".nav a").forEach(x=>x.classList.toggle("active",view!==""&&x.getAttribute("href")==="#/"+(view==="person"?"people":view)));
+  $$(".nav a").forEach(x=>x.classList.toggle("active",view!==""&&x.getAttribute("href")==="#/"+(view==="person"?"people":view==="family"?"tree":view)));
   if(!(name==="sources"&&arg)) window.scrollTo({top:0,left:0,behavior:"instant"});
   const after=V[name+"After"];
   if(after) try{ after(a); }catch(e){ console.warn(e); }
@@ -1505,5 +1507,7 @@ window.addEventListener("hashchange",route);
 })();
 // The contact address is put together here so it is not written out in the page source for scrapers.
 $$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
+/* shared with assets/js/family.js, which adds the #/family view */
+window.MFT={D,V,store,esc,life,toKids,portraitOf,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family archive."); });
 })();

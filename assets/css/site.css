@@ -3342,3 +3342,364 @@ blockquote.quote cite {
     break-inside: avoid;
   }
 }
+
+/* ==========================================================================
+   Family Tree (#/family) and the Fan Chart / Family Tree tabs
+   ========================================================================== */
+.tree-tabs {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.tree-tabs a {
+  padding: 0.6rem 1rem;
+  font: 500 0.78rem/1.2 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.tree-tabs a:hover {
+  color: var(--text);
+}
+
+.tree-tabs a.on {
+  color: var(--gold2);
+  border-bottom-color: var(--gold);
+}
+
+.ft-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ft-find {
+  flex: 1 1 12rem;
+  min-width: 0;
+  max-width: 22rem;
+  background: var(--bg-elev);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  padding: 0.5rem 0.75rem;
+  font: 400 0.9rem/1.2 var(--sans);
+}
+
+.ft-find:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.ft-view {
+  position: relative;
+  height: min(78dvh, 880px);
+  min-height: 420px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #1a1712 0%, #0e0d0b 75%);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  isolation: isolate;
+}
+
+.ft-view:active {
+  cursor: grabbing;
+}
+
+.ft-stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+
+.ft-lines {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+  transition: opacity 0.16s ease;
+}
+
+.ft-lines.fading {
+  opacity: 0;
+}
+
+.ft-lines path {
+  fill: none;
+  stroke-linejoin: round;
+}
+
+.ft-lines .l {
+  stroke: rgba(232, 220, 198, 0.3);
+  stroke-width: 1.5;
+}
+
+.ft-lines .hl {
+  stroke: var(--gold);
+  stroke-width: 2.4;
+  opacity: 0.9;
+}
+
+.ft-card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 196px;
+  height: 86px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 8px 12px;
+  margin: 0;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--bc, var(--gold));
+  border-radius: var(--r);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 0.42s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease, background-color 0.15s ease, box-shadow 0.2s ease;
+}
+
+.ft-card:hover {
+  background: var(--card2);
+}
+
+.ft-card:focus-visible {
+  outline: 2px solid var(--gold2);
+  outline-offset: 3px;
+}
+
+.ft-card.unc {
+  border-style: dashed dashed dashed solid;
+}
+
+.ft-card.direct {
+  background: #1d1914;
+}
+
+.ft-card.focus {
+  background: #262017;
+  box-shadow: 0 0 0 2px var(--gold), 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+.ft-card.ft-new,
+.ft-card.ft-gone {
+  opacity: 0;
+}
+
+.ft-card.ft-gone {
+  pointer-events: none;
+}
+
+.ft-th,
+.ft-ini {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+.ft-th {
+  object-fit: cover;
+  background: #2a251e;
+}
+
+.ft-ini {
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--bc, var(--gold)) 22%, #1a1712);
+  color: var(--text-soft);
+  font: 600 0.95rem/1 var(--display);
+  letter-spacing: 0.04em;
+}
+
+.ft-txt {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ft-name {
+  font: 600 13.5px/1.22 var(--sans);
+  color: var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ft-yrs {
+  font: 400 12.5px/1.2 var(--serif);
+  color: var(--text-soft);
+}
+
+.ft-rel {
+  font: 500 10.5px/1.25 var(--sans);
+  color: var(--gold2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* small tabs that say "there is more family this way" */
+.ft-card.more-up::before,
+.ft-card.more-down::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 22px;
+  height: 6px;
+  margin-left: -11px;
+  background: var(--bc, var(--gold));
+  opacity: 0.75;
+}
+
+.ft-card.more-up::before {
+  top: -7px;
+  border-radius: 3px 3px 0 0;
+}
+
+.ft-card.more-down::after {
+  bottom: -7px;
+  border-radius: 0 0 3px 3px;
+}
+
+.ft-open {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 196px;
+  display: flex;
+  justify-content: center;
+  font: 500 11.5px/1.2 var(--sans);
+  letter-spacing: 0.04em;
+  color: var(--gold2);
+  text-decoration: none;
+  transition: transform 0.42s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.ft-open span {
+  background: #0e0d0b;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.ft-open:hover span {
+  border-color: var(--gold);
+}
+
+.ft-ctrl {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  z-index: 2;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.ft-hint {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.6rem;
+  font: 400 0.72rem/1 var(--sans);
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.ft-cap {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.6rem;
+  font: 400 0.72rem/1 var(--sans);
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.ft-legend {
+  margin-top: 0.75rem;
+}
+
+.ft-legend i.ft-key-gold {
+  background: var(--gold);
+  height: 3px;
+  width: 14px;
+  border-radius: 0;
+}
+
+.ft-legend i.ft-key-dash {
+  background: none;
+  border: 1px dashed var(--text-soft);
+  border-radius: 0;
+}
+
+.ft-legend i.ft-key-more {
+  background: var(--gold);
+  height: 5px;
+  width: 14px;
+  border-radius: 2px 2px 0 0;
+}
+
+@media (max-width: 640px) {
+  .ft-view {
+    height: 70dvh;
+    min-height: 380px;
+  }
+
+  .ft-gen {
+    width: 100%;
+  }
+
+  .ft-gen button {
+    flex: 1 1 auto;
+    padding: 0.45rem 0.3rem;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.8rem;
+  }
+
+  .ft-ctrl button {
+    padding: 0.4rem 0.6rem;
+  }
+
+  .ft-cap {
+    display: none;
+  }
+
+  .ft-find {
+    flex-basis: 100%;
+    max-width: none;
+    order: -1;
+  }
+
+  .tree-tabs a {
+    padding: 0.55rem 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ft-card,
+  .ft-open {
+    transition: opacity 0.2s ease;
+  }
+}

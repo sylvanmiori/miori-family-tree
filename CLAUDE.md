@@ -6,7 +6,7 @@ Read this file first, then the files in `docs/`. You are assumed to have no earl
 
 A static, data-driven family history website for Steven Miori's family, hosted on GitHub Pages from the `main` branch (root folder, `.nojekyll`). It was first published at `https://sylvanmiori.github.io/miori-family-tree/` and is moving to the custom domain `miorifamily.com`. There is no framework, no bundler and no package.json. The site is plain HTML, CSS and vanilla JavaScript that reads `data/*.json` in the browser.
 
-- Main app: `index.html`, `assets/js/app.js`, `assets/css/site.css`, `assets/js/places.js`. Routes use the URL hash: `#/tree`, `#/people`, `#/person/<id>`, `#/album`, `#/stories/<id>`, `#/timeline`, `#/map`, `#/related`, `#/play`, `#/sources/<id>`.
+- Main app: `index.html`, `assets/js/app.js`, `assets/js/family.js` (the family tree view, which uses helpers app.js shares on `window.MFT`), `assets/css/site.css`, `assets/js/places.js`. Routes use the URL hash: `#/tree` (fan chart), `#/family/<id>` (family tree with cousins), `#/people`, `#/person/<id>`, `#/album`, `#/stories/<id>`, `#/timeline`, `#/map`, `#/related`, `#/play`, `#/sources/<id>`.
 - Exhibit: `michele-1903/` ("Michele Miori: The Journey to America, 1903"), its own page with its own `data/`, `images/`, `manifest/`, `video/`.
 - Data: `data/people.json`, `stories.json`, `timeline.json`, `sources.json`, `places.json`, plus small `facts.json`, `site.json` and `overrides.json`.
 - Tools: `tools/sanitize.py` (privacy rules and image checks), `tools/check_data.py` (id, link and image integrity; blocks the commit on failure), `tools/stamp.py` (cache-busting), `tools/sync.sh`, `tools/overrides.json`. Person-specific privacy rules live in a private config outside the repo (see `docs/privacy.md`).
@@ -50,6 +50,7 @@ Run `python3 tools/stamp.py` (cache-busting and `version.json`), then the QA che
 
 ## Quirks worth knowing
 
+- The family tree (`#/family`) is drawn from `fatherId`, `motherId` and `spouseIds` only, like everything else. The father's relatives go left and the mother's go right; on the inner side of a marriage, aunts and uncles are shown without their children so no line crosses another family. Tapping someone re-centers on them.
 - Relationship labels on the site are computed in `app.js` from the parent links (`fatherId`, `motherId`) and `spouseIds`, anchored on Steven or Emmalie. The `relationToKids` field in the data is only a fallback and is almost never shown.
 - An id that does not resolve (a typo in a story's `people`, a timeline event's `people`, or a `fatherId`) is dropped silently by the browser code. Only `spouseIds` is checked by the build. Check ids yourself.
 - `birth.note` and `death.note` are stored but not displayed. To make a conflict visible, say it in `bio` or `notes`.
