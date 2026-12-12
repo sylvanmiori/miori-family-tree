@@ -990,7 +990,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
@@ -1288,7 +1288,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
@@ -1542,7 +1542,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
@@ -1629,7 +1629,7 @@
    }
   },
   {
-   "knownAs": "Nikki",
+   "knownAs": "Nicky",
    "living": true,
    "birth": null,
    "death": null,
@@ -1649,13 +1649,27 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "hartman-crabtree-graduation",
+     "src": "media/people/hartman-crabtree-graduation-1600.jpg",
+     "width": 904,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Marsha's children on the day Nicky graduated, with Susie's son. Back row, left to right: CJ Hartman, Nicky Hartman in her cap and gown, and Susie Hartman. In front: Sean Crabtree (left) and Job, Susie's oldest son.",
+     "credit": "Family photograph",
+     "source": "S366",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
     }
    ],
    "avatar": {
@@ -1665,13 +1679,14 @@
     "size": 269
    },
    "id": "nikki-hartman",
-   "name": "Nicole \"Nikki\" Hartman",
+   "name": "Katherine Nicole \"Nicky\" Hartman",
    "sex": "F",
    "relationToKids": "first cousin once removed",
-   "bio": "Nikki is the second child of Marsha (Swindler) Crabtree and Chuck Hartman, a granddaughter of E.J. and Marilyn Swindler, and sister of Susie and CJ.",
+   "bio": "Nicky is the second child of Marsha (Swindler) Crabtree and Chuck Hartman, a granddaughter of E.J. and Marilyn Swindler, and sister of Susie and CJ.",
    "sources": [
     "S254",
-    "S256"
+    "S256",
+    "S366"
    ],
    "siblingOrder": 2
   },
@@ -1704,13 +1719,27 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "hartman-crabtree-graduation",
+     "src": "media/people/hartman-crabtree-graduation-1600.jpg",
+     "width": 904,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Marsha's children on the day Nicky graduated, with Susie's son. Back row, left to right: CJ Hartman, Nicky Hartman in her cap and gown, and Susie Hartman. In front: Sean Crabtree (left) and Job, Susie's oldest son.",
+     "credit": "Family photograph",
+     "source": "S366",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
     }
    ],
    "avatar": {
@@ -1727,7 +1756,8 @@
    "sources": [
     "S254",
     "S256",
-    "S257"
+    "S257",
+    "S366"
    ],
    "siblingOrder": 1
   },
@@ -1752,13 +1782,27 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
      "dateConfidence": "family-provided",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "hartman-crabtree-graduation",
+     "src": "media/people/hartman-crabtree-graduation-1600.jpg",
+     "width": 904,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Marsha's children on the day Nicky graduated, with Susie's son. Back row, left to right: CJ Hartman, Nicky Hartman in her cap and gown, and Susie Hartman. In front: Sean Crabtree (left) and Job, Susie's oldest son.",
+     "credit": "Family photograph",
+     "source": "S366",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
     }
    ],
    "avatar": {
@@ -1771,10 +1815,11 @@
    "name": "CJ Hartman",
    "sex": "M",
    "relationToKids": "first cousin once removed",
-   "bio": "CJ is the youngest child of Marsha (Swindler) Crabtree and Chuck Hartman, a grandson of E.J. and Marilyn Swindler, and brother of Susie and Nikki.",
+   "bio": "CJ is the youngest child of Marsha (Swindler) Crabtree and Chuck Hartman, a grandson of E.J. and Marilyn Swindler, and brother of Susie and Nicky.",
    "sources": [
     "S254",
-    "S256"
+    "S256",
+    "S366"
    ],
    "siblingOrder": 3
   },
@@ -1796,10 +1841,33 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Sean is the son of Marsha (Swindler) Crabtree and Lance Crabtree, a grandson of E.J. and Marilyn Swindler, and a half-brother of Susie, Nikki and CJ.",
+   "bio": "Sean is the son of Marsha (Swindler) Crabtree and Lance Crabtree, a grandson of E.J. and Marilyn Swindler, and a half-brother of Susie, Nicky and CJ.",
    "sources": [
-    "S365"
-   ]
+    "S365",
+    "S366"
+   ],
+   "photos": [
+    {
+     "id": "hartman-crabtree-graduation",
+     "src": "media/people/hartman-crabtree-graduation-1600.jpg",
+     "width": 904,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Marsha's children on the day Nicky graduated, with Susie's son. Back row, left to right: CJ Hartman, Nicky Hartman in her cap and gown, and Susie Hartman. In front: Sean Crabtree (left) and Job, Susie's oldest son.",
+     "credit": "Family photograph",
+     "source": "S366",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    }
+   ],
+   "avatar": {
+    "photo": "hartman-crabtree-graduation",
+    "x": 233,
+    "y": 776,
+    "size": 118
+   }
   },
   {
    "knownAs": null,
@@ -1822,7 +1890,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
@@ -1867,7 +1935,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
@@ -3201,7 +3269,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Marsha is the daughter of E.J. and Marilyn Swindler, and Michelle's sister. She and Chuck Hartman are the parents of Susie, Nikki and CJ. She later married Lance Crabtree, and they have a son, Sean.",
+   "bio": "Marsha is the daughter of E.J. and Marilyn Swindler, and Michelle's sister. She and Chuck Hartman are the parents of Susie, Nicky and CJ. She later married Lance Crabtree, and they have a son, Sean.",
    "sources": [
     "S34",
     "S35",
@@ -3273,7 +3341,7 @@
    "relationToKids": "great-uncle (by marriage)",
    "side": "swindler",
    "line": "hartman",
-   "bio": "Chuck Hartman is the father of Susie, Nikki and CJ, whose mother is Marsha (Swindler) Crabtree.",
+   "bio": "Chuck Hartman is the father of Susie, Nicky and CJ, whose mother is Marsha (Swindler) Crabtree.",
    "sources": [
     "S256"
    ],
@@ -3745,8 +3813,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
-   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277).",
+   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
+   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). The 1948 yearbook lists him with the Class of '50 (S367); his obituary says he finished his degree in 1949 (S2).",
    "sources": [
     "S2",
     "S4",
@@ -3757,10 +3825,56 @@
     "S277",
     "S309",
     "S313",
-    "S331"
+    "S331",
+    "S367"
    ],
    "siblingOrder": 5,
    "photos": [
+    {
+     "id": "sylvan-miori-class-portrait-1948",
+     "src": "media/people/sylvan-miori-class-portrait-1948-422.jpg",
+     "width": 310,
+     "height": 422,
+     "mime": "image/jpeg",
+     "caption": "Sylvan Miori's class portrait in the 1948 El Rancho, the Texas A&I yearbook, which lists him with the Class of '50, from Victoria.",
+     "credit": "El Rancho 1948, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S367",
+     "role": "portrait",
+     "date": "1947 to 1948",
+     "dateConfidence": "probable",
+     "dateNote": "From the yearbook for the 1947 to 1948 school year.",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "sylvan-miori-football-1948",
+     "src": "media/people/sylvan-miori-football-1948-1244.jpg",
+     "width": 585,
+     "height": 1244,
+     "mime": "image/jpeg",
+     "caption": "Sylvan Miori, right guard, number 62, on the Texas A&I football team, from the 1948 El Rancho yearbook. That team won 7 games, tied 1 and lost 1, which the yearbook called the best season in the school's football history.",
+     "credit": "El Rancho 1948, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S367",
+     "role": "college",
+     "date": "1947",
+     "dateConfidence": "probable",
+     "dateNote": "Printed in the 1948 yearbook, which covers the 1947 football season.",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "aggie-club-1948",
+     "src": "media/people/aggie-club-1948-1600.jpg",
+     "width": 1600,
+     "height": 1285,
+     "mime": "image/jpeg",
+     "caption": "The Aggie Club, for agricultural education students at Texas A&I, in the 1948 El Rancho yearbook. The yearbook's caption lists Sylvan Miori fifth from the left in the second row.",
+     "credit": "El Rancho 1948, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S367",
+     "role": "college",
+     "date": "1947 to 1948",
+     "dateConfidence": "probable",
+     "dateNote": "From the yearbook for the 1947 to 1948 school year.",
+     "added": "2026-12-12"
+    },
     {
      "id": "james-miori-family-studio-portrait",
      "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
@@ -3806,13 +3920,7 @@
      "date": "about 2009 to 2010",
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
     }
-   ],
-   "avatar": {
-    "photo": "sylvan-and-louis-miori",
-    "x": 0,
-    "y": 290,
-    "size": 734
-   }
+   ]
   },
   {
    "id": "genevieve-miori-hall",
@@ -4187,7 +4295,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
@@ -4355,7 +4463,7 @@
      "width": 1137,
      "height": 1600,
      "mime": "image/jpeg",
-     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Nicole 'Nikki' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
+     "caption": "E.J. and Marilyn with their grandchildren, about 1994 or 1995. Back row, left to right: E.J., Marilyn, and Ryan Swindler. Michael Miori is the small boy in front of E.J. Katherine Nicole 'Nicky' Hartman is on the far left, middle row. Front row: Susan Hartman (front left), Steven Miori (center left), Jennifer Miori (behind, center right), CJ Hartman (small boy, front center right), and Lindsey Swindler (front right).",
      "credit": "Family photograph",
      "source": "S254",
      "date": "about 1994 or 1995",
