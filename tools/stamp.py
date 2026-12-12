@@ -7,6 +7,7 @@
   builtAt only changes when build changes.
 - Embeds the build in index.html as <meta name="site-build" content="..."> (index.html is not part of the build hash).
 - Fails if either page still references a local file without ?v=.
+- First runs tools/thumbs.py (small portrait copies in media/thumbs/; skipped without Pillow).
 """
 import hashlib, json, os, re, sys, datetime
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -88,4 +89,11 @@ def main():
         sys.exit("unstamped local asset references: " + "; ".join(bad))
     print("stamp: build", build, "assets", len(set(assets)))
 
-main()
+if __name__ == "__main__":
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import thumbs  # small portrait copies for avatars; optional, never fails the stamp
+    try:
+        thumbs.main()
+    except Exception as e:
+        print("thumbs: skipped,", e)
+    main()

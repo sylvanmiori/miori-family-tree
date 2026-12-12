@@ -110,7 +110,32 @@
     "S275",
     "S277"
    ],
-   "images": []
+   "images": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "caption": "Sylvan as a boy, in front at left, in a studio portrait of the James Miori family. About 1938 to 1941, judging by his age.",
+     "credit": "Family photograph",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1938 to 1941"
+    },
+    {
+     "id": "sylvan-and-louis-miori",
+     "src": "media/people/sylvan-and-louis-miori-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "caption": "Sylvan Miori with his young son Louis, Steven's father. About 1960 to 1962, judging by Louis's age.",
+     "credit": "Family photograph",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1960 to 1962"
+    }
+   ]
   },
   {
    "id": "coach-ej",

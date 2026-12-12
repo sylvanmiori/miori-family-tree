@@ -29,7 +29,7 @@ The same file may be listed on more than one person. Publish the JPEG once. The 
 
 - Person pages: a responsive gallery with caption, credit, and date confidence. Tap or click to open a lightbox (arrows and Esc on desktop, swipe on a phone).
 - Family Album (`#/album`): every photo once, with filters by person and by decade, and links to everyone in the picture.
-- Person cards (Everyone) and the tree page portrait list: a small thumbnail only when `role` is `portrait`.
+- Person cards (Everyone), the tree page portrait list and the Family Tree cards: a small thumbnail only when `role` is `portrait`. The thumbnail loads a 240 px copy from `media/thumbs/` (same file name as the original), made by `tools/thumbs.py`, which `tools/stamp.py` runs. If the copy is missing the card falls back to the full photo, so nothing breaks; it is only slower.
 
 
 ## Sibling order

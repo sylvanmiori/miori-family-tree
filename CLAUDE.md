@@ -9,7 +9,7 @@ A static, data-driven family history website for Steven Miori's family, hosted o
 - Main app: `index.html`, `assets/js/app.js`, `assets/js/family.js` (the family tree view, which uses helpers app.js shares on `window.MFT`), `assets/css/site.css`, `assets/js/places.js`. Routes use the URL hash: `#/tree` (fan chart), `#/family/<id>` (family tree with cousins), `#/people`, `#/person/<id>`, `#/album`, `#/stories/<id>`, `#/timeline`, `#/map`, `#/related`, `#/play`, `#/sources/<id>`.
 - Exhibit: `michele-1903/` ("Michele Miori: The Journey to America, 1903"), its own page with its own `data/`, `images/`, `manifest/`, `video/`.
 - Data: `data/people.json`, `stories.json`, `timeline.json`, `sources.json`, `places.json`, plus small `facts.json`, `site.json` and `overrides.json`.
-- Tools: `tools/sanitize.py` (privacy rules and image checks), `tools/check_data.py` (id, link and image integrity; blocks the commit on failure), `tools/stamp.py` (cache-busting), `tools/sync.sh`, `tools/overrides.json`. Person-specific privacy rules live in a private config outside the repo (see `docs/privacy.md`).
+- Tools: `tools/sanitize.py` (privacy rules and image checks), `tools/check_data.py` (id, link and image integrity; blocks the commit on failure), `tools/stamp.py` (cache-busting; it also runs `tools/thumbs.py`, which makes the small avatar copies in `media/thumbs/`), `tools/sync.sh`, `tools/overrides.json`. Person-specific privacy rules live in a private config outside the repo (see `docs/privacy.md`).
 - Third-party scripts load from CDNs (d3, Leaflet, marked, DOMPurify) and fonts from Google Fonts. Do not add a build step.
 
 ## Who it is for

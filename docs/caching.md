@@ -6,6 +6,7 @@ GitHub Pages serves everything with `Cache-Control: max-age=600`. To make deploy
 - Rewrites local asset references in `index.html` and `michele-1903/index.html` to `?v=<first 10 hex of sha256 of the file content>` (site.css, places.js, app.js; michele style.css, exhibit.js and its icon). An unchanged file keeps its URL and stays cached. Commit SHAs are not used (a commit cannot reference itself).
 - Stamps `fetch("assets/land-110m.geojson?v=<hash>")` in app.js before hashing app.js, so the map outline stays cacheable.
 - People photos and media/history images are not stamped: their URLs come straight from data JSON, and the filenames are treated as immutable (a changed image gets a new filename).
+- Before stamping it runs `tools/thumbs.py`, which writes 240 px copies of `role: "portrait"` photos to `media/thumbs/` under the original file name (so they are just as cacheable) and removes copies nobody uses. Without Pillow it prints a note and skips; the cards then load the full photo.
 - Writes `version.json` `{build, builtAt}`. `build` = sha256 over all stamped assets plus `data/*.json` and `michele-1903/data/*.json`; `builtAt` (UTC) changes only when `build` changes.
 - Embeds the same build in `index.html` as `<meta name="site-build" content="...">` (index.html is not part of the hash).
 - Idempotent: running it twice changes nothing. It exits non-zero if either page still references a local file without `?v=`.

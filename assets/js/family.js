@@ -6,7 +6,7 @@
 (()=>{
 "use strict";
 if(!window.MFT) return;
-const {D,V,store,esc,life,toKids,portraitOf,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$}=window.MFT;
+const {D,V,store,esc,life,toKids,portraitOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$}=window.MFT;
 const W=196,H=86,CG=16,SG=26,VG=60,RH=H+VG,PAD=60,MAXROW=2,DUR=420;
 const UPS=[[1,"Parents"],[2,"Grandparents"],[3,"Great-grandparents"]];
 let up=Math.min(3,Math.max(1,+store.get("ftUp",2)||2));
@@ -97,7 +97,7 @@ const nameOf=p=>p.name.replace(/"([^"]+)"/g,"“$1”");
 const colorOf=p=>BRCOL[p.branch]||(D.kids.includes(p)||p===D.father||p===D.mother?BRCOL.center:BRCOL.other);
 const initials=p=>(p.name.replace(/\([^)]*\)|"[^"]*"/g," ").trim().split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)&&!/^(Jr|Sr|II|III)\.?$/.test(w)).map(w=>w[0]).filter((c,i,a)=>i===0||i===a.length-1).join("")||"?").toUpperCase();
 function cardHTML(p){ const th=portraitOf(p); const rel=toKids(p), yrs=life(p);
-  return `${th?`<img class="ft-th" src="${esc(th.src)}" alt="" loading="lazy" decoding="async">`:`<span class="ft-ini" aria-hidden="true">${esc(initials(p))}</span>`}<span class="ft-txt"><span class="ft-name">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
+  return `${th?`<img class="ft-th" ${thumbAttrs(th)} alt="" loading="lazy" decoding="async">`:`<span class="ft-ini" aria-hidden="true">${esc(initials(p))}</span>`}<span class="ft-txt"><span class="ft-name">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
 function makeCard(p){ const b=document.createElement("button"); b.type="button"; b.className="ft-card"+(p.confidence==="probable"||p.confidence==="unproven"?" unc":""); b.dataset.id=p.id; b.style.setProperty("--bc",colorOf(p)); b.innerHTML=cardHTML(p); b.title=[p.name,life(p),toKids(p)].filter(Boolean).join(" · "); return b; }
 
 function draw(focus,animate){

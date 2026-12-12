@@ -2711,7 +2711,7 @@ blockquote.quote cite {
 
 .src {
   display: grid;
-  grid-template-columns: 5rem 1fr;
+  grid-template-columns: 5rem minmax(0, 1fr);
   gap: 1rem;
   padding: 1rem 0;
   border-bottom: 1px solid var(--line-subtle);
@@ -2732,6 +2732,11 @@ blockquote.quote cite {
   color: var(--gold);
 }
 
+.src-body {
+  min-width: 0;
+  overflow-wrap: anywhere; /* long archive URLs wrap instead of running off a phone screen */
+}
+
 .src-body b {
   font: 500 1.05rem/1.4 var(--serif);
   color: var(--text);
@@ -2743,7 +2748,7 @@ blockquote.quote cite {
 
 @media (max-width: 560px) {
   .src {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.2rem;
   }
 }

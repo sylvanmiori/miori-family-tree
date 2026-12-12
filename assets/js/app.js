@@ -10,9 +10,9 @@ const BR={miori:"Miori",swindler:"Swindler",patterson:"Patterson",thomas:"Thomas
 const BRCOL={miori:"#6eb39b",swindler:"#d8955b",patterson:"#7ba3cc",thomas:"#b392c8",other:"#928a7c",center:"#d4af72"};
 const BRORIGIN={
   miori:"Alpine parishes of Mori, Trentino to Victoria and the Texas coastal plain.",
-  swindler:"Pointe Coupee Parish, Louisiana, County Antrim, Galveston, and Texas.",
-  patterson:"County Antrim, New England, German settlements, and the hills of Alabama.",
-  thomas:"Bibb and Tuscaloosa Counties, Alabama, and historic Mississippi."
+  swindler:"Pointe Coupee Parish, Louisiana, Ireland, Galveston, and San Antonio.",
+  patterson:"Suffolk and New England, Germany, the Tennessee mountains, and the hills of Alabama.",
+  thomas:"Bibb and Tuscaloosa Counties, Alabama, with older roots in Mississippi and North Carolina."
 };
 const KIDS=["gibson","pearson","jamesyn","ellisyn"];
 const MONTHS=["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
@@ -217,8 +217,9 @@ function buildEvents(){
 
 /* ---------- relationships ---------- */
 function ancestorsOf(p){ const m=new Map([[p.id,{d:0,path:[p]}]]); const q=[p]; while(q.length){ const x=q.shift(); const cur=m.get(x.id); for(const y of x.parents){ if(!m.has(y.id)){ m.set(y.id,{d:cur.d+1,path:[...cur.path,y]}); q.push(y);} } } return m; }
-const greats=n=>n<=0?"":"great-".repeat(n);
 const ord=n=>{ const s=["th","st","nd","rd"], v=n%100; return n+(s[(v-20)%10]||s[v]||s[0]); };
+/* up to three greats are spelled out; past that the usual genealogy form reads better: "4th great-grandfather" = great-great-great-great-grandfather */
+const greats=n=>n<=0?"":n<=3?"great-".repeat(n):`${ord(n)} great-`;
 const g3=(sex,m,f,n)=>sex==="M"?m:sex==="F"?f:n;
 function relName(da,db,a){ const s=a.sex;
   if(da===0&&db===0) return "the same person";
@@ -331,8 +332,10 @@ function toKids(p){
 
 /* ---------- search ---------- */
 let SI=[];
+/* search text: lowercase, no accents, no periods or quotes, so "ej" finds E.J. and "jose" finds José */
+const snorm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[."'\u2018\u2019\u201c\u201d]/g,"");
 function buildSearch(){ SI=[];
-  for(const p of D.people) SI.push({label:p.name,sub:life(p)||toKids(p)||"Relative",href:`#/person/${encodeURIComponent(p.id)}`,t:[p.name,p.nickname,p.maiden,p.birth.place,p.death.place,p.occupation,text(p.notes)].join(" ").toLowerCase()});
+  for(const p of D.people) SI.push({person:1,label:p.name,sub:life(p)||toKids(p)||"Relative",href:`#/person/${encodeURIComponent(p.id)}`,t:[p.name,p.nickname,p.maiden,p.birth.place,p.death.place,p.occupation,text(p.notes)].join(" ").toLowerCase()});
   for(const ph of (D.album||[])) SI.push({label:ph.caption||ph.id||"Photograph",sub:"Family Album",href:"#/album",t:[ph.caption,ph.credit,(ph.people||[]).map(x=>x.name).join(" "),ph.date].join(" ").toLowerCase()});
   for(const s of D.stories) SI.push({label:s.title,sub:"Story",href:`#/stories/${encodeURIComponent(s.id)}`,t:[s.title,s.summary,text(s.body)].join(" ").toLowerCase()});
   for(const s of D.sources) SI.push({label:s.title,sub:"Source "+s.id,href:`#/sources/${encodeURIComponent(s.id)}`,t:[s.id,s.title,s.repo,text(s.notes)].join(" ").toLowerCase()});
@@ -343,8 +346,11 @@ function buildSearch(){ SI=[];
 let _searchReturn=null;
 function openSearch(){ _searchReturn=document.activeElement; const s=$("#search"); s.hidden=false; const i=$("#searchInput"); i.value=""; renderSearch(""); i.focus(); }
 function closeSearch(){ const s=$("#search"); if(s.hidden) return; s.hidden=true; if(_searchReturn&&typeof _searchReturn.focus==="function") try{ _searchReturn.focus(); }catch(e){} _searchReturn=null; }
-function renderSearch(q){ q=q.trim().toLowerCase(); const box=$("#searchResults");
-  const res=q?SI.map(x=>({x,s:x.label.toLowerCase().startsWith(q)?3:x.label.toLowerCase().includes(q)?2:q.split(/\s+/).every(w=>x.t.includes(w))?1:0})).filter(r=>r.s).sort((a,b)=>b.s-a.s).slice(0,30).map(r=>r.x):SI.slice(0,8);
+function renderSearch(q){ q=snorm(q.trim()); const box=$("#searchResults");
+  if(SI.length&&SI[0].l===undefined) for(const x of SI){ x.l=snorm(x.label); x.t=snorm(x.t); }
+  const words=q.split(/\s+/).filter(Boolean);
+  const score=x=>{ const s=x.l.startsWith(q)?3:x.l.includes(q)?2:words.every(w=>x.t.includes(w))?1:0; return s&&x.person?s+1.5:s; }; /* people rank above photos and sources that match as well */
+  const res=q?SI.map(x=>({x,s:score(x)})).filter(r=>r.s).sort((a,b)=>b.s-a.s).slice(0,30).map(r=>r.x):SI.slice(0,8);
   box.innerHTML=res.length?res.map((r,i)=>`<a href="${r.href}" role="option" class="${i===0?"sel":""}"><span>${esc(r.label)}</span><small>${esc(r.sub)}</small></a>`).join(""):`<p class="muted small" style="padding:.85rem .5rem;margin:0">Nothing found for "${esc(q)}".</p>`;
 }
 
@@ -476,8 +482,11 @@ V.home=()=>{
     : kidsNames().map(esc).join('<span class="home-kids-sep" aria-hidden="true">·</span>');
 
   const directory=[
-    ["#/tree","Ancestral Fan Chart","Twelve generations radiating outward from Steven and Emmalie's children."],
+    ["#/tree","Ancestral Fan Chart",`${maxGen()||"Many"} generations radiating outward from Steven and Emmalie's children.`],
+    ["#/family","Family Tree","Parents, children, aunts, uncles and cousins around anyone you tap."],
     ["#/people","Directory of Relatives","Search and filter every recorded person by family line, birth year, or certainty."],
+    ["#/album","Family Album","Every family photograph, with who is in it and when it was taken."],
+    ["#/stories","Family Stories","Short true stories about the people in the tree, each tied to its records."],
     ["#/timeline","Family Chronology","Centuries of births, marriages, crossings, and milestones arranged in sequence."],
     ["#/map","Atlas of Places","Every town, parish, and county named in the records, with migration arcs."],
     ["#/related","Kinship Calculator","Select any two relatives to trace their blood or marriage connection."],
@@ -489,7 +498,7 @@ V.home=()=>{
     <div class="home-hero-copy">
       <span class="eyebrow">Four Lines, One Family Archive</span>
       <h1>${esc(D.site.title||"Steven Miori's Family Tree")}</h1>
-      <p class="lede">${esc(D.site.tagline||"From the mountains of Trentino to the Texas coast, from County Antrim to the pine woods of Alabama. This is where we come from.")}</p>
+      <p class="lede">${esc(D.site.tagline||"From the mountains of Trentino to the Texas coast, from England and Ireland to the pine woods of Alabama. This is where we come from.")}</p>
       <div class="home-dedication">
         <span class="home-dedication-label">Centered on Steven &amp; Emmalie's children</span>
         <span class="home-kids-links">${kidsMarkup}</span>
@@ -529,7 +538,7 @@ V.home=()=>{
     </div>
     <figure class="exhibit-plate">
       <img data-exhibit-img alt="Archival photograph of the steamship SS La Bretagne" loading="lazy" decoding="async">
-      <figcaption>SS La Bretagne · Compagnie Generale Transatlantique</figcaption>
+      <figcaption>SS La Bretagne · Compagnie Générale Transatlantique</figcaption>
     </figure>
   </a>
 
@@ -804,8 +813,10 @@ V.people=(q)=>{ setTitle("Directory of Relatives"); const params=new URLSearchPa
  <p class="directory-count" id="pcount"></p>
  <div class="people-grid" id="plist"></div>`; };
 const portraitOf=p=>(p.photos||[]).find(ph=>ph.role==="portrait"&&String(ph.role)!=="context")||null;
+/* small avatar copy made by tools/thumbs.py; falls back to the full photo if the copy is missing */
+const thumbAttrs=ph=>`src="${esc(String(ph.src).replace(/^media\/people\//,"media/thumbs/"))}" data-full="${esc(ph.src)}" onerror="this.onerror=null;this.src=this.dataset.full"`;
 const pcard=p=>{ const th=portraitOf(p); const rel=toKids(p); const dim=(th&&th.width&&th.height)?` width="${th.width}" height="${th.height}"`:"";
-  return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<span class="pcard-th-wrap"><img class="pcard-th" src="${esc(th.src)}" alt=""${dim} loading="lazy" decoding="async"></span>`:""}<div class="pcard-body"><div class="pcard-head"><b>${esc(p.name)}</b> ${badge(p.confidence)}</div>${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div></div></a>`; };
+  return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<span class="pcard-th-wrap"><img class="pcard-th" ${thumbAttrs(th)} alt=""${dim} loading="lazy" decoding="async"></span>`:""}<div class="pcard-body"><div class="pcard-head"><b>${esc(p.name)}</b> ${badge(p.confidence)}</div>${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div></div></a>`; };
 V.peopleAfter=()=>{ const f=()=>{ const q=$("#pf").value.toLowerCase(), b=$("#pb").value, c=$("#pc").value, s=$("#ps").value;
   const l=D.people.filter(p=>(!b||p.branch===b)&&(!c||p.confidence===c)&&(!q||[p.name,p.birth.place,p.death.place,p.nickname,p.maiden].join(" ").toLowerCase().includes(q)));
   l.sort(s==="name"?(a,b)=>a.surname.localeCompare(b.surname)||a.name.localeCompare(b.name):s==="birth"?(a,b)=>(a.birth.year||9999)-(b.birth.year||9999):(a,b)=>(genFromKids(a)??(D.kids.includes(a)?0:99))-(genFromKids(b)??(D.kids.includes(b)?0:99))||(D.slotOf.get(a.id)||1e9)-(D.slotOf.get(b.id)||1e9));
@@ -822,13 +833,10 @@ function photoDateLine(ph){
   let d=(ph.date||"").trim();
   const conf=ph.dateConfidence||"";
   if(!d) return "";
-  if(/^\d{4}-\d{2}-\d{2}/.test(d)) d=fdate(d)||d;
-  if(conf==="inference"){
-    if(!/^about\b/i.test(d)) d="about "+d;
-    return `<span class="photo-est">Estimate: ${esc(d)}</span>`;
-  }
-  if(conf==="derived") return `<span class="photo-est">Derived: ${esc(d)}</span>`;
-  if(conf==="probable") return `<span class="photo-est">Probable: ${esc(d)}</span>`;
+  if(/^\d{4}-\d{2}(-\d{2})?$/.test(d)) d=fdate(d)||d;
+  /* plain words for readers: an estimate says "about", a likely date says "probably"; a date worked out from a camera stamp or a birth date is shown as is, and its note explains it */
+  if(conf==="inference") return `<span class="photo-est">${esc(/^(about|between|before|after|probably)\b/i.test(d)?d:"about "+d)}</span>`;
+  if(conf==="probable") return `<span class="photo-est">${esc(/^(about|probably)\b/i.test(d)?d:"probably "+d)}</span>`;
   return `<span class="photo-date">${esc(d)}</span>`;
 }
 function photoNoteHTML(note){
@@ -1508,6 +1516,6 @@ window.addEventListener("hashchange",route);
 // The contact address is put together here so it is not written out in the page source for scrapers.
 $$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
 /* shared with assets/js/family.js, which adds the #/family view */
-window.MFT={D,V,store,esc,life,toKids,portraitOf,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
+window.MFT={D,V,store,esc,life,toKids,portraitOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family archive."); });
 })();
