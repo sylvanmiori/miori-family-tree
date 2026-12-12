@@ -432,7 +432,7 @@ function pickHomePhotos(){
   if(!album.length) return {hero:null,strip:[]};
   const findPh=pat=>album.find(ph=>pat.test(ph.id+" "+ph.src));
   const hero=findPh(/ej-marilyn-car/)||findPh(/ej-family-078/)||album[0];
-  const stripPats=[/edgar-swindler-sr/,/genevieve-lee-miori/,/louis-baptizes-steven/,/patterson-extended-family/];
+  const stripPats=[/sylvan-boxing-1949/,/edgar-swindler-sr/,/genevieve-lee-miori/,/patterson-extended-family/];
   const strip=[];
   for(const pat of stripPats){
     const hit=findPh(pat);

@@ -97,7 +97,7 @@
    "confidence": "confirmed",
    "paragraphs": [
     "Sylvan Miori served in the Navy in World War II, played football at Texas A&I, coached in Wharton and ran his own business for more than 30 years. (S2)",
-    "After the Navy he went to Texas A&I on a football scholarship, finished a degree in Vocational Agriculture in 1949, and moved to Wharton in 1951 to coach. He met Betty Brown there and they married in 1953. In 1959 he bought the auto parts and sporting goods store where he had worked and renamed it S.L. Miori Company. (S2, S275) The 1948 A&I yearbook shows him at right guard, wearing number 62, for a team that won 7 games, tied 1 and lost 1. (S367)",
+    "After the Navy he went to Texas A&I on a football scholarship, finished a degree in Vocational Agriculture in 1949, and moved to Wharton in 1951 to coach. He met Betty Brown there and they married in 1953. In 1959 he bought the auto parts and sporting goods store where he had worked and renamed it S.L. Miori Company. (S2, S275) The 1948 A&I yearbook shows him at right guard, wearing number 62, for a team that won 7 games, tied 1 and lost 1. (S367) The next year's yearbook shows him in the boxing ring at the \"T\" Fights, trading punches with Hoyt Reese. (S368)",
     "In 1995 he started TAPS, Teens are People Savers, a student blood drive that collected more than 26,000 pints. To make it fun, he dressed up as a vampire and told people, \"I vant your blood!\" (S2)",
     "A news story from 1999 found him at Boling High School in a tuxedo, a cape and plastic fangs, asking students whether they were old enough to give blood. By then the program had spread across 10 Texas counties. (S277) His funeral program says he was nominated for a Jefferson Award and appeared on the CBS Evening News with Dan Rather. We have not been able to confirm that. (S275)"
    ],
@@ -109,9 +109,22 @@
     "S2",
     "S275",
     "S277",
-    "S367"
+    "S367",
+    "S368"
    ],
    "images": [
+    {
+     "id": "sylvan-boxing-1949",
+     "src": "media/people/sylvan-boxing-1949-1215.jpg",
+     "width": 958,
+     "height": 1215,
+     "caption": "Sylvan Miori in the ring at the Texas A&I \"T\" Fights, from the 1949 El Rancho yearbook. The caption reads, \"'Dis is serious business,' says Sylvan Miori to pain-in-the-face Hoyt Reese.\" It does not say which boxer is which. The fight program on the facing page gives the decision to Reese.",
+     "credit": "El Rancho 1949, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": null,
+     "license": "Public domain",
+     "scope": "family",
+     "date": "1948 to 1949"
+    },
     {
      "id": "james-miori-family-studio-portrait",
      "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
@@ -173,13 +186,40 @@
    "confidence": "probable",
    "paragraphs": [
     "E.J. Swindler was a star football player in San Antonio. He went to college on a football scholarship and was named to the 1951 All-Texas College Defensive Team. In 1952 he married Marilyn Dulin, whom everyone called Honey. (S34, S35)",
+    "His college was Southwest Texas State Teachers College in San Marcos. Its yearbooks show him at fullback for the Bobcats, running track, singing tenor in the Baptist Student Union choir and named to Who's Who, and list him as a senior in art in 1952. Marilyn was there too: in 1951 to 1952 she was the BSU's devotional vice president, the same year E.J. sang in its choir. (S369, S370)",
     "E.J. coached football and track and taught art at Boling, El Campo, Clear Creek and Clear Lake high schools. The Clear Lake track meet was renamed for him, and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. He helped build churches for Navajo communities and loved singing a funny old song called \"Your Feet's Too Big.\" (S34)"
    ],
    "sources": [
     "S34",
-    "S35"
+    "S35",
+    "S369",
+    "S370"
    ],
    "images": [
+    {
+     "id": "ej-swindler-fullback-1951",
+     "src": "media/people/ej-swindler-fullback-1951-882.jpg",
+     "width": 527,
+     "height": 882,
+     "caption": "E.J. Swindler, fullback, on the \"1951 Bobcats\" page of the 1952 Pedagog.",
+     "credit": "The 1952 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": null,
+     "license": "Public domain",
+     "scope": "family",
+     "date": "1951"
+    },
+    {
+     "id": "marilyn-dulin-class-portrait-1952",
+     "src": "media/people/marilyn-dulin-class-portrait-1952-611.jpg",
+     "width": 442,
+     "height": 611,
+     "caption": "Marilyn Dulin, of San Antonio, in the 1952 Pedagog, the yearbook of Southwest Texas State Teachers College in San Marcos. The same portrait appears on the page for the Baptist Student Union's executive council, where she was devotional vice president.",
+     "credit": "The 1952 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": null,
+     "license": "Public domain",
+     "scope": "family",
+     "date": "1951 to 1952"
+    },
     {
      "id": "ej-marilyn-wedding-1200",
      "src": "media/people/ej-marilyn-wedding-1200.jpg",

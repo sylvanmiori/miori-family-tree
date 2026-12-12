@@ -1644,6 +1644,21 @@
    "parentLinkConfidence": "confirmed",
    "photos": [
     {
+     "id": "hartman-family-selfie",
+     "src": "media/people/hartman-family-selfie-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Susie Hartman (left) and her sister Nicky (top) with their father, Chuck Hartman.",
+     "credit": "Family photograph",
+     "source": "S372",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12",
+     "dateNote": "Undated. Taken before Susie died in January 2025."
+    },
+    {
      "id": "ej-marilyn-grandchildren-c1994",
      "src": "media/people/ej-marilyn-grandchildren-c1994-1600.jpg",
      "width": 1137,
@@ -1673,10 +1688,10 @@
     }
    ],
    "avatar": {
-    "photo": "ej-marilyn-grandchildren-c1994",
-    "x": 20,
-    "y": 670,
-    "size": 269
+    "photo": "hartman-family-selfie",
+    "x": 275,
+    "y": 113,
+    "size": 490
    },
    "id": "nikki-hartman",
    "name": "Katherine Nicole \"Nicky\" Hartman",
@@ -1686,7 +1701,8 @@
    "sources": [
     "S254",
     "S256",
-    "S366"
+    "S366",
+    "S372"
    ],
    "siblingOrder": 2
   },
@@ -1714,6 +1730,21 @@
    "notes": "Deceased. Dates from the Allen Dave notice, identity confirmed by Steven [S256, S257]. The published notice does not name family members or a place of birth or death, and does not give a cause of death.",
    "photos": [
     {
+     "id": "hartman-family-selfie",
+     "src": "media/people/hartman-family-selfie-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Susie Hartman (left) and her sister Nicky (top) with their father, Chuck Hartman.",
+     "credit": "Family photograph",
+     "source": "S372",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12",
+     "dateNote": "Undated. Taken before Susie died in January 2025."
+    },
+    {
      "id": "ej-marilyn-grandchildren-c1994",
      "src": "media/people/ej-marilyn-grandchildren-c1994-1600.jpg",
      "width": 1137,
@@ -1743,23 +1774,63 @@
     }
    ],
    "avatar": {
-    "photo": "ej-marilyn-grandchildren-c1994",
-    "x": 206,
-    "y": 970,
-    "size": 269
+    "photo": "hartman-family-selfie",
+    "x": 3,
+    "y": 657,
+    "size": 541
    },
    "id": "susan-hartman",
    "name": "Susan Renee \"Susie\" Hartman",
    "sex": "F",
    "relationToKids": "first cousin once removed",
-   "bio": "Susie, the oldest child of Marsha (Swindler) Crabtree and Chuck Hartman. Granddaughter of E.J. and Marilyn. She died in 2025.",
+   "bio": "Susie, the oldest child of Marsha (Swindler) Crabtree and Chuck Hartman. Granddaughter of E.J. and Marilyn. She died in 2025. Her oldest son is Job.",
    "sources": [
     "S254",
     "S256",
     "S257",
-    "S366"
+    "S366",
+    "S372"
    ],
    "siblingOrder": 1
+  },
+  {
+   "id": "job-son-of-susie",
+   "name": "Job",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": "susan-hartman",
+   "generation": 1,
+   "ahnentafel": null,
+   "relationToKids": "second cousin",
+   "side": "swindler",
+   "line": "hartman",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Job is Susie Hartman's oldest son, and a grandson of Marsha (Swindler) Crabtree and Chuck Hartman.",
+   "sources": [
+    "S366"
+   ],
+   "photos": [
+    {
+     "id": "hartman-crabtree-graduation",
+     "src": "media/people/hartman-crabtree-graduation-1600.jpg",
+     "width": 904,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Marsha's children on the day Nicky graduated, with Susie's son. Back row, left to right: CJ Hartman, Nicky Hartman in her cap and gown, and Susie Hartman. In front: Sean Crabtree (left) and Job, Susie's oldest son.",
+     "credit": "Family photograph",
+     "source": "S366",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    }
+   ]
   },
   {
    "knownAs": null,
@@ -3331,7 +3402,23 @@
    "generation": 3,
    "ahnentafel": null,
    "siblingOrder": null,
-   "photos": null,
+   "photos": [
+    {
+     "id": "hartman-family-selfie",
+     "src": "media/people/hartman-family-selfie-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Susie Hartman (left) and her sister Nicky (top) with their father, Chuck Hartman.",
+     "credit": "Family photograph",
+     "source": "S372",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12",
+     "dateNote": "Undated. Taken before Susie died in January 2025."
+    }
+   ],
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
@@ -3343,11 +3430,18 @@
    "line": "hartman",
    "bio": "Chuck Hartman is the father of Susie, Nicky and CJ, whose mother is Marsha (Swindler) Crabtree.",
    "sources": [
-    "S256"
+    "S256",
+    "S372"
    ],
    "spouseIds": [
     "marsha-crabtree"
-   ]
+   ],
+   "avatar": {
+    "photo": "hartman-family-selfie",
+    "x": 510,
+    "y": 433,
+    "size": 690
+   }
   },
   {
    "knownAs": "Lance",
@@ -3813,8 +3907,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
-   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). The 1948 yearbook lists him with the Class of '50 (S367); his obituary says he finished his degree in 1949 (S2).",
+   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) The 1949 yearbook lists him among the seniors, studying agricultural education, and shows him boxing Hoyt Reese in the \"T\" Fights, the bouts through which A&I athletes earned membership in the \"T\" Association; Reese won the decision. (S368) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
+   "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). The 1948 yearbook lists him with the Class of '50 (S367), but the 1949 yearbook lists him among the seniors (S368), which fits his obituary's 1949 degree (S2).",
    "sources": [
     "S2",
     "S4",
@@ -3826,10 +3920,41 @@
     "S309",
     "S313",
     "S331",
-    "S367"
+    "S367",
+    "S368"
    ],
    "siblingOrder": 5,
    "photos": [
+    {
+     "id": "sylvan-boxing-1949",
+     "src": "media/people/sylvan-boxing-1949-1215.jpg",
+     "width": 958,
+     "height": 1215,
+     "mime": "image/jpeg",
+     "caption": "Sylvan Miori in the ring at the Texas A&I \"T\" Fights, from the 1949 El Rancho yearbook. The caption reads, \"'Dis is serious business,' says Sylvan Miori to pain-in-the-face Hoyt Reese.\" It does not say which boxer is which. The fight program on the facing page gives the decision to Reese.",
+     "credit": "El Rancho 1949, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S368",
+     "role": "college",
+     "date": "1948 to 1949",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1948 to 1949 school year."
+    },
+    {
+     "id": "sylvan-senior-portrait-1949",
+     "src": "media/people/sylvan-senior-portrait-1949-443.jpg",
+     "width": 341,
+     "height": 443,
+     "mime": "image/jpeg",
+     "caption": "Sylvan Miori's senior portrait in the 1949 El Rancho, the Texas A&I yearbook: Sylvan L. Miori, of Victoria, Agricultural Education, with the Aggie Club, the FFA and the \"T\" Association.",
+     "credit": "El Rancho 1949, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S368",
+     "role": "portrait",
+     "date": "1948 to 1949",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1948 to 1949 school year."
+    },
     {
      "id": "sylvan-miori-class-portrait-1948",
      "src": "media/people/sylvan-miori-class-portrait-1948-422.jpg",
@@ -3839,7 +3964,7 @@
      "caption": "Sylvan Miori's class portrait in the 1948 El Rancho, the Texas A&I yearbook, which lists him with the Class of '50, from Victoria.",
      "credit": "El Rancho 1948, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
      "source": "S367",
-     "role": "portrait",
+     "role": "college",
      "date": "1947 to 1948",
      "dateConfidence": "probable",
      "dateNote": "From the yearbook for the 1947 to 1948 school year.",
@@ -3861,6 +3986,21 @@
      "added": "2026-12-12"
     },
     {
+     "id": "sylvan-football-guard-1949",
+     "src": "media/people/sylvan-football-guard-1949-592.jpg",
+     "width": 592,
+     "height": 534,
+     "mime": "image/jpeg",
+     "caption": "\"Sylvan Miori, G\": Sylvan at guard for the Texas A&I football team, from the 1949 El Rancho yearbook.",
+     "credit": "El Rancho 1949, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S368",
+     "role": "college",
+     "date": "1948",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "Printed in the 1949 yearbook, which covers the 1948 football season."
+    },
+    {
      "id": "aggie-club-1948",
      "src": "media/people/aggie-club-1948-1600.jpg",
      "width": 1600,
@@ -3874,6 +4014,21 @@
      "dateConfidence": "probable",
      "dateNote": "From the yearbook for the 1947 to 1948 school year.",
      "added": "2026-12-12"
+    },
+    {
+     "id": "ffa-chapter-1949",
+     "src": "media/people/ffa-chapter-1949-1600.jpg",
+     "width": 1600,
+     "height": 1164,
+     "mime": "image/jpeg",
+     "caption": "The Collegiate Chapter of the Future Farmers of America at Texas A&I, from the 1949 El Rancho yearbook. The caption names the four men seated in front as Schwarz, Miori, Andrews and McCurry, so Sylvan is probably second from the left on the couch.",
+     "credit": "El Rancho 1949, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S368",
+     "role": "college",
+     "date": "1948 to 1949",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1948 to 1949 school year."
     },
     {
      "id": "james-miori-family-studio-portrait",
@@ -4018,8 +4173,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 and attended Southwest Texas Teachers College in San Marcos. She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
-   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), and Find a Grave says Wharton County (S11), probably where she grew up.",
+   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos, where the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369) She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
+   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), and Find a Grave says Wharton County (S11), probably where she grew up. Boling High School's Class of 1947 list gives her full name as Betty Seward Brown (S371), and her college yearbook calls her Betty S. Brown (S369).",
    "sources": [
     "S11",
     "S2",
@@ -4032,9 +4187,26 @@
     "S315",
     "S327",
     "S328",
-    "S331"
+    "S331",
+    "S369",
+    "S371"
    ],
    "photos": [
+    {
+     "id": "betty-brown-senior-portrait-1951",
+     "src": "media/people/betty-brown-senior-portrait-1951-801.jpg",
+     "width": 559,
+     "height": 801,
+     "mime": "image/jpeg",
+     "caption": "Betty Brown's senior portrait in the 1951 Pedagog, the yearbook of Southwest Texas State Teachers College in San Marcos: Betty S. Brown, of Newgulf, Business Administration. She was on the Pedagog staff that year, so she helped make the book her portrait appears in.",
+     "credit": "The 1951 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S369",
+     "role": "portrait",
+     "date": "1950 to 1951",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1950 to 1951 school year."
+    },
     {
      "mime": "image/jpeg",
      "credit": "Family photograph",
@@ -4125,7 +4297,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big.\" His grandchildren called him Poppa.",
+   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370) He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big.\" His grandchildren called him Poppa.",
    "notes": "His grandchildren called him Poppa (family-provided, S254).",
    "sources": [
     "S34",
@@ -4139,7 +4311,9 @@
     "S252",
     "S253",
     "S254",
-    "S267"
+    "S267",
+    "S369",
+    "S370"
    ],
    "photos": [
     {
@@ -4186,6 +4360,51 @@
      "dateNote": "young soldier, likely late 1940s to early 1950s (inference).",
      "role": "military",
      "added": "2026-12-04"
+    },
+    {
+     "id": "ej-swindler-back-1950",
+     "src": "media/people/ej-swindler-back-1950-733.jpg",
+     "width": 435,
+     "height": 733,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler in his number 20 jersey, labeled \"Back,\" in the 1951 Pedagog. The page says he and Joe Farris scored the Bobcats' touchdowns in a 21 to 14 homecoming loss to Stephen F. Austin.",
+     "credit": "The 1951 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S369",
+     "role": "college",
+     "date": "1950",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1950 football season, printed in the 1951 yearbook."
+    },
+    {
+     "id": "ej-swindler-fullback-1951",
+     "src": "media/people/ej-swindler-fullback-1951-882.jpg",
+     "width": 527,
+     "height": 882,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler, fullback, on the \"1951 Bobcats\" page of the 1952 Pedagog.",
+     "credit": "The 1952 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S370",
+     "role": "college",
+     "date": "1951",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1951 football season, printed in the 1952 yearbook."
+    },
+    {
+     "id": "ej-swindler-senior-portrait-1952",
+     "src": "media/people/ej-swindler-senior-portrait-1952-759.jpg",
+     "width": 533,
+     "height": 759,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler's senior portrait in the 1952 Pedagog, the yearbook of Southwest Texas State Teachers College in San Marcos: E. J. Swindler, of San Antonio, B.S. in art, with the T Association, track, football and Who's Who.",
+     "credit": "The 1952 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S370",
+     "role": "college",
+     "date": "1951 to 1952",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1951 to 1952 school year."
     },
     {
      "id": "ej-marilyn-wedding",
@@ -4372,7 +4591,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Her grandchildren called her Honey. A teacher and school counselor who taught ladies' Sunday School for more than 40 years. Married E.J. Swindler in San Antonio in 1952. Buried at Oakwood Cemetery, Huntsville.",
+   "bio": "Her grandchildren called her Honey. A teacher and school counselor who taught ladies' Sunday School for more than 40 years. At Southwest Texas State Teachers College in San Marcos she was devotional vice president of the Baptist Student Union in 1951 to 1952, the same year E.J. sang tenor in the BSU choir. (S369, S370) Married E.J. Swindler in San Antonio in 1952. Buried at Oakwood Cemetery, Huntsville.",
    "sources": [
     "S34",
     "S35",
@@ -4381,9 +4600,26 @@
     "S106",
     "S248",
     "S249",
-    "S254"
+    "S254",
+    "S369",
+    "S370"
    ],
    "photos": [
+    {
+     "id": "marilyn-dulin-class-portrait-1952",
+     "src": "media/people/marilyn-dulin-class-portrait-1952-611.jpg",
+     "width": 442,
+     "height": 611,
+     "mime": "image/jpeg",
+     "caption": "Marilyn Dulin, of San Antonio, in the 1952 Pedagog, the yearbook of Southwest Texas State Teachers College in San Marcos. The same portrait appears on the page for the Baptist Student Union's executive council, where she was devotional vice president.",
+     "credit": "The 1952 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S370",
+     "role": "portrait",
+     "date": "1951 to 1952",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1951 to 1952 school year."
+    },
     {
      "id": "ej-marilyn-wedding",
      "src": "media/people/ej-marilyn-wedding-1200.jpg",
