@@ -50,7 +50,7 @@ Run `python3 tools/stamp.py` (cache-busting and `version.json`), then the QA che
 
 ## Quirks worth knowing
 
-- The family tree (`#/family`) is drawn from `fatherId`, `motherId` and `spouseIds` only, like everything else. The father's relatives go left and the mother's go right; on the inner side of a marriage, aunts and uncles are shown without their children so no line crosses another family. Tapping someone re-centers on them.
+- The family tree (`#/family`) is drawn from `fatherId`, `motherId` and `spouseIds` only, like everything else. The father's relatives go left and the mother's go right; aunts, uncles and cousins appear on the outer sides only (the inner side of each marriage shows just the direct parents, with a tab saying there is more), and each pair of direct parents is pulled together above their own child, so the direct line reads as a straight spine and no line crosses another family. Tapping someone re-centers on them.
 - Relationship labels on the site are computed in `app.js` from the parent links (`fatherId`, `motherId`) and `spouseIds`, anchored on Steven or Emmalie. The `relationToKids` field in the data is only a fallback and is almost never shown.
 - An id that does not resolve (a typo in a story's `people`, a timeline event's `people`, or a `fatherId`) is dropped silently by the browser code. Only `spouseIds` is checked by the build. Check ids yourself.
 - `birth.note` and `death.note` are stored but not displayed. To make a conflict visible, say it in `bio` or `notes`.

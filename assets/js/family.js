@@ -12,7 +12,7 @@ const UPS=[[1,"Parents"],[2,"Grandparents"],[3,"Great-grandparents"]];
 let up=Math.min(3,Math.max(1,+store.get("ftUp",2)||2));
 
 /* ---------- layout ---------- */
-let placed;
+let placed, peds;
 const newF=()=>({items:[],fams:[],couples:[]});
 function add(F,p,row){ placed.add(p.id); const it={p,row,x:0}; F.items.push(it); return it; }
 function merge(a,b){ a.items.push(...b.items); a.fams.push(...b.fams); a.couples.push(...b.couples); return a; }
@@ -43,15 +43,16 @@ function down(p,row,allow){
 }
 /* adds X's parents above X, X's brothers and sisters beside X, and (recursively) the parents' own families.
    side "L": X is a husband, so his family goes left and X sits at its right edge; "R" is the mirror image.
-   allow=false hides collateral descendants on the inner side, where they would sit under a marriage line. */
+   allow=false hides brothers and sisters on the inner side of a marriage, where they would sit between the two
+   families; a tab on the parents' card shows they are there, and tapping that person brings them into view. */
 function block(X,r,DX,side,allow){
   const f=X.father&&!placed.has(X.father.id)?X.father:null, m=X.mother&&!placed.has(X.mother.id)?X.mother:null;
   if(r<=0||(!f&&!m)) return DX;
   const xi=DX.items.find(i=>i.p===X), row=xi.row;
   const S=newF(); const fi=f?add(S,f,row-1):null, mi=m?add(S,m,row-1):null;
-  const sibs=[...new Set([...(f?f.children:[]),...(m?m.children:[])])].filter(s=>s!==X&&!placed.has(s.id));
+  const sibs=allow?[...new Set([...(f?f.children:[]),...(m?m.children:[])])].filter(s=>s!==X&&!placed.has(s.id)):[];
   const order=side==="L"?[...sortChildrenList(sibs),X]:side==="R"?[X,...sortChildrenList(sibs)]:sortChildrenList([...sibs,X]);
-  const subs=order.map(s=>s===X?DX:down(s,row,allow));
+  const subs=order.map(s=>s===X?DX:down(s,row,true));
   const kidItems=subs.map(s=>s===DX?xi:s.items[0]);
   const M=packAll(subs);
   const c0=Math.min(...kidItems.map(k=>k.x)), c1=Math.max(...kidItems.map(k=>k.x))+W, cc=(c0+c1)/2;
@@ -62,10 +63,33 @@ function block(X,r,DX,side,allow){
   if(FB){ const d=need(FB,M,SG); if(d>0) shift(FB,-d); merge(M,FB); }
   if(MB){ const d=need(M,MB,SG,FB?{row:row-1,gap:CG}:null); if(d>0) shift(MB,d); merge(M,MB); }
   if(fi&&mi) M.couples.push([fi,mi]);
-  M.fams.push({parents:[fi,mi].filter(Boolean),kids:kidItems});
+  M.fams.push({parents:[fi,mi].filter(Boolean),kids:kidItems}); peds.push({fi,mi,kids:kidItems,child:xi,row:row-1});
   return M;
 }
-function layout(focus){ placed=new Set(); return block(focus,up,down(focus,0,true),null,true); }
+/* Packing can push a parent far from their spouse when one side has many cousins. Pull each pair of direct
+   parents back together, centered over their children but always above the direct-line child, lowest
+   generation first, without moving anyone else. */
+function relax(F){
+  const byRow=new Map(); for(const i of F.items){ if(!byRow.has(i.row)) byRow.set(i.row,[]); byRow.get(i.row).push(i); }
+  const rows=[...new Set(peds.map(p=>p.row))].sort((a,b)=>b-a);
+  for(const row of rows){
+    const cs=peds.filter(p=>p.row===row), mine=new Set(cs.flatMap(c=>[c.fi,c.mi].filter(Boolean)));
+    const others=(byRow.get(row)||[]).filter(i=>!mine.has(i));
+    for(const c of cs){ c.a=c.fi||c.mi; c.b=c.mi||c.fi; c.span=c.fi&&c.mi?2*W+CG:W;
+      let lo=-Infinity, hi=Infinity; for(const i of others){ if(i.x<c.a.x) lo=Math.max(lo,i.x+W+SG); else if(i.x>c.b.x) hi=Math.min(hi,i.x-SG); }
+      const k0=Math.min(...c.kids.map(k=>k.x)), k1=Math.max(...c.kids.map(k=>k.x))+W, xc=c.child.x+W/2;
+      let x=Math.min(Math.max((k0+k1)/2-c.span/2,xc-c.span+W/2),xc-W/2); /* keep the direct-line child under one of the parents */
+      if(lo+c.span>hi){ lo=hi=x=c.a.x; hi+=c.span; } else x=Math.min(Math.max(x,lo),hi-c.span);
+      c.x=x; c.lo=lo; c.hi=hi; }
+    /* neighbouring parent pairs share any overlap evenly */
+    cs.sort((a,b)=>a.x-b.x);
+    for(let pass=0;pass<4;pass++) for(let n=1;n<cs.length;n++){ const A=cs[n-1],B=cs[n]; const o=A.x+A.span+SG-B.x; if(o<=0) continue;
+      let l=Math.min(o/2,A.x-A.lo), r=Math.min(o-l,B.hi-B.x-B.span); l=Math.min(o-r,A.x-A.lo); A.x-=l; B.x+=r; }
+    for(const c of cs){ c.a.x=c.x; if(c.fi&&c.mi) c.b.x=c.x+W+CG; }
+  }
+  return F;
+}
+function layout(focus){ placed=new Set(); peds=[]; return relax(block(focus,up,down(focus,0,true),null,true)); }
 
 /* ---------- drawing ---------- */
 let S=null; /* live view state */
