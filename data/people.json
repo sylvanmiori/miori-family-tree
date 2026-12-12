@@ -3161,13 +3161,26 @@
     "S310",
     "S318",
     "S353",
-    "S355"
+    "S355",
+    "S356"
    ],
    "spouseIds": [
     "rebecca-thomas"
    ],
    "siblingOrder": 1,
    "photos": [
+    {
+     "id": "jim-rebecca-patterson-wedding",
+     "src": "media/people/jim-rebecca-patterson-wedding-1536.jpg",
+     "width": 1536,
+     "height": 1536,
+     "mime": "image/jpeg",
+     "caption": "Rebecca Thomas and Jim Patterson on their wedding day. They are Emmalie's parents.",
+     "credit": "Family photograph",
+     "source": "S356",
+     "role": "wedding",
+     "added": "2026-12-11"
+    },
     {
      "id": "patterson-five-c2003",
      "src": "media/people/patterson-five-c2003-1193.jpg",
@@ -3363,12 +3376,25 @@
     "S262",
     "S318",
     "S325",
-    "S333"
+    "S333",
+    "S356"
    ],
    "spouseIds": [
     "jim-patterson"
    ],
    "photos": [
+    {
+     "id": "jim-rebecca-patterson-wedding",
+     "src": "media/people/jim-rebecca-patterson-wedding-1536.jpg",
+     "width": 1536,
+     "height": 1536,
+     "mime": "image/jpeg",
+     "caption": "Rebecca Thomas and Jim Patterson on their wedding day. They are Emmalie's parents.",
+     "credit": "Family photograph",
+     "source": "S356",
+     "role": "wedding",
+     "added": "2026-12-11"
+    },
     {
      "id": "patterson-five-c2003",
      "src": "media/people/patterson-five-c2003-1193.jpg",
