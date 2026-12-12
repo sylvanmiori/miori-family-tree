@@ -3424,7 +3424,8 @@
     "S248",
     "S249",
     "S256",
-    "S365"
+    "S365",
+    "S375"
    ],
    "photos": [
     {
@@ -3441,6 +3442,34 @@
      "dateNote": "Estimated from Michelle's age in the photo.",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "marsha-swindler-junior-portrait-1974",
+     "src": "media/people/marsha-swindler-junior-portrait-1974-287.jpg",
+     "width": 187,
+     "height": 287,
+     "mime": "image/jpeg",
+     "caption": "Marsha as a junior at Clear Lake High School, in the 1974 Talon yearbook.",
+     "credit": "The 1974 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S375",
+     "role": "school",
+     "date": "1973 to 1974",
+     "dateConfidence": "probable",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "clear-lake-band-1974",
+     "src": "media/people/clear-lake-band-1974-1000.jpg",
+     "width": 1000,
+     "height": 515,
+     "mime": "image/jpeg",
+     "caption": "A group photo from the band pages of the 1974 Talon. The caption lists Marsha Swindler first in the second row.",
+     "credit": "The 1974 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S375",
+     "role": "school",
+     "date": "1973 to 1974",
+     "dateConfidence": "probable",
+     "added": "2026-12-12"
     },
     {
      "id": "ej-marilyn-family-portrait",
@@ -3984,7 +4013,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) The 1949 yearbook lists him among the seniors, studying agricultural education, and shows him boxing Hoyt Reese in the \"T\" Fights, the bouts through which A&I athletes earned membership in the \"T\" Association; Reese won the decision. (S368) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
+   "bio": "Navy veteran of World War II, Victoria High School class of 1945, and a football player at Texas A&I in Kingsville, where he earned a degree in Vocational Agriculture in 1949. He started at A&I as a freshman in the fall of 1946 and played right guard that season in jersey 62, though he did not letter (S379). The 1948 A&I yearbook shows him as a right guard, number 62, on a team that won 7 games, tied 1 and lost 1, the best season in the school's football history to that point, and lists him in the Aggie Club for agriculture students. (S367) The 1949 yearbook lists him among the seniors, studying agricultural education, and shows him boxing Hoyt Reese in the \"T\" Fights, the bouts through which A&I athletes earned membership in the \"T\" Association; Reese won the decision. (S368) He moved to Wharton in 1951 as assistant high school football coach and married Betty Brown in 1953. In 1954 the T.S. Clements auto parts and sporting goods company hired him; he bought it in 1959 and renamed it S.L. Miori Company, then sold it in 1993. He also owned the Miller/Falstaff beer distributorship from 1972 to 1982. He led the Automotive Wholesalers of Texas as president, served on many Wharton boards, and was a volunteer auctioneer for more than 35 years. At Holy Family Catholic Church he was a Eucharistic minister, sang in the men's choir, belonged to the Knights of Columbus, and in 1986 was invested into the Knights of St. Gregory the Great. In 1995 he founded TAPS, the teen blood drive, and sometimes dressed as a vampire at school blood drives. He died at home in Wharton on 29 July 2014; his Celebration of Life was at Holy Family on 9 August 2014. Buried at Resurrection Catholic Cemetery, Victoria.",
    "notes": "His program (S275) says he was the son of an Italian immigrant farmer or rancher, meaning James Louis, who was born in Mori and naturalized in 1928 (S245). A Jefferson Award nomination and a CBS Evening News feature are claimed in the program only and are not verified (S277). The 1948 yearbook lists him with the Class of '50 (S367), but the 1949 yearbook lists him among the seniors (S368), which fits his obituary's 1949 degree (S2).",
    "sources": [
     "S2",
@@ -3998,7 +4027,8 @@
     "S313",
     "S331",
     "S367",
-    "S368"
+    "S368",
+    "S379"
    ],
    "siblingOrder": 5,
    "photos": [
@@ -4046,6 +4076,51 @@
      "dateConfidence": "probable",
      "added": "2026-12-12",
      "dateNote": "From the yearbook for the 1948 to 1949 school year."
+    },
+    {
+     "id": "sylvan-miori-freshman-1947",
+     "src": "media/people/sylvan-miori-freshman-1947-210.jpg",
+     "width": 170,
+     "height": 210,
+     "mime": "image/jpeg",
+     "caption": "Sylvan as a freshman at Texas A&I in the 1947 El Rancho yearbook: Miori, Sylvan, Victoria. His portrait is third in the row whose names read Miller, Mills and Miori.",
+     "credit": "El Rancho 1947, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S379",
+     "role": "college",
+     "date": "1946 to 1947",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1946 to 1947 school year, his first at A&I."
+    },
+    {
+     "id": "sylvan-miori-right-guard-1946",
+     "src": "media/people/sylvan-miori-right-guard-1946-710.jpg",
+     "width": 500,
+     "height": 710,
+     "mime": "image/jpeg",
+     "caption": "\"Sylvan Miori, Right Guard, No Letter\": Sylvan in his stance on the 1946 football pages of the 1947 El Rancho, his freshman season.",
+     "credit": "El Rancho 1947, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S379",
+     "role": "college",
+     "date": "1946",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1946 football season, printed in the 1947 yearbook."
+    },
+    {
+     "id": "javelinas-football-team-1946",
+     "src": "media/people/javelinas-football-team-1946-1538.jpg",
+     "width": 1538,
+     "height": 845,
+     "mime": "image/jpeg",
+     "caption": "The 1946 Texas A&I Javelinas, Sylvan's freshman team. The yearbook lists the front row from left, and Sylvan is seventh: Smalling, Carson, Noble, Strane, Wright, Ragain, then Sylvan Miori, right guard, in jersey 62, the number he still wore in 1948.",
+     "credit": "El Rancho 1947, the Texas A&I yearbook, digitized by Texas A&M University-Kingsville (public domain)",
+     "source": "S379",
+     "role": "college",
+     "date": "1946",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1946 football season, printed in the 1947 yearbook."
     },
     {
      "id": "sylvan-miori-class-portrait-1948",
@@ -4265,7 +4340,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos, where the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369) She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
+   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos. The 1950 yearbook shows her as a junior and a member of the Shakespeare Literary Society (S377), and the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369) She moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. Mother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
    "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), and Find a Grave says Wharton County (S11), probably where she grew up. Boling High School's Class of 1947 list gives her full name as Betty Seward Brown (S371), and her college yearbook calls her Betty S. Brown (S369).",
    "sources": [
     "S11",
@@ -4281,7 +4356,8 @@
     "S328",
     "S331",
     "S369",
-    "S371"
+    "S371",
+    "S377"
    ],
    "photos": [
     {
@@ -4298,6 +4374,21 @@
      "dateConfidence": "probable",
      "added": "2026-12-12",
      "dateNote": "From the yearbook for the 1950 to 1951 school year."
+    },
+    {
+     "id": "betty-brown-junior-portrait-1950",
+     "src": "media/people/betty-brown-junior-portrait-1950-337.jpg",
+     "width": 267,
+     "height": 337,
+     "mime": "image/jpeg",
+     "caption": "Betty Brown as a junior at Southwest Texas State Teachers College in the 1950 Pedagog: Brown, Betty S., Newgulf. The yearbook uses the same portrait for her in the Shakespeare Literary Society.",
+     "credit": "The 1950 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S377",
+     "role": "college",
+     "date": "1949 to 1950",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1949 to 1950 school year."
     },
     {
      "mime": "image/jpeg",
@@ -4389,7 +4480,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370) He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big\": the 1974 Clear Lake yearbook shows him singing it at the Falcon Follies talent show and at the spring sports banquet, where it calls the song his \"now-famous act.\" The 1977 yearbook lists him as teacher of art, coach and FCA sponsor. (S374, S375) His grandchildren called him Poppa.",
+   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370) As a freshman in 1948 he was the only Bobcat to score more than one touchdown, on the team that won the college's first Lone Star Conference championship (S376), and in 1949 to 1950 he was chosen a Gaillardian Escort, presented at the homecoming dance for the Charles Craddock Literary Society (S377). He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big\": the 1974 Clear Lake yearbook shows him singing it at the Falcon Follies talent show and at the spring sports banquet, where it calls the song his \"now-famous act.\" The 1977 yearbook lists him as teacher of art, coach and FCA sponsor. (S374, S375) His grandchildren called him Poppa.",
    "notes": "His grandchildren called him Poppa (family-provided, S254).",
    "sources": [
     "S34",
@@ -4407,7 +4498,9 @@
     "S369",
     "S370",
     "S374",
-    "S375"
+    "S375",
+    "S376",
+    "S377"
    ],
    "photos": [
     {
@@ -4454,6 +4547,80 @@
      "dateNote": "young soldier, likely late 1940s to early 1950s (inference).",
      "role": "military",
      "added": "2026-12-04"
+    },
+    {
+     "id": "ej-swindler-back-1948",
+     "src": "media/people/ej-swindler-back-1948-512.jpg",
+     "width": 447,
+     "height": 512,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler as a freshman back, in jersey 20, in the 1949 Pedagog. That season he was the only Bobcat to score more than one touchdown, and the team won Southwest Texas State's first Lone Star Conference championship. The labels in that column read E. J. Swindler, then Jack Hoggett, and this is the upper photo; the face matches his labeled portraits of 1950.",
+     "credit": "The 1949 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S376",
+     "role": "college",
+     "date": "1948",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1948 football season, printed in the 1949 yearbook."
+    },
+    {
+     "id": "bobcat-track-team-1949",
+     "src": "media/people/bobcat-track-team-1949-1600.jpg",
+     "width": 1600,
+     "height": 1332,
+     "mime": "image/jpeg",
+     "caption": "The 1949 Bobcat track team in the 1949 Pedagog. The caption's third row reads Browne, Jackson, Vliet, Anderson, Swindler, Dick and Coach Strahan, so E.J. is probably fifth from left in the back row, where Coach Strahan stands at the right end.",
+     "credit": "The 1949 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S376",
+     "role": "college",
+     "date": "1949",
+     "dateConfidence": "probable",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "ej-swindler-back-1949",
+     "src": "media/people/ej-swindler-back-1949-965.jpg",
+     "width": 290,
+     "height": 965,
+     "mime": "image/jpeg",
+     "caption": "\"E. J. Swindler, Back,\" in jersey 20, on the 1949 football pages of the 1950 Pedagog.",
+     "credit": "The 1950 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S377",
+     "role": "college",
+     "date": "1949",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1949 football season, printed in the 1950 yearbook."
+    },
+    {
+     "id": "ej-swindler-gaillardian-escort-1950",
+     "src": "media/people/ej-swindler-gaillardian-escort-1950-1600.jpg",
+     "width": 1180,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler, chosen as a Gaillardian Escort for the Charles Craddock Literary Society, in the 1950 Pedagog. The yearbook says the Gaillardians and Escorts were chosen by popular vote and presented at the homecoming dance.",
+     "credit": "The 1950 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S377",
+     "role": "college",
+     "date": "1949 to 1950",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1949 to 1950 school year."
+    },
+    {
+     "id": "ej-swindler-sophomore-portrait-1950",
+     "src": "media/people/ej-swindler-sophomore-portrait-1950-280.jpg",
+     "width": 209,
+     "height": 280,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler's sophomore portrait in the 1950 Pedagog: Swindler, E. J., San Antonio. His is the first portrait in the row whose names read Swindler, Tabor and Talk.",
+     "credit": "The 1950 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S377",
+     "role": "college",
+     "date": "1949 to 1950",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1949 to 1950 school year."
     },
     {
      "id": "ej-swindler-back-1950",
@@ -4560,6 +4727,21 @@
      "added": "2026-12-04"
     },
     {
+     "id": "ej-swindler-faculty-1974",
+     "src": "media/people/ej-swindler-faculty-1974-310.jpg",
+     "width": 219,
+     "height": 310,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler, art teacher (Art I to IV), on the faculty pages of the 1974 Talon at Clear Lake High School. Three portraits share one list of names, and his name comes first, so his is the one on the left.",
+     "credit": "The 1974 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S375",
+     "role": "career",
+     "date": "1973 to 1974",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1973 to 1974 school year."
+    },
+    {
      "id": "ej-swindler-your-feets-too-big-1974",
      "src": "media/people/ej-swindler-your-feets-too-big-1974-646.jpg",
      "width": 545,
@@ -4588,6 +4770,21 @@
      "dateConfidence": "probable",
      "added": "2026-12-12",
      "dateNote": "The yearbook dates the banquet Wednesday, May 15, which fits 1974."
+    },
+    {
+     "id": "ej-swindler-faculty-1977",
+     "src": "media/people/ej-swindler-faculty-1977-150.jpg",
+     "width": 115,
+     "height": 150,
+     "mime": "image/jpeg",
+     "caption": "E.J. Swindler on the faculty pages of the 1977 Talon: art, coach and FCA sponsor. His is the last of six portraits in the row, matching his place at the end of the list of names.",
+     "credit": "The 1977 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S374",
+     "role": "career",
+     "date": "1976 to 1977",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1976 to 1977 school year."
     },
     {
      "id": "ej-track-victory",
@@ -4715,7 +4912,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Her grandchildren called her Honey. A teacher and school counselor who taught ladies' Sunday School for more than 40 years. At Southwest Texas State Teachers College in San Marcos she was devotional vice president of the Baptist Student Union in 1951 to 1952, the same year E.J. sang tenor in the BSU choir. (S369, S370) Married E.J. Swindler in San Antonio in 1952. Buried at Oakwood Cemetery, Huntsville.",
+   "bio": "Her grandchildren called her Honey. The youngest of three children, she had two older brothers, Gus and James (S58). A teacher and school counselor who taught ladies' Sunday School for more than 40 years; her obituary says she began teaching in El Campo and later was a counselor in the Clear Lake schools (S35). At Southwest Texas State Teachers College in San Marcos she was devotional vice president of the Baptist Student Union in 1951 to 1952, the same year E.J. sang tenor in the BSU choir. (S369, S370) Her brother James was studying there too, and his wife, Lela Merle Dulin, taught physical education and sponsored the Charles Craddock Literary Society (S369, S370). Married E.J. Swindler in San Antonio in 1952. Buried at Oakwood Cemetery, Huntsville.",
    "sources": [
     "S34",
     "S35",
@@ -4726,7 +4923,8 @@
     "S249",
     "S254",
     "S369",
-    "S370"
+    "S370",
+    "S58"
    ],
    "photos": [
     {
@@ -4865,7 +5063,370 @@
     "x": 370,
     "y": 336,
     "size": 289
-   }
+   },
+   "notes": "Her 2009 obituary names her parents as \"S.E. and Mildred Dulin\" (S35), but her Texas birth certificate names her father as Robert Dascosta Dulin (S106), and her own Find a Grave memorial (S36) and her mother's (S58) agree with the certificate. S.E. were the initials of her oldest brother, Seth Emmett \"Gus\" Dulin, and of her grandfather Seth Emmett Cole, so the obituary probably mixed up the names. This site follows the birth certificate."
+  },
+  {
+   "id": "seth-emmett-dulin",
+   "name": "Seth Emmett \"Gus\" Dulin",
+   "knownAs": "Gus",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1916-09-03"
+   },
+   "death": {
+    "date": "1997-08-17"
+   },
+   "fatherId": "robert-dacosta-dulin",
+   "motherId": "mildred-cole",
+   "spouseIds": [
+    "cletis-clinton"
+   ],
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-granduncle",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 1,
+   "bio": "Marilyn's oldest brother, so he is Steven's great-uncle. He carried the name of his grandfather Seth Emmett Cole, and the family called him Gus. His mother's Find a Grave memorial lists him first of her three children (S58). He married Cletis Clinton; their son James Emmitt was born in Goliad in 1951, and about 1955 the family moved to Refugio (S386). Gus and Cletis are buried at Oakwood Cemetery in Refugio. (S384, S385)",
+   "notes": "His own memorial links only his mother (S384). The link to Robert DaCosta Dulin as his father is graded probable: Robert and Mildred married on 1 September 1915 (S58), and Gus was born a year later with the Dulin name. A birth or death record naming his father would settle it. The 1957 Refugio High School yearbook carries an ad for Dulin's Variety, \"Your Headquarters for School Supplies,\" in Refugio, where his family then lived (S389). The ad does not name the owner, so whether the store was his is not known.",
+   "sources": [
+    "S58",
+    "S384",
+    "S385",
+    "S386",
+    "S389"
+   ]
+  },
+  {
+   "id": "cletis-clinton",
+   "name": "Cletis (Clinton) Dulin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1920-03-22"
+   },
+   "death": {
+    "date": "1980-09-06"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "spouseIds": [
+    "seth-emmett-dulin"
+   ],
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-grandaunt (by marriage)",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Wife of Gus Dulin, Marilyn's oldest brother, and mother of James Emmitt \"Jim\" Dulin. Her son's obituary gives her maiden name, Clinton. She is buried at Oakwood Cemetery in Refugio, as is Gus. (S385, S384, S386)",
+   "sources": [
+    "S384",
+    "S385",
+    "S386"
+   ]
+  },
+  {
+   "id": "james-robert-dulin",
+   "name": "James Robert Dulin",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1920-10-30",
+    "place": "Stockdale, Wilson Co., Texas"
+   },
+   "death": {
+    "date": "1977-03-21",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "robert-dacosta-dulin",
+   "motherId": "mildred-cole",
+   "spouseIds": [
+    "lela-merle-peabody"
+   ],
+   "marriage": {
+    "spouseId": "lela-merle-peabody",
+    "date": "1949-04-07",
+    "place": "Bexar County, Texas",
+    "confidence": "probable",
+    "sources": [
+     "S382"
+    ]
+   },
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-granduncle",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 2,
+   "bio": "Marilyn's brother, so he is Steven's great-uncle. Born in Stockdale, Texas, he is marked as a veteran on his Find a Grave memorial, which gives his work as teacher (S381). In April 1949 he married Lela Merle Peabody, who taught physical education at Southwest Texas State Teachers College in San Marcos (S382), and he studied there himself. The yearbooks show him in the Industrial Arts Club and Kappa Pi, the art fraternity, in 1951 and 1952 (S369, S370). In 1952 to 1953, his senior year, he was president of both Kappa Pi and Epsilon Pi Tau, was listed in Who's Who, was nominated for Gaillardian and joined Kappa Delta Pi, and he finished with a B.S. in industrial arts (S378). His little sister Marilyn was a student there in the same years. James and Lela's son Willie was born in San Antonio in 1959. James is buried at San Jose Burial Park in San Antonio. (S381, S383)",
+   "sources": [
+    "S58",
+    "S369",
+    "S370",
+    "S378",
+    "S381",
+    "S382",
+    "S383"
+   ],
+   "photos": [
+    {
+     "id": "james-dulin-senior-portrait-1953",
+     "src": "media/people/james-dulin-senior-portrait-1953-500.jpg",
+     "width": 375,
+     "height": 500,
+     "mime": "image/jpeg",
+     "caption": "James Robert Dulin's senior portrait in the 1953 Pedagog: a B.S. in industrial arts, and president of Kappa Pi and Epsilon Pi Tau. His is the fourth portrait in the row, matching the order of the names, and the same photo is labeled \"James R. Dulin\" on the yearbook's Who's Who page.",
+     "credit": "The 1953 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S378",
+     "role": "portrait",
+     "date": "1952 to 1953",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1952 to 1953 school year."
+    },
+    {
+     "id": "james-dulin-gaillardian-1953",
+     "src": "media/people/james-dulin-gaillardian-1953-450.jpg",
+     "width": 260,
+     "height": 450,
+     "mime": "image/jpeg",
+     "caption": "\"James Dulin, Kappa Phi\": James as a Gaillardian nominee of Kappa Pi, the art fraternity, in the 1953 Pedagog.",
+     "credit": "The 1953 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S378",
+     "role": "college",
+     "date": "1952 to 1953",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1952 to 1953 school year."
+    }
+   ]
+  },
+  {
+   "id": "lela-merle-peabody",
+   "name": "Lela Merle (Peabody) Dulin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1924-01-08",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "1976-03",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "spouseIds": [
+    "james-robert-dulin"
+   ],
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-grandaunt (by marriage)",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Wife of James Robert Dulin, Marilyn's brother. She was born in San Antonio to Hugh Dean Peabody, a native of Chester, Vermont, and Lela Merle (Petray) Peabody, of Depot, Texas (S382). She taught physical education at Southwest Texas State Teachers College in San Marcos. The yearbooks list Miss Lela Merle Peabody, B.S., A.M., as an assistant professor in 1948 and 1949, sponsoring the Aquatic Club, Modern Dance and Phi Epsilon Mu (S380, S376), and after her marriage to James in April 1949 they list Mrs. Lela Merle Dulin as an instructor through 1953 (S369, S370, S378). She also sponsored the Charles Craddock Literary Society and Delta Psi Kappa, the women's physical education fraternity (S369, S370). She later taught in the San Antonio public schools (S382). Mother of Willie Dulin. Buried at San Jose Burial Park, San Antonio.",
+   "notes": "Her birth details come from the birth certificate transcribed on her Find a Grave memorial (S382). Her 1949 and 1951 yearbook portraits are labeled directly. Her 1952 portrait is matched to her by the order of names on three separate pages, and the three agree (S370, S378). The 1951 Pedagog also lists a graduate student named \"Peabody, Lela Merle Petray, San Antonio\" (S369); that was her mother's married name, so it is probably her mother, not her.",
+   "sources": [
+    "S369",
+    "S370",
+    "S376",
+    "S378",
+    "S380",
+    "S381",
+    "S382",
+    "S383"
+   ],
+   "photos": [
+    {
+     "id": "lela-merle-dulin-faculty-1951",
+     "src": "media/people/lela-merle-dulin-faculty-1951-535.jpg",
+     "width": 395,
+     "height": 535,
+     "mime": "image/jpeg",
+     "caption": "Lela Merle Dulin on the physical education faculty page of the 1951 Pedagog, where the name Dulin is printed under her column of portraits.",
+     "credit": "The 1951 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S369",
+     "role": "portrait",
+     "date": "1950 to 1951",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1950 to 1951 school year."
+    },
+    {
+     "id": "lela-merle-peabody-faculty-1949",
+     "src": "media/people/lela-merle-peabody-faculty-1949-610.jpg",
+     "width": 415,
+     "height": 610,
+     "mime": "image/jpeg",
+     "caption": "Miss Lela Merle Peabody, assistant professor of physical education, in the 1949 Pedagog, before her marriage to James Dulin. Her name is printed beside this row, ahead of Oscar W. Strahan's.",
+     "credit": "The 1949 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S376",
+     "role": "college",
+     "date": "1948 to 1949",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1948 to 1949 school year."
+    },
+    {
+     "id": "lela-merle-dulin-faculty-1952",
+     "src": "media/people/lela-merle-dulin-faculty-1952-525.jpg",
+     "width": 330,
+     "height": 525,
+     "mime": "image/jpeg",
+     "caption": "Lela Merle Dulin, instructor of physical education, in the 1952 Pedagog. The same portrait appears with Delta Psi Kappa in 1952 and on the 1953 faculty page, and each time the order of the names puts hers in this spot.",
+     "credit": "The 1952 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": "S370",
+     "role": "college",
+     "date": "1951 to 1952",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1951 to 1952 school year."
+    }
+   ]
+  },
+  {
+   "id": "william-stanton-dulin",
+   "name": "William Stanton \"Willie\" Dulin",
+   "knownAs": "Willie",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1959-02-14",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "2018-01-06"
+   },
+   "fatherId": "james-robert-dulin",
+   "motherId": "lela-merle-peabody",
+   "spouseIds": [
+    "debra-fischer"
+   ],
+   "generation": 3,
+   "ahnentafel": null,
+   "relationToKids": "first cousin twice removed",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of James and Lela Merle Dulin, and a first cousin of Michelle. Born in San Antonio, he later lived in Kingsbury, Texas. His wife, Debra, died in 1988. He was survived by his children, his grandchildren and a brother. Buried at San Jose Burial Park in San Antonio, where his parents are buried. (S383)",
+   "sources": [
+    "S381",
+    "S382",
+    "S383",
+    "S388"
+   ]
+  },
+  {
+   "id": "debra-fischer",
+   "name": "Debra Elizabeth (Fischer) Dulin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1955-12-27",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "1988-06"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "spouseIds": [
+    "william-stanton-dulin"
+   ],
+   "generation": 3,
+   "ahnentafel": null,
+   "relationToKids": "first cousin twice removed (by marriage)",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Wife of Willie Dulin. Born in San Antonio, she died in 1988 and is buried at Mission Burial Park South in San Antonio. (S388, S383)",
+   "sources": [
+    "S383",
+    "S388"
+   ]
+  },
+  {
+   "id": "james-emmitt-dulin",
+   "name": "James Emmitt Dulin",
+   "knownAs": "Jim",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1951-08-19",
+    "place": "Goliad, Texas"
+   },
+   "death": {
+    "date": "2014-11-21",
+    "place": "Woodway, Texas"
+   },
+   "fatherId": "seth-emmett-dulin",
+   "motherId": "cletis-clinton",
+   "generation": 3,
+   "ahnentafel": null,
+   "relationToKids": "first cousin twice removed",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Son of Gus and Cletis Dulin, and a first cousin of Michelle. Born in Goliad, he moved with his family to Refugio when he was four, finished high school there in 1969 and joined the Army, and he served in the Vietnam War. He earned an associate degree in automotive technology at Texas State Technical College and worked for thirty years at the Texas Army National Guard's Mobilization and Training Equipment Site on North Fort Hood, serving in the Guard at the same time; after retiring he worked part-time in transportation for the Midway school district. He married in 1978 and raised two children. His obituary says he read the whole Bible 17 times. He gave his body to medical research. (S386)",
+   "sources": [
+    "S384",
+    "S385",
+    "S386"
+   ]
+  },
+  {
+   "id": "kari-lynn-dulin",
+   "name": "Kari Lynn (Dulin) Baker",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1974-08-13",
+    "place": "Salt Lake City, Utah"
+   },
+   "death": {
+    "date": "2006-04-08",
+    "place": "Hewitt, Texas"
+   },
+   "fatherId": "james-emmitt-dulin",
+   "motherId": null,
+   "generation": 2,
+   "ahnentafel": null,
+   "relationToKids": "second cousin once removed",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Daughter of Jim Dulin, so she was Steven's second cousin. Born in Salt Lake City, she graduated from Waco Christian High School in 1993 and from Baylor University, and earned a master's degree at Dallas Baptist University. She taught at Spring Valley Elementary and was an adjunct instructor at Tarleton State University. Buried at Oakwood Cemetery, Waco. (S387, S386)",
+   "sources": [
+    "S386",
+    "S387"
+   ]
   },
   {
    "id": "nick-patterson",
@@ -5823,11 +6384,12 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Marilyn's father, named on her 1933 birth certificate. Married Mildred Cole in Calhoun County in 1915.",
+   "bio": "Marilyn's father, named on her 1933 birth certificate. Married Mildred Cole in Calhoun County in 1915. Their children were Seth Emmett \"Gus\" (born 1916), James Robert (1920) and Marilyn (1933) (S58). His Find a Grave memorial says the family was living in Hansford County, in the Texas Panhandle, at the 1930 census, and that he is buried there, at Gruver Cemetery. (S57)",
    "sources": [
     "S57",
     "S104",
-    "S106"
+    "S106",
+    "S58"
    ]
   },
   {
@@ -5854,7 +6416,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Her brother George Littlefield Cole was named for the family's famous Littlefield relatives. Buried at Glendale Cemetery, Goliad.",
+   "bio": "Her brother George Littlefield Cole was named for the family's famous Littlefield relatives. Buried at Glendale Cemetery, Goliad. Mother of Gus, James and Marilyn Dulin (S58).",
    "sources": [
     "S58",
     "S66",

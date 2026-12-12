@@ -198,7 +198,7 @@
    "confidence": "probable",
    "paragraphs": [
     "E.J. Swindler was a star football player in San Antonio. He went to college on a football scholarship and was named to the 1951 All-Texas College Defensive Team. In 1952 he married Marilyn Dulin, whom everyone called Honey. (S34, S35)",
-    "His college was Southwest Texas State Teachers College in San Marcos. Its yearbooks show him at fullback for the Bobcats, running track, singing tenor in the Baptist Student Union choir and named to Who's Who, and list him as a senior in art in 1952. Marilyn was there too: in 1951 to 1952 she was the BSU's devotional vice president, the same year E.J. sang in its choir. (S369, S370)",
+    "His college was Southwest Texas State Teachers College in San Marcos. Its yearbooks show him at fullback for the Bobcats, running track, singing tenor in the Baptist Student Union choir and named to Who's Who, and list him as a senior in art in 1952. As a freshman in 1948 he was the only Bobcat to score more than one touchdown, on the team that won the college's first Lone Star Conference championship, and the next year the Charles Craddock Literary Society chose him as its homecoming escort. (S376, S377) Marilyn was there too: in 1951 to 1952 she was the BSU's devotional vice president, the same year E.J. sang in its choir. (S369, S370)",
     "E.J. coached football and track and taught art at Boling, El Campo, Clear Creek and Clear Lake high schools. The Clear Lake track meet was renamed for him, and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. He helped build churches for Navajo communities and loved singing a funny old song called \"Your Feet's Too Big.\" (S34) Clear Lake High School's 1974 yearbook caught him in the act. At the Falcon Follies talent show on May 9, 1974, \"Coach Swindler brings back his rendition of 'Your Feets' Too Big,'\" and six days later he sang it again at the spring sports banquet, where the yearbook called it his \"now-famous act.\" (S375)"
    ],
    "sources": [
@@ -206,7 +206,9 @@
     "S35",
     "S369",
     "S370",
-    "S375"
+    "S375",
+    "S376",
+    "S377"
    ],
    "images": [
     {
@@ -220,6 +222,18 @@
      "license": "Public domain",
      "scope": "family",
      "date": "1974-05-09"
+    },
+    {
+     "id": "ej-swindler-gaillardian-escort-1950",
+     "src": "media/people/ej-swindler-gaillardian-escort-1950-1600.jpg",
+     "width": 1180,
+     "height": 1600,
+     "caption": "E.J. Swindler, chosen as a Gaillardian Escort for the Charles Craddock Literary Society, in the 1950 Pedagog.",
+     "credit": "The 1950 Pedagog, the Southwest Texas State Teachers College yearbook, digitized by Texas State University Libraries (public domain)",
+     "source": null,
+     "license": "Public domain",
+     "scope": "family",
+     "date": "1949 to 1950"
     },
     {
      "id": "ej-swindler-fullback-1951",
