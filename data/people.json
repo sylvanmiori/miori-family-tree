@@ -3160,7 +3160,8 @@
     "S265",
     "S310",
     "S318",
-    "S353"
+    "S353",
+    "S355"
    ],
    "spouseIds": [
     "rebecca-thomas"
@@ -3296,6 +3297,36 @@
      "date": "about 1960",
      "dateConfidence": "inference",
      "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
+    },
+    {
+     "id": "jim-patterson-baby-1955",
+     "src": "media/people/jim-patterson-baby-1955-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Jim Patterson as a baby, sitting on a sheepskin rug in a studio portrait.",
+     "credit": "Family photograph",
+     "source": "S355",
+     "date": "about early 1955",
+     "dateConfidence": "inference",
+     "dateNote": "Jim was born in August 1954 and looks about five or six months old.",
+     "role": "childhood",
+     "added": "2026-12-11"
+    },
+    {
+     "id": "cora-and-jim-newborn-1954",
+     "src": "media/people/cora-and-jim-newborn-1954-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Cora Patterson holding her son Jim as a newborn.",
+     "credit": "Family photograph",
+     "source": "S355",
+     "date": "about late 1954",
+     "dateConfidence": "inference",
+     "dateNote": "Jim was born in August 1954 and looks only a few weeks old.",
      "role": "family",
      "added": "2026-12-11"
     }
@@ -4284,7 +4315,8 @@
     "S320",
     "S322",
     "S324",
-    "S353"
+    "S353",
+    "S355"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -4362,6 +4394,21 @@
      "date": "about 1960",
      "dateConfidence": "inference",
      "dateNote": "The studio mark reads \"60\", and Cindy, born in October 1959, looks about a year old.",
+     "role": "family",
+     "added": "2026-12-11"
+    },
+    {
+     "id": "cora-and-jim-newborn-1954",
+     "src": "media/people/cora-and-jim-newborn-1954-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Cora Patterson holding her son Jim as a newborn.",
+     "credit": "Family photograph",
+     "source": "S355",
+     "date": "about late 1954",
+     "dateConfidence": "inference",
+     "dateNote": "Jim was born in August 1954 and looks only a few weeks old.",
      "role": "family",
      "added": "2026-12-11"
     }
@@ -6298,7 +6345,8 @@
    "sources": [
     "S92",
     "S94",
-    "S322"
+    "S322",
+    "S354"
    ],
    "photos": [
     {
@@ -6315,7 +6363,8 @@
      "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
      "date": "1896"
     }
-   ]
+   ],
+   "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet, so Germany stays the only birthplace shown."
   },
   {
    "id": "ida-john",
@@ -6345,7 +6394,8 @@
    "sources": [
     "S93",
     "S94",
-    "S322"
+    "S322",
+    "S354"
    ],
    "photos": [
     {
@@ -6362,7 +6412,8 @@
      "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
      "date": "1896"
     }
-   ]
+   ],
+   "notes": "A handwritten family note gives her name as Ida Selma Johns (S354). This note is the only source so far for the middle name Selma, and the records cited here spell her surname John. The note says she and Adolph came from places written as \"Weisbodden\" and \"Leitz\"; these have not been checked against records."
   },
   {
    "id": "giacomo-miori",
