@@ -1779,6 +1779,29 @@
    "siblingOrder": 3
   },
   {
+   "id": "sean-crabtree",
+   "name": "Sean Crabtree",
+   "knownAs": null,
+   "sex": "M",
+   "living": true,
+   "birth": null,
+   "death": null,
+   "fatherId": "lance-crabtree",
+   "motherId": "marsha-crabtree",
+   "generation": 2,
+   "ahnentafel": null,
+   "relationToKids": "first cousin once removed",
+   "side": "swindler",
+   "line": "crabtree",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Sean is the son of Marsha (Swindler) Crabtree and Lance Crabtree, a grandson of E.J. and Marilyn Swindler, and a half-brother of Susie, Nikki and CJ.",
+   "sources": [
+    "S365"
+   ]
+  },
+  {
    "knownAs": null,
    "living": true,
    "birth": null,
@@ -3178,13 +3201,14 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Marsha is the daughter of E.J. and Marilyn Swindler, and Michelle's sister. She and Chuck Hartman are the parents of Susie, Nikki and CJ. She later married Lance and is now Marsha Crabtree.",
+   "bio": "Marsha is the daughter of E.J. and Marilyn Swindler, and Michelle's sister. She and Chuck Hartman are the parents of Susie, Nikki and CJ. She later married Lance Crabtree, and they have a son, Sean.",
    "sources": [
     "S34",
     "S35",
     "S248",
     "S249",
-    "S256"
+    "S256",
+    "S365"
    ],
    "photos": [
     {
@@ -3269,7 +3293,7 @@
    "siblingOrder": null,
    "photos": null,
    "directAncestor": false,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
    "id": "lance-crabtree",
    "name": "Lance Crabtree",
@@ -3277,9 +3301,10 @@
    "relationToKids": "great-uncle (by marriage)",
    "side": "swindler",
    "line": "crabtree",
-   "bio": "Lance is Marsha (Swindler) Crabtree's husband.",
+   "bio": "Lance is Marsha (Swindler) Crabtree's husband and Sean's father.",
    "sources": [
-    "S256"
+    "S256",
+    "S365"
    ],
    "spouseIds": [
     "marsha-crabtree"
