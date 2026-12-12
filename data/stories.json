@@ -411,6 +411,30 @@
    ],
    "images": [
     {
+     "id": "frederick-bauer-and-john-c1886",
+     "src": "media/people/frederick-bauer-and-john-c1886-1600.jpg",
+     "width": 1218,
+     "height": 1600,
+     "caption": "The elder Frederick Bauer, seated, with his son John standing beside him at about 16. The family history calls it the only known picture of Frederick, the father of Frederick A. Bauer.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1886"
+    },
+    {
+     "id": "bauer-family-c1887",
+     "src": "media/people/bauer-family-c1887-1600.jpg",
+     "width": 1201,
+     "height": 1600,
+     "caption": "Frederick and Elizabeth Bauer with their first child, Fred, on Elizabeth's lap. Baby Fred grew up to be Cora's father. The family history that printed this picture says it was taken at their home in Germantown, Alabama.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "probably 1887"
+    },
+    {
      "id": "boesswetter-family-1896",
      "src": "media/people/boesswetter-family-1896-1600.jpg",
      "width": 1112,
@@ -421,6 +445,18 @@
      "license": "Family photo",
      "scope": "family",
      "date": "1896"
+    },
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "probably 1914"
     },
     {
      "id": "bauer-family-c1951",

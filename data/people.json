@@ -3176,11 +3176,14 @@
      "width": 1536,
      "height": 1536,
      "mime": "image/jpeg",
-     "caption": "Rebecca Thomas and Jim Patterson on their wedding day. They are Emmalie's parents.",
+     "caption": "Rebecca Thomas and Jim Patterson on their wedding day, 16 August 1974. They are Emmalie's parents.",
      "credit": "Family photograph",
      "source": "S356",
      "role": "wedding",
-     "added": "2026-12-11"
+     "added": "2026-12-11",
+     "date": "1974-08-16",
+     "dateConfidence": "family",
+     "dateNote": "The wedding date is from a Bauer family history (S357)."
     },
     {
      "id": "patterson-five-c2003",
@@ -3378,7 +3381,8 @@
     "S318",
     "S325",
     "S333",
-    "S356"
+    "S356",
+    "S357"
    ],
    "spouseIds": [
     "jim-patterson"
@@ -3390,11 +3394,14 @@
      "width": 1536,
      "height": 1536,
      "mime": "image/jpeg",
-     "caption": "Rebecca Thomas and Jim Patterson on their wedding day. They are Emmalie's parents.",
+     "caption": "Rebecca Thomas and Jim Patterson on their wedding day, 16 August 1974. They are Emmalie's parents.",
      "credit": "Family photograph",
      "source": "S356",
      "role": "wedding",
-     "added": "2026-12-11"
+     "added": "2026-12-11",
+     "date": "1974-08-16",
+     "dateConfidence": "family",
+     "dateNote": "The wedding date is from a Bauer family history (S357)."
     },
     {
      "id": "patterson-five-c2003",
@@ -5235,7 +5242,39 @@
     "S323",
     "S357"
    ],
-   "notes": "The family history lists his brothers and sisters: John Herman (1888 to 1932), Silas Andrew (1890 to 1974), William Alphus (1891 to 1985), Edna (1892 to 1918), Emma (1894 to 1982), Jessie Lee (1896 to 1981), Tera (1897 to 1990) and Paul Stephen (1899 to 1993). Its list gives his death as 28 February 1939; the Alabama death index and his Find a Grave memorial give 28 April 1939, the date shown here. (S357, S126, S88)"
+   "notes": "The family history lists his brothers and sisters: John Herman (1888 to 1932), Silas Andrew (1890 to 1974), William Alphus (1891 to 1985), Edna (1892 to 1918), Emma (1894 to 1982), Jessie Lee (1896 to 1981), Tera (1897 to 1990) and Paul Stephen (1899 to 1993). Its list gives his death as 28 February 1939; the Alabama death index and his Find a Grave memorial give 28 April 1939, the date shown here. (S357, S126, S88)",
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "bauer-family-c1887",
+     "src": "media/people/bauer-family-c1887-1600.jpg",
+     "width": 1201,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Frederick and Elizabeth Bauer with their first child, Fred, on Elizabeth's lap. Baby Fred grew up to be Cora's father. The family history that printed this picture says it was taken at their home in Germantown, Alabama.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1887",
+     "dateConfidence": "probable",
+     "dateNote": "The family history says it was probably taken in early 1887; Fred was born in November 1886.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "emma-boesswetter",
@@ -6283,7 +6322,24 @@
     "S323",
     "S357"
    ],
-   "notes": "Records have not yet shown his German hometown. The typed family tree and the family history say \"Whittenburg\", while one cousin, and the book itself in one place, say the family lived near Hamburg. The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)"
+   "notes": "Records have not yet shown his German hometown. The typed family tree and the family history say \"Whittenburg\", while one cousin, and the book itself in one place, say the family lived near Hamburg. The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
+   "photos": [
+    {
+     "id": "bauer-family-c1887",
+     "src": "media/people/bauer-family-c1887-1600.jpg",
+     "width": 1201,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Frederick and Elizabeth Bauer with their first child, Fred, on Elizabeth's lap. Baby Fred grew up to be Cora's father. The family history that printed this picture says it was taken at their home in Germantown, Alabama.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1887",
+     "dateConfidence": "probable",
+     "dateNote": "The family history says it was probably taken in early 1887; Fred was born in November 1886.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "frederick-bauer-1817",
@@ -6316,7 +6372,23 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": [
+    {
+     "id": "frederick-bauer-and-john-c1886",
+     "src": "media/people/frederick-bauer-and-john-c1886-1600.jpg",
+     "width": 1218,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The elder Frederick Bauer, seated, with his son John standing beside him at about 16. The family history calls it the only known picture of Frederick, the father of Frederick A. Bauer.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1886",
+     "dateConfidence": "inference",
+     "dateNote": "The family history says John is about 16 here; he was born in August 1870.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "frederike-bauer",
@@ -6383,7 +6455,39 @@
     "S323",
     "S357"
    ],
-   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. The records used here name her mother as Rachel (Hunt) Gates, who died in 1857, the year Elizabeth was born. The family history calls her mother Polly Gates, who lived with Elizabeth's brother Elijah, died about 1900 at Elizabeth's home, and was buried without a marker in Gatlin Cemetery near Ardmore. Polly may have been a stepmother who raised her; no record of a second marriage for Merrill Gates has been found yet. (S91, S101, S126, S323, S357)"
+   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. The records used here name her mother as Rachel (Hunt) Gates, who died in 1857, the year Elizabeth was born. The family history calls her mother Polly Gates, who lived with Elizabeth's brother Elijah, died about 1900 at Elizabeth's home, and was buried without a marker in Gatlin Cemetery near Ardmore. Polly may have been a stepmother who raised her; no record of a second marriage for Merrill Gates has been found yet. (S91, S101, S126, S323, S357)",
+   "photos": [
+    {
+     "id": "bauer-family-c1887",
+     "src": "media/people/bauer-family-c1887-1600.jpg",
+     "width": 1201,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Frederick and Elizabeth Bauer with their first child, Fred, on Elizabeth's lap. Baby Fred grew up to be Cora's father. The family history that printed this picture says it was taken at their home in Germantown, Alabama.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1887",
+     "dateConfidence": "probable",
+     "dateNote": "The family history says it was probably taken in early 1887; Fred was born in November 1886.",
+     "role": "family",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "gates-family-c1900",
+     "src": "media/people/gates-family-c1900-1600.jpg",
+     "width": 1600,
+     "height": 1151,
+     "mime": "image/jpeg",
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, whom the family history calls Elizabeth Bauer's mother, and it says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1900",
+     "dateConfidence": "inference",
+     "dateNote": "Dated about 1900 by the family history.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "adolph-boesswetter",

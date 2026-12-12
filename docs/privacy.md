@@ -17,7 +17,7 @@ This repository is public, and the site is shared by link with family. Treat eve
 
 - `living: true` for anyone who may be alive.
 - Default for a living person: full name, relationship, and nothing else. No birth date, no birth year, no place, no residence. The page then shows only "Living".
-- Dates currently shown by Steven's choice: the four children (full dates), Steven (birth year), and Steven's parents (full dates). Do not extend this to anyone else. A new exception needs Steven's explicit OK for that person.
+- Dates currently shown by Steven's choice: the four children (full dates), Steven (birth year), and Steven's parents (full dates), and Jim and Rebecca Patterson's wedding date, 16 August 1974 (Steven's OK, 2026-12-12). Do not extend this to anyone else. A new exception needs Steven's explicit OK for that person.
 - Children who may be minors (for example great-grandchildren in the extended family) are shown with a name and "Living", nothing more.
 - Photos of living people come only from Steven or his family and are added only with his OK.
 - Do not publish a living person's cause of anything, health, finances, marital trouble, or anything said in confidence.
