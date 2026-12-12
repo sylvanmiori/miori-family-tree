@@ -167,6 +167,20 @@
    ]
   },
   {
+   "date": "1864",
+   "year": 1864,
+   "title": "Frederick Bauer leaves Germany for America, at 16",
+   "detail": "According to a family history by his grandson Dee Verle Bauer, he was the first of his family to go. He spent time in New York and about three years in Illinois before settling at Germantown, Alabama.",
+   "side": "patterson",
+   "people": [
+    "frederick-a-bauer"
+   ],
+   "confidence": "unproven",
+   "sources": [
+    "S357"
+   ]
+  },
+  {
    "date": "1868-04-22",
    "year": 1868,
    "title": "James Frank Patterson is born in Alabama",
@@ -271,6 +285,21 @@
    "sources": [
     "S7",
     "S25"
+   ]
+  },
+  {
+   "date": "1885-12",
+   "year": 1885,
+   "title": "Frederick Bauer's father, brother and sisters reach Athens, Alabama",
+   "detail": "They came by train from New York on a cold, rainy December afternoon, spent the night with a German restaurant owner who translated for them, and rode a mule-drawn wagon 12 miles to Frederick's farm at Germantown, according to a family history by Dee Verle Bauer.",
+   "side": "patterson",
+   "people": [
+    "frederick-bauer-1817",
+    "frederick-a-bauer"
+   ],
+   "confidence": "unproven",
+   "sources": [
+    "S357"
    ]
   },
   {
@@ -505,7 +534,7 @@
    "date": "1916-03-05",
    "year": 1916,
    "title": "Fredrick Bauer marries Emma Boesswetter",
-   "detail": "The date comes from a typed family tree kept by the family. They raised eight children, including Cora.",
+   "detail": "The date comes from a typed family tree kept by the family and from a family history by Dee Verle Bauer. They raised eight children, including Cora.",
    "side": "patterson",
    "people": [
     "fredrick-aron-bauer",
@@ -513,7 +542,8 @@
    ],
    "confidence": "unproven",
    "sources": [
-    "S323"
+    "S323",
+    "S357"
    ]
   },
   {

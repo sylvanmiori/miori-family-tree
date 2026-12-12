@@ -3162,7 +3162,8 @@
     "S318",
     "S353",
     "S355",
-    "S356"
+    "S356",
+    "S357"
    ],
    "spouseIds": [
     "rebecca-thomas"
@@ -3304,7 +3305,7 @@
      "width": 1600,
      "height": 1236,
      "mime": "image/jpeg",
-     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Jim, Nick, Billy on Nick's lap, Cora, and baby Cindy in Cora's arms.",
      "credit": "Family photograph",
      "source": "S353",
      "date": "about 1960",
@@ -4207,7 +4208,8 @@
     "S319",
     "S320",
     "S325",
-    "S353"
+    "S353",
+    "S357"
    ],
    "spouseIds": [
     "cora-bauer"
@@ -4294,7 +4296,7 @@
      "width": 1600,
      "height": 1236,
      "mime": "image/jpeg",
-     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Jim, Nick, Billy on Nick's lap, Cora, and baby Cindy in Cora's arms.",
      "credit": "Family photograph",
      "source": "S353",
      "date": "about 1960",
@@ -4342,7 +4344,8 @@
     "S322",
     "S324",
     "S353",
-    "S355"
+    "S355",
+    "S357"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -4414,7 +4417,7 @@
      "width": 1600,
      "height": 1236,
      "mime": "image/jpeg",
-     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Jim, Nick, Billy on Nick's lap, Cora, and baby Cindy in Cora's arms.",
      "credit": "Family photograph",
      "source": "S353",
      "date": "about 1960",
@@ -4438,11 +4441,12 @@
      "role": "family",
      "added": "2026-12-11"
     }
-   ]
+   ],
+   "siblingOrder": 6
   },
   {
    "id": "jeanette-bauer",
-   "name": "Jeanette",
+   "name": "Selma Jeanette (Bauer) Davis",
    "knownAs": "Net",
    "sex": "F",
    "living": true,
@@ -4458,11 +4462,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322)",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 8,
    "spouseIds": null,
    "photos": [
     {
@@ -4484,11 +4489,14 @@
   },
   {
    "id": "alma-bauer",
-   "name": "Alma Bauer",
+   "name": "Alma Odana (Bauer) Williams",
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1934-10-21",
+    "place": null
+   },
    "death": {
     "date": "2022",
     "place": null
@@ -4503,11 +4511,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. She kept the family's old glass-plate negatives safe for many years. Buried at Germantown Cemetery in 2022. (S322)",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. She kept the family's old glass-plate negatives safe for many years. Buried at Germantown Cemetery in 2022. (S322, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 7,
    "spouseIds": null,
    "photos": [
     {
@@ -4529,7 +4538,7 @@
   },
   {
    "id": "nora-bauer",
-   "name": "Nora",
+   "name": "Nora Elizabeth (Bauer) Ferguson",
    "knownAs": null,
    "sex": "F",
    "living": true,
@@ -4545,11 +4554,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322)",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 1,
    "spouseIds": null,
    "photos": [
     {
@@ -4571,12 +4581,18 @@
   },
   {
    "id": "annie-lee-bauer",
-   "name": "Annie Lee",
+   "name": "Annie Lee (Bauer) Willingham",
    "knownAs": null,
    "sex": "F",
-   "living": true,
-   "birth": null,
-   "death": null,
+   "living": false,
+   "birth": {
+    "date": "1922-09-16",
+    "place": null
+   },
+   "death": {
+    "date": "2010",
+    "place": null
+   },
    "fatherId": "fredrick-aron-bauer",
    "motherId": "emma-boesswetter",
    "generation": 4,
@@ -4587,11 +4603,13 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322)",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. She married R. L. Ferguson in 1941, and after his death she married George Willingham. She died in 2010. (S102, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357",
+    "S102"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 3,
    "spouseIds": null,
    "photos": [
     {
@@ -4613,7 +4631,7 @@
   },
   {
    "id": "artie-bauer",
-   "name": "Artie",
+   "name": "Artie Aaron Bauer",
    "knownAs": null,
    "sex": "M",
    "living": true,
@@ -4629,11 +4647,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322)",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 2,
    "spouseIds": null,
    "photos": [
     {
@@ -4655,11 +4674,14 @@
   },
   {
    "id": "carl-bauer",
-   "name": "Carl Bauer",
+   "name": "Carl Albert Bauer",
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1926-10-06",
+    "place": null
+   },
    "death": {
     "date": "2013",
     "place": null
@@ -4674,11 +4696,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322)",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 5,
    "spouseIds": null,
    "photos": [
     {
@@ -4700,12 +4723,18 @@
   },
   {
    "id": "paul-bauer",
-   "name": "Paul",
+   "name": "Paul William Bauer",
    "knownAs": null,
    "sex": "M",
-   "living": true,
-   "birth": null,
-   "death": null,
+   "living": false,
+   "birth": {
+    "date": "1925-05-12",
+    "place": null
+   },
+   "death": {
+    "date": "1984-11-16",
+    "place": null
+   },
    "fatherId": "fredrick-aron-bauer",
    "motherId": "emma-boesswetter",
    "generation": 4,
@@ -4716,11 +4745,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322)",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. His dates come from a family history by his cousin Dee Verle Bauer. (S322, S357)",
    "sources": [
-    "S322"
+    "S322",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 4,
    "spouseIds": null,
    "photos": [
     {
@@ -5196,14 +5226,16 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III. A typed family tree kept by the family says he married Emma Boesswetter on 5 March 1916. Buried at Germantown Cemetery. (S78, S323)",
+   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III, the third man of that name in the family. He was the oldest of the nine children of Frederick and Elizabeth Bauer. He married Emma Boesswetter on 5 March 1916, the date given both by a typed family tree and by a family history written by his nephew, Dee Verle Bauer. Buried at Germantown Cemetery. (S78, S323, S357)",
    "sources": [
     "S78",
     "S88",
     "S102",
     "S126",
-    "S323"
-   ]
+    "S323",
+    "S357"
+   ],
+   "notes": "The family history lists his brothers and sisters: John Herman (1888 to 1932), Silas Andrew (1890 to 1974), William Alphus (1891 to 1985), Edna (1892 to 1918), Emma (1894 to 1982), Jessie Lee (1896 to 1981), Tera (1897 to 1990) and Paul Stephen (1899 to 1993). Its list gives his death as 28 February 1939; the Alabama death index and his Find a Grave memorial give 28 April 1939, the date shown here. (S357, S126, S88)"
   },
   {
    "id": "emma-boesswetter",
@@ -5229,12 +5261,13 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Daughter of Adolph and Ida Boesswetter, born in 1895; she is the baby on her mother's lap in the family's 1896 portrait. She married Fredrick Bauer and was the mother of eight children: Cora, Jeanette (\"Net\"), Alma, Nora, Annie Lee, Artie, Carl and Paul. Her family gathered at her house every December for a Christmas supper, a tradition the family still keeps as the Emma Bauer Family Christmas. Buried at Germantown Cemetery. (S322, S323)",
+   "bio": "Daughter of Adolph and Ida Boesswetter, born in 1895; she is the baby on her mother's lap in the family's 1896 portrait. She married Fredrick Bauer in 1916, and they raised eight children: Nora, Artie, Annie Lee, Paul, Carl, Cora, Alma and Jeanette (\"Net\"). A ninth child, Walter, was born in 1932 and died the next year. Her family gathered at her house every December for a Christmas supper, a tradition the family still keeps as the Emma Bauer Family Christmas. Buried at Germantown Cemetery. (S322, S323, S357)",
    "sources": [
     "S89",
     "S94",
     "S322",
-    "S323"
+    "S323",
+    "S357"
    ],
    "photos": [
     {
@@ -6242,13 +6275,15 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. Records have not yet shown his German hometown. A typed family tree kept by his descendants says he was born in \"Whittenburg\" (probably Wittenberg) and married Elizabeth Gates in 1885, while another cousin remembered the family living in northern Germany near Hamburg. Neither has been checked against a record. (S323, S322)",
+   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. A family history written by his grandson, Dee Verle Bauer, calls him Fredrick Aaron Bauer II and says his father was a wine maker, from whom he learned to graft and grow grapes. He left Germany at 16, about 1864, the first of his family to go, and spent time in New York and about three years in Illinois before settling at Germantown, where he bought a 150-acre farm with a small house for $350 from a man named Gates. In December 1885 his father, his brother John and his sisters Karolinene and Louese joined him there, and his oldest sister, Rosine, followed with her children in 1887. He married Elizabeth Gates, and they raised their nine children in the farm's log house. He died in 1903. (S357, S90)",
    "sources": [
     "S88",
     "S90",
     "S322",
-    "S323"
-   ]
+    "S323",
+    "S357"
+   ],
+   "notes": "Records have not yet shown his German hometown. The typed family tree and the family history say \"Whittenburg\", while one cousin, and the book itself in one place, say the family lived near Hamburg. The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)"
   },
   {
    "id": "frederick-bauer-1817",
@@ -6260,7 +6295,10 @@
     "date": "1817-12-14",
     "place": "Germany"
    },
-   "death": null,
+   "death": {
+    "date": "1901-08-28",
+    "place": null
+   },
    "fatherId": null,
    "motherId": null,
    "generation": 7,
@@ -6271,9 +6309,10 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Named as Frederick A. Bauer's father in a typed Bauer family tree kept by the family, which says he was born in \"Whittenburg\", Germany, probably Wittenberg. No record has been found yet. (S323)",
+   "bio": "Named as Frederick A. Bauer's father in a typed Bauer family tree kept by the family and in a family history written by his great-grandson, Dee Verle Bauer, which calls him Fredrick Aaron Bauer, the first of three men of that name. Both give his birth as 14 December 1817, though the book's text once says 1819. The book says he was a wine maker who kept and leased vineyards in Germany. After his wife Frederike died in 1882, he followed his son Frederick to America with three of his younger children, Karolinene, Louese and John, and they reached Athens, Alabama, in December 1885. The book's list gives his death as 28 August 1901. No record has been found yet. (S323, S357)",
    "sources": [
-    "S323"
+    "S323",
+    "S357"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -6303,9 +6342,10 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Named as Frederick A. Bauer's mother in a typed Bauer family tree kept by the family. Her maiden name is not known. The tree says she died in Germany. No record has been found yet. (S323)",
+   "bio": "Named as Frederick A. Bauer's mother in a typed Bauer family tree kept by the family. Her maiden name is not known. A family history by her great-grandson Dee Verle Bauer agrees that she died in Germany on 3 October 1882, at 59, after her son Frederick had left for America. No record has been found yet. (S323, S357)",
    "sources": [
-    "S323"
+    "S323",
+    "S357"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -6335,13 +6375,15 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Buried at Germantown Cemetery. The records used here give her death as 11 January 1907; a typed family tree kept by the family gives 14 January 1907. (S91, S101, S126, S323)",
+   "bio": "Born in Indiana. A family history by her grandson Dee Verle Bauer says she was living in Giles County, Tennessee, just over the state line from Ardmore, when she met and married Frederick Bauer. After Frederick died in 1903, she and her brother Ebenezer Gates, \"Uncle Eb\", with help from the older children, built a large two-story house on the Bauer farm. She died in 1907, at 49, and is buried at Germantown Cemetery. Frederick's brother John and his wife Terry then moved in and raised her younger children until all of them were grown. (S91, S357)",
    "sources": [
     "S91",
     "S101",
     "S126",
-    "S323"
-   ]
+    "S323",
+    "S357"
+   ],
+   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. The records used here name her mother as Rachel (Hunt) Gates, who died in 1857, the year Elizabeth was born. The family history calls her mother Polly Gates, who lived with Elizabeth's brother Elijah, died about 1900 at Elizabeth's home, and was buried without a marker in Gatlin Cemetery near Ardmore. Polly may have been a stepmother who raised her; no record of a second marriage for Merrill Gates has been found yet. (S91, S101, S126, S323, S357)"
   },
   {
    "id": "adolph-boesswetter",
@@ -10212,9 +10254,10 @@
     "S261",
     "S262",
     "S265",
-    "S353"
+    "S353",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 2,
    "spouseIds": [
     "beth-patterson"
    ],
@@ -10240,7 +10283,7 @@
      "width": 1600,
      "height": 1236,
      "mime": "image/jpeg",
-     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Jim, Nick, Billy on Nick's lap, Cora, and baby Cindy in Cora's arms.",
      "credit": "Family photograph",
      "source": "S353",
      "date": "about 1960",
@@ -10448,7 +10491,7 @@
    "death": {
     "date": "1961-04-14",
     "place": "Selma, Dallas Co., Alabama",
-    "note": "Nick's and Cora's obituaries say 14 Apr 1961, which is the date shown here. Find a Grave memorial 23549452 (S266) gives 4 Apr 1961 in Selma. The stone photograph could not be opened, so the day is still in conflict."
+    "note": "Nick's and Cora's obituaries say 14 Apr 1961, which is the date shown here. Find a Grave memorial 23549452 (S266) gives 4 Apr 1961 in Selma. The stone photograph could not be opened, so the day is still in conflict. The Bauer family history (S357) also gives 4 Apr 1961."
    },
    "fatherId": "nick-patterson",
    "motherId": "cora-bauer",
@@ -10461,16 +10504,17 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Jim's baby sister, the daughter of Nick and Cora. She died young, in 1961, and is buried at Germantown Cemetery in Thach, Alabama.",
-   "notes": "Birth 13 Oct 1959 is from her Find a Grave memorial (S266, probable; the stone photograph was not opened). The FamilySearch tree (S129) also has 1959. She was Jim's baby sister (S265). Records differ on the day she died: Nick's and Cora's obituaries give 14 April 1961 (S77, S79), the date shown here, and Find a Grave gives 4 April 1961 (S266). The stone photograph could not be opened, so the day is still in conflict.",
+   "notes": "Birth 13 Oct 1959 is from her Find a Grave memorial (S266, probable; the stone photograph was not opened). The FamilySearch tree (S129) also has 1959. She was Jim's baby sister (S265). Records differ on the day she died: Nick's and Cora's obituaries give 14 April 1961 (S77, S79), the date shown here, and Find a Grave gives 4 April 1961 (S266). The stone photograph could not be opened, so the day is still in conflict. A family history by a Bauer cousin (S357) gives 15 October 1959 for her birth and, like Find a Grave, 4 April 1961 for her death.",
    "sources": [
     "S77",
     "S79",
     "S261",
     "S265",
     "S266",
-    "S353"
+    "S353",
+    "S357"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 3,
    "spouseIds": null,
    "photos": [
     {
@@ -10479,7 +10523,7 @@
      "width": 1600,
      "height": 1236,
      "mime": "image/jpeg",
-     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "caption": "Nick and Cora Patterson with their three children in an Olan Mills studio portrait. Left to right: Jim, Nick, Billy on Nick's lap, Cora, and baby Cindy in Cora's arms.",
      "credit": "Family photograph",
      "source": "S353",
      "date": "about 1960",

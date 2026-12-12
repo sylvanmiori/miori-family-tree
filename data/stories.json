@@ -351,7 +351,7 @@
      "src": "media/people/patterson-family-olan-mills-1960-1600.jpg",
      "width": 1600,
      "height": 1236,
-     "caption": "Nick and Cora with their three children, about 1960. Left to right: Billy, Nick, Jim on Nick's lap, Cora, and baby Cindy in Cora's arms.",
+     "caption": "Nick and Cora with their three children, about 1960. Left to right: Jim, Nick, Billy on Nick's lap, Cora, and baby Cindy in Cora's arms.",
      "credit": "Family photograph",
      "source": "S353",
      "license": "Family photo",
@@ -378,6 +378,8 @@
    "side": "patterson",
    "people": [
     "frederick-a-bauer",
+    "frederick-bauer-1817",
+    "sarah-elizabeth-gates",
     "adolph-boesswetter",
     "ida-john",
     "cora-bauer",
@@ -387,9 +389,12 @@
    "confidence": "probable",
    "paragraphs": [
     "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)",
+    "A family history written by Frederick's grandson, Dee Verle Bauer, tells how the Bauers came. Frederick's father was a wine maker who grew and leased vineyards in Germany. Frederick left home at 16, about 1864, spent time in New York and about three years in Illinois, and was farming at Germantown before 1885. (S357)",
+    "On a cold, rainy afternoon in December 1885, his father and three of his brothers and sisters, John, Karolinene and Louese, stepped off the train in Athens. None of them spoke enough English to explain where they were going. Someone fetched a German immigrant who ran a small restaurant a couple of blocks away. He translated, took them home for the night, and the next day found a wagon to carry them the 12 miles to Frederick's farm. One of the two animals pulling it was a mule, the first they had ever seen, and the book says they had a lot to say about its long ears. (S357)",
+    "Frederick married Elizabeth Gates, and their first child, Fredrick Aron, Cora's father, was born in 1886. They had nine children in all and lived in a log house on the farm until Frederick died in 1903. After Elizabeth died in 1907, Frederick's brother John and his wife Terry moved in and raised the younger children until all of them were grown. (S357, S90, S91)",
     "Emma Boesswetter, Cora's mother, was born in 1895. A year later the whole Boesswetter family sat for a portrait in Athens: Adolph and Ida with baby Emma, and her older sisters and brother, Annie, Dora, Mary, Hattie and Otto. (S322)",
-    "Emma married Fredrick Bauer, and they raised eight children: Cora, Jeanette, Alma, Nora, Annie Lee, Artie, Carl and Paul. The family still gathers every July for the Bauer Family Reunion, which began in the 1950s, and every December for the Emma Bauer Family Christmas, a supper once held at Emma's own house. (S322)",
-    "Where in Germany the Bauers came from is still an open question. A typed family tree kept by the family says \"Whittenburg\", probably Wittenberg, while one cousin remembered the family living near Hamburg. A cousin, Dee Verle Bauer, wrote a book about the family's journey from Germany, which may hold the answer. (S323, S322)"
+    "Emma married Fredrick Bauer in 1916, and they raised eight children: Nora, Artie, Annie Lee, Paul, Carl, Cora, Alma and Jeanette. The family still gathers every July for the Bauer Family Reunion, which began in the 1950s, and every December for the Emma Bauer Family Christmas, a supper once held at Emma's own house. (S322, S357)",
+    "Where in Germany the Bauers came from is still an open question. The typed family tree and Dee Verle Bauer's book both name \"Whittenburg\", where the book says the tickets to America were bought. That may be the town of Wittenberg, or a spelling of Württemberg, the old kingdom in Germany's southwestern wine country. The book points both ways: it says the family lived in the north near Hamburg, but also that they came from the heart of the wine country, and it mentions a letter written in 1877 while they were at Heilbronn, a wine town in Württemberg. A German church or emigration record is still needed to settle it. (S323, S357, S322)"
    ],
    "sources": [
     "S90",
@@ -400,7 +405,9 @@
     "S78",
     "S322",
     "S323",
-    "S325"
+    "S325",
+    "S357",
+    "S91"
    ],
    "images": [
     {
