@@ -2374,7 +2374,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Son of Sylvan Miori and Betty Brown, and brother of Marsha. He and Michelle are the parents of Steven, Michael and Jennifer. On 17 December 1995 he baptized his son Steven at Champion Forest Baptist Church in Houston.",
+   "bio": "Son of Sylvan Miori and Betty Brown, and brother of Marsha. He and Michelle are the parents of Steven, Michael and Jennifer. On 17 December 1995 he baptized his son Steven at Champion Forest Baptist Church in Houston. At Wharton High School he played center for the Tigers, and in 1974 to 1975 he was president of the junior class and one of its two class favorites. That January he played at a school dance with Cripple Creek, a band of Wharton High graduates.",
    "sources": [
     "S0",
     "S1",
@@ -2388,7 +2388,8 @@
     "S313",
     "S316",
     "S327",
-    "S329"
+    "S329",
+    "S373"
    ],
    "photos": [
     {
@@ -2450,6 +2451,51 @@
      "caption": "Sylvan Miori, Steven's grandfather, with his young son Louis, Steven's father.",
      "date": "about 1960 to 1962",
      "dateNote": "Estimated from Louis's age in the photo."
+    },
+    {
+     "id": "louis-miori-junior-class-favorites-1975",
+     "src": "media/people/louis-miori-junior-class-favorites-1975-945.jpg",
+     "width": 753,
+     "height": 945,
+     "mime": "image/jpeg",
+     "caption": "Louis Miori (left) and Toy Gray, the Junior Class Favorites at Wharton High School, in the 1975 Argonaut yearbook. The yearbook prints each name under each person.",
+     "credit": "The 1975 Argonaut, the Wharton High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S373",
+     "role": "school",
+     "date": "1974 to 1975",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1974 to 1975 school year."
+    },
+    {
+     "id": "louis-miori-football-1974",
+     "src": "media/people/louis-miori-football-1974-318.jpg",
+     "width": 220,
+     "height": 318,
+     "mime": "image/jpeg",
+     "caption": "Louis Miori, number 53, center for the Wharton High School Tigers, in the 1975 Argonaut yearbook.",
+     "credit": "The 1975 Argonaut, the Wharton High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S373",
+     "role": "school",
+     "date": "1974",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The 1974 football season, printed in the 1975 yearbook."
+    },
+    {
+     "id": "louis-miori-junior-portrait-1975",
+     "src": "media/people/louis-miori-junior-portrait-1975-189.jpg",
+     "width": 117,
+     "height": 189,
+     "mime": "image/jpeg",
+     "caption": "Louis Miori's junior class portrait in the 1975 Argonaut, the Wharton High School yearbook. That year he was president of the Class of '76.",
+     "credit": "The 1975 Argonaut, the Wharton High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S373",
+     "role": "school",
+     "date": "1974 to 1975",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1974 to 1975 school year."
     },
     {
      "mime": "image/jpeg",
@@ -3069,7 +3115,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Coach E.J. Swindler and Marilyn \"Honey\" Dulin. She is the mother of Steven, Michael, and Jennifer.",
+   "bio": "Daughter of Coach E.J. Swindler and Marilyn \"Honey\" Dulin. She is the mother of Steven, Michael, and Jennifer. At Clear Lake High School, where her father taught art and coached, the 1977 yearbook shows her as a junior and with the school's Girls' State group.",
    "sources": [
     "S0",
     "S1",
@@ -3081,7 +3127,8 @@
     "S258",
     "S316",
     "S327",
-    "S329"
+    "S329",
+    "S374"
    ],
    "photos": [
     {
@@ -3112,6 +3159,36 @@
      "dateConfidence": "inference",
      "role": "family",
      "added": "2026-12-04"
+    },
+    {
+     "id": "michelle-swindler-junior-portrait-1977",
+     "src": "media/people/michelle-swindler-junior-portrait-1977-141.jpg",
+     "width": 104,
+     "height": 141,
+     "mime": "image/jpeg",
+     "caption": "Michelle Swindler's junior class portrait in the 1977 Talon, the Clear Lake High School yearbook.",
+     "credit": "The 1977 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S374",
+     "role": "school",
+     "date": "1976 to 1977",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1976 to 1977 school year."
+    },
+    {
+     "id": "girls-state-clear-lake-1977",
+     "src": "media/people/girls-state-clear-lake-1977-498.jpg",
+     "width": 498,
+     "height": 356,
+     "mime": "image/jpeg",
+     "caption": "Clear Lake High School's Girls' State group on the honors pages of the 1977 Talon. The caption names Elizabeth Piland, Margaret McAndrew, Dawn Sylestine, Cindy Runte, Michelle Swindler and Sharon Munger, but does not say who is standing where.",
+     "credit": "The 1977 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S374",
+     "role": "school",
+     "date": "1976 to 1977",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "From the yearbook for the 1976 to 1977 school year."
     },
     {
      "id": "ej-walks-michelle-down-aisle",
@@ -4312,7 +4389,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370) He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big.\" His grandchildren called him Poppa.",
+   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370) He coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004. Famous for singing \"Your Feet's Too Big\": the 1974 Clear Lake yearbook shows him singing it at the Falcon Follies talent show and at the spring sports banquet, where it calls the song his \"now-famous act.\" The 1977 yearbook lists him as teacher of art, coach and FCA sponsor. (S374, S375) His grandchildren called him Poppa.",
    "notes": "His grandchildren called him Poppa (family-provided, S254).",
    "sources": [
     "S34",
@@ -4328,7 +4405,9 @@
     "S254",
     "S267",
     "S369",
-    "S370"
+    "S370",
+    "S374",
+    "S375"
    ],
    "photos": [
     {
@@ -4479,6 +4558,36 @@
      "dateConfidence": "inference",
      "role": "portrait",
      "added": "2026-12-04"
+    },
+    {
+     "id": "ej-swindler-your-feets-too-big-1974",
+     "src": "media/people/ej-swindler-your-feets-too-big-1974-646.jpg",
+     "width": 545,
+     "height": 646,
+     "mime": "image/jpeg",
+     "caption": "\"Coach Swindler brings back his rendition of 'Your Feets' Too Big.'\" E.J. Swindler on stage at the Falcon Follies, the Clear Lake High School student and faculty talent show, from the 1974 Talon yearbook.",
+     "credit": "The 1974 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S375",
+     "role": "family",
+     "date": "1974-05-09",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The photo is on the yearbook's page about the Falcon Follies, held May 9, 1974."
+    },
+    {
+     "id": "ej-swindler-spring-banquet-1974",
+     "src": "media/people/ej-swindler-spring-banquet-1974-616.jpg",
+     "width": 490,
+     "height": 616,
+     "mime": "image/jpeg",
+     "caption": "Coach E.J. Swindler at the lectern at Clear Lake High School's spring sports banquet in 1974. The yearbook says he \"entertains at the banquet with a performance of 'Your Feets' Too Big,'\" and calls it his \"now-famous act.\"",
+     "credit": "The 1974 Talon, the Clear Lake High School yearbook, scanned by Classmates.com and posted on the Internet Archive (public domain)",
+     "source": "S375",
+     "role": "family",
+     "date": "1974-05-15",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "The yearbook dates the banquet Wednesday, May 15, which fits 1974."
     },
     {
      "id": "ej-track-victory",
