@@ -27,7 +27,7 @@ Steven is the decision maker. When a rule here does not cover a case, ask him th
 5. The site must stay unlisted: `noindex` meta tags and `robots.txt` stay as they are.
 6. No em dashes anywhere (copy, code comments, docs). Write ranges as "1902 to 1970".
 7. Voice: plain, warm, third person. Never write from a child's point of view ("Mom's", "Grandpa"). See `docs/style-guide.md`.
-8. Real images only. No AI-generated historical images. Every outside image needs a verified license and a credit, and its caption must say whether it shows the actual person or place or is only background.
+8. Real images only. No AI-generated historical images. The one exception is an "AI Enhanced" copy of a real family photo, added only when Steven asks: its caption starts with "AI Enhanced", it sits right after the original, and it is never a portrait or face picture. Every outside image needs a verified license and a credit, and its caption must say whether it shows the actual person or place or is only background.
 9. Photos are never cropped (small round thumbnails are the one exception) and every story should carry photos when we have them.
 10. Do not contact relatives, post anywhere, or edit any outside family tree (for example FamilySearch) without Steven's explicit OK.
 

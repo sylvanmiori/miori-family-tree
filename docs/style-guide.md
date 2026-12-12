@@ -41,6 +41,7 @@ Everything in `bio`, `notes`, photo `caption` and `dateNote`, story text, timeli
 ## Images and captions
 
 - Real photographs and real historical images only. No AI-generated or "reconstructed" historical images, no stock art posing as our family.
+- Exception, Steven's decision of 2026-12-12: an AI-colorized or AI-sharpened copy of a real family photo may go up when Steven asks for it. Its caption starts with "AI Enhanced" and says the colors and details were filled in by software, its credit says "AI Enhanced", it is listed right after the original (which stays), and it is never used as a portrait or face picture. The first one is `sylvan-boxing-1949-ai-enhanced`.
 - Family photos are provided by Steven (`credit: family-provided`). Outside images need a verified license (public domain, CC0, CC BY, CC BY-SA) read from the source page, the creator or institution as credit, a link to the exact source page, and a license label. CC BY and CC BY-SA require the attribution line to be visible next to the image.
 - A caption says what the picture is, honestly. Use the pattern "Taken at X." or "General background, not X." when an image is not of our person or place. Examples in the data: "A surviving Tennessee log blockhouse (Fort Marr, about 1814), shown for comparison only. It is not Fort Wear." and "General background, not Robert's camp."
 - If the family connection to the subject is unproven, say so in the caption.

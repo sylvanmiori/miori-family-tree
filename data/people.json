@@ -3941,6 +3941,21 @@
      "dateNote": "From the yearbook for the 1948 to 1949 school year."
     },
     {
+     "id": "sylvan-boxing-1949-ai-enhanced",
+     "src": "media/people/sylvan-boxing-1949-ai-enhanced-1600.jpg",
+     "width": 1262,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "AI Enhanced: a colorized, sharpened version of the 1949 yearbook photo of Sylvan Miori boxing Hoyt Reese, made to suggest how the scene might have looked. The colors and fine details, the faces included, were filled in by software and are not in the real photograph. The black-and-white yearbook photo is the true record, and like it, this version does not show which boxer is Sylvan.",
+     "credit": "AI Enhanced by the family from the El Rancho 1949 yearbook photo (the original is public domain)",
+     "source": "S368",
+     "role": "college",
+     "date": "1948 to 1949",
+     "dateConfidence": "probable",
+     "dateNote": "The original photo is from the yearbook for the 1948 to 1949 school year. The AI Enhanced version was made in 2026.",
+     "added": "2026-12-12"
+    },
+    {
      "id": "sylvan-senior-portrait-1949",
      "src": "media/people/sylvan-senior-portrait-1949-443.jpg",
      "width": 341,
