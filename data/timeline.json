@@ -89,6 +89,21 @@
    ]
   },
   {
+   "date": "1849-02-03",
+   "year": 1849,
+   "title": "William Lenoir's estate is appraised",
+   "detail": "The appraisal at Maplesville lists his land, livestock, books and surveying tools, and four enslaved people by name: Jack, Wiley, Perry and Cillar.",
+   "side": "patterson",
+   "people": [
+    "william-lenoir-sr",
+    "ann-lenoir"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S359"
+   ]
+  },
+  {
    "date": "1850",
    "year": 1850,
    "title": "The Littlefields move to Texas",
@@ -561,6 +576,22 @@
     "S210",
     "S242",
     "S245"
+   ]
+  },
+  {
+   "date": "1915-03-20",
+   "year": 1915,
+   "title": "Robert Lenoir marries Rettie Suggs in Florida",
+   "detail": "Lula's brother Robert, who had left his family in Maplesville, marries in Manatee County, Florida. He later moves to North Carolina and lives as Robert Lee Clinton.",
+   "side": "patterson",
+   "people": [
+    "robert-clinton-lenoir",
+    "rettie-suggs"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S363",
+    "S358"
    ]
   },
   {

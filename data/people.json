@@ -1434,7 +1434,8 @@
    "parentLinkConfidence": "confirmed",
    "bio": "Son of Michael and Alexis Miori, and a grandson of Louis and Michelle Miori.",
    "sources": [
-    "S329"
+    "S329",
+    "S360"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -1452,8 +1453,28 @@
      "src": "media/people/miori-family-gathering-2026-06-27-1500.jpg",
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
+    },
+    {
+     "id": "jacob-miori-close-up",
+     "src": "media/people/jacob-miori-close-up-432.jpg",
+     "width": 432,
+     "height": 520,
+     "mime": "image/jpeg",
+     "caption": "Jacob Miori, son of Michael and Alexis Miori.",
+     "credit": "Family photograph",
+     "source": "S360",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "jacob-miori-close-up",
+    "x": 49,
+    "y": 107,
+    "size": 340
+   }
   },
   {
    "knownAs": null,
@@ -5436,7 +5457,7 @@
     "place": null
    },
    "death": {
-    "date": "1972-09-16",
+    "date": "1972-09-15",
     "place": null
    },
    "fatherId": "james-h-mitchell",
@@ -5447,12 +5468,13 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "The oldest of the ten children of James H. Mitchell and Lula Lenoir. She married Charles Thomas Gregg (1887 to 1945). (S358)",
-   "notes": null,
+   "bio": "The oldest of the ten children of James H. Mitchell and Lula Lenoir. She married Charles Thomas Gregg (1887 to 1945), and they had five children: Willie D., Clifford Tillman, Walter James, Myrtle Louise and Charles Wesley, who died young. She is buried at Montevallo Cemetery. (S358, S364)",
+   "notes": "Find a Grave gives her death as 15 September 1972 (S364); the LeNoir family book gives 16 September (S358).",
    "sources": [
-    "S358"
+    "S358",
+    "S364"
    ]
   },
   {
@@ -6743,7 +6765,23 @@
     "sources": [
      "S358"
     ]
-   }
+   },
+   "photos": [
+    {
+     "id": "mitchell-family-house",
+     "src": "media/people/mitchell-family-house-1600.jpg",
+     "width": 1600,
+     "height": 1027,
+     "mime": "image/jpeg",
+     "caption": "The Mitchell family in front of a house with a long front porch. The LeNoir family book prints it beside Lula's portrait under the title \"Mitchell Family\" and does not name the people in it, so who is who is not known.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "lula-lenoir",
@@ -6777,6 +6815,444 @@
     "S125",
     "S359",
     "S358"
+   ],
+   "photos": [
+    {
+     "id": "lula-lenoir-mitchell-portrait",
+     "src": "media/people/lula-lenoir-mitchell-portrait-1600.jpg",
+     "width": 934,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Lula Rivers (Lenoir) Mitchell standing beside an automobile. The LeNoir family book prints it as \"Lula Rivers Lenoir Mitchell (1865-1932)\".",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "portrait",
+     "date": "1920s",
+     "dateConfidence": "inference",
+     "added": "2026-12-12",
+     "dateNote": "Not dated in the book. She looks to be about sixty, and the car behind her looks like one from the 1920s."
+    },
+    {
+     "id": "mitchell-family-house",
+     "src": "media/people/mitchell-family-house-1600.jpg",
+     "width": 1600,
+     "height": 1027,
+     "mime": "image/jpeg",
+     "caption": "The Mitchell family in front of a house with a long front porch. The LeNoir family book prints it beside Lula's portrait under the title \"Mitchell Family\" and does not name the people in it, so who is who is not known.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "family",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "robert-clinton-lenoir",
+   "name": "Robert Clinton Lenoir",
+   "knownAs": "Bob",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1861",
+    "place": null,
+    "note": "1861 on his death certificate and Find a Grave; the LeNoir book also says 1863."
+   },
+   "death": {
+    "date": "1935-06-10",
+    "place": "Whiteville, Columbus Co., North Carolina"
+   },
+   "fatherId": "tom-lenoir",
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The oldest child of Tom Lenoir and Rebecca Latham, and Lula's older brother. He was a blacksmith and a builder, and the family credits him with building the Parnell House in Maplesville in 1908. People who knew him called him well educated and said he could preach a sermon better than anyone. (S358)\n\nHe married three times. With his first wife, Alice Davis, he had a daughter, Dixie (1888 to 1979). With his second wife, Mary Susie Harris, he raised a large family at Maplesville; six of their sons are in the 1919 photograph below. (S358)\n\nHis later life is a hard story, which his granddaughter Barbara LeNoir Ellison set down from what his children told her. According to the family, Susie accused him of molesting their daughters and told him to leave and never come back. About 1915 he and his brother Willie rode to Florida. In Manatee County he opened a blacksmith shop, and on 20 March 1915 he married Rettie Suggs, giving his age as 42 when he was past 50. When cars with Alabama plates turned up in town he fled to Whiteville, North Carolina, sent for Rettie and their baby daughter, and from then on called himself Robert Lee Clinton. (S358, S363)\n\nThe two children of that marriage remembered a harsh, frightening father who kept the food locked away and did not give them enough to eat. Rettie was badly hurt when, by her daughter's account, he struck her with a shovel, and she spent her last years in a Florida state hospital. The state later took the children out of his care. He died at the Columbus County Home in Whiteville on 10 June 1935 and was buried in its cemetery as R. L. Clinton. His Alabama family never knew what had become of him until December 2002, when the two sides of his family found each other. (S358, S362, S363)",
+   "notes": "The family remembered him leaving in 1916, but his Florida marriage license is dated 20 March 1915, and his daughter with Rettie was born there the next January (S363, S362). Find a Grave gives his birthplace as Texas, probably from his North Carolina death record; Alabama records place him with his mother in Chilton County as a boy (S362, S359).",
+   "sources": [
+    "S359",
+    "S358",
+    "S362",
+    "S363"
+   ],
+   "spouseIds": [
+    "alice-davis-lenoir",
+    "susie-harris-lenoir",
+    "rettie-suggs"
+   ],
+   "photos": [
+    {
+     "id": "robert-clinton-lenoir-portrait",
+     "src": "media/people/robert-clinton-lenoir-portrait-1600.jpg",
+     "width": 1242,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Robert Clinton Lenoir, seated, in a dark suit and bow tie.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "portrait",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "parnell-house-gable-1995",
+     "src": "media/people/parnell-house-gable-1995-1098.jpg",
+     "width": 1098,
+     "height": 762,
+     "mime": "image/jpeg",
+     "caption": "The gable of the Parnell House in Maplesville, Alabama, with the date 1908 worked into it. The LeNoir family book says Robert Clinton Lenoir built the house in 1908; this photograph was taken in 1995.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "place",
+     "date": "1995",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "Dated 1995 by the LeNoir family book."
+    },
+    {
+     "id": "lenoir-boys-1919",
+     "src": "media/people/lenoir-boys-1919-1600.jpg",
+     "width": 1600,
+     "height": 1272,
+     "mime": "image/jpeg",
+     "caption": "\"The Lenoir Boys 1919\": six sons of Robert and Susie Lenoir. The LeNoir family book names them as Lee (25), Tom (23), Carl (22), Sterl (19), Esco (15) and Jadie (6); Jadie is the little boy in front. Their father is not in the picture; he had left Alabama about four years before.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "family",
+     "date": "1919",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "Dated 1919 by the LeNoir family book."
+    }
+   ]
+  },
+  {
+   "id": "josephine-lenoir",
+   "name": "Josephine (Lenoir) Harris",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1864-05-01",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": {
+    "date": "1904-05-25",
+    "place": "Chilton Co., Alabama"
+   },
+   "fatherId": "tom-lenoir",
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The oldest daughter of Tom Lenoir and Rebecca Latham. She married Secar Jackson Harris in 1887 and died in 1904, at 40. She is buried at Pilgrim Rest Baptist Church Cemetery near Pletcher in Chilton County. (S361, S359)",
+   "notes": null,
+   "sources": [
+    "S361",
+    "S359",
+    "S358"
+   ]
+  },
+  {
+   "id": "willie-lenoir",
+   "name": "William Clayton \"Willie\" Lenoir",
+   "knownAs": "Bud",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1867-02-11",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1926-06-26",
+    "place": "Florala, Covington Co., Alabama"
+   },
+   "fatherId": "tom-lenoir",
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A son of Tom Lenoir and Rebecca Latham; the family called him Bud. He married Annie Rebecca Keener in 1888 and they raised a large family near Maplesville. About 1915 he rode to Florida on horseback with his brother Robert, and he did not come back to live. He died at Florala, on the Florida line, in 1926 and was brought home to be buried at Mount Carmel Baptist Church Cemetery in Chilton County. (S361, S358)",
+   "notes": null,
+   "sources": [
+    "S361",
+    "S359",
+    "S358"
+   ]
+  },
+  {
+   "id": "ida-viola-lenoir",
+   "name": "Ida Viola (Lenoir) Apperson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1868-11-12",
+    "place": "Maplesville, Alabama"
+   },
+   "death": {
+    "date": "1941-03-21",
+    "place": "Selma, Alabama"
+   },
+   "fatherId": "tom-lenoir",
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A daughter of Tom Lenoir and Rebecca Latham, born at Maplesville. She married David Mackby Apperson in 1886 and died at Selma in 1941, at 72. She is buried at Ebenezer Baptist Church Cemetery in Stanton. (S361, S358)",
+   "notes": null,
+   "sources": [
+    "S361",
+    "S359",
+    "S358"
+   ]
+  },
+  {
+   "id": "wilda-lenoir",
+   "name": "Wilda Latham \"Wilder\" (Lenoir) Johnson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1870-07-04",
+    "place": null
+   },
+   "death": {
+    "date": "1905-11-10",
+    "place": null
+   },
+   "fatherId": "tom-lenoir",
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The youngest child of Tom Lenoir and Rebecca Latham, born six months before her father died. She married James Henry Johnson in 1890 and died in 1905, at 35. She is buried at Alpine Baptist Church Cemetery in Chilton County. (S361, S359)",
+   "notes": null,
+   "sources": [
+    "S361",
+    "S359",
+    "S358"
+   ]
+  },
+  {
+   "id": "donie-ross",
+   "name": "Donie Middleton (Ross) Harbin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1877",
+    "place": "Stanton, Alabama"
+   },
+   "death": {
+    "date": "1962-12",
+    "place": "Polk Co., Florida"
+   },
+   "fatherId": null,
+   "motherId": "rebecca-latham",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lula's half-sister, the daughter of Rebecca Latham and her second husband, John Ross. She married Benjamin Owen Harbin in 1896. She died in Polk County, Florida, in 1962 and is buried at Wiggins, Mississippi. (S361, S358)",
+   "notes": null,
+   "sources": [
+    "S361",
+    "S358"
+   ]
+  },
+  {
+   "id": "alice-davis-lenoir",
+   "name": "Alice Maronia (Davis) Lenoir",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1868",
+    "place": null
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Robert Clinton Lenoir's first wife and the mother of his daughter Dixie (1888 to 1979). The LeNoir family book gives her birth year as 1868 and shows her late in life with Dixie and Dixie's family. (S358)",
+   "notes": null,
+   "sources": [
+    "S358"
+   ],
+   "spouseIds": [
+    "robert-clinton-lenoir"
+   ],
+   "photos": [
+    {
+     "id": "alice-davis-lenoir-portrait",
+     "src": "media/people/alice-davis-lenoir-portrait-1600.jpg",
+     "width": 1201,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Alice Maronia (Davis) Lenoir in later life.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "portrait",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "susie-harris-lenoir",
+   "name": "Mary Susie (Harris) Lenoir",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1875-03-20",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1927-07-02",
+    "place": "Columbus, Georgia"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Robert Clinton Lenoir's second wife. The LeNoir family book names her parents as Hiram Harris and Mandy Church Latham. She and Robert raised a large family at Maplesville, and she was left to carry on when he went away about 1915. By 1920 she had married James Carmack and was working in the Eagle and Phenix cotton mill at Phenix City, with her two youngest sons, Esco and Jadie, living with her. She died at Columbus, Georgia, in 1927 and was brought home to be buried at Mount Carmel Baptist Church Cemetery in Chilton County. (S362, S358)",
+   "notes": null,
+   "sources": [
+    "S362",
+    "S358"
+   ],
+   "spouseIds": [
+    "robert-clinton-lenoir"
+   ],
+   "photos": [
+    {
+     "id": "susie-harris-lenoir-portrait",
+     "src": "media/people/susie-harris-lenoir-portrait-1600.jpg",
+     "width": 1041,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Mary Susie (Harris) Lenoir in a photographer's studio.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "portrait",
+     "date": null,
+     "dateConfidence": "family",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "lenoir-boys-1919",
+     "src": "media/people/lenoir-boys-1919-1600.jpg",
+     "width": 1600,
+     "height": 1272,
+     "mime": "image/jpeg",
+     "caption": "\"The Lenoir Boys 1919\": six sons of Robert and Susie Lenoir. The LeNoir family book names them as Lee (25), Tom (23), Carl (22), Sterl (19), Esco (15) and Jadie (6); Jadie is the little boy in front. Their father is not in the picture; he had left Alabama about four years before.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "family",
+     "date": "1919",
+     "dateConfidence": "probable",
+     "added": "2026-12-12",
+     "dateNote": "Dated 1919 by the LeNoir family book."
+    }
+   ]
+  },
+  {
+   "id": "rettie-suggs",
+   "name": "Mary Rhetta \"Rettie\" (Suggs) Clinton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1889",
+    "place": "North Carolina"
+   },
+   "death": {
+    "date": "1943-08-17",
+    "place": "Chattahoochee, Florida"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "mitchell",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Robert Clinton Lenoir's third wife, the daughter of David Suggs and Flora Isabel McNeil Suggs. She married Robert in Manatee County, Florida, on 20 March 1915, and their daughter Elizabeth was born there the next January. They moved to Whiteville, North Carolina, where he went by the name Robert Lee Clinton, and their son Leo was born in 1924. By Elizabeth's account, when Rettie tried to leave him he found her and struck her with a shovel, and she was never the same. Her parents took her home to Florida, and from 1928 until her death in 1943 she lived at the Florida State Hospital in Chattahoochee, where she is buried. (S362, S363, S358)",
+   "notes": "Her birth year differs: Find a Grave gives 1889, while her 1915 marriage license gives her age as 19, which points to about 1896, the year the LeNoir family book gives. The book says she died in 1946; Find a Grave gives 17 August 1943. (S362, S363, S358)",
+   "sources": [
+    "S362",
+    "S363",
+    "S358"
+   ],
+   "spouseIds": [
+    "robert-clinton-lenoir"
+   ],
+   "photos": [
+    {
+     "id": "rhetta-suggs-wedding-portrait",
+     "src": "media/people/rhetta-suggs-wedding-portrait-1600.jpg",
+     "width": 1065,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "Rettie Suggs in a bridal gown and veil, probably for her wedding to Robert Clinton Lenoir in March 1915.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": "S358",
+     "role": "portrait",
+     "date": "1915",
+     "dateConfidence": "inference",
+     "added": "2026-12-12",
+     "dateNote": "Not dated in the book. It is a bridal portrait, and she married Robert in Manatee County, Florida, on 20 March 1915."
+    }
    ]
   },
   {
@@ -7931,12 +8407,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "The son of William and Ann Lenoir, named for his father, and raised near Maplesville in Bibb County. In 1861 his mother and her second husband, Elijah Parnell, deeded him land. He married Rebecca Latham on 19 December 1861 in Bibb County. He died in January 1871, on the 12th according to the Bibb County history, and is buried at Pilgrim Rest Church Cemetery in Maplesville, beside the fenced Goodwin family plot; that history calls the burial ground the Goodwin Family Cemetery. (S100, S359)\n\nIn 1880 a Chilton County court petition named his children, all still under 21 and living with their mother, then Rebecca A. Ross: Robert, Josephine, Lula, Willie, Ida and Wilder R., with one more name that cannot be read. Family histories give their fuller names: Robert Clinton (born 1861 or 1863, died 1935), Josephine (1864 to 1904), Lula Rivers (1865 to 1932), William Clayton \"Willie\" (1867 to 1926), Ida Viola (1868 to 1941) and Wilda Latham \"Wilder\" (1870 to 1905). (S359, S358, S100)",
+   "bio": "The son of William and Ann Lenoir, named for his father, and raised near Maplesville in Bibb County. In 1861 his mother and her second husband, Elijah Parnell, deeded him land. He married Rebecca Latham on 19 December 1861 in Bibb County. He died in January 1871, on the 12th according to the Bibb County history, and is buried at Pilgrim Rest Church Cemetery in Maplesville, beside the fenced Goodwin family plot; that history calls the burial ground the Goodwin Family Cemetery. (S100, S359)\n\nIn 1880 a Chilton County court petition named his children, all still under 21 and living with their mother, then Rebecca A. Ross: Robert, Josephine, Lula, Willie, Ida and Wilder R., with one more name that cannot be read. Family histories give their fuller names: Robert Clinton (born 1861 or 1863, died 1935), Josephine (1864 to 1904), Lula Rivers (1865 to 1932), William Clayton \"Willie\" (1867 to 1926), Ida Viola (1868 to 1941) and Wilda Latham \"Wilder\" (1870 to 1905). (S359, S358, S361)",
    "sources": [
     "S100",
     "S125",
     "S359",
-    "S358"
+    "S358",
+    "S361"
    ],
    "notes": "His marker gives 1835 for his birth, but the 1850 census lists him as 18, which points to about 1832. (S100, S359)"
   },
@@ -7969,7 +8446,8 @@
     "S100",
     "S125",
     "S359",
-    "S358"
+    "S358",
+    "S361"
    ],
    "notes": "Her birth year differs: Find a Grave gives 1835 (S100), while the LeNoir family book gives 1846 in one place and 1847 in another (S358)."
   },
@@ -7999,7 +8477,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known. He was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22. He had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
+   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known. He was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22. He had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nWilliam Lenoir was a slaveholder. The appraisal of his estate in February 1849 lists four enslaved people by name: Jack, Wiley and Perry, each listed as a boy, and a woman named Cillar. The estate's accounts also show that an enslaved person named Will was hired out to Alex Smith in 1851 and to A. Findley in 1852, with the money going to the estate. Their names are written here so that their own families, searching for them, can find them. (S359)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
    "notes": "His parents are not known. Margie Nell Smitherman's Bibb County history says so plainly, and warns that a second William Lenoir, William R. Lenoir (1791 to 1856) of neighboring Dallas County, lived nearby at the same time. The LeNoir family book's charts name Isaac Lenoir Sr. (1743 to 1808) and Martha English as his parents, and carry the line back to a Huguenot preacher of Nantes, France, whose family is said to have fled to America after 1685. No records are given for those links, so they are left off the tree for now. (S359, S358)",
    "sources": [
     "S359",
@@ -8032,7 +8510,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Tom Lenoir's mother. Her maiden name is not known. The 1850 census gives her age as 52 and her birthplace as North Carolina. After her husband William died she kept the farm going, and in 1853 she paid to build a new house. She married Elijah Parnell on 10 January 1856 and Y. G. Goodwin on 26 June 1866, both in Bibb County. In 1870 she was keeping house in Baker County (now Chilton County) with her granddaughter Evaline. In October 1880 her children and grandchildren, Tom's children among them, were named as the heirs of William's land, so she probably died about then. (S359, S358)",
+   "bio": "Tom Lenoir's mother. Her maiden name is not known. The 1850 census gives her age as 52 and her birthplace as North Carolina. After her husband William died she kept the farm going, with the cotton crop sold and an enslaved person named Will hired out in 1851 and 1852, and in 1853 she paid to build a new house. She married Elijah Parnell on 10 January 1856 and Y. G. Goodwin on 26 June 1866, both in Bibb County. In 1870 she was keeping house in Baker County (now Chilton County) with her granddaughter Evaline. In October 1880 her children and grandchildren, Tom's children among them, were named as the heirs of William's land, so she probably died about then. (S359, S358)",
    "notes": "The 1830 and 1840 censuses put her birth between 1790 and 1800, the 1850 census at about 1798, and her age of 66 in 1870 at about 1804. (S359)",
    "sources": [
     "S359",

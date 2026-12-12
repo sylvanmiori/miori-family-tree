@@ -768,6 +768,127 @@
      "date": "2026-05-10"
     }
    ]
+  },
+  {
+   "id": "lenoirs-of-maplesville",
+   "title": "The Lenoirs of Maplesville",
+   "side": "patterson",
+   "people": [
+    "william-lenoir-sr",
+    "ann-lenoir",
+    "tom-lenoir",
+    "rebecca-latham",
+    "lula-lenoir",
+    "james-h-mitchell",
+    "robert-clinton-lenoir",
+    "margaret-mitchell",
+    "nick-patterson"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "The Lenoirs were among the first settlers around Maplesville, in what was then Bibb County, Alabama. William Lenoir was a justice of the peace there by 1824, and in 1835 and 1837 he bought land from the government on ground that now lies around the crossing of U.S. 82 and Alabama 22. He and his wife Ann raised ten children. Family histories say the Lenoirs came from French Protestants who fled France after 1685, but no records yet connect William to them. (S359, S358)",
+    "Like many landowners in Alabama then, William Lenoir enslaved people. When his estate was appraised in February 1849 it listed Jack, Wiley, Perry and a woman named Cillar, and in 1851 and 1852 the estate hired out an enslaved person named Will. Their names are kept here so that their own descendants can find them. (S359)",
+    "William's son Tom married Rebecca Latham in December 1861, in the first year of the Civil War. Tom died in January 1871, leaving Rebecca with six young children: Robert, Josephine, Lula, Willie, Ida and Wilda. Rebecca married twice more, and in 1880 a court petition over the old Lenoir land named Tom's children, all still minors, living with her in Chilton County. Tom and Rebecca are buried at Pilgrim Rest Church Cemetery in Maplesville. (S100, S359, S361)",
+    "Lula married James H. Mitchell in 1882, and they raised ten children at Stanton. Their daughter Margaret married William Ernest Patterson in 1919, and Margaret's son was Nick Patterson, Emmalie's grandfather. (S358, S86, S87)",
+    "Lula's older brother Robert, called Bob, was a blacksmith and builder; the family credits him with building the Parnell House in Maplesville in 1908. He and his second wife, Susie Harris, raised a large family at Maplesville. His story has a hard side, which the LeNoir family book tells plainly. According to the family, Susie accused him of molesting their daughters and told him to leave. About 1915 he rode off to Florida with his brother Willie, married 19-year-old Rettie Suggs there, and then fled to Whiteville, North Carolina, where he lived as Robert Lee Clinton. The children of that marriage remembered a cruel and frightening home. He died at the Columbus County Home in 1935, and his Alabama family did not learn what had become of him until 2002. (S358, S362, S363)",
+    "Nick Patterson helped bring this history together. He began searching for his LeNoir roots, bought a copy of Barbara LeNoir Ellison's family history, and showed it at the Mitchell family reunion in 2002. Cousins who saw it there got in touch with her, and their letters and photographs went into her revised edition of 2007, which is where these pictures come from. (S358)"
+   ],
+   "sources": [
+    "S359",
+    "S358",
+    "S100",
+    "S361",
+    "S86",
+    "S87",
+    "S362",
+    "S363"
+   ],
+   "images": [
+    {
+     "id": "mitchell-family-house",
+     "src": "media/people/mitchell-family-house-1600.jpg",
+     "width": 1600,
+     "height": 1027,
+     "caption": "The Mitchell family in front of a house with a long front porch. The LeNoir family book prints it beside Lula's portrait under the title \"Mitchell Family\" and does not name the people in it, so who is who is not known.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": null
+    },
+    {
+     "id": "lula-lenoir-mitchell-portrait",
+     "src": "media/people/lula-lenoir-mitchell-portrait-1600.jpg",
+     "width": 934,
+     "height": 1600,
+     "caption": "Lula Rivers (Lenoir) Mitchell standing beside an automobile. The LeNoir family book prints it as \"Lula Rivers Lenoir Mitchell (1865-1932)\".",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1920s"
+    },
+    {
+     "id": "parnell-house-gable-1995",
+     "src": "media/people/parnell-house-gable-1995-1098.jpg",
+     "width": 1098,
+     "height": 762,
+     "caption": "The gable of the Parnell House in Maplesville, Alabama, with the date 1908 worked into it. The LeNoir family book says Robert Clinton Lenoir built the house in 1908; this photograph was taken in 1995.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1995"
+    },
+    {
+     "id": "robert-clinton-lenoir-portrait",
+     "src": "media/people/robert-clinton-lenoir-portrait-1600.jpg",
+     "width": 1242,
+     "height": 1600,
+     "caption": "Robert Clinton Lenoir, seated, in a dark suit and bow tie.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": null
+    },
+    {
+     "id": "susie-harris-lenoir-portrait",
+     "src": "media/people/susie-harris-lenoir-portrait-1600.jpg",
+     "width": 1041,
+     "height": 1600,
+     "caption": "Mary Susie (Harris) Lenoir in a photographer's studio.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": null
+    },
+    {
+     "id": "lenoir-boys-1919",
+     "src": "media/people/lenoir-boys-1919-1600.jpg",
+     "width": 1600,
+     "height": 1272,
+     "caption": "\"The Lenoir Boys 1919\": six sons of Robert and Susie Lenoir. The LeNoir family book names them as Lee (25), Tom (23), Carl (22), Sterl (19), Esco (15) and Jadie (6); Jadie is the little boy in front. Their father is not in the picture; he had left Alabama about four years before.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1919"
+    },
+    {
+     "id": "rhetta-suggs-wedding-portrait",
+     "src": "media/people/rhetta-suggs-wedding-portrait-1600.jpg",
+     "width": 1065,
+     "height": 1600,
+     "caption": "Rettie Suggs in a bridal gown and veil, probably for her wedding to Robert Clinton Lenoir in March 1915.",
+     "credit": "From Barbara LeNoir Ellison's \"The History of the LeNoir Family\" (2007)",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1915"
+    }
+   ]
   }
  ]
 }

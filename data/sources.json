@@ -3549,7 +3549,7 @@
    "type": "family history",
    "kind": "compiled tree",
    "title": "Barbara LeNoir Ellison, \"The History of the LeNoir Family\", Revised Edition (1645 through 2007), privately printed, Athens, Georgia, 2007. Photographed by Steven Miori 2026-12-12.",
-   "detail": "A revision of the author's 1997 family history (which we do not have), with charts of twelve generations and a section of family photographs. The author, a great-granddaughter of Tom Lenoir through his son Robert Clinton Lenoir, gathered it from relatives, letters, records and the work of other researchers, and she thanks Nick Patterson among her helpers. It reproduces Margie Nell Smitherman's Bibb County account of William and Ann Lenoir (S359) and adds the descendants of Lula Lenoir and James Hardy Mitchell sent in by cousins. A compiled family history: facts that rest only on it are unproven. Some slips: one list puts Nick Patterson a generation too low, Rebecca Latham's birth is 1846 in one place and 1847 in another, and two of Lula's sons are given birth dates only ten months apart. The charts carry the Lenoir line back to a Huguenot family of Nantes, France, without records for the early links. Its text is not reproduced, and its details about living people and private family matters stay off the site.",
+   "detail": "A revision of the author's 1997 family history (which we do not have), with charts of twelve generations and a section of family photographs. The author, a great-granddaughter of Tom Lenoir through his son Robert Clinton Lenoir, gathered it from relatives, letters, records and the work of other researchers, and she thanks Nick Patterson among her helpers. It reproduces Margie Nell Smitherman's Bibb County account of William and Ann Lenoir (S359) and adds the descendants of Lula Lenoir and James Hardy Mitchell sent in by cousins. A compiled family history: facts that rest only on it are unproven. Some slips: one list puts Nick Patterson a generation too low, Rebecca Latham's birth is 1846 in one place and 1847 in another, and two of Lula's sons are given birth dates only ten months apart. The charts carry the Lenoir line back to a Huguenot family of Nantes, France, without records for the early links. Eight of its photographs are shown on the site with Steven's OK (2026-12-12); its text is not reproduced, and its details about living people stay off the site.",
    "urls": []
   },
   {
@@ -3560,6 +3560,59 @@
    "detail": "A careful compiled account by a descendant of Martha Ann (Lenoir) Hicks. It transcribes the February 1849 appraisal of William Lenoir's estate, the executors' resignation of 13 February 1856, and an October 1880 Chilton County probate petition (Probate Record Book pages 179 to 183, \"R C Lenoir etals Joint Owners\") that names William and Ann's children and grandchildren as joint heirs of their land, and it lists the couple's ten children from census, marriage and cemetery records. We have not seen the original records. The same compiler created the Find a Grave memorials for Tom Lenoir and Rebecca Latham (S100), so the two are not independent of each other.",
    "urls": [
     "https://www.algenweb.org/bibb/firstfamilies/lenoirwmann.html"
+   ]
+  },
+  {
+   "id": "S360",
+   "type": "photograph",
+   "kind": "family-provided",
+   "title": "Steven Miori, family photograph shared 2026-12-12: a close-up of Jacob Miori.",
+   "detail": "Shared by Steven for Jacob's face picture on the Family Tree and Everyone cards. Undated.",
+   "urls": []
+  },
+  {
+   "id": "S361",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials for the children of Tom Lenoir and Rebecca Latham: Josephine Lenoir Harris (62628150), William Clayton \"Willie\" Lenoir (136771918), Ida Viola Lenoir Apperson (136825920), Wilda Latham \"Wilder\" Lenoir Johnson (73177909) and Rebecca's daughter Donie Middleton Ross Harbin (66091653).",
+   "detail": "Viewed 2026-12-12. Josephine: born 1 May 1864, Bibb Co.; died 25 May 1904, Chilton Co.; Pilgrim Rest Baptist Church Cemetery, Pletcher; married Secar Jackson Harris in 1887. Willie: born 11 Feb 1867; died 26 Jun 1926, Florala, Covington Co., Alabama; Mount Carmel Baptist Church #2 Cemetery, Adams, Chilton Co.; married Annie Rebecca Keener (1868 to 1944) in 1888. Ida Viola: born 12 Nov 1868, Maplesville; died 21 Mar 1941, Selma; Ebenezer Baptist Church Cemetery, Stanton; married David Mackby Apperson (1865 to 1931) in 1886. Wilda: born 4 Jul 1870; died 10 Nov 1905; Alpine Baptist Church Cemetery, Chilton Co.; married James Henry Johnson (1866 to 1953) in 1890. Donie: born 1877, Stanton; died Dec 1962, Polk Co., Florida; Woodlawn Park Cemetery, Wiggins, Mississippi; married Benjamin Owen Harbin (1876 to 1954) in 1896. Each memorial links the child to Tom and Rebecca (Donie to Rebecca only).",
+   "urls": [
+    "https://www.findagrave.com/memorial/62628150",
+    "https://www.findagrave.com/memorial/136771918",
+    "https://www.findagrave.com/memorial/136825920",
+    "https://www.findagrave.com/memorial/73177909",
+    "https://www.findagrave.com/memorial/66091653"
+   ]
+  },
+  {
+   "id": "S362",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials for Robert Clinton Lenoir and two of his wives: Robert L. Clinton (64723465), Mary Susie Harris Lenoir (136772328) and Mary Rhetta \"Rettie\" Suggs Clinton (54759998).",
+   "detail": "Viewed 2026-12-12. Robert L. Clinton: born 1861 (birthplace given as Texas); died 10 Jun 1935, Whiteville, Columbus Co., North Carolina; County Home Cemetery. Susie: born 20 Mar 1875, Alabama; died 2 Jul 1927, Columbus, Muscogee Co., Georgia; Mount Carmel Baptist Church #2 Cemetery, Adams, Chilton Co., Alabama. Rettie: born 1889, North Carolina; died 17 Aug 1943, Chattahoochee, Gadsden Co., Florida; Florida State Hospital Cemetery; the memorial says she entered the hospital on 28 Feb 1928, that her death certificate misspells her name, that she was the wife of Robert Clinton Lenoir, also known as Robert Lee Clinton, and that she was the daughter of David Samuel Suggs and Flora Isabel McNeil Suggs. Their children are listed as Mary Elizabeth Clinton Rose (1916 to 2010) and Leo Clinton (1924 to 2018).",
+   "urls": [
+    "https://www.findagrave.com/memorial/64723465",
+    "https://www.findagrave.com/memorial/136772328",
+    "https://www.findagrave.com/memorial/54759998"
+   ]
+  },
+  {
+   "id": "S363",
+   "type": "record",
+   "kind": "record",
+   "title": "Records printed in the LeNoir family book (S358): marriage license of Robert C. Lenoir, age 42, and Rettie Suggs, age 19, Manatee County, Florida, 20 March 1915 (Record of Marriage Licenses, page 162); the North Carolina death certificate of R. L. Clinton, age 74, Columbus County, June 1935; and a Whiteville newspaper notice of his death.",
+   "detail": "Seen as copies printed in the book, photographed 2026-12-12. The certificate copy is hard to read. The newspaper notice says he died on a Monday morning at the county home after a long illness, with a Methodist funeral the next day; the book reads the certificate as 10 June 1935, a Monday. The cause of death is not published here.",
+   "urls": []
+  },
+  {
+   "id": "S364",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials 35872105 (Winnie Mae Mitchell Gregg, 26 May 1884 to 15 Sep 1972) and 35872094 (her son Clifford Tillman Gregg, 1912 to 1949), Montevallo Cemetery, Montevallo, Alabama.",
+   "detail": "Viewed 2026-12-12. Winnie's memorial links her husband, Charles Thomas Gregg (1887 to 1945), and their children Willie D. Gregg Dykes, Clifford Tillman, Walter James and Myrtle Louise Gregg. It does not name her parents.",
+   "urls": [
+    "https://www.findagrave.com/memorial/35872105",
+    "https://www.findagrave.com/memorial/35872094"
    ]
   }
  ]
