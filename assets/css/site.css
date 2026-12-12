@@ -1579,6 +1579,18 @@ select {
   display: block;
 }
 
+/* Round face picture cut from a family photo, for people with no portrait */
+.pcard-face {
+  width: 58px;
+  height: 58px;
+  flex: none;
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--mat);
+  border: 1px solid var(--line);
+}
+
 .pcard-body {
   min-width: 0;
   flex: 1;
@@ -3525,6 +3537,10 @@ blockquote.quote cite {
 .ft-th {
   object-fit: cover;
   background: #2a251e;
+}
+
+.ft-ini[hidden] {
+  display: none;
 }
 
 .ft-ini {

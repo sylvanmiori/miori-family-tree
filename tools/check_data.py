@@ -23,6 +23,16 @@ for owner, ph in images:
         if im.size != (ph["width"], ph["height"]): errs.append(f"{owner} {ph['id']}: size {im.size} != data")
         if im.getexif() or any(k in im.info for k in ("exif", "xmp", "photoshop", "iptc")): errs.append(f"{owner} {ph['id']}: metadata present")
     if not ph.get("caption"): errs.append(f"{owner} {ph['id']}: no caption")
+# Face pictures (avatar): a square inside one of the person's own photos (see docs/photos.md).
+for p in people:
+    a = p.get("avatar")
+    if not a: continue
+    ph = next((x for x in p.get("photos") or [] if x["id"] == a.get("photo")), None)
+    if not ph: errs.append(f"{p['id']}: avatar photo {a.get('photo')!r} is not one of their photos"); continue
+    x, y, s = (a.get(k) for k in ("x", "y", "size"))
+    if not all(isinstance(v, int) and v >= 0 for v in (x, y, s)) or s < 32 or x + s > ph["width"] or y + s > ph["height"]:
+        errs.append(f"{p['id']}: avatar box {x},{y},{s} does not fit inside {ph['id']} ({ph['width']}x{ph['height']}) or is under 32 px")
+    if ph.get("role") == "context": errs.append(f"{p['id']}: avatar comes from a context photo")
 # Public copy must not carry internal research chatter (see docs/style-guide.md, "Public copy").
 import re
 CHATTER = re.compile(r"Steven (thinks|believes|guess|has not said|did not say)|Steven's guess|\bnot (yet )?in the file\b|\bDo not (mix|add|attach|publish|take|reply)|\bLeave off\b|\btreated as living\b|\bnot a child of\b|\bt\d+u\b|(artifacts|documents|site-content)/|\bsources/[\w-]+\.(txt|csv|png)|must (not|never) be (published|deployed)|research artifact|private research|(?<![\w.])/home/|\bTODO\b|\bFIXME\b")

@@ -30,6 +30,18 @@ The same file may be listed on more than one person. Publish the JPEG once. The 
 - Person pages: a responsive gallery with caption, credit, and date confidence. Tap or click to open a lightbox (arrows and Esc on desktop, swipe on a phone).
 - Family Album (`#/album`): every photo once, with filters by person and by decade, and links to everyone in the picture.
 - Person cards (Everyone), the tree page portrait list and the Family Tree cards: a small thumbnail only when `role` is `portrait`. The thumbnail loads a 240 px copy from `media/thumbs/` (same file name as the original), made by `tools/thumbs.py`, which `tools/stamp.py` runs. If the copy is missing the card falls back to the full photo, so nothing breaks; it is only slower.
+- Person cards (Everyone) and the Family Tree cards, for someone with no portrait: a round face picture when the person has an `avatar` (see below). The tree page portrait list stays portraits only.
+
+## Face pictures (`avatar`)
+
+Most relatives have no solo portrait, so their card can show a small round face cut from a family photo they are already in. This is the one crop the site allows (style guide: small round thumbnails); the photo itself is never changed and still shows in full everywhere else.
+
+- Data: on the person, `"avatar": {"photo": "<photo id>", "x": 412, "y": 118, "size": 150}`. `photo` must be one of that person's own `photos` (not a context photo), and `x`, `y`, `size` are a square in pixels of that file. `tools/check_data.py` checks both.
+- File: `tools/thumbs.py` (run by `stamp.py`) writes `media/thumbs/faces/<person id>-<x>-<y>-<size>.jpg`, at most 160 px, no metadata. The box is in the file name, so moving it makes a new file and no cache shows the old one. Files no one uses are deleted.
+- Only use a face when the caption names the person in a way that places them (left to right, "holding", "back row", the only man, and so on). If the caption does not say which face is whose, leave the card with initials. Faces of other people's young children (nieces, nephews, cousins' children) are left off; Steven and Emmalie's own children have faces.
+- A face that is too small or blurry to recognize (under about 50 px in the photo) is not worth showing.
+- Prefer a recent, clear, front-facing photo. A childhood photo is fine when it is the clearest one there is.
+- A person who later gets a real `portrait` photo shows that instead; the `avatar` is then unused and can be removed.
 
 
 ## Sibling order

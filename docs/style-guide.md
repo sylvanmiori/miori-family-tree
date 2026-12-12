@@ -46,7 +46,7 @@ Everything in `bio`, `notes`, photo `caption` and `dateNote`, story text, timeli
 - If the family connection to the subject is unproven, say so in the caption.
 - A map, church or landscape is never a portrait. Use `role: "context"` so it goes in "Places and records" and never becomes the hero picture.
 - Do not guess a place, school, event or year from how a photo looks. Do not say who is sitting where unless Steven said. If you estimate a date from clues (clothing, apparent ages), label it `inference` and explain in `dateNote`. A caption does not name a school or a place unless Steven did.
-- Never crop a photo. Publish the full frame at its natural aspect ratio (`width` and `height` set, `aspect-ratio`, `max-width` at natural size so small images are not stretched). The only crop allowed is the small round portrait thumbnail on cards.
+- Never crop a photo. Publish the full frame at its natural aspect ratio (`width` and `height` set, `aspect-ratio`, `max-width` at natural size so small images are not stretched). The only crop allowed is the small round thumbnail on cards: a portrait, or a face picture cut from a family photo the person is in (see `photos.md`, "Face pictures").
 - Photos are resized to at most 1600 px on the long edge, saved as JPEG with all metadata removed, and named `<slug>-<longest edge>.jpg`. Do not overwrite a published file with different pixels; give the new file a new name.
 - Stories should include photos. Every story with a usable photo has an `images` list. If no photo exists, ask Steven for one and, if he agrees, add clearly labeled background images.
 - Never publish a labeled reference copy, a funeral program page, or anything from the private originals folder.

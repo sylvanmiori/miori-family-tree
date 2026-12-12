@@ -56,7 +56,7 @@ async function getJSON(u){ try{ const r=await fetch(u,{cache:"no-cache"}); if(!r
 function listFrom(j,keys){ if(!j) return []; if(Array.isArray(j)) return j; for(const k of keys) if(Array.isArray(j[k])) return j[k];
   if(typeof j==="object"){ const vals=Object.entries(j).filter(([k,v])=>v&&typeof v==="object"&&!Array.isArray(v)); if(vals.length&&vals.length===Object.keys(j).length) return vals.map(([k,v])=>({id:k,...v})); } return []; }
 
-const KNOWN=new Set("id pid key name full_name fullName display_name given given_name givenName first first_name firstName surname last last_name lastName family_name maiden maiden_name nickname aka birth born birth_date birthDate born_date birth_place birthPlace death died death_date deathDate died_date death_place deathPlace burial buried burial_place burialPlace confidence status certainty parents father mother father_id mother_id fatherId motherId parent_ids parentIds spouse spouses spouse_id spouse_ids spouseIds married_to children child_ids childIds sex gender branch line side sources source source_ids sourceIds bio summary notes story description about fun_facts fun_fact facts highlights photo image portrait living generation gen occupation military marriage marriages knownAs known_as ahnentafel relationToKids side directAncestor parentLinkConfidence photos siblingOrder sibling_order birthOrder".split(" "));
+const KNOWN=new Set("id pid key name full_name fullName display_name given given_name givenName first first_name firstName surname last last_name lastName family_name maiden maiden_name nickname aka birth born birth_date birthDate born_date birth_place birthPlace death died death_date deathDate died_date death_place deathPlace burial buried burial_place burialPlace confidence status certainty parents father mother father_id mother_id fatherId motherId parent_ids parentIds spouse spouses spouse_id spouse_ids spouseIds married_to children child_ids childIds sex gender branch line side sources source source_ids sourceIds bio summary notes story description about fun_facts fun_fact facts highlights photo image portrait living generation gen occupation military marriage marriages knownAs known_as ahnentafel relationToKids side directAncestor parentLinkConfidence photos siblingOrder sibling_order birthOrder avatar".split(" "));
 
 function normPhotos(p){
   return asArr(p.photos).map((ph,i)=>{
@@ -99,7 +99,7 @@ function normPerson(p,i){
     notes:first(p,["bio","summary","notes","story","description","about"]),
     moreNotes:(()=>{ const bio=first(p,["bio","summary"]); const n=p.notes; return (bio&&n&&String(n)!==String(bio))?cleanResearchNote(n):""; })(),
     funFacts:asArr(first(p,["fun_facts","fun_fact","highlights"])).map(text).filter(Boolean),
-    facts:first(p,["facts"]),photo:text(first(p,["photo","image","portrait"])),photos:normPhotos(p),
+    facts:first(p,["facts"]),photo:text(first(p,["photo","image","portrait"])),photos:normPhotos(p),avatar:(p.avatar&&typeof p.avatar==="object"&&!Array.isArray(p.avatar))?p.avatar:null,
     occupation:text(first(p,["occupation"])),military:text(first(p,["military"])),
     marriage:first(p,["marriage","marriages"]),
     living:p.living===true||String(p.living).toLowerCase()==="true",
@@ -813,10 +813,14 @@ V.people=(q)=>{ setTitle("Directory of Relatives"); const params=new URLSearchPa
  <p class="directory-count" id="pcount"></p>
  <div class="people-grid" id="plist"></div>`; };
 const portraitOf=p=>(p.photos||[]).find(ph=>ph.role==="portrait"&&String(ph.role)!=="context")||null;
+/* round face picture cut from one of the person's own family photos (data: avatar; file made by tools/thumbs.py).
+   Used only when there is no portrait. The photo itself is never cropped. */
+const faceOf=p=>{ const a=p.avatar; if(!a||!(p.photos||[]).some(ph=>ph.id===a.photo)) return null;
+  return `media/thumbs/faces/${encodeURIComponent(p.id)}-${a.x|0}-${a.y|0}-${a.size|0}.jpg`; };
 /* small avatar copy made by tools/thumbs.py; falls back to the full photo if the copy is missing */
 const thumbAttrs=ph=>`src="${esc(String(ph.src).replace(/^media\/people\//,"media/thumbs/"))}" data-full="${esc(ph.src)}" onerror="this.onerror=null;this.src=this.dataset.full"`;
-const pcard=p=>{ const th=portraitOf(p); const rel=toKids(p); const dim=(th&&th.width&&th.height)?` width="${th.width}" height="${th.height}"`:"";
-  return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<span class="pcard-th-wrap"><img class="pcard-th" ${thumbAttrs(th)} alt=""${dim} loading="lazy" decoding="async"></span>`:""}<div class="pcard-body"><div class="pcard-head"><b>${esc(p.name)}</b> ${badge(p.confidence)}</div>${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div></div></a>`; };
+const pcard=p=>{ const th=portraitOf(p), face=!th&&faceOf(p); const rel=toKids(p); const dim=(th&&th.width&&th.height)?` width="${th.width}" height="${th.height}"`:"";
+  return `<a class="pcard b-${p.branch||"other"}" href="#/person/${encodeURIComponent(p.id)}">${th?`<span class="pcard-th-wrap"><img class="pcard-th" ${thumbAttrs(th)} alt=""${dim} loading="lazy" decoding="async"></span>`:face?`<img class="pcard-face" src="${esc(face)}" alt="" width="58" height="58" loading="lazy" decoding="async" onerror="this.remove()">`:""}<div class="pcard-body"><div class="pcard-head"><b>${esc(p.name)}</b> ${badge(p.confidence)}</div>${rel?`<div class="rel-line">${esc(rel)}</div>`:""}<div class="meta">${esc(life(p))}${p.birth.place?` · ${esc(p.birth.place)}`:""}</div></div></a>`; };
 V.peopleAfter=()=>{ const f=()=>{ const q=$("#pf").value.toLowerCase(), b=$("#pb").value, c=$("#pc").value, s=$("#ps").value;
   const l=D.people.filter(p=>(!b||p.branch===b)&&(!c||p.confidence===c)&&(!q||[p.name,p.birth.place,p.death.place,p.nickname,p.maiden].join(" ").toLowerCase().includes(q)));
   l.sort(s==="name"?(a,b)=>a.surname.localeCompare(b.surname)||a.name.localeCompare(b.name):s==="birth"?(a,b)=>(a.birth.year||9999)-(b.birth.year||9999):(a,b)=>(genFromKids(a)??(D.kids.includes(a)?0:99))-(genFromKids(b)??(D.kids.includes(b)?0:99))||(D.slotOf.get(a.id)||1e9)-(D.slotOf.get(b.id)||1e9));
@@ -1516,6 +1520,6 @@ window.addEventListener("hashchange",route);
 // The contact address is put together here so it is not written out in the page source for scrapers.
 $$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
 /* shared with assets/js/family.js, which adds the #/family view */
-window.MFT={D,V,store,esc,life,toKids,portraitOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
+window.MFT={D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family archive."); });
 })();

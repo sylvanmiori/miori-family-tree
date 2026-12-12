@@ -217,7 +217,13 @@
      "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-miori-family-close",
+    "x": 492,
+    "y": 630,
+    "size": 352
+   }
   },
   {
    "id": "gibson",
@@ -464,7 +470,13 @@
      "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-miori-family-close",
+    "x": 147,
+    "y": 253,
+    "size": 447
+   }
   },
   {
    "id": "jamesyn",
@@ -669,7 +681,13 @@
      "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-miori-family-close",
+    "x": 588,
+    "y": 198,
+    "size": 406
+   }
   },
   {
    "id": "pearson",
@@ -873,7 +891,13 @@
      "caption": "Steven, Emmalie and their four children, close together by the water in Colorado, July 2025.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-miori-family-close",
+    "x": 994,
+    "y": 155,
+    "size": 432
+   }
   },
   {
    "id": "steven",
@@ -1188,6 +1212,12 @@
      "date": "2025-07"
     }
    ],
+   "avatar": {
+    "photo": "colorado-2025-miori-family-close",
+    "x": 412,
+    "y": 61,
+    "size": 405
+   },
    "spouseIds": [
     "emmalie"
    ]
@@ -1310,6 +1340,12 @@
      "date": "2026-06-27"
     }
    ],
+   "avatar": {
+    "photo": "miori-family-gathering-2018-11",
+    "x": 689,
+    "y": 503,
+    "size": 99
+   },
    "id": "michael-miori",
    "name": "Michael Miori",
    "sex": "M",
@@ -1370,7 +1406,13 @@
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "miori-family-gathering-2026-06-27",
+    "x": 1023,
+    "y": 235,
+    "size": 96
+   }
   },
   {
    "id": "jacob-miori",
@@ -1531,6 +1573,12 @@
      "date": "2026-06-27"
     }
    ],
+   "avatar": {
+    "photo": "miori-family-gathering-2018-11",
+    "x": 120,
+    "y": 358,
+    "size": 82
+   },
    "id": "jennifer-miori",
    "name": "Jennifer (Miori) Hodges",
    "sex": "F",
@@ -1589,6 +1637,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "ej-marilyn-grandchildren-c1994",
+    "x": 20,
+    "y": 670,
+    "size": 269
+   },
    "id": "nikki-hartman",
    "name": "Nicole \"Nikki\" Hartman",
    "sex": "F",
@@ -1638,6 +1692,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "ej-marilyn-grandchildren-c1994",
+    "x": 206,
+    "y": 970,
+    "size": 269
+   },
    "id": "susan-hartman",
    "name": "Susan Renee \"Susie\" Hartman",
    "sex": "F",
@@ -1680,6 +1740,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "ej-marilyn-grandchildren-c1994",
+    "x": 620,
+    "y": 1120,
+    "size": 255
+   },
    "id": "cj-hartman",
    "name": "CJ Hartman",
    "sex": "M",
@@ -1721,6 +1787,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "ej-marilyn-grandchildren-c1994",
+    "x": 907,
+    "y": 490,
+    "size": 211
+   },
    "id": "ryan-swindler",
    "name": "Ryan Swindler",
    "sex": "M",
@@ -1760,6 +1832,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "ej-marilyn-grandchildren-c1994",
+    "x": 813,
+    "y": 987,
+    "size": 324
+   },
    "id": "lindsey-swindler",
    "name": "Lindsey Swindler",
    "sex": "F",
@@ -2081,6 +2159,12 @@
      "date": "2025-07"
     }
    ],
+   "avatar": {
+    "photo": "colorado-2025-miori-family-close",
+    "x": 817,
+    "y": 104,
+    "size": 395
+   },
    "spouseIds": [
     "steven"
    ],
@@ -2227,7 +2311,13 @@
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "louis-miori-family-church-directory-c1993",
+    "x": 50,
+    "y": 45,
+    "size": 257
+   }
   },
   {
    "knownAs": "Marsha",
@@ -2357,6 +2447,12 @@
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
     }
    ],
+   "avatar": {
+    "photo": "betty-and-marsha-miori-2017",
+    "x": 723,
+    "y": 174,
+    "size": 676
+   },
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
@@ -2491,6 +2587,12 @@
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
     }
    ],
+   "avatar": {
+    "photo": "marsha-and-doug-petter-wedding",
+    "x": 973,
+    "y": 330,
+    "size": 255
+   },
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
@@ -2556,6 +2658,12 @@
      "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
+   "avatar": {
+    "photo": "marsha-and-doug-petter-wedding",
+    "x": 103,
+    "y": 344,
+    "size": 273
+   },
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
@@ -2645,6 +2753,12 @@
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
     }
    ],
+   "avatar": {
+    "photo": "marsha-and-doug-petter-wedding",
+    "x": 424,
+    "y": 405,
+    "size": 215
+   },
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
@@ -2725,6 +2839,12 @@
      "dateNote": "Estimated from the photographs; the family has not given the year."
     }
    ],
+   "avatar": {
+    "photo": "marsha-and-doug-petter-wedding",
+    "x": 1191,
+    "y": 514,
+    "size": 245
+   },
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
@@ -2883,6 +3003,12 @@
      "date": "2026-06-27"
     }
    ],
+   "avatar": {
+    "photo": "michelle-with-three-children",
+    "x": 583,
+    "y": 104,
+    "size": 431
+   },
    "siblingOrder": 4
   },
   {
@@ -2941,6 +3067,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "swindler-kids-michelle-baby",
+    "x": 104,
+    "y": 57,
+    "size": 378
+   },
    "siblingOrder": 1
   },
   {
@@ -2999,6 +3131,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "ej-marilyn-family-portrait",
+    "x": 0,
+    "y": 332,
+    "size": 302
+   },
    "siblingOrder": 2
   },
   {
@@ -3058,6 +3196,12 @@
      "added": "2026-12-04"
     }
    ],
+   "avatar": {
+    "photo": "swindler-kids-michelle-baby",
+    "x": 3,
+    "y": 369,
+    "size": 353
+   },
    "siblingOrder": 3,
    "spouseIds": [
     "chuck-hartman",
@@ -3347,7 +3491,13 @@
      "role": "family",
      "added": "2026-12-11"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "emmalie-and-jim-dock",
+    "x": 358,
+    "y": 0,
+    "size": 800
+   }
   },
   {
    "id": "rebecca-thomas",
@@ -3517,7 +3667,13 @@
      "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-rebecca-and-children",
+    "x": 481,
+    "y": 298,
+    "size": 431
+   }
   },
   {
    "id": "sylvan",
@@ -3604,7 +3760,13 @@
      "date": "about 2009 to 2010",
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "sylvan-and-louis-miori",
+    "x": 0,
+    "y": 290,
+    "size": 734
+   }
   },
   {
    "id": "genevieve-miori-hall",
@@ -3777,7 +3939,13 @@
      "date": "about 2009 to 2010",
      "dateNote": "Estimated: Sean started college in August 2005, and Sylvan, who is in the photo, died in 2014."
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "betty-and-marsha-miori-2017",
+    "x": 201,
+    "y": 235,
+    "size": 678
+   }
   },
   {
    "id": "ej-swindler",
@@ -4177,7 +4345,13 @@
      "role": "wedding",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "ej-marilyn-family-portrait",
+    "x": 370,
+    "y": 336,
+    "size": 289
+   }
   },
   {
    "id": "nick-patterson",
@@ -4449,6 +4623,12 @@
      "added": "2026-12-11"
     }
    ],
+   "avatar": {
+    "photo": "patterson-family-olan-mills-1960",
+    "x": 938,
+    "y": 306,
+    "size": 347
+   },
    "siblingOrder": 6
   },
   {
@@ -4492,7 +4672,13 @@
      "date": "about 1950 to 1953",
      "dateNote": "The family says it was taken before Cora, Net and Alma married."
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "bauer-family-c1951",
+    "x": 323,
+    "y": 202,
+    "size": 77
+   }
   },
   {
    "id": "alma-bauer",
@@ -4541,7 +4727,13 @@
      "date": "about 1950 to 1953",
      "dateNote": "The family says it was taken before Cora, Net and Alma married."
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "bauer-family-c1951",
+    "x": 318,
+    "y": 103,
+    "size": 54
+   }
   },
   {
    "id": "nora-bauer",
@@ -4838,7 +5030,13 @@
      "role": "family",
      "added": "2026-12-05"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "james-miori-family-studio-portrait",
+    "x": 389,
+    "y": 680,
+    "size": 169
+   }
   },
   {
    "id": "victorina",
@@ -4895,7 +5093,13 @@
      "role": "family",
      "added": "2026-12-05"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "james-miori-family-studio-portrait",
+    "x": 625,
+    "y": 702,
+    "size": 176
+   }
   },
   {
    "id": "john-edgar-brown",
@@ -5274,7 +5478,13 @@
      "role": "family",
      "added": "2026-12-12"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "bauer-children-c1914",
+    "x": 849,
+    "y": 72,
+    "size": 129
+   }
   },
   {
    "id": "emma-boesswetter",
@@ -6339,7 +6549,13 @@
      "role": "family",
      "added": "2026-12-12"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "bauer-family-c1887",
+    "x": 588,
+    "y": 4,
+    "size": 369
+   }
   },
   {
    "id": "frederick-bauer-1817",
@@ -6388,7 +6604,13 @@
      "role": "family",
      "added": "2026-12-12"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "frederick-bauer-and-john-c1886",
+    "x": 283,
+    "y": 302,
+    "size": 265
+   }
   },
   {
    "id": "frederike-bauer",
@@ -6487,7 +6709,13 @@
      "role": "family",
      "added": "2026-12-12"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "bauer-family-c1887",
+    "x": 105,
+    "y": 67,
+    "size": 331
+   }
   },
   {
    "id": "adolph-boesswetter",
@@ -6536,6 +6764,12 @@
      "date": "1896"
     }
    ],
+   "avatar": {
+    "photo": "boesswetter-family-1896",
+    "x": 295,
+    "y": 81,
+    "size": 233
+   },
    "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet, so Germany stays the only birthplace shown."
   },
   {
@@ -6585,6 +6819,12 @@
      "date": "1896"
     }
    ],
+   "avatar": {
+    "photo": "boesswetter-family-1896",
+    "x": 728,
+    "y": 145,
+    "size": 200
+   },
    "notes": "A handwritten family note gives her name as Ida Selma Johns (S354). This note is the only source so far for the middle name Selma, and the records cited here spell her surname John. The note says she and Adolph came from places written as \"Weisbodden\" and \"Leitz\"; these have not been checked against records."
   },
   {
@@ -9059,7 +9299,13 @@
      "caption": "Pauline Thomas, Emmalie's grandmother, whom the family called Mimi, holding her great-grandson Gibson, 2012.",
      "date": "2012"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "pauline-thomas-holds-gibson-2012",
+    "x": 364,
+    "y": 321,
+    "size": 702
+   }
   },
   {
    "id": "cathleen-reach-hall",
@@ -9737,7 +9983,13 @@
      "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-rebecca-and-children",
+    "x": 134,
+    "y": 141,
+    "size": 518
+   }
   },
   {
    "id": "jaime-cochran",
@@ -9828,7 +10080,13 @@
      "caption": "Rebecca Patterson with her three children in Colorado, July 2025. Left to right: Justin Patterson, Rebecca, Jaime Cochran and Emmalie Miori.",
      "date": "2025-07"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "colorado-2025-rebecca-and-children",
+    "x": 699,
+    "y": 302,
+    "size": 414
+   }
   },
   {
    "id": "nick-cochran",
@@ -9873,7 +10131,13 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 680,
+    "y": 210,
+    "size": 100
+   }
   },
   {
    "id": "kristen-patterson",
@@ -9919,7 +10183,13 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 666,
+    "y": 129,
+    "size": 88
+   }
   },
   {
    "id": "hudson-patterson",
@@ -10396,7 +10666,13 @@
      "role": "family",
      "added": "2026-12-11"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 190,
+    "y": 76,
+    "size": 93
+   }
   },
   {
    "id": "beth-patterson",
@@ -10441,7 +10717,13 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 298,
+    "y": 111,
+    "size": 84
+   }
   },
   {
    "id": "heather-roseberry",
@@ -10489,7 +10771,13 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 113,
+    "y": 286,
+    "size": 118
+   }
   },
   {
    "id": "robert-breland-roseberry",
@@ -10536,7 +10824,13 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 109,
+    "y": 206,
+    "size": 98
+   }
   },
   {
    "id": "chad-patterson",
@@ -10580,7 +10874,13 @@
      "role": "family",
      "added": "2026-12-04"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-extended-family-nick-cora",
+    "x": 295,
+    "y": 362,
+    "size": 108
+   }
   },
   {
    "id": "cindy-patterson",
@@ -10636,7 +10936,13 @@
      "role": "family",
      "added": "2026-12-11"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "patterson-family-olan-mills-1960",
+    "x": 1233,
+    "y": 359,
+    "size": 271
+   }
   },
   {
    "id": "ralph-vernon-patterson",
@@ -10774,7 +11080,13 @@
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "miori-family-gathering-2018-11",
+    "x": 63,
+    "y": 336,
+    "size": 90
+   }
   },
   {
    "id": "lexie-breeden",
@@ -10835,7 +11147,13 @@
      "caption": "A summer gathering of Betty and Sylvan Miori's family at Marsha and Doug Petter's home in Texas, 27 June 2026. Roughly left to right: Gibson, Jamesyn, Steven, Pearson, Ellisyn and Emmalie Miori; Franklin Hodges, Louis and Michelle Miori, and Charlie Hodges; Ben and Jennifer (Miori) Hodges; D.J. Petter and Raya Breeden; Sean and Lexie Breeden, with their children Emma, Isaac, Dominic, Jack and Noah around them; Michael and Alexis Miori holding their son Jacob; and at the back right, Doug and Marsha (Miori) Petter and Marsha's son Clay Breeden.",
      "date": "2026-06-27"
     }
-   ]
+   ],
+   "avatar": {
+    "photo": "miori-family-gathering-2018-11",
+    "x": 678,
+    "y": 362,
+    "size": 78
+   }
   },
   {
    "id": "raya-breeden",

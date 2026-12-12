@@ -60,6 +60,7 @@ All of these keys are present on every record in the current data unless marked 
 | `notes` | string or null | Extra research notes. If `bio` exists and `notes` differs, `notes` appears in a collapsed "Archival & Research Notes" box. If `bio` is empty, `notes` is shown as the biography. This is where conflicts and cautions go. |
 | `sources` | array of source ids | Ids from `sources.json` (`S0`, `S279`, `FST`). Every person needs at least one. |
 | `photos` | array (optional) | See below. |
+| `avatar` | object (optional) | The round face picture on Family Tree and Everyone cards for someone with no `portrait` photo: `{"photo": <id of one of this person's own photos>, "x", "y", "size"}`, a square in pixels of that photo. See `photos.md`, "Face pictures". |
 
 Fields the code supports but the data does not use today: `burial` (`{date, place}`), `occupation`, `military`, `maiden`, `facts`, `fun_facts`, `photo`. Do not add other ad hoc fields. Any unrecognized string field on a person is printed on the page as a labelled fact.
 
