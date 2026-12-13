@@ -462,6 +462,80 @@ function homeHeroHTML(h){
 
 const ROMAN=["I","II","III","IV"];
 
+// Discovery links use permanent story IDs so a favorite can be bookmarked.
+function discoveries(){
+  return (D.site.discoveries||[]).flatMap(card=>{
+    const story=D.stories.find(s=>s.id===card.story);
+    const photo=story?.images.find(ph=>ph.id===card.image);
+    return photo?[{...card,story,photo}]:[];
+  });
+}
+function surpriseLink(){
+  const deck=discoveries();
+  if(!deck.length) return "";
+  const card=deck[Math.floor(Math.random()*deck.length)];
+  return `<a class="btn ghost" href="#/discover/${esc(card.story.id)}">Surprise me</a>`;
+}
+V.discover=id=>{
+  const deck=discoveries();
+  if(!deck.length) return V.stories();
+  const pos=Math.max(0,deck.findIndex(c=>c.story.id===id));
+  const {question,answer,story,photo,sources}=deck[pos];
+  const next=deck[(pos+1)%deck.length];
+  const credit=photo.license&&photo.credit.toLowerCase().includes(photo.license.toLowerCase())
+    ? {...photo,license:""} : photo;
+  setTitle(question);
+  return `<nav class="breadcrumb"><a href="#/">← Home</a> / <a href="#/stories">All stories</a></nav>
+  <article class="discovery">
+    <div>
+      <span class="eyebrow">${esc(BR[story.branch])} line · Discovery ${pos+1} of ${deck.length}</span>
+      <h1>${esc(question)}</h1>
+      <details>
+        <summary>Reveal the answer</summary>
+        <p>${esc(answer)} ${srcLinks("("+sources.join(", ")+")")}</p>
+        <a class="link-arrow" href="#/stories/${esc(story.id)}">${esc(story.title)} →</a>
+      </details>
+      <a class="btn ghost" href="#/discover/${esc(next.story.id)}">Next discovery →</a>
+    </div>
+    <figure>
+      <button class="photo-open" data-photo-index="0" aria-label="Enlarge photograph">
+        <img src="${esc(photo.src)}" width="${photo.width}" height="${photo.height}" alt="${esc(photo.caption)}">
+      </button>
+      <figcaption class="photo-meta">${storyCreditHTML(credit)}</figcaption>
+    </figure>
+  </article>`;
+};
+V.discoverAfter=id=>{
+  const deck=discoveries();
+  const card=deck.find(c=>c.story.id===id)||deck[0];
+  if(!card) return V.storiesAfter();
+  bindPhotoLightbox([storyImageItem(card.photo)]);
+};
+
+function mountSelmaRates(){
+  const table=D.site.selmaRates, anchor=$(".essay .prose details");
+  if(!table||!anchor) return;
+  const cities=Object.keys(table.cities);
+  const panel=document.createElement("section");
+  panel.className="selma-rates";
+  panel.innerHTML=`<span class="eyebrow">Selma, Alabama · March 1949</span>
+    <h2>What would a call cost?</h2>
+    <label>From Selma to<select id="call-city">${cities.map(city=>`<option>${esc(city)}</option>`).join("")}</select></label>
+    <label>Who can answer?<select id="call-type"><option>Anyone at the number</option><option>One particular person</option></select></label>
+    <output aria-live="polite" for="call-city call-type"></output>
+    <p class="small">Initial charge before federal tax. Night rates ran from 6 p.m. to 4:30 a.m. and all day Sunday.
+    <a target="_blank" rel="noopener" href="${esc(table.scan)}">See the original rate sheet</a> ${srcLinks("("+table.source+")")}</p>`;
+  anchor.after(panel);
+  const price=n=>n<100?n+"¢":"$"+(n/100).toFixed(2);
+  function update(){
+    const row=table.cities[$("#call-city",panel).value];
+    const i=$("#call-type",panel).selectedIndex*2;
+    $("output",panel).innerHTML=`<span>Weekday<strong>${price(row[i])}</strong></span><span>Night or Sunday<strong>${price(row[i+1])}</strong></span>`;
+  }
+  panel.addEventListener("change",update);
+  update();
+}
+
 V.home=()=>{
   setTitle("");
   const pg=placeGroups();
@@ -506,6 +580,7 @@ V.home=()=>{
       <div class="home-ctas">
         <a class="btn" href="#/tree">Explore the Fan Chart</a>
         <a class="btn ghost" href="#/album">Open the Family Album</a>
+        ${surpriseLink()}
       </div>
     </div>
     ${D.site.homeHero&&D.site.homeHero.src?homeHeroHTML(D.site.homeHero):heroPh?`
@@ -1058,6 +1133,10 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
       ${portraitObj?`<button type="button" class="photo-open" data-photo-index="${Math.max(0,heroIdx)}" aria-label="Enlarge portrait of ${esc(p.name)}"><img src="${esc(heroSrc)}" alt="${esc(p.name)}"${heroDim}></button>`:`<img src="${esc(heroSrc)}" alt="${esc(p.name)}">`}
     </figure>`:""}
   </header>
+  ${stories.length?`<nav class="profile-stories" aria-label="Stories featuring this relative">
+    <span class="eyebrow">In the stories</span>
+    ${stories.map(s=>`<a href="#/stories/${esc(s.id)}">${esc(s.title)} →</a>`).join("")}
+  </nav>`:""}
   ${directLineHTML(p)}
 
   ${isMichele?`
@@ -1252,7 +1331,7 @@ V.stories=(id)=>{ setTitle("Family Stories"); if(!D.stories.length) return `<h1>
  if(id){ const raw=decodeURIComponent(id); const sid=STORY_ALIAS[raw]||raw;
   if(sid!==raw&&location.hash!=="#/stories/"+encodeURIComponent(sid)) history.replaceState(null,"","#/stories/"+encodeURIComponent(sid));
   const s=D.stories.find(x=>x.id===sid); if(s){ setTitle(s.title); return storyEssayHTML(s); } }
- return `<header class="page-header"><span class="eyebrow">Chronicles &amp; Oral Tradition</span><h1>Family Stories</h1><p class="lede">Documented biographies from archival records alongside cherished family accounts, each marked with its level of proof.</p></header>
+ return `<header class="page-header"><span class="eyebrow">Chronicles &amp; Oral Tradition</span><h1>Family Stories</h1><p class="lede">Documented biographies from archival records alongside cherished family accounts, each marked with its level of proof.</p>${surpriseLink()}</header>
   <search class="toolbar" aria-label="Filter stories"><div class="chips" id="stb">${["all","miori","swindler","patterson","thomas"].map(b=>`<button type="button" data-b="${b}" class="${b==="all"?"on":""}">${b==="all"?"All Lines":BR[b]}</button>`).join("")}</div></search>
   <div class="story-grid" id="stl"></div>`; };
 let _progCleanup=null;
@@ -1265,7 +1344,8 @@ function bindReadingProgress(){
   upd();
   _progCleanup=()=>{ window.removeEventListener("scroll",upd); window.removeEventListener("resize",upd); };
 }
-V.storiesAfter=()=>{
+V.storiesAfter=id=>{
+  if(id==="cora-selma") mountSelmaRates();
   if($(".story-gallery")){ const sid=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const s=D.stories.find(x=>x.id===sid); if(s) bindPhotoLightbox(s.images.map(storyImageItem)); }
   if($("#essayProg")) bindReadingProgress();
   $$("[data-print-page]").forEach(b=>b.onclick=()=>window.print());
@@ -1388,7 +1468,7 @@ function route(){
   const h=location.hash.replace(/^#\/?/,"");
   const [path,query]=h.split("?");
   const [view,arg]=path.split("/");
-  const name=({"":"home",tree:"tree",people:"people",person:"person",album:"album",timeline:"timeline",map:"map",stories:"stories",related:"related",play:"play",sources:"sources",family:"family"})[view]||"home";
+  const name=({"":"home",discover:"discover",tree:"tree",people:"people",person:"person",album:"album",timeline:"timeline",map:"map",stories:"stories",related:"related",play:"play",sources:"sources",family:"family"})[view]||"home";
   if(typeof closePhotoLb==="function") closePhotoLb();
   closeSearch();
   closeNav();

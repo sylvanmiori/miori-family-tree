@@ -48,5 +48,24 @@ for s in stories: scan(f"story {s['id']}", json.dumps(s, ensure_ascii=False))
 for e in events: scan(f"event {e['date']}", (e.get("title") or "") + " " + (e.get("detail") or ""))
 for s in sources:
     for k in ("title", "detail", "notes"): scan(f"{s['id']}.{k}", s.get(k))
+site = json.load(open("data/site.json"))
+stories_by_id = {story["id"]: story for story in stories}
+seen = set()
+for card in site.get("discoveries", []):
+    sid = card["story"]
+    if sid in seen: errs.append(f"duplicate discovery: {sid}")
+    seen.add(sid)
+    story = stories_by_id.get(sid, {})
+    if card["image"] not in {ph["id"] for ph in story.get("images", [])}:
+        errs.append(f"discovery {sid}: missing story or photograph {card['image']}")
+    if not card.get("sources"): errs.append(f"discovery {sid}: no sources")
+    need("discovery", sid, card.get("sources"), story.get("sources", []))
+    scan(f"discovery {sid}", json.dumps(card, ensure_ascii=False))
+rates = site.get("selmaRates")
+if rates:
+    need("directory", "selmaRates", [rates["source"]], src)
+    for city, row in rates["cities"].items():
+        if len(row) != 4 or not all(type(x) is int and x > 0 for x in row):
+            errs.append(f"invalid rate table row: {city}")
 print(f"people {len(people)} living {sum(p['living'] for p in people)} | stories {len(stories)} | events {len(events)} | sources {len(sources)} | images {len(images)}")
 print("OK" if not errs else "\n".join(errs)); sys.exit(1 if errs else 0)

@@ -10,5 +10,165 @@
   "license": "Public domain",
   "link": "michele-1903/",
   "linkLabel": "Michele's journey, 1903"
+ },
+ "discoveries": [
+  {
+   "story": "sylvan-vampire",
+   "image": "sylvan-boxing-1949",
+   "question": "What did this college boxer do with a pair of plastic fangs?",
+   "answer": "Decades after his 1949 bout, Sylvan Miori put on a cape and fangs to recruit blood donors. The student drive he started collected more than 26,000 pints.",
+   "sources": [
+    "S368",
+    "S2",
+    "S405"
+   ]
+  },
+  {
+   "story": "cora-selma",
+   "image": "cora-bauer-pettus-bridge-selma",
+   "question": "Can a torn photograph still give away the town?",
+   "answer": "Look above Cora Bauer’s head. The letters on the steel belong to the Edmund Pettus Bridge in Selma, Alabama. In 1949 she moved there and went to work as a telephone operator.",
+   "sources": [
+    "S324",
+    "S78",
+    "S322"
+   ]
+  },
+  {
+   "story": "coach-ej",
+   "image": "ej-swindler-your-feets-too-big-1974",
+   "question": "What brought the football coach back for an encore?",
+   "answer": "At Clear Lake High School in 1974, E.J. Swindler sang “Your Feet’s Too Big” at the Falcon Follies. Six days later he sang it again at the spring sports banquet.",
+   "sources": [
+    "S375"
+   ]
+  },
+  {
+   "story": "robert-purple-heart",
+   "image": "robert-thomas-army-portrait-cap",
+   "question": "Which two countries appear in Robert’s wartime record?",
+   "answer": "The prisoner of war file gives France as the place of capture and Germany as the place of imprisonment. It names Stalag IV-B. The April 1945 report records his return to military control.",
+   "sources": [
+    "S270"
+   ]
+  },
+  {
+   "story": "louis-baptizes-steven",
+   "image": "louis-baptizes-steven-1995-12-17",
+   "question": "What happened again in this church thirty years later?",
+   "answer": "On 17 December 1995, Louis baptized his son Steven. On 10 May 2026, Steven baptized his daughter Jamesyn at the same church, Champion Forest in Houston.",
+   "sources": [
+    "S258",
+    "S304",
+    "S307"
+   ]
+  },
+  {
+   "story": "rudwicks-galveston-storm",
+   "image": "census-1900-galveston-rudwick-left",
+   "question": "How many generations lived under one roof?",
+   "answer": "Four. On 2 June 1900 the census taker recorded four-month-old Lurella, her mother Juanita, her grandmother Carrie and her great-grandfather Manasseh in the same Galveston house. Nine people lived there.",
+   "sources": [
+    "S406",
+    "S407",
+    "S409"
+   ]
+  },
+  {
+   "story": "nick-million-pines",
+   "image": "patterson-family-olan-mills-1960",
+   "question": "What did Nick give away before he even finished school?",
+   "answer": "In the 1949 class will at Maplesville High School, Garland Patterson left a schoolmate his talent for wisecracks. The same yearbook named him the most intelligent boy in the class.",
+   "sources": [
+    "S422"
+   ]
+  },
+  {
+   "story": "betty-sylvan-wharton",
+   "image": "sylvan-and-betty-miori-plaza",
+   "question": "What connects this couple to Grease and The King and I?",
+   "answer": "Betty and Sylvan Miori helped pay for both productions at the Plaza Theatre in Wharton. The theater named them its Lamplighters of the Year for 2004 to 2005.",
+   "sources": [
+    "S401"
+   ]
+  }
+ ],
+ "selmaRates": {
+  "source": "S424",
+  "scan": "https://www.loc.gov/resource/gdcmassbookdig.usteledirec00667/?sp=262",
+  "cities": {
+   "Houston, Texas": [
+    130,
+    90,
+    180,
+    140
+   ],
+   "Birmingham, Alabama": [
+    55,
+    40,
+    80,
+    65
+   ],
+   "Clanton, Alabama": [
+    40,
+    40,
+    55,
+    55
+   ],
+   "Corpus Christi, Texas": [
+    150,
+    110,
+    210,
+    170
+   ],
+   "Dallas, Texas": [
+    140,
+    100,
+    195,
+    155
+   ],
+   "Huntsville, Alabama": [
+    80,
+    60,
+    110,
+    90
+   ],
+   "Los Angeles, California": [
+    230,
+    180,
+    325,
+    275
+   ],
+   "Mobile, Alabama": [
+    75,
+    55,
+    105,
+    85
+   ],
+   "Montgomery, Alabama": [
+    40,
+    40,
+    55,
+    55
+   ],
+   "New Orleans, Louisiana": [
+    90,
+    60,
+    120,
+    90
+   ],
+   "New York, New York": [
+    170,
+    130,
+    240,
+    200
+   ],
+   "Tuscaloosa, Alabama": [
+    50,
+    40,
+    70,
+    60
+   ]
+  }
  }
 }
