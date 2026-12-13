@@ -476,16 +476,22 @@
     "juanita-outterside",
     "eugene-rudwick",
     "lurella-rudwick",
-    "thomas-rudwick"
+    "thomas-rudwick",
+    "carrie-michau",
+    "wallen-deats",
+    "edward-percival-outterside",
+    "manasseh-michau"
    ],
    "confidence": "probable",
    "paragraphs": [
     "Before Arthur Rudwick was a carpenter in San Antonio, he lived in Galveston, the busy cotton port on the Texas coast. The city directory for 1896 to 1897 lists him as a fireman at the street railway's power house. A fireman in a plant like that fed and watched the fires under the steam boilers that ran the machinery. (S390)",
     "On 13 April 1897 Arthur married Juanita Outterside in Galveston. She was 18. Her grandfather William Outterside had been a tinsmith in the city, and her father, Edward, is buried there. Their son Eugene was born in January 1898, and the 1898 directory still lists Arthur as a fireman in Galveston. (S55, S54, S51, S398, S391)",
     "In the directory for 1899 to 1900, Arthur is a fireman at the Galveston Bagging Factory. Built in 1888, it was the only bagging mill in Texas. Its workers turned imported jute into the coarse cloth wrapped around bales of cotton, and its steam boiler and engine room sat at the back of a brick building that filled a whole city block, with three tall towers along Winnie Street. Arthur and Juanita's daughter Lurella was born in January 1900. (S392, S394, S399)",
+    "On 2 June 1900 a census taker came to the house in Galveston where the family was living, and the page shows a full house. First came Juanita's mother, Carrie, and her second husband, Wallen Deats, a house carpenter. Next came Juanita's brother, Percy Outterside, an undertaker, and his bride, Lottie; they had married just three days before. Then came Arthur, listed as a fireman for a stationary engine, with Juanita, Eugene, 2, and Lurella, 4 months old. Last was Juanita's grandfather, the Reverend Manasseh Michau, 76. The census says Arthur had come to America in 1890 and had become a citizen. The three families rented the house together, and the 1899 to 1900 directory already gives Arthur, Wallen and Percy one home address. (S406, S407, S409)",
+    "Three weeks later, on 26 June 1900, Reverend Michau died in Galveston. He is buried at Lakeview Cemetery on the island. (S53)",
     "On 8 September 1900 a great hurricane struck Galveston. More than 8,000 people died in Galveston city and county. A photograph taken soon after shows the bagging mill roofless and broken. (S395, S396)",
-    "Where Arthur, Juanita, little Eugene and baby Lurella were that day is not known. None of their names is on the Rosenberg Library's list of the storm dead. Arthur is not in the next Galveston directory, for 1901 to 1902, and by January 1902 the family was living in San Antonio, where their son Thomas was born. Whether they rode out the storm on the island or had already moved away is still an open question. (S395, S393, S400)",
-    "In San Antonio Arthur worked as a carpenter, and in 1904 Edwina was born there; she grew up to be Coach E.J.'s mom. Arthur died in 1915, and Juanita lived to be 95. (S113, S38, S50)"
+    "Where Arthur, Juanita, little Eugene and baby Lurella were that day is not known. Three months before, they had been living in Galveston. None of their names is on the Rosenberg Library's list of the storm dead. Arthur is not in the next Galveston directory, for 1901 to 1902, and neither is Wallen Deats or Percy Outterside. By January 1902 Arthur and Juanita were in San Antonio, where their son Thomas was born, and Carrie and Percy both died in San Antonio years later. Whether the family rode out the storm on the island or had already moved away is still an open question. (S406, S395, S393, S410, S400, S52, S407)",
+    "In San Antonio Arthur worked as a carpenter, the trade Wallen Deats had followed in Galveston, and in 1904 Edwina was born there; she grew up to be Coach E.J.'s mom. Arthur died in 1915, and Juanita lived to be 95. (S113, S38, S50)"
    ],
    "sources": [
     "S38",
@@ -504,7 +510,13 @@
     "S398",
     "S399",
     "S400",
-    "S113"
+    "S113",
+    "S406",
+    "S407",
+    "S409",
+    "S410",
+    "S53",
+    "S52"
    ],
    "images": [
     {
@@ -518,6 +530,30 @@
      "license": "Public domain (published 1899)",
      "scope": "actual-record",
      "date": "1899 to 1900"
+    },
+    {
+     "id": "census-1900-galveston-rudwick-left",
+     "src": "media/history/census-1900-galveston-rudwick-left-1600.jpg",
+     "width": 1600,
+     "height": 505,
+     "caption": "The actual census page, taken in Galveston on 2 June 1900 (left half of the rows). Family 64 is W. S. Deats, born July 1841 in Texas, and his wife Carrie A., born in Florida. Family 65 is Percival Outterside (written \"Otterside\") and his wife, both 22 and married less than a year. Family 66 is Arthur Rudwick, born April 1872 in Ireland, his wife Juanita, Eugene A., 2, and Lurella, 4 months. Last is Manasseh Michau (written \"Michheu\"), 76, listed as grandfather. The house number and street, at the far left of the page, are left off here.",
+     "credit": "Twelfth Census of the United States, 1900, population schedule, Galveston Ward 7, Galveston County, Texas, enumeration district 128, sheet 3B (National Archives microfilm T623, roll 1637); Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up",
+     "license": "Public domain (U.S. federal census record)",
+     "scope": "actual-record",
+     "date": "1900-06-02"
+    },
+    {
+     "id": "census-1900-galveston-rudwick-right",
+     "src": "media/history/census-1900-galveston-rudwick-right-1600.jpg",
+     "width": 1600,
+     "height": 436,
+     "caption": "The right half of the same rows. Arthur's line says he came to the United States in 1890 and had become a citizen (\"na\"), and his job is written \"Fireman Sta Engin,\" a fireman for a stationary engine. Wallen Deats was a house carpenter and Percy Outterside an undertaker. Each family rented (R) and lived in a house (H). Juanita's grandfather is listed as born in France, coming to America in 1840; his grave memorial says South Carolina.",
+     "credit": "Twelfth Census of the United States, 1900, population schedule, Galveston Ward 7, Galveston County, Texas, enumeration district 128, sheet 3B (National Archives microfilm T623, roll 1637); Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up",
+     "license": "Public domain (U.S. federal census record)",
+     "scope": "actual-record",
+     "date": "1900-06-02"
     },
     {
      "id": "galveston-bagging-factory-1967",

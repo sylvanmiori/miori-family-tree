@@ -6426,13 +6426,14 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Arthur and Juanita's first child, born in Texas on 22 January 1898, while his father was working as a fireman in Galveston (S391). His Find a Grave memorial says he married Dora Bormann. He died on New Year's Day 1955 and is buried at Mission Burial Park South in San Antonio, where his parents are buried too. (S398, S49, S50)",
-   "notes": "The parent link rests on Find a Grave family links and his memorial's bio (S398). A birth or death record naming his parents would confirm it.",
+   "bio": "Arthur and Juanita's first child, born in Texas on 22 January 1898, while his father was working as a fireman in Galveston (S391). The census of 2 June 1900 lists him as Eugene A., 2, in his parents' household in Galveston (S406). His Find a Grave memorial says he married Dora Bormann. He died on New Year's Day 1955 and is buried at Mission Burial Park South in San Antonio, where his parents are buried too. (S398, S49, S50)",
+   "notes": "The parent link rests on Find a Grave family links and his memorial's bio (S398), and the June 1900 census lists him as Arthur's son, with Juanita as Arthur's wife (S406). A birth or death record naming his parents would confirm it.",
    "sources": [
     "S398",
     "S391",
     "S49",
-    "S50"
+    "S50",
+    "S406"
    ]
   },
   {
@@ -6459,11 +6460,12 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Arthur and Juanita's daughter, born in Texas on 31 January 1900, seven months before the great Galveston storm, while her father was listed as a fireman at the Galveston Bagging Factory (S392). She married Walter Allen Hay (1887 to 1966); her memorial links two daughters, Myra Lee and Margie Louise. She died in San Antonio on 26 November 1966 and is buried at Chapel Hill Memorial Gardens in Converse. (S399)",
-   "notes": "The parent link rests on Find a Grave family links (S399). Her memorial says only \"Texas\" for her birthplace; whether she was born in Galveston is not known.",
+   "bio": "Arthur and Juanita's daughter, born in Texas on 31 January 1900, seven months before the great Galveston storm, while her father was listed as a fireman at the Galveston Bagging Factory (S392). In the census of 2 June 1900 she was 4 months old, living with her parents in Galveston (S406). She married Walter Allen Hay (1887 to 1966); her memorial links two daughters, Myra Lee and Margie Louise. She died in San Antonio on 26 November 1966 and is buried at Chapel Hill Memorial Gardens in Converse. (S399)",
+   "notes": "The parent link rests on Find a Grave family links (S399), and the June 1900 census lists her as Arthur's daughter (S406). Her memorial and the census both say only \"Texas\" for her birthplace; the family was in Galveston that June, but whether she was born there is not known.",
    "sources": [
     "S399",
-    "S392"
+    "S392",
+    "S406"
    ]
   },
   {
@@ -6491,10 +6493,11 @@
    "confidence": "probable",
    "parentLinkConfidence": "probable",
    "bio": "Born in San Antonio on 26 January 1902, the first of Arthur and Juanita's children born there after their Galveston years. He married Edna Mae Galle (1909 to 1990). He died in San Antonio on 6 November 1984 and is buried at Mission Burial Park South. (S400)",
-   "notes": "The parent link rests on Find a Grave family links (S400). His middle name, Wallan, is close to the name of Juanita's stepfather, Wallen Deats, who married her mother in Galveston in 1892 (S55). Whether Thomas was named for him is not known.",
+   "notes": "The parent link rests on Find a Grave family links (S400). His middle name, Wallan, is close to the name of Juanita's stepfather, Wallen Deats, who married her mother in Galveston in 1892 (S55) and lived in the same house as Arthur and Juanita in 1900 (S406). Whether Thomas was named for him is not known.",
    "sources": [
     "S400",
-    "S55"
+    "S55",
+    "S406"
    ]
   },
   {
@@ -7739,8 +7742,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Born in Ireland in 1869. Before he was a carpenter in San Antonio, he spent the late 1890s in Galveston as a fireman, the man who kept the fires going under a steam boiler. The 1896 to 1897 city directory lists him at the street railway's power house, the 1898 directory as a fireman, and the 1899 to 1900 directory as a fireman at the Galveston Bagging Factory, a big jute mill (S390, S391, S392). He married Juanita Outterside in Galveston on 13 April 1897 (S55). Their son Eugene was born in January 1898 and their daughter Lurella in January 1900 (S398, S399). He is not in the 1901 to 1902 Galveston directory (S393), and their son Thomas was born in San Antonio in January 1902 (S400). He worked as a carpenter in San Antonio and died there on 21 May 1915. (S113)",
-   "notes": "Find a Grave says he was born in Clough, County Antrim (unproven). A FamilySearch Ireland birth index has an Arthur Rudwick born 11 Apr 1870 in Clough, County Down, to Thomas Rudwick and Mary O'Brien. Same month and day, year off by one, and the father's name (Thomas) conflicts with John on the Texas death certificate. That Irish birth is an unproven possible lead; Thomas and Mary are not attached as his parents. Find a Grave gives his marriage as 3 Apr 1897; the Galveston County index says 13 Apr 1897, which is the date used here. Where Arthur, Juanita and their two small children were during the Galveston storm of 8 September 1900 is not known. None of them is on the Rosenberg Library's list of storm dead (S395), Arthur is missing from the first directory after the storm (S393), and the family was in San Antonio by January 1902 (S400). The 1900 census, taken that June, would show where they were living a few months before the storm; it has not been checked yet. The 1896 to 1897 directory lists a Camillo Rudwick, a doctor's clerk, right after Arthur (S390); nothing connects them.",
+   "bio": "Born in Ireland in 1869. Before he was a carpenter in San Antonio, he spent the late 1890s in Galveston as a fireman, the man who kept the fires going under a steam boiler. The 1896 to 1897 city directory lists him at the street railway's power house, the 1898 directory as a fireman, and the 1899 to 1900 directory as a fireman at the Galveston Bagging Factory, a big jute mill (S390, S391, S392). He married Juanita Outterside in Galveston on 13 April 1897 (S55). Their son Eugene was born in January 1898 and their daughter Lurella in January 1900 (S398, S399). On 2 June 1900 the census found them in a rented house in Galveston that they shared with Juanita's mother and stepfather, her brother Percy and his new wife, and her grandfather. Arthur was listed as a fireman for a stationary engine, and the census says he had come to America in 1890 and become a citizen (S406). He is not in the 1901 to 1902 Galveston directory (S393), and their son Thomas was born in San Antonio in January 1902 (S400). He worked as a carpenter in San Antonio and died there on 21 May 1915. (S113)",
+   "notes": "Find a Grave says he was born in Clough, County Antrim (unproven). A FamilySearch Ireland birth index has an Arthur Rudwick born 11 Apr 1870 in Clough, County Down, to Thomas Rudwick and Mary O'Brien. Same month and day, year off by one, and the father's name (Thomas) conflicts with John on the Texas death certificate. That Irish birth is an unproven possible lead; Thomas and Mary are not attached as his parents. Find a Grave gives his marriage as 3 Apr 1897; the Galveston County index says 13 Apr 1897, which is the date used here. Where Arthur, Juanita and their two small children were during the Galveston storm of 8 September 1900 is not known. None of them is on the Rosenberg Library's list of storm dead (S395), Arthur is missing from the first directory after the storm (S393), and the family was in San Antonio by January 1902 (S400). The 1900 census, taken on 2 June, shows the family still living in Galveston about three months before the storm (S406). The 1899 to 1900 directory already gives Arthur, Wallen Deats and Percy Outterside one home address, and none of the three is in the 1901 to 1902 directory (S409, S393, S410). The census gives his birth as April 1872, not 1869, and says he came to the United States in 1890 and was naturalized (S406). His death certificate and grave give 11 April 1869 (S113, S49). Both are kept here; the site uses 1869. His naturalization papers have not been found. The 1896 to 1897 directory lists a Camillo Rudwick, a doctor's clerk, right after Arthur (S390); nothing connects them.",
    "sources": [
     "S49",
     "S55",
@@ -7756,7 +7759,10 @@
     "S396",
     "S398",
     "S399",
-    "S400"
+    "S400",
+    "S406",
+    "S409",
+    "S410"
    ],
    "photos": [
     {
@@ -7811,7 +7817,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Called \"Ne Ne.\" Born in Galveston County in 1879, she married Arthur Rudwick in Galveston on 13 April 1897, when she was 18 (S50, S55). Her grandfather William Outterside had been a tinsmith in Galveston (S54, S56), and her father, Edward, is buried there (S51). Her first two children, Eugene and Lurella, were born in Texas in 1898 and 1900, while Arthur worked as a fireman in Galveston (S398, S399, S392). By 1902 the family was in San Antonio, where Thomas and Edwina were born (S400, S38). She lived to 95.",
+   "bio": "Called \"Ne Ne.\" Born in Galveston County in 1879, she married Arthur Rudwick in Galveston on 13 April 1897, when she was 18 (S50, S55). Her grandfather William Outterside had been a tinsmith in Galveston (S54, S56), and her father, Edward, is buried there (S51). Her first two children, Eugene and Lurella, were born in Texas in 1898 and 1900, while Arthur worked as a fireman in Galveston (S398, S399, S392). In June 1900 the census found her family sharing a rented house in Galveston with her mother, Carrie, and stepfather, Wallen Deats, her brother Percy and his new wife, Lottie, and her grandfather, the Reverend Manasseh Michau, who died there later that month (S406, S53). By 1902 the family was in San Antonio, where Thomas and Edwina were born (S400, S38). She lived to 95.",
    "sources": [
     "S50",
     "S55",
@@ -7824,7 +7830,43 @@
     "S395",
     "S398",
     "S399",
-    "S400"
+    "S400",
+    "S406",
+    "S407",
+    "S53"
+   ]
+  },
+  {
+   "id": "edward-percival-outterside",
+   "name": "Edward Percival Outterside",
+   "knownAs": "Percy",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1877-08-27",
+    "place": "Dickinson, Galveston Co., Texas"
+   },
+   "death": {
+    "date": "1958-12-09",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "edward-outterside",
+   "motherId": "carrie-michau",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Juanita's older brother, born in Dickinson, in Galveston County, on 27 August 1877 (S407). The 1899 to 1900 Galveston directory lists him as E. Percy Outterside, assistant undertaker and also manager of Wolston's livery stable, at the same home address as Arthur Rudwick and Wallen Deats (S409). He married Lottie Haley in Galveston on 30 May 1900 (S407), and three days later the census found the newlyweds in the house the whole family shared, with Percy listed as an undertaker (S406). He is not in the 1901 to 1902 Galveston directory (S410). He died in San Antonio on 9 December 1958 and is buried at San Jose Burial Park there. (S407)",
+   "notes": "The parent link rests on his grave memorial's family links (S407), with support from the 1900 census, which puts him in the same house as his mother, Carrie, who then had two living children (S406). The memorial's short bio calls his father \"Sam\"; its family links name Edward S. Outterside. The memorial links his wife as Charlotte \"Lotta or Lottie\" Haley Outterside, 1875 to 1959; the census gives her birth as October 1877. It also links three children, Clarence Edward (1899 to 1945), Edward Percy (1910 to 1932) and Beverly Young (1914 to 1961). No child is listed with Percy and Lottie in June 1900, so Clarence's 1899 birth year needs checking. The census writes the surname \"Otterside.\"",
+   "sources": [
+    "S407",
+    "S406",
+    "S409",
+    "S410"
    ]
   },
   {
@@ -9333,6 +9375,9 @@
    "sources": [
     "S50",
     "S51"
+   ],
+   "spouseIds": [
+    "carrie-michau"
    ]
   },
   {
@@ -9358,11 +9403,58 @@
    "line": "rudwick",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "Her gravestone reads \"Auntie.\"",
+   "parentLinkConfidence": "probable",
+   "bio": "Juanita's mother. Her first husband, Edward Outterside, died in 1891, and on 17 December 1892 she married Wallen Sparkman Deats in Galveston (S51, S55). In June 1900 she and Wallen were living in a rented house in Galveston with Juanita's family, her son Percy and his wife, and her father, the Reverend Manasseh Michau. The census says she had borne four children, two of them still living (S406). She died in 1928 and was buried in San Antonio at Mission Burial Park South, where her gravestone reads \"Auntie.\" (S52)",
    "sources": [
     "S52",
-    "S55"
+    "S55",
+    "S406",
+    "S51",
+    "S53",
+    "S408"
+   ],
+   "notes": "Her grave memorial gives her birth as September 1855 (S52), but the 1900 census gives September 1844 and her age as 55 (S406). Her parents married in 1846 (S53), which fits 1855 better; both are kept here. The census also says she and Wallen had been married 5 years, while the Galveston County marriage index gives 17 December 1892, about seven and a half years before (S55). Her memorial names her father as M. M. Micheau (S52), and the 1900 census lists Manasseh Michau as grandfather in her daughter Juanita's family (S406), so the link to him is now probable.",
+   "spouseIds": [
+    "edward-outterside",
+    "wallen-deats"
+   ]
+  },
+  {
+   "id": "wallen-deats",
+   "name": "Wallen Sparkman Deats",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1841-07",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1937",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "spouseIds": [
+    "carrie-michau"
+   ],
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "step great-great-great-great-grandfather",
+   "side": "swindler",
+   "line": "rudwick",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Juanita Rudwick's stepfather. He married her mother, Carrie (Michau) Outterside, in Galveston on 17 December 1892 (S55). The 1899 to 1900 Galveston directory lists him as W. Sparkman Deats, carpenter, at the same home address as Arthur Rudwick and Percy Outterside (S409). In the census of 2 June 1900 he was \"W. S. Deats,\" a house carpenter born in Texas in July 1841, with parents born in Alabama, at the head of the first of three families sharing one rented house (S406). He is not in the 1901 to 1902 directory (S410). His grave memorial gives 1841 to 1937, with burial at Dickinson Cemetery in Galveston County. (S408)",
+   "notes": "The census says he and Carrie had been married 5 years; the marriage index gives December 1892 (S406, S55). Arthur and Juanita's son Thomas, born in 1902, had the middle name Wallan (S400); whether he was named for Wallen is not known.",
+   "sources": [
+    "S55",
+    "S406",
+    "S408",
+    "S409",
+    "S410",
+    "S400"
    ]
   },
   {
@@ -10304,8 +10396,10 @@
    "sources": [
     "S51",
     "S54",
-    "S55"
-   ]
+    "S55",
+    "S409"
+   ],
+   "notes": "The 1899 to 1900 Galveston directory lists \"Outterside Annie (wid Wm.),\" with the note \"Died March 25, 1899,\" living with George W. and John Outterside (S409). William T. Outterside had a son named George W. (S54), so this is very likely her. That date and the death year of 1898 shown here disagree; both are kept until a death record or grave is found."
   },
   {
    "id": "manasseh-michau",
@@ -10329,12 +10423,14 @@
    "side": "swindler",
    "line": "rudwick",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "A minister buried at Lakeview Cemetery, Galveston.",
+   "bio": "A minister, and Juanita Rudwick's grandfather. When the census was taken on 2 June 1900 he was 76 and a widower, living in Galveston with his daughter Carrie and listed as grandfather in Arthur and Juanita's family (S406). He died in Galveston three weeks later, on 26 June 1900, a little more than two months before the great storm, and is buried at Lakeview Cemetery there. (S53)",
    "sources": [
-    "S53"
-   ]
+    "S53",
+    "S406"
+   ],
+   "notes": "The 1900 census gives his birthplace, and both of his parents' birthplaces, as France, and says he came to the United States in 1840 and was naturalized (S406). His grave memorial gives Sumter County, South Carolina, and links a father, Jacob Frances Michau (1785 to 1826), who is not on this site (S53). Both are kept here; neither has been proven. The census spells his name \"Michheu, Mannassa.\""
   },
   {
    "id": "louisiana-newsom",

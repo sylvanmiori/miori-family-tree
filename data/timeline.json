@@ -478,10 +478,46 @@
    ]
   },
   {
+   "date": "1900-06-02",
+   "year": 1900,
+   "title": "The census finds the Rudwicks in Galveston",
+   "detail": "Arthur, Juanita, Eugene and Lurella share a rented house with Juanita's mother and stepfather, her brother Percy and his new wife, and her grandfather, the Reverend Manasseh Michau. Arthur is a fireman for a stationary engine.",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside",
+    "eugene-rudwick",
+    "lurella-rudwick",
+    "carrie-michau",
+    "wallen-deats",
+    "edward-percival-outterside",
+    "manasseh-michau"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S406"
+   ]
+  },
+  {
+   "date": "1900-06-26",
+   "year": 1900,
+   "title": "Rev. Manasseh Michau dies in Galveston",
+   "detail": "Juanita's grandfather died three weeks after the census, a little more than two months before the great storm. He is buried at Lakeview Cemetery.",
+   "side": "swindler",
+   "people": [
+    "manasseh-michau"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S53",
+    "S406"
+   ]
+  },
+  {
    "date": "1900-09-08",
    "year": 1900,
    "title": "The Great Storm strikes Galveston",
-   "detail": "More than 8,000 people died in Galveston city and county. Arthur and Juanita had been living in Galveston with two small children; where they were that day is not known, and none of them is on the list of the dead.",
+   "detail": "More than 8,000 people died in Galveston city and county. In June, Arthur and Juanita had been living in Galveston with two small children; where they were on the day of the storm is not known, and none of them is on the list of the dead.",
    "side": "swindler",
    "people": [
     "arthur-rudwick",
@@ -492,7 +528,8 @@
    "confidence": "confirmed",
    "sources": [
     "S395",
-    "S396"
+    "S396",
+    "S406"
    ]
   },
   {

@@ -3886,7 +3886,7 @@
    "type": "publication",
    "kind": "record",
    "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1899-1900 (Morrison & Fourmy, with M. Strickland & Co.), from the Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries.",
-   "detail": "Printed page 195 (the Portal's page 235): \"Rudwick Arthur, fireman Galv. bagging fcty,\" that is, the Galveston Bagging Factory, with a home address in Galveston (left out here). The same page lists Agnes Rowley and Carl Rothe as working at the bagging factory, so the mill was running then. This was the last Galveston directory before the storm of 8 September 1900. Found 2026-12-12.",
+   "detail": "Printed page 195 (the Portal's page 235): \"Rudwick Arthur, fireman Galv. bagging fcty,\" that is, the Galveston Bagging Factory, with a home address in Galveston (left out here). The same page lists Agnes Rowley and Carl Rothe as working at the bagging factory, so the mill was running then. This was the last Galveston directory before the storm of 8 September 1900. Wallen Deats and Percy Outterside give the same home address in this directory (S409). Found 2026-12-12.",
    "urls": [
     "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/235/"
    ]
@@ -4027,6 +4027,59 @@
    "detail": "The story calls Sylvan Miori a Texas philanthropist on \"a one man crusade\" against the shrinking blood supply, who founded an organization giving school supplies to students who hold blood drives. It says his efforts in Texas had brought in 23,000 pints of blood, quotes Bill Teague of the Blood Center of Houston, and calls him \"a grandfather of five.\" It quotes Sylvan: \"I stressed to the kids that it doesn't make any difference whether we're white, black, brown, or yellow - our blood is all red.\" His funeral program remembers the piece as a CBS Evening News feature with Dan Rather (S275). Checked 2026-12-12.",
    "urls": [
     "https://www.cbsnews.com/news/blood-supply-gets-a-boost/"
+   ]
+  },
+  {
+   "id": "S406",
+   "type": "census",
+   "kind": "record",
+   "title": "1900 U.S. census, Galveston Ward 7, Galveston Co., TX (enumeration district 128, sheet 3B, taken 2 June 1900; NARA microfilm T623, roll 1637): one rented house holding the W. S. Deats, Percival Outterside and Arthur Rudwick families, with Manasseh Michau. Page image viewed.",
+   "detail": "Family 64: W. S. Deats, head, born July 1841 in Texas (parents born in Alabama), 58, married 5 years, house carpenter, out of work 3 months of the year; Carrie A., wife, born Sept 1844 in Florida (parents born in Florida), 55, married 5 years, mother of 4 children, 2 of them living. Family 65: E. Percival Outterside (written \"Otterside\"), head, born Aug 1877 in Texas (father born in Texas, mother in Florida), 22, married less than a year, undertaker; his wife, indexed as Lottie, born Oct 1877 in Texas (father born in Ireland, mother in Texas), 22. Family 66: Arthur Rudwick, head, born Apr 1872 in Ireland (both parents born in Ireland), 28, married 3 years, came to the United States in 1890, in the country 10 years, naturalized (\"na\"), \"Fireman Sta Engin,\" a fireman for a stationary engine, not out of work, can read and write; Juanita (written \"Junita\"), wife, born Feb 1879 in Texas (father born in Texas, mother in Florida), 21, married 3 years, mother of 2 children, both living; Eugene A., son, born Jan 1898 in Texas, 2; Lurella, daughter, born Jan 1900 in Texas, 4 months; and, in the same family, Manasseh Michau (written \"Michheu, Mannassa\"), listed as grandfather, born June 1823 in France (parents born in France), 76, widowed, came to the United States in 1840, naturalized. Each family rented, and the home was a house. The house number and street on the page are left out here. FamilySearch's index reads Carrie as \"Corrie A\" and Lurella's age as 0. Read from the page image on FamilySearch (image 418) and from the Internet Archive's copy of the same microfilm roll. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M3GH-XPD",
+    "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up"
+   ]
+  },
+  {
+   "id": "S407",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 136495019, Edward Percival \"E P\" Outterside (27 Aug 1877 Dickinson, Galveston Co., Texas, to 9 Dec 1958 San Antonio), San Jose Burial Park, San Antonio.",
+   "detail": "Find a Grave memorial 136495019, Edward Percival \"E P\" Outterside, born 27 Aug 1877 in Dickinson, Galveston County, died 9 Dec 1958 in San Antonio, buried at San Jose Burial Park. Its bio says he was the son of \"Sam and Carrie (Michaux) Outterside\" and married Lottie Haley in Galveston on 30 May 1900. Family links: parents Edward S Outterside (1847 to 1891) and Carrie A. Micheau Deats (1855 to 1928); spouse Charlotte \"Lotta or Lottie\" Haley Outterside (1875 to 1959); sister Wanetta Orleana Outterside Rudwick (1879 to 1974); children Clarence Edward (1899 to 1945), Edward Percy (1910 to 1932) and Beverly Young Outterside (1914 to 1961). Checked 2026-12-12.",
+   "urls": [
+    "https://www.findagrave.com/memorial/136495019/edward-percival-outterside"
+   ]
+  },
+  {
+   "id": "S408",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 26979489, Wallen Sparkman Deats (1841 to 1937), Dickinson Cemetery, Dickinson, Galveston County, Texas.",
+   "detail": "Find a Grave memorial 26979489, Wallen Sparkman Deats, 1841 to 1937, buried at Dickinson Cemetery in Dickinson, Galveston County. Family link: spouse Carrie A. Micheau Deats (1855 to 1928), married 1892. No bio. Checked 2026-12-12.",
+   "urls": [
+    "https://www.findagrave.com/memorial/26979489/wallen-sparkman-deats"
+   ]
+  },
+  {
+   "id": "S409",
+   "type": "publication",
+   "kind": "record",
+   "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1899-1900, printed pages 59 and 173 (the Portal's pages 93 and 211): the Deats and Outterside entries. Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries.",
+   "detail": "Page 59: \"Deats W. Sparkman, carp,\" that is, carpenter. Page 173: \"OUTTERSIDE E. PERCY, Ass't undertaker, also mgr Wolston's livery,\" with a business address. Both give the same home address as Arthur Rudwick on page 195 (S392); the address is left out here. Page 173 also lists \"Outterside Annie (wid Wm.),\" with the note \"Died March 25, 1899,\" living with George W. and John Outterside; William T. Outterside's grave memorial names sons Edward S, Thomas Ralph, Andrew Jackson and George W. (S54). Found 2026-12-12.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/93/",
+    "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/211/"
+   ]
+  },
+  {
+   "id": "S410",
+   "type": "negative search",
+   "kind": "record",
+   "title": "Morrison & Fourmy's General Directory of the City of Galveston: 1901-1902, searched for Wallen Deats and Percy Outterside; neither is listed. Rosenberg Library's copy, digitized on The Portal to Texas History, University of North Texas Libraries.",
+   "detail": "Printed page 82 (the Portal's page 116) lists only one Deats, James. Printed page 196 (the Portal's page 232) lists Andrew and Harry F. Outterside and a Miss Lottie L. Outterside, an apprentice milliner, but no Percy. Percy's wife was also named Lottie, but this entry calls her Miss, so it may be someone else. As with Arthur (S393), a missing name is evidence, not proof, of a move. Searched 2026-12-12.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth894024/m1/116/",
+    "https://texashistory.unt.edu/ark:/67531/metapth894024/m1/232/"
    ]
   }
  ]
