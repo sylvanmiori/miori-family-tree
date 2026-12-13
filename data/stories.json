@@ -480,7 +480,8 @@
     "carrie-michau",
     "wallen-deats",
     "edward-percival-outterside",
-    "manasseh-michau"
+    "manasseh-michau",
+    "edwina-rudwick"
    ],
    "confidence": "probable",
    "paragraphs": [
@@ -491,7 +492,8 @@
     "Three weeks later, on 26 June 1900, Reverend Michau died in Galveston. He is buried at Lakeview Cemetery on the island. (S53)",
     "On 8 September 1900 a great hurricane struck Galveston. More than 8,000 people died in Galveston city and county. A photograph taken soon after shows the bagging mill roofless and broken. (S395, S396)",
     "Where Arthur, Juanita, little Eugene and baby Lurella were that day is not known. Three months before, they had been living in Galveston. None of their names is on the Rosenberg Library's list of the storm dead. Arthur is not in the next Galveston directory, for 1901 to 1902, and neither is Wallen Deats or Percy Outterside. By January 1902 Arthur and Juanita were in San Antonio, where their son Thomas was born, and Carrie and Percy both died in San Antonio years later. Whether the family rode out the storm on the island or had already moved away is still an open question. (S406, S395, S393, S410, S400, S52, S407)",
-    "In San Antonio Arthur worked as a carpenter, the trade Wallen Deats had followed in Galveston, and in 1904 Edwina was born there; she grew up to be Coach E.J.'s mom. Arthur died in 1915, and Juanita lived to be 95. (S113, S38, S50)"
+    "In San Antonio Arthur worked as a carpenter, the trade Wallen Deats had followed in Galveston, and in 1904 Edwina was born there; she grew up to be Coach E.J.'s mom. Arthur died in 1915, when Edwina was 11. (S113, S38, S114)",
+    "Juanita kept the family together. When the census taker came in January 1920, she owned her house in Bexar County, free of debt, and ran her own grocery. Eugene and Wallan worked in the store as clerks, and Edwina, 15, was in school. Living with them were Juanita's mother, Carrie, and Wallen Deats, the same pair who had shared the house in Galveston twenty years before. Next door were Lurella and her husband, Walter Hay, a streetcar conductor, married just a year. Juanita lived to be 95. (S411, S419, S414)"
    ],
    "sources": [
     "S38",
@@ -516,7 +518,11 @@
     "S409",
     "S410",
     "S53",
-    "S52"
+    "S52",
+    "S114",
+    "S411",
+    "S419",
+    "S414"
    ],
    "images": [
     {
@@ -590,6 +596,30 @@
      "license": "Public domain",
      "scope": "background",
      "date": "1900"
+    },
+    {
+     "id": "census-1920-bexar-rudwick-left",
+     "src": "media/history/census-1920-bexar-rudwick-left-1600.jpg",
+     "width": 1600,
+     "height": 325,
+     "caption": "The actual census page, taken in Bexar County on 22 January 1920 (left half of the rows). Juanita Rudwick, 41, a widow, is head of the house, which she owns. With her are her sons \"Eugin,\" 21, and Wallan, 17, her daughter \"Edwenia,\" 15, and Sparkman and Carrie Deats, listed as her father and mother. In the next house are Walter A. Hay and his wife, Lurella. The house numbers and street, at the far left of the page, are left off here.",
+     "credit": "Fourteenth Census of the United States, 1920, population schedule, Justice Precinct 6, Bexar County, Texas, enumeration district 111, sheet 17A (National Archives microfilm T625, roll 1780); Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up",
+     "license": "Public domain (U.S. federal census record)",
+     "scope": "actual-record",
+     "date": "1920-01-22"
+    },
+    {
+     "id": "census-1920-bexar-rudwick-right",
+     "src": "media/history/census-1920-bexar-rudwick-right-1600.jpg",
+     "width": 1600,
+     "height": 296,
+     "caption": "The right half of the same rows. Juanita is the proprietor of a grocery, working on her own account; Eugene and Wallan are clerks in the \"Home Store\"; Walter Hay is a streetcar conductor for the Public Service Company.",
+     "credit": "Fourteenth Census of the United States, 1920, population schedule, Justice Precinct 6, Bexar County, Texas, enumeration district 111, sheet 17A (National Archives microfilm T625, roll 1780); Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up",
+     "license": "Public domain (U.S. federal census record)",
+     "scope": "actual-record",
+     "date": "1920-01-22"
     }
    ]
   },

@@ -680,6 +680,26 @@
    ]
   },
   {
+   "date": "1915-05-21",
+   "year": 1915,
+   "title": "Arthur Rudwick dies in San Antonio",
+   "detail": "He was living at Harlandale, on the south side of San Antonio. The San Antonio Express ran his obituary the next day. He left Juanita with four children, the youngest, Edwina, just 11.",
+   "side": "swindler",
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside",
+    "eugene-rudwick",
+    "lurella-rudwick",
+    "thomas-rudwick",
+    "edwina-rudwick"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S113",
+    "S114"
+   ]
+  },
+  {
    "date": "1916-03-05",
    "year": 1916,
    "title": "Fredrick Bauer marries Emma Boesswetter",
@@ -708,6 +728,40 @@
    "confidence": "confirmed",
    "sources": [
     "S28"
+   ]
+  },
+  {
+   "date": "1919-01-12",
+   "year": 1919,
+   "title": "Lurella Rudwick marries Walter Hay",
+   "detail": "In Bexar County, Texas.",
+   "side": "swindler",
+   "people": [
+    "lurella-rudwick"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S419"
+   ]
+  },
+  {
+   "date": "1920-01-22",
+   "year": 1920,
+   "title": "The census finds Juanita running her own grocery",
+   "detail": "A widow of 41, she owns her house in Bexar County. Eugene and Wallan are clerks in the store, Edwina is in school, her mother and stepfather live with her, and Lurella and Walter Hay live next door.",
+   "side": "swindler",
+   "people": [
+    "juanita-outterside",
+    "eugene-rudwick",
+    "thomas-rudwick",
+    "edwina-rudwick",
+    "lurella-rudwick",
+    "carrie-michau",
+    "wallen-deats"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S411"
    ]
   },
   {
@@ -784,7 +838,8 @@
    ],
    "confidence": "probable",
    "sources": [
-    "S132"
+    "S132",
+    "S419"
    ]
   },
   {
@@ -877,6 +932,21 @@
    "sources": [
     "S193",
     "S145"
+   ]
+  },
+  {
+   "date": "1937-12-08",
+   "year": 1937,
+   "title": "Wallen Deats dies at Dickinson",
+   "detail": "Juanita's stepfather died in Galveston County, where he had married her mother 45 years before. He is buried at Dickinson Cemetery.",
+   "side": "swindler",
+   "people": [
+    "wallen-deats"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S417",
+    "S408"
    ]
   },
   {

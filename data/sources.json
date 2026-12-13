@@ -1188,9 +1188,11 @@
    "id": "S114",
    "type": "family research",
    "kind": "obituary",
-   "title": "Obituary of Arthur Rudwick, San Antonio newspaper, 22 May 1915 (found via GenealogyBank during the logged-in check; newspaper title and page not recorded); names children...",
-   "detail": "Obituary of Arthur Rudwick, San Antonio newspaper, 22 May 1915 (found via GenealogyBank during the logged-in check; newspaper title and page not recorded); names children Wallan and Eugene.",
-   "urls": []
+   "title": "Obituary of Arthur Rudwick, San Antonio Express, 22 May 1915 (indexed by GenealogyBank and FamilySearch); names his sons Wallan and Eugene.",
+   "detail": "Obituary of Arthur Rudwick in the San Antonio Express, 22 May 1915. FamilySearch's index of GenealogyBank obituaries gives his name as \"Mr Arthur Radwick Rudwick,\" age 46, born about 1869 in Ireland, died 21 May 1915, living at Harlandale, and lists sons Eugene and Wallan. First seen in a logged-in GenealogyBank check (page not recorded); the newspaper title was confirmed from FamilySearch's index on 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q5SG-DQ65"
+   ]
   },
   {
    "id": "S115",
@@ -4080,6 +4082,119 @@
    "urls": [
     "https://texashistory.unt.edu/ark:/67531/metapth894024/m1/116/",
     "https://texashistory.unt.edu/ark:/67531/metapth894024/m1/232/"
+   ]
+  },
+  {
+   "id": "S411",
+   "type": "census",
+   "kind": "record",
+   "title": "1920 U.S. census, Justice Precinct 6 (part), Bexar Co., TX (enumeration district 111, sheet 17A, taken 22 January 1920; NARA microfilm T625, roll 1780): Juanita Rudwick's household and, next door, Walter A. and Lurella Hay. Page image viewed.",
+   "detail": "Family 369: Juanita Rudwick, head, owns her home free of mortgage, 41, widowed, born in Texas, parents born in Texas, \"Proprietor\" of a \"Grocery & Garage\" (the second word is hard to read), working on her own account; Eugin, son, 21, single, clerk, \"Home Store\"; Wallan, son, 17, single, clerk, \"Home Store\"; Edwenia, daughter, 15, single, in school; Sparkman Deats, listed as father, 65, married, born in Texas, parents born in Texas; Carrie Deats, listed as mother, 63, married, born in Texas, both parents born in Florida. Family 370, the next dwelling: Walter A. Hay, head, owns his home with a mortgage, age read as 26, born in Texas, conductor, street car, Public Service Co.; Lurella, wife, 19 or 20 (the figure is overwritten), born in Texas. Enumerators wrote \"home farm\" or \"home store\" for work in the family's own business, so Eugene and Wallan were most likely clerks in their mother's store. The house numbers and street at the left of the page are left out here. Read from the Internet Archive's copy of the microfilm (image n889) and FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHTR-Z72",
+    "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up"
+   ]
+  },
+  {
+   "id": "S412",
+   "type": "census",
+   "kind": "record",
+   "title": "1930 U.S. census, Precinct 2, Bexar Co., TX (enumeration district 156, sheet 4B, line 73; NARA microfilm T626, roll 2299): Junita Rudwick's household, FamilySearch index.",
+   "detail": "Junita Rudwick, head, 50, widowed, born in Texas (father born in Texas, mother in Georgia). With her: sons Wallan, 27, and Eugene, 32; Eugene's wife, Dora, 26, and their two small children; her daughter Lurella, 30, indexed as \"Kay\" (Hay), with her husband, A. Walter, 38, and their daughters Myra Lee, 10, and Margie, 9. Read from FamilySearch's index only; the page image was not studied. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:C3GR-G3Z"
+   ]
+  },
+  {
+   "id": "S413",
+   "type": "census",
+   "kind": "record",
+   "title": "1940 U.S. census, Justice Precinct 2, Bexar Co., TX (enumeration district 15-10, \"Justice Precinct 2 W of Leon Creek, Helotes,\" sheet 14A, line 2; NARA T627): Juanita Rudwick's household, FamilySearch index.",
+   "detail": "Juanita Rudwick, head, 59, widowed, born in Texas, living in the same place in 1935. With her: her daughter Lurella, 40, and son-in-law Walter, 51 (indexed as \"Hayes\"), their daughters Myra Lee, 18, and Margie, 16, and a friend, C. S. Zellers, 59, born in Pennsylvania. Read from FamilySearch's index only. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KWNV-J33"
+   ]
+  },
+  {
+   "id": "S414",
+   "type": "death record",
+   "kind": "record",
+   "title": "Texas death certificate, Juanita Orleana Rudwick, died 21 November 1974 in San Antonio, Bexar Co. (FamilySearch, Texas, Deaths, 1890-1977, index).",
+   "detail": "Age 95, born 14 February 1879 in Texas, widowed. Father: William Outterside. Mother: Carrie M. Micheaux. Read from FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K38Q-LT2"
+   ]
+  },
+  {
+   "id": "S415",
+   "type": "death record",
+   "kind": "record",
+   "title": "Texas death certificate, Eugene Arthur Rudwick, died 1 January 1955 in San Antonio, Bexar Co. (FamilySearch, Texas, Deaths, 1890-1977, index).",
+   "detail": "Age 56, born 22 January 1898 in Texas, married. Father: Arthur Rudwick. Mother: Juanita Outterside. Read from FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3Q5-G6T"
+   ]
+  },
+  {
+   "id": "S416",
+   "type": "death record",
+   "kind": "record",
+   "title": "Texas death certificate, Edwina Bessie Swindler, died 29 October 1973 in San Antonio, Bexar Co. (FamilySearch, Texas, Deaths, 1890-1977, index).",
+   "detail": "Born 26 May 1904 in San Antonio, Texas. Father: Arthur Rudwick. Mother: Juanita O. Outerside. Read from FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K38T-Q9D"
+   ]
+  },
+  {
+   "id": "S417",
+   "type": "death record",
+   "kind": "record",
+   "title": "Texas death certificate, Wallen Sparkman Deats, died 8 December 1937 at Dickinson, Galveston Co. (FamilySearch, Texas, Deaths, 1890-1977, index).",
+   "detail": "Age 79, born 4 July 1858 in Galveston, Texas, widowed. Father: W. S. Deats. Mother: Janie Thompson. Read from FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3M9-2ZH"
+   ]
+  },
+  {
+   "id": "S418",
+   "type": "death record",
+   "kind": "record",
+   "title": "Texas death certificate, Carrie Deats, Bexar Co., 1928 (FamilySearch, Texas, Deaths, 1890-1977; filmed with the certificates for February and March 1928).",
+   "detail": "Indexed as Carrie Deats, age 74, born in Texas, married. Parent: M. M. Micheau. The certificate is badly faded, and the index gives no dates. Read from FamilySearch's index; the image was looked at but is too faded to read well. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K37H-MQG"
+   ]
+  },
+  {
+   "id": "S419",
+   "type": "marriage record",
+   "kind": "record",
+   "title": "Bexar County, Texas, marriage records (FamilySearch, Texas, County Marriage Records, 1837-2010, index): Lurella Rudwick and W. A. Hay, 12 January 1919; Edwina B. Rudwick and E. J. Swindler, 8 August 1923.",
+   "detail": "Lurella Rudwick married W. A. Hay in Bexar County on 12 January 1919 (page 205). Edwina B. Rudwick married E. J. Swindler in Bexar County on 8 August 1923. Read from FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K61L-W8Z",
+    "https://www.familysearch.org/ark:/61903/1:1:K61G-6NQ"
+   ]
+  },
+  {
+   "id": "S420",
+   "type": "draft registration",
+   "kind": "record",
+   "title": "Draft registration cards of Eugene Arthur Rudwick: World War I (1917 to 1918, Bexar County, Texas) and World War II (16 February 1942, San Antonio).",
+   "detail": "World War I card (NARA M1509): born 22 January 1898, a citizen, registered in Bexar County. World War II card (16 February 1942, San Antonio): born 22 January 1898 in Galveston, Texas; employer \"Rudwick Dairy\"; six feet one, 178 pounds, blue eyes, gray hair; Dora Bormann Rudwick named as the person who would always know his address. Read from FamilySearch's index. Found 2026-12-12.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KZ6B-JC2",
+    "https://www.familysearch.org/ark:/61903/1:1:QL3J-31P4"
+   ]
+  },
+  {
+   "id": "S421",
+   "type": "negative search",
+   "kind": "record",
+   "title": "1910 U.S. census, searched for Arthur and Juanita Rudwick and their children; not found.",
+   "detail": "FamilySearch's 1910 census index was searched on 2026-12-12 for the surname Rudwick (exact and similar spellings) in Texas and in Bexar County, for Arthur born in Ireland about 1866 to 1874 living in Bexar County, for the given names Lurella and Edwina in Texas, for Eugene with a father named Arthur, and for the Outterside and Deats families in Texas. None of the matches is this family. Because the family lived in Justice Precinct 6 of Bexar County in 1920 (S411), the name column of every page of enumeration district 80 (part of Justice Precinct 6) and the pages next to it on the Internet Archive's copy of microfilm T624, roll 1533 (images n186 to n221) was also read by eye. No Rudwick was seen there. The family may be indexed under a badly garbled name or may be in another district.",
+   "urls": [
+    "https://archive.org/details/13thcensus1910po1533unit/page/n202/mode/1up"
    ]
   }
  ]
