@@ -5543,7 +5543,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in Stanton, Alabama, and a graduate of Maplesville High School. He served in the Army as a lieutenant over an anti-aircraft artillery battery in Korea. After he returned he and Cora lived in Luverne and then Selma. He sold hardware at Tissier Hardware before founding Patterson Service Center in Selma, which opened in 1956 and brought the one-man chainsaw to Central Alabama. The business grew from timber and lawn equipment into a service station, motor scooters and motorcycles. The family also ran a cattle ranch. He was president of the Alabama Service Station Association, an officer in the Alabama Cattleman's Association, and proud of having planted a million pine trees. With other members of Central Baptist Church he chartered Boy Scout Troop 29 and led it as Scoutmaster for 17 years; both of his sons reached Eagle Scout. He and Cora retired to her childhood home in Thach. He died in Tuscaloosa and is buried at Germantown Cemetery.\n\nLater in life he went looking for his roots on his grandmother Lula Lenoir's side. He bought a copy of Barbara LeNoir Ellison's family history and put it on display at the Mitchell family reunion in 2002. Cousins who saw it there got in touch with her, and their help led to the book's revised edition in 2007, which thanks Nick by name. (S358)",
+   "bio": "At Maplesville High School, Nick went by Garland. His classmates named him the most intelligent boy of 1949. In the class will he left a schoolmate his knack for wisecracks. (S422)\n\nBorn in Stanton, Alabama, Nick graduated from Maplesville High School. (S261) He served in the Army as a lieutenant over an anti-aircraft artillery battery in Korea. After he returned he and Cora lived in Luverne and then Selma. He sold hardware at Tissier Hardware before founding Patterson Service Center in Selma, which opened in 1956 and brought the one-man chainsaw to Central Alabama. The business grew from timber and lawn equipment into a service station, motor scooters and motorcycles. The family also ran a cattle ranch. He was president of the Alabama Service Station Association, an officer in the Alabama Cattleman's Association, and proud of having planted a million pine trees. With other members of Central Baptist Church he chartered Boy Scout Troop 29 and led it as Scoutmaster for 17 years; both of his sons reached Eagle Scout. He and Cora retired to her childhood home in Thach. He died in Tuscaloosa and is buried at Germantown Cemetery.\n\nLater in life he went looking for his roots on his grandmother Lula Lenoir's side. He bought a copy of Barbara LeNoir Ellison's family history and put it on display at the Mitchell family reunion in 2002. Cousins who saw it there got in touch with her, and their help led to the book's revised edition in 2007, which thanks Nick by name. (S358)",
    "notes": "His obituary lists his parents' names as William Ernest and Margaret Althea; Find a Grave has Altha for his mother. It names two brothers, Ralph Vernon and Robert Earl, who predeceased him.",
    "sources": [
     "S76",
@@ -5556,7 +5556,10 @@
     "S325",
     "S353",
     "S357",
-    "S358"
+    "S358",
+    "S422",
+    "S423",
+    "S424"
    ],
    "spouseIds": [
     "cora-bauer"
@@ -5679,7 +5682,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "One of the eight children of Fredrick and Emma Bauer. She graduated from high school and moved to Selma in 1949, where she worked as a Bell Telephone operator. She and Nick married on 2 October 1953 at Central Baptist Church, Selma, fostered children and hosted a Swiss exchange student. They retired to her childhood home in Thach, Alabama. She is buried at Germantown Cemetery. (S322)",
+   "bio": "One of the eight children of Fredrick and Emma Bauer. She graduated from Ardmore High School in Alabama. In 1949 she moved to Selma, where she worked as a Bell Telephone operator. (S78, S322) She and Nick married on 2 October 1953 at Central Baptist Church, Selma, fostered children and hosted a Swiss exchange student. They retired to her childhood home in Thach, Alabama. She is buried at Germantown Cemetery. (S322)",
    "notes": "Records differ on the day she died: her obituary gives 29 November 2024 (S78), the date shown here, and the FamilySearch tree says 30 November (S129).",
    "sources": [
     "S78",
@@ -5692,7 +5695,11 @@
     "S324",
     "S353",
     "S355",
-    "S357"
+    "S357",
+    "S324",
+    "S424",
+    "S425",
+    "S426"
    ],
    "spouseIds": [
     "nick-patterson"
@@ -5787,6 +5794,38 @@
      "dateNote": "Jim was born in August 1954 and looks only a few weeks old.",
      "role": "family",
      "added": "2026-12-11"
+    },
+    {
+     "id": "selma-bridge-2010639142",
+     "src": "media/history/selma-bridge-2010639142.jpg",
+     "width": 1536,
+     "height": 1024,
+     "caption": "The bridge in April 2010. Compare the curved brace under the name and the rows of rivets with the steel beside Cora in the family snapshot.",
+     "credit": "Carol M. Highsmith, The George F. Landegger Collection of Alabama Photographs in Carol M. Highsmith's America, Library of Congress, Prints and Photographs Division",
+     "source": "https://www.loc.gov/item/2010639142/",
+     "license": "No known restrictions on publication",
+     "scope": "background",
+     "date": "April 2010",
+     "role": "context",
+     "mime": "image/jpeg",
+     "added": "2026-12-12",
+     "dateConfidence": "documented"
+    },
+    {
+     "id": "selma-bridge-2010639086",
+     "src": "media/history/selma-bridge-2010639086.jpg",
+     "width": 1536,
+     "height": 1024,
+     "caption": "The whole arch from the riverbank in April 2010. The roadway runs through the arch, with the Alabama River below.",
+     "credit": "Carol M. Highsmith, The George F. Landegger Collection of Alabama Photographs in Carol M. Highsmith's America, Library of Congress, Prints and Photographs Division",
+     "source": "https://www.loc.gov/item/2010639086/",
+     "license": "No known restrictions on publication",
+     "scope": "background",
+     "date": "April 2010",
+     "role": "context",
+     "mime": "image/jpeg",
+     "added": "2026-12-12",
+     "dateConfidence": "documented"
     }
    ],
    "avatar": {

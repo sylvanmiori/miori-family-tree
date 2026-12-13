@@ -1071,7 +1071,7 @@ a.ledger-item:hover b {
 /* Homepage Stories Triptych */
 .home-stories {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
 }
 
@@ -2910,6 +2910,22 @@ blockquote.quote cite {
   .photo-fig {
     border: 1px solid CanvasText;
   }
+}
+
+.essay .prose details {
+  margin: 1.5em 0;
+  padding: 1em 1.2em;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+}
+.essay .prose summary {
+  cursor: pointer;
+  color: var(--gold);
+  font-weight: 600;
+}
+.essay .prose details p { margin: .8em 0 0; }
+@media print {
+  .essay .prose details::details-content { content-visibility: visible; }
 }
 
 .story-gallery-head {

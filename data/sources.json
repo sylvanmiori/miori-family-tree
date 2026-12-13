@@ -813,7 +813,7 @@
    "type": "family research",
    "kind": "obituary",
    "title": "Obituary, Cora Bauer Patterson, Quad Cities Daily, 2 Dec 2024.",
-   "detail": "Obituary, Cora Bauer Patterson, Quad Cities Daily, 2 Dec 2024. https://quadcitiesdaily.com/cora-bauer-patterson/",
+   "detail": "The obituary from Spry Funeral Home names Ardmore High School in Alabama and says Cora moved to Selma after graduation and worked for Bell Telephone. It gives no graduation year. Her son dates the move to 1949 (S322).",
    "urls": [
     "https://quadcitiesdaily.com/cora-bauer-patterson/"
    ]
@@ -4195,6 +4195,65 @@
    "detail": "FamilySearch's 1910 census index was searched on 2026-12-12 for the surname Rudwick (exact and similar spellings) in Texas and in Bexar County, for Arthur born in Ireland about 1866 to 1874 living in Bexar County, for the given names Lurella and Edwina in Texas, for Eugene with a father named Arthur, and for the Outterside and Deats families in Texas. None of the matches is this family. Because the family lived in Justice Precinct 6 of Bexar County in 1920 (S411), the name column of every page of enumeration district 80 (part of Justice Precinct 6) and the pages next to it on the Internet Archive's copy of microfilm T624, roll 1533 (images n186 to n221) was also read by eye. No Rudwick was seen there. The family may be indexed under a badly garbled name or may be in another district.",
    "urls": [
     "https://archive.org/details/13thcensus1910po1533unit/page/n202/mode/1up"
+   ]
+  },
+  {
+   "id": "S422",
+   "type": "publication",
+   "kind": "yearbook",
+   "title": "The Vista, Maplesville High School, Alabama, 1949. Chilton County Historical Society.",
+   "detail": "PDF pages 12 (Garland Patterson, Senior Play), 14 (Who’s Who), 15 (Estelle Willis’s Senior History), 16 (Class Will) and 18 (Sr. Childhood Days). Both portraits are at bottom left. The name, school, Stanton connection and age fit James Garland Patterson (S76, S261). The yearbook calls him Garland.",
+   "urls": [
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=12",
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=14",
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=15",
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=16",
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=18"
+   ]
+  },
+  {
+   "id": "S423",
+   "type": "publication",
+   "kind": "yearbook",
+   "title": "The Vista, Maplesville High School, Alabama, 1946 to 1947. Chilton County Historical Society.",
+   "detail": "PDF page 17. The Senior I class list places Garland Patterson first in the second row. The same classmates appear in the 1949 senior history (S422). Page 49 carries a Maplesville Hardware Company advertisement.",
+   "urls": [
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1946-47-JH-searchable.pdf#page=17",
+    "https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1946-47-JH-searchable.pdf#page=49"
+   ]
+  },
+  {
+   "id": "S424",
+   "type": "publication",
+   "kind": "directory",
+   "title": "Southern Bell, Selma telephone directory, March 1949. Library of Congress, usteledirec00667.",
+   "detail": "Images 263 and 264 show the service instructions and how to place calls out of town. Image 305, classified page 38, lists Tissier Hardware under wholesale hardware. The directory describes the service. It does not identify Cora’s duties or date Nick’s employment.",
+   "urls": [
+    "https://www.loc.gov/item/usteledirec00667/",
+    "https://www.loc.gov/resource/gdcmassbookdig.usteledirec00667/?sp=263",
+    "https://www.loc.gov/resource/gdcmassbookdig.usteledirec00667/?sp=264",
+    "https://www.loc.gov/resource/gdcmassbookdig.usteledirec00667/?sp=305"
+   ]
+  },
+  {
+   "id": "S425",
+   "type": "publication",
+   "kind": "historical context",
+   "title": "Edmund Pettus Bridge, Selma, Alabama. Historic American Engineering Record, HAER AL-209, Library of Congress.",
+   "detail": "The survey dates the opening to 25 May 1940 and describes the attack on civil rights marchers on 7 March 1965. The survey drawings show the arch and the crossing over the Alabama River.",
+   "urls": [
+    "https://www.loc.gov/item/al1351/"
+   ]
+  },
+  {
+   "id": "S426",
+   "type": "publication",
+   "kind": "photograph",
+   "title": "Two views of the Edmund Pettus Bridge, Selma, April 2010.",
+   "detail": "Carol M. Highsmith, The George F. Landegger Collection of Alabama Photographs in Carol M. Highsmith's America, Library of Congress, Prints and Photographs Division. The view under the arch is from 7 April (highsm.07326, selma-bridge-2010639142.jpg). The river view is from 6 April (highsm.07257, selma-bridge-2010639086.jpg). No known restrictions on publication.",
+   "urls": [
+    "https://www.loc.gov/item/2010639142/",
+    "https://www.loc.gov/item/2010639086/"
    ]
   }
  ]

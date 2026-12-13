@@ -657,18 +657,27 @@
    ],
    "confidence": "confirmed",
    "paragraphs": [
-    "Nick Patterson, Emmalie's grandfather, was born on 3 July 1931 in Stanton, Alabama, and graduated from Maplesville High School. He served in the Army as a lieutenant over an anti-aircraft artillery battery in Korea. (S76, S261)",
+    "The boy at the bottom left of the page wears a tie and looks straight into the camera. Four pages earlier, in the same corner, he is a high school senior. Both pictures say Garland Patterson. He was Emmalie’s grandfather Nick. (S422, S261)",
+    "James Garland Patterson was born in Stanton, Alabama, on 3 July 1931. He was one of seven students listed as coming to Maplesville High School together from Stanton Junior High. His classmate Estelle Willis remembered that their first year in senior high was the biggest the school had ever seen. (S76, S261, S422, S423)",
+    "The 1949 yearbook lists Garland in the senior play and names him the most intelligent boy in the class. The seniors also made a playful will. One boy gave away his skill at fixing shoes. Garland had something else in mind. (S422)",
+    "<details><summary>What did Garland leave behind?</summary><p>“I, Garland Patterson, will my ability to make wise-cracks to Lloyd Fuqua.” (S422)</p></details>",
+    "**Find Garland in the original books.** Start with the [childhood picture, page 18](https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=18). Find him in the [second row, far left, page 17](https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1946-47-JH-searchable.pdf#page=17) two school years before graduation. Then turn to the [senior portrait, page 12](https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=12) and the [last line of the class will, page 16](https://chiltoncountyhistoricalsociety.org/yearbooks/Maplesville/Maplesville-Yearbook-1948-49-JH-searchable.pdf#page=16). The Chilton County Historical Society keeps both books. (S422, S423)",
+    "Nick went on to serve in Korea as an Army lieutenant in charge of an anti-aircraft artillery battery. (S261)",
     "On 2 October 1953 he married Cora Bauer at Central Baptist Church in Selma. After he came home they lived in Luverne, and then in Selma. Nick sold hardware at Tissier Hardware before he started a business of his own. (S261, S78)",
     "Patterson Service Center opened in 1956. Nick introduced the one-man chainsaw to Central Alabama, and the shop sold and serviced timber harvesting and lawn care equipment. Over the years it grew into a service station, then motor scooters, then motorcycles. The family also ran a cattle ranch, and Nick was president of the Alabama Service Station Association and an officer in the Alabama Cattleman's Association. His obituary says he was proud of having planted one million pine trees. (S261, S77)",
     "Nick and other members of Central Baptist Church organized and chartered Boy Scout Troop 29. He led it as Scoutmaster for 17 years, and both of his sons reached Eagle Scout. (S261)",
-    "Cora was a telephone operator. Together they cared for foster children and hosted an exchange student from Switzerland, and later retired to her childhood home in Thach. Nick died on 30 October 2017 and is buried at Germantown Cemetery. (S78, S76, S261)"
+    "In 2002, Nick brought a family history book to the Mitchell reunion. Cousins who saw it got in touch with its author, Barbara LeNoir Ellison. Their help made its way into the new edition in 2007. Among the people she thanked was Nick himself. (S358)",
+    "[Cora worked as a telephone operator in Selma](#/stories/cora-selma). Together they cared for foster children and hosted an exchange student from Switzerland, and later retired to her childhood home in Thach. Nick died on 30 October 2017 and is buried at Germantown Cemetery. (S78, S76, S261)"
    ],
    "sources": [
     "S76",
     "S77",
     "S78",
     "S261",
-    "S353"
+    "S353",
+    "S422",
+    "S423",
+    "S358"
    ],
    "images": [
     {
@@ -694,6 +703,74 @@
      "license": "Family photo",
      "scope": "family",
      "date": "about 2004 to 2006"
+    }
+   ],
+   "summary": "The yearbook calls him Garland. His classmates voted him the most intelligent boy. What did he leave behind in the class will?"
+  },
+  {
+   "id": "cora-selma",
+   "title": "Cora on the bridge in Selma",
+   "side": "patterson",
+   "people": [
+    "cora-bauer",
+    "nick-patterson"
+   ],
+   "confidence": "probable",
+   "summary": "A torn photograph, a name in steel and a phone book from the year Cora moved to Selma.",
+   "paragraphs": [
+    "One corner of the photograph is torn. Just above Cora Bauer’s head, the name of the bridge runs right off the edge. Enough letters are left to place her in Selma, Alabama, on the Edmund Pettus Bridge. The family knows her as Granny. The snapshot probably dates from about 1949 to 1953. (S324, S322)",
+    "Cora graduated from Ardmore High School in northern Alabama. In 1949 she moved to Selma and went to work as a telephone operator for Bell. The bridge had been open just nine years that spring. (S78, S322, S425)",
+    "**How did a call get home?** Selma’s phone book that March told callers to ask for Long Distance. The first thing the operator needed was the name of the town. Even without a number, a caller could give the family’s name and, if known, their address. (S424)",
+    "<details><summary>Which cost more, calling a house or asking for one person?</summary><p>Asking for one person. On a cheaper “station-to-station” call, the clock started as soon as anyone answered. With a “person-to-person” call, the charge began when the person requested came to the phone. (S424)</p></details>",
+    "The same [Selma phone book](https://www.loc.gov/resource/gdcmassbookdig.usteledirec00667/?sp=264) holds a clue to another part of Cora’s life. Turn to [page 38 of the yellow pages](https://www.loc.gov/resource/gdcmassbookdig.usteledirec00667/?sp=305) and look under wholesale hardware. There is Tissier Hardware, where [Nick Patterson](#/stories/nick-million-pines) would work before opening his own shop. He and Cora married in Selma in 1953. (S424, S261, S78)",
+    "On 7 March 1965, state troopers attacked peaceful voting rights marchers on this bridge. The day became known as Bloody Sunday. The family’s estimate puts Cora’s picture more than a decade earlier. (S425, S324)",
+    "Look at the rows of rivets beside Cora and the curve of steel overhead. In April 2010, photographer Carol Highsmith stood close enough to catch those same details. A second view takes in the whole arch across the Alabama River. (S324, S426)"
+   ],
+   "sources": [
+    "S324",
+    "S322",
+    "S78",
+    "S424",
+    "S261",
+    "S425",
+    "S426"
+   ],
+   "images": [
+    {
+     "id": "cora-bauer-pettus-bridge-selma",
+     "src": "media/people/cora-bauer-pettus-bridge-selma-1600.jpg",
+     "width": 1133,
+     "height": 1600,
+     "date": "about 1949 to 1953",
+     "caption": "Cora Bauer, whom the family called Granny, on the Edmund Pettus Bridge in Selma, Alabama, the town she moved to after high school in 1949. Years later, in 1965, the bridge became a landmark of the civil rights movement.",
+     "credit": "Family photograph",
+     "source": "S324",
+     "scope": "family",
+     "license": "Family photo"
+    },
+    {
+     "id": "selma-bridge-2010639142",
+     "src": "media/history/selma-bridge-2010639142.jpg",
+     "width": 1536,
+     "height": 1024,
+     "caption": "The bridge in April 2010. Compare the curved brace under the name and the rows of rivets with the steel beside Cora in the family snapshot.",
+     "credit": "Carol M. Highsmith, The George F. Landegger Collection of Alabama Photographs in Carol M. Highsmith's America, Library of Congress, Prints and Photographs Division",
+     "source": "https://www.loc.gov/item/2010639142/",
+     "license": "No known restrictions on publication",
+     "scope": "background",
+     "date": "April 2010"
+    },
+    {
+     "id": "selma-bridge-2010639086",
+     "src": "media/history/selma-bridge-2010639086.jpg",
+     "width": 1536,
+     "height": 1024,
+     "caption": "The whole arch from the riverbank in April 2010. The roadway runs through the arch, with the Alabama River below.",
+     "credit": "Carol M. Highsmith, The George F. Landegger Collection of Alabama Photographs in Carol M. Highsmith's America, Library of Congress, Prints and Photographs Division",
+     "source": "https://www.loc.gov/item/2010639086/",
+     "license": "No known restrictions on publication",
+     "scope": "background",
+     "date": "April 2010"
     }
    ]
   },

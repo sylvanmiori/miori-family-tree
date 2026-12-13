@@ -409,7 +409,7 @@ function setTitle(t){ document.title=t?`${t} | Steven Miori's Family Tree`:"Stev
 function emptyState(msg){ return `<div class="empty-state">${msg||"The family researchers are still compiling this section."}</div>`; }
 
 function pickHomeStories(){
-  const preferred=["miori-mountain-town-to-texas","coach-ej","robert-purple-heart","nick-million-pines","arthur-rudwick-ireland"];
+  const preferred=["miori-mountain-town-to-texas","coach-ej","robert-purple-heart","cora-selma","nick-million-pines","arthur-rudwick-ireland"];
   const picked=[];
   const usedBranches=new Set();
   for(const id of preferred){
@@ -418,11 +418,11 @@ function pickHomeStories(){
       picked.push(s);
       if(s.branch) usedBranches.add(s.branch);
     }
-    if(picked.length===3) return picked;
+    if(picked.length===4) return picked;
   }
   for(const s of D.stories){
     if(!picked.includes(s)) picked.push(s);
-    if(picked.length===3) break;
+    if(picked.length===4) break;
   }
   return picked;
 }
