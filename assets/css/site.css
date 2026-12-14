@@ -3782,3 +3782,41 @@ blockquote.quote cite {
   max-width: 29ch;
 }
 .bio-quote cite a { color: var(--gold); }
+
+.broadcast-ref {
+  max-width: 43rem;
+  margin: 1rem auto 2.25rem;
+  padding: 1.25rem clamp(1rem, 3vw, 1.6rem);
+  background: var(--card);
+  font: .92rem/1.5 var(--sans);
+}
+.biography .broadcast-ref { margin-inline: 0; }
+.broadcast-ref strong {
+  display: block;
+  margin: .45rem 0 .8rem;
+  font: 600 1.38rem/1.2 var(--display);
+}
+.broadcast-ref div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem 1rem;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.broadcast-ref div + div { margin-top: .65rem; }
+.broadcast-ref div span { color: var(--text-soft); font-size: .84rem; }
+.broadcast-ref a { color: var(--gold2); text-underline-offset: .22em; }
+.broadcast-ref a:hover { text-decoration: underline; }
+.broadcast-ref video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  background: black;
+  scroll-margin-top: 5rem;
+}
+.broadcast-ref .broadcast-credit {
+  font: .8rem/1.55 var(--sans);
+  color: var(--text-soft);
+  margin: .7rem 0 1.25rem;
+}

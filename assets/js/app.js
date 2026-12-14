@@ -1080,6 +1080,25 @@ function directLineHTML(p){
   return `<nav class="lineage-trail" aria-label="Direct ancestral descent"><span class="lineage-trail-label">Direct Line</span>${chain.map((x,i)=>i===0?`<strong>${esc(x.name)}</strong>`:`<span class="sep" aria-hidden="true">→</span>${plink(x,x.name)}`).join(" ")}</nav>`;
 }
 
+function broadcastReference(){
+  const listing=D.srcById.get("S431")?.url;
+  const article=D.srcById.get("S405")?.url;
+  if(!listing||!article) return "";
+  return `<aside class="broadcast-ref" aria-label="CBS coverage of Sylvan’s blood drives">
+    <span class="eyebrow">CBS Evening News · Segment 14</span>
+    <strong>Health Watch: Blood Shortage / Miori Crusade</strong>
+    <video id="sylvan-cbs" controls playsinline preload="none" width="640" height="480"
+      aria-label="Sylvan Miori on the CBS Evening News, 16 November 1999"
+      poster="media/video/sylvan-cbs-1999.jpg">
+      <source src="media/video/sylvan-cbs-1999.mp4" type="video/mp4">
+      <track kind="captions" src="media/video/sylvan-cbs-1999.vtt" srclang="en" label="English">
+    </video>
+    <p class="broadcast-credit">CBS News · Report by Maureen Maher · 2 min 25 sec<br>Recording courtesy of the Vanderbilt Television News Archive</p>
+    <div><a href="${esc(listing)}" target="_blank" rel="noopener">Vanderbilt archive listing ↗</a> <span>Aired 16 November 1999</span></div>
+    <div><a href="${esc(article)}" target="_blank" rel="noopener">CBS article by Maureen Maher ↗</a> <span>Published 17 November 1999</span></div>
+  </aside>`;
+}
+
 function biographyHTML(p){
   if(!p.notes) return "";
   const chapters=text(p.notes).split(/\n\n(?=### )/);
@@ -1104,7 +1123,7 @@ function biographyHTML(p){
       </div>
       ${figure||quote}
       ${split<paragraphs.length?`<div class="prose bio-rest">${md(paragraphs.slice(split))}</div>`:""}
-    </div>`;
+    </div>${p.id==="sylvan"&&chapter.includes("S431")?broadcastReference():""}`;
   });
   return `<section class="section biography${illustrated?"":" text-only"}">
     <span class="eyebrow">Biography</span>
@@ -1167,6 +1186,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
     </figure>`:""}
   </header>
   ${stories.length?`<nav class="profile-stories" aria-label="Stories featuring this relative">
+    ${p.id==="sylvan"?'<button type="button" class="btn" id="jump-cbs">Watch Sylvan on CBS</button>':""}
     <span class="eyebrow">In the stories</span>
     ${stories.map(s=>`<a href="#/stories/${esc(s.id)}">${esc(s.title)} →</a>`).join("")}
   </nav>`:""}
@@ -1264,7 +1284,14 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
     <button type="button" class="btn ghost" data-print-page>Print Monograph</button>
   </div>`; };
 
-V.personAfter=()=>{ exhibitThumb($("[data-exhibit-img]")); const id=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const p=D.byId.get(id); bindPhotoLightbox(p?orderedPhotos(p).map(ph=>{ if(isContext(ph)) return storyImageItem(ph); const al=(D.album||[]).find(x=>x.src===ph.src); return photoItem(ph, al&&al.people&&al.people.length?al.people:[p]); }):[]); $$("[data-print-page]").forEach(b=>b.onclick=()=>window.print()); };
+V.personAfter=()=>{
+  const jump=$("#jump-cbs"), video=$("#sylvan-cbs");
+  if(jump&&video) jump.onclick=()=>{
+    video.scrollIntoView({block:"center"});
+    video.focus({preventScroll:true});
+    video.play().catch(()=>{ /* Native controls remain available. */ });
+  };
+  exhibitThumb($("[data-exhibit-img]")); const id=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const p=D.byId.get(id); bindPhotoLightbox(p?orderedPhotos(p).map(ph=>{ if(isContext(ph)) return storyImageItem(ph); const al=(D.album||[]).find(x=>x.src===ph.src); return photoItem(ph, al&&al.people&&al.people.length?al.people:[p]); }):[]); $$("[data-print-page]").forEach(b=>b.onclick=()=>window.print()); };
 function miniPed(p){
   const heads=["Parents","Grandparents","Great-Grandparents"];
   const cols=[[p]];
@@ -1411,6 +1438,7 @@ function storyEssayHTML(s){
       <div class="essay-meta-line">${mins} min read${s.images&&s.images.length?` · ${s.images.length} ${s.images.length===1?"photo":"photos"}`:""}${srcl.length?` · ${srcl.length} ${srcl.length===1?"source":"sources"} cited`:""}</div>
     </header>
     ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" style="margin:0 0 1.75rem;border:1px solid var(--line)">`:""}
+    ${s.id==="sylvan-vampire"?broadcastReference():""}
     <div class="prose dropcap">${md(s.body||s.summary)}</div>
     ${storyGalleryHTML(s)}
     ${s.quote&&s.quote.text?`<blockquote class="quote">"${esc(s.quote.text)}"${s.quote.cite?`<cite>${md(s.quote.cite).replace(/^<p>|<\/p>\s*$/g,"")}</cite>`:""}</blockquote>`:""}
