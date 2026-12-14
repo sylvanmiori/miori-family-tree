@@ -3820,3 +3820,13 @@ blockquote.quote cite {
   color: var(--text-soft);
   margin: .7rem 0 1.25rem;
 }
+
+.taps-photo {
+  max-width: 43rem;
+  margin: 0 auto 2.5rem;
+  line-height: 1.55;
+}
+.biography .taps-photo { margin-inline: 0; }
+.taps-photo p { margin: .45rem 0; }
+.taps-photo > a { color: var(--gold2); text-underline-offset: .2em; }
+.taps-photo > .small { display: inline-block; }

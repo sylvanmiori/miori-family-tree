@@ -1080,6 +1080,16 @@ function directLineHTML(p){
   return `<nav class="lineage-trail" aria-label="Direct ancestral descent"><span class="lineage-trail-label">Direct Line</span>${chain.map((x,i)=>i===0?`<strong>${esc(x.name)}</strong>`:`<span class="sep" aria-hidden="true">→</span>${plink(x,x.name)}`).join(" ")}</nav>`;
 }
 
+function tapsPhotograph(){
+  const url=D.srcById.get("S432")?.url;
+  if(!url) return "";
+  return `<aside class="taps-photo" aria-label="Newspaper photograph">
+    <span class="eyebrow">AP Photo · Published 19 October 1999</span>
+    <p>Four weeks before the CBS broadcast, the <em>Midland Reporter-Telegram</em> printed a photograph from Boling High School. Look at the top of page 3B. Sylvan stands on the right in his vampire costume, talking with a student.</p>
+    <a href="${esc(url)}" target="_blank" rel="noopener">See the photograph at Texas Tech ↗</a> <span class="small muted">PDF page 11 ${srcLinks("(S432)")}</span>
+  </aside>`;
+}
+
 function broadcastReference(){
   const listing=D.srcById.get("S431")?.url;
   const article=D.srcById.get("S405")?.url;
@@ -1123,7 +1133,7 @@ function biographyHTML(p){
       </div>
       ${figure||quote}
       ${split<paragraphs.length?`<div class="prose bio-rest">${md(paragraphs.slice(split))}</div>`:""}
-    </div>${p.id==="sylvan"&&chapter.includes("S431")?broadcastReference():""}`;
+    </div>${p.id==="sylvan"&&chapter.includes("S431")?broadcastReference()+tapsPhotograph():""}`;
   });
   return `<section class="section biography${illustrated?"":" text-only"}">
     <span class="eyebrow">Biography</span>
@@ -1438,7 +1448,7 @@ function storyEssayHTML(s){
       <div class="essay-meta-line">${mins} min read${s.images&&s.images.length?` · ${s.images.length} ${s.images.length===1?"photo":"photos"}`:""}${srcl.length?` · ${srcl.length} ${srcl.length===1?"source":"sources"} cited`:""}</div>
     </header>
     ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" style="margin:0 0 1.75rem;border:1px solid var(--line)">`:""}
-    ${s.id==="sylvan-vampire"?broadcastReference():""}
+    ${s.id==="sylvan-vampire"?broadcastReference()+tapsPhotograph():""}
     <div class="prose dropcap">${md(s.body||s.summary)}</div>
     ${storyGalleryHTML(s)}
     ${s.quote&&s.quote.text?`<blockquote class="quote">"${esc(s.quote.text)}"${s.quote.cite?`<cite>${md(s.quote.cite).replace(/^<p>|<\/p>\s*$/g,"")}</cite>`:""}</blockquote>`:""}

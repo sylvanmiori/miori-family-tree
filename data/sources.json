@@ -3045,7 +3045,7 @@
    "type": "news article",
    "kind": "record",
    "title": "Associated Press, \"Texan targets teenagers to ease blood shortage,\" Laredo Morning Times, 19 Oct 1999: Sylvan Miori and TAPS.",
-   "detail": "Associated Press, \"Texan targets teenagers to ease blood shortage,\" by Chris Fletcher, Laredo Morning Times, 19 Oct 1999, p. 7A (text read on studylib: https://studylib.net/doc/8851001/texan-targets-teenagers-to-ease-blood-shortage ; viewed 2026-12-04). Independent news report on Sylvan: 72-year-old Sylvan Miori, a retired businessman and Navy veteran, in a tuxedo, cape and plastic fangs at Boling High School; he created TAPS in 1995 after a newspaper article on the blood shortage, starting at Wharton High School (107 donations at first); by 1999 the program had spread across 10 Texas counties and produced more than 22,000 units; it donated more than $250,000 to about 50 schools; he is described as a former auto parts dealer and beer distributor. Agrees with S2 and S275 on TAPS, Navy service, businesses, and his age (born Aug 1927). It does not mention the Jefferson Award or CBS. A web search for a Jefferson Award for Miori found nothing (the national Jefferson Awards winners list does not include him; a local or regional Jefferson Award nomination is not ruled out). The CBS Evening News feature is unverified. The same Associated Press story ran in the Greensboro (N.C.) News & Record on 18 Oct 1999 under the headline \"Vampire pursues teens for blood.\"",
+   "detail": "Associated Press, \"Texan targets teenagers to ease blood shortage,\" by Chris Fletcher, Laredo Morning Times, 19 Oct 1999, p. 7A (text read on studylib: https://studylib.net/doc/8851001/texan-targets-teenagers-to-ease-blood-shortage ; viewed 2026-12-04). Independent news report on Sylvan: 72-year-old Sylvan Miori, a retired businessman and Navy veteran, in a tuxedo, cape and plastic fangs at Boling High School; he created TAPS in 1995 after a newspaper article on the blood shortage, starting at Wharton High School (107 donations at first); by 1999 the program had spread across 10 Texas counties and produced more than 22,000 units; it donated more than $250,000 to about 50 schools; he is described as a former auto parts dealer and beer distributor. Agrees with S2 and S275 on TAPS, Navy service, businesses, and his age (born Aug 1927). It does not mention the Jefferson Award or CBS. A web search for a Jefferson Award for Miori found nothing (the national Jefferson Awards winners list does not include him; a local or regional Jefferson Award nomination is not ruled out). The Midland Reporter-Telegram published an AP photograph of the drive (S432). Vanderbilt lists the later CBS broadcast (S431). The same Associated Press story ran in the Greensboro (N.C.) News & Record on 18 Oct 1999 under the headline \"Vampire pursues teens for blood.\"",
    "urls": [
     "https://studylib.net/doc/8851001/texan-targets-teenagers-to-ease-blood-shortage",
     "https://greensboro.com/vampire-pursues-teens-for-blood-this-fake-dracula-isnt-out-to-hurt-anyone-though-hes/article_e58be0c0-9949-5b8e-b84a-796ac53f3d10.html"
@@ -4305,6 +4305,16 @@
    "detail": "The November broadcast index lists Dan Rather as anchor and “Health Watch (Blood Shortage / Miori Crusade)” as segment 14. The catalog establishes the air date. CBS published Maureen Maher’s report online the following day (S405).",
    "urls": [
     "https://tvnews.library.vanderbilt.edu/siteindex/1999-11"
+   ]
+  },
+  {
+   "id": "S432",
+   "type": "photograph",
+   "kind": "newspaper",
+   "title": "AP Photo, Sylvan Miori at the Boling High School blood drive. Midland Reporter-Telegram, 19 October 1999, page 3B.",
+   "detail": "Texas Tech University, Southwest Collection, PDF page 11. The caption identifies Sylvan at right, in his vampire costume, talking with a student as a blood draw is prepared. The newspaper published this Associated Press photograph four weeks before the CBS broadcast (S431). The exact date of the photograph is unknown.",
+   "urls": [
+    "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/9dc451ca-607c-4984-a7eb-f98363f0a9a7/content#page=11"
    ]
   }
  ]
