@@ -1080,6 +1080,40 @@ function directLineHTML(p){
   return `<nav class="lineage-trail" aria-label="Direct ancestral descent"><span class="lineage-trail-label">Direct Line</span>${chain.map((x,i)=>i===0?`<strong>${esc(x.name)}</strong>`:`<span class="sep" aria-hidden="true">→</span>${plink(x,x.name)}`).join(" ")}</nav>`;
 }
 
+function biographyHTML(p){
+  if(!p.notes) return "";
+  const chapters=text(p.notes).split(/\n\n(?=### )/);
+  const illustrations=D.site.biographyIllustrations?.[p.id]||[];
+  const photos=orderedPhotos(p);
+  const illustrated=illustrations.some(x=>x.quote||photos.some(ph=>ph.id===x.photo));
+  const sections=chapters.map((chapter,i)=>{
+    const item=illustrations[i]||{};
+    const idx=photos.findIndex(ph=>ph.id===item.photo);
+    const original=photos[idx];
+    const ph=original&&{...original,caption:item.caption||original.caption,dateNote:""};
+    const heading=chapter.match(/^### ([^\n]+)\n+/);
+    const body=chapter.slice(heading?.[0].length||0);
+    const paragraphs=body.split(/\n\n+/);
+    const split=(ph||item.quote)?Math.ceil(paragraphs.length/2):paragraphs.length;
+    const figure=ph?(isContext(ph)?contextFigure(ph,idx):photoFigure(ph,p.name,idx)):"";
+    const quote=item.quote?`<blockquote class="bio-quote">“${esc(item.quote)}”<cite>${esc(item.attribution)} ${srcLinks("("+item.source+")")}</cite></blockquote>`:"";
+    return `<div class="bio-chapter${figure||quote?" illustrated":""}">
+      <div class="bio-opening">
+        ${heading?`<h3>${esc(heading[1])}</h3>`:""}
+        <div class="prose${i===0&&body.length>220?" dropcap":""}">${md(paragraphs.slice(0,split))}</div>
+      </div>
+      ${figure||quote}
+      ${split<paragraphs.length?`<div class="prose bio-rest">${md(paragraphs.slice(split))}</div>`:""}
+    </div>`;
+  });
+  return `<section class="section biography${illustrated?"":" text-only"}">
+    <span class="eyebrow">Biography</span>
+    <h2>Life &amp; Record</h2>
+    ${sections.join("")}
+    ${p.moreNotes?`<details class="archival-notes"><summary>Archival &amp; Research Notes</summary><div class="prose">${md(p.moreNotes)}</div></details>`:""}
+  </section>`;
+}
+
 V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `<h1>Person not found</h1>${emptyState('We could not find that relative. <a href="#/people">Browse everyone</a>.')}`; setTitle(p.name); stampVisit(p);
   const rel=toKids(p);
   const srcs=p.sourcesRaw.map(s=>{ const sid=typeof s==="object"?String(first(s,["id","ref"])||""):String(s); const S=D.srcById.get(sid)||D.srcById.get(sid.toLowerCase()); return S?`<li><a href="#/sources/${encodeURIComponent(S.id)}">${esc(S.id)}</a> · ${esc(S.title)}</li>`:`<li>${esc(typeof s==="object"?text(s):s)}</li>`; });
@@ -1109,7 +1143,6 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   const fam=(t,l)=>l.length?`<div class="fam-group"><h3>${t}</h3>${l.map(x=>`<div class="fam-row">${plink(x)} <span class="muted small">${esc(life(x))}</span></div>`).join("")}</div>`:"";
   const spouseLabel=p.spouses.length>1?"Spouses":"Spouse";
   const spouseFact=p.spouses.length?`<div class="vital-item spouse-line"><dt>${spouseLabel}</dt><dd>${p.spouses.map(s=>plink(s)).join(", ")}</dd></div>`:"";
-  const bioLen=text(p.notes).length;
 
   return `
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -1159,13 +1192,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   </dl>`:""}
   ${conflictNote(p)}
 
-  ${p.notes?`
-  <section class="section">
-    <span class="eyebrow">Biography</span>
-    <h2>Life &amp; Record</h2>
-    <div class="prose ${bioLen>220?"dropcap":""}">${md(p.notes)}</div>
-    ${p.moreNotes?`<details class="archival-notes"><summary>Archival &amp; Research Notes</summary><div class="prose">${md(p.moreNotes)}</div></details>`:""}
-  </section>`:""}
+  ${biographyHTML(p)}
 
   ${photosHTML(p)}
 

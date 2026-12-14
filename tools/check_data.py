@@ -50,6 +50,19 @@ for s in sources:
     for k in ("title", "detail", "notes"): scan(f"{s['id']}.{k}", s.get(k))
 site = json.load(open("data/site.json"))
 stories_by_id = {story["id"]: story for story in stories}
+for pid, items in site.get("biographyIllustrations", {}).items():
+    person = by.get(pid, {})
+    chapters = re.split(r"\n\n(?=### )", person.get("bio") or "")
+    if not person or len(chapters) != len(items):
+        errs.append(f"check biography chapters for {pid}")
+    for item in items:
+        if "photo" in item:
+            need("biography image", pid, [item["photo"]], {ph["id"] for ph in person.get("photos", [])})
+        elif item.get("quote") and item.get("attribution"):
+            need("biography quote", pid, [item.get("source")], person.get("sources", []))
+        elif item:
+            errs.append(f"invalid illustration for {pid}")
+        scan(pid, json.dumps(item, ensure_ascii=False))
 seen = set()
 for card in site.get("discoveries", []):
     sid = card["story"]

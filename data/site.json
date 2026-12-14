@@ -170,5 +170,64 @@
     60
    ]
   }
+ },
+ "biographyIllustrations": {
+  "sylvan": [
+   {
+    "photo": "sylvan-boxing-1949",
+    "caption": "Sylvan Miori and Hoyt Reese in the 1949 yearbook. The caption leaves open which boxer is which."
+   },
+   {
+    "photo": "sylvan-and-louis-miori"
+   },
+   {
+    "quote": "I vant your blood!",
+    "attribution": "Sylvan Miori, in character at school blood drives",
+    "source": "S2"
+   },
+   {
+    "photo": "sylvan-and-betty-miori-plaza"
+   }
+  ],
+  "betty-brown": [
+   {
+    "photo": "sylvan-and-betty-miori-plaza"
+   }
+  ],
+  "ej-swindler": [
+   {
+    "photo": "ej-swindler-your-feets-too-big-1974"
+   }
+  ],
+  "marilyn-dulin": [
+   {
+    "photo": "ej-marilyn-wedding"
+   }
+  ],
+  "james-robert-dulin": [
+   {
+    "photo": "james-dulin-gaillardian-1953"
+   }
+  ],
+  "nick-patterson": [
+   {
+    "photo": "patterson-family-olan-mills-1960"
+   }
+  ],
+  "arthur-rudwick": [
+   {
+    "photo": "galveston-directory-1899-rudwick"
+   }
+  ],
+  "robert-clinton-lenoir": [
+   {
+    "photo": "parnell-house-gable-1995"
+   }
+  ],
+  "robert-houston-thomas": [
+   {
+    "photo": "robert-thomas-army-snapshot"
+   }
+  ]
  }
 }
