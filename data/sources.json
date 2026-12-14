@@ -4256,6 +4256,56 @@
     "https://www.loc.gov/item/2010639142/",
     "https://www.loc.gov/item/2010639086/"
    ]
+  },
+  {
+   "id": "S427",
+   "type": "publication",
+   "kind": "obituary",
+   "title": "Ronald Edward Breeden, Daily Tribune, Bay City, November 1990.",
+   "detail": "Matagorda County obituary transcription courtesy of Faye Cunningham. It names Margaret Starner Breeden as his mother, Marsha Miori Breeden as his wife, Clay and Sean as his sons, and Sylvan and Betty Miori as his parents-in-law. It gives his birth and death, church, choir, theater and clubs, and names Roselawn Memorial Park. The names Bay City Community Theater and Bay City Coastalaires follow the transcription. The degree listed for the Knights of Columbus appears to be a transcription error.",
+   "urls": [
+    "https://www.usgenwebsites.org/TXMatagorda/obits/obits_b2.htm#Ronald_Edward_Breeden"
+   ]
+  },
+  {
+   "id": "S428",
+   "type": "record",
+   "kind": "marriage index",
+   "title": "Texas Department of State Health Services, marriage index, Wharton County.",
+   "detail": "Entry 071878 in marr1978-index.TXT lists Ronald E. Breeden and Marsha L. Miori. The county and the couple’s names agree with the family identification in the obituary. This is an index entry. The link downloads the state’s ZIP archive.",
+   "urls": [
+    "https://www.dshs.texas.gov/sites/default/files/vs/index/marriage/marr1970-1979-index.zip"
+   ]
+  },
+  {
+   "id": "S429",
+   "type": "record",
+   "kind": "grave marker",
+   "title": "Ronald Edward Breeden, Roselawn Memorial Park, Van Vleck, Texas.",
+   "detail": "Photograph by Faye Cunningham, Matagorda County genealogy archive. The marker reads Ronald Edward Breeden, July 3, 1953, Nov. 19, 1990. Both dates agree with the obituary.",
+   "urls": [
+    "https://www.usgenwebsites.org/TXMatagorda/roselawn/rl_breeden_ronald_edward.jpg"
+   ]
+  },
+  {
+   "id": "S430",
+   "type": "record",
+   "kind": "probate index",
+   "title": "Matagorda County, Texas, Probate Index, case 5962.",
+   "detail": "PDF page 15 lists Breeden, Ronald Edward, case 5962, filed 10 December 1990. This is the filing date. The index gives no details of the estate.",
+   "urls": [
+    "https://www.matagordatx.gov/upload/page/0081/Probate%20Index.pdf#page=15"
+   ]
+  },
+  {
+   "id": "S431",
+   "type": "publication",
+   "kind": "broadcast index",
+   "title": "Vanderbilt Television News Archive, CBS Evening News, 16 November 1999.",
+   "detail": "The November broadcast index lists Dan Rather as anchor and “Health Watch (Blood Shortage / Miori Crusade)” as segment 14. The catalog establishes the air date. CBS published Maureen Maher’s report online the following day (S405).",
+   "urls": [
+    "https://tvnews.library.vanderbilt.edu/siteindex/1999-11"
+   ]
   }
  ]
 }

@@ -1347,16 +1347,17 @@
    ]
   },
   {
-   "date": "1999-11-17",
+   "date": "1999-11-16",
    "year": 1999,
-   "title": "CBS News features Sylvan's teen blood drives",
-   "detail": "The report said his TAPS program had brought in 23,000 pints of blood in Texas.",
+   "title": "Sylvan’s blood drives on the CBS Evening News",
+   "detail": "Dan Rather anchored the broadcast. CBS posted Maureen Maher’s report the next day, 17 November. It said the drives had collected 23,000 pints of blood.",
    "side": "miori",
    "people": [
     "sylvan"
    ],
    "confidence": "confirmed",
    "sources": [
+    "S431",
     "S405"
    ]
   },
