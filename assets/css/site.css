@@ -130,8 +130,8 @@ p {
 
 .eyebrow {
   display: block;
-  font: 600 0.7rem/1.4 var(--sans);
-  letter-spacing: 0.2em;
+  font: 600 0.78rem/1.4 var(--sans);
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold);
   margin: 0 0 0.65rem;

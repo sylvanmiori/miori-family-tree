@@ -80,7 +80,7 @@ function storyLeadHTML(s){
 }
 function storyGalleryHTML(s){ if(!s.images||!s.images.length) return "";
   const multi=s.images.length>=2;
-  return `<div class="story-gallery-head"><span class="eyebrow">${s.images.length} ${s.images.length===1?"Photo":"Photos"}</span><h2>Photographs &amp; Context</h2></div>
+  return `<div class="story-gallery-head"><h2>Photos</h2></div>
   <section class="story-gallery ${multi?"multi-plate":""}" data-gallery="story" aria-label="Historical photographs">${s.images.map((ph,i)=>{ const alt=ph.caption||"Historical photograph"; const ar=(ph.width&&ph.height)?`aspect-ratio:${ph.width}/${ph.height};`:"";
     return `<figure class="story-fig"><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
     <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption></figure>`; }).join("")}</section>`; }
@@ -570,7 +570,7 @@ V.home=()=>{
   return `
   <section class="home-hero reveal">
     <div class="home-hero-copy">
-      <span class="eyebrow">Four Lines, One Family Archive</span>
+      <span class="eyebrow">Four Family Lines</span>
       <h1>${esc(D.site.title||"Steven Miori's Family Tree")}</h1>
       <p class="lede">${esc(D.site.tagline||"From the mountains of Trentino to the Texas coast, from England and Ireland to the pine woods of Alabama. This is where we come from.")}</p>
       <div class="home-dedication">
@@ -606,7 +606,7 @@ V.home=()=>{
 
   <a class="exhibit-spread reveal" href="michele-1903/">
     <div class="exhibit-copy">
-      <span class="eyebrow">Featured Archival Exhibition</span>
+      <span class="eyebrow">Special Exhibit</span>
       <h2>Michele Miori: The Journey to America, <em>1903</em></h2>
       <p>Step aboard the SS La Bretagne and follow the winter crossing from Mori and Le Havre to Ellis Island and Victoria, Texas, documented through original passenger manifests, route maps, and 1903 Library of Congress film.</p>
       <span class="link-arrow">Enter the 1903 Exhibition →</span>
@@ -620,7 +620,7 @@ V.home=()=>{
   <section class="section reveal">
     <div class="section-head">
       <div>
-        <span class="eyebrow">Ancestral Quarters</span>
+        
         <h2>The Four Family Lines</h2>
       </div>
       <a class="link-arrow" href="#/tree">View on the Fan Chart →</a>
@@ -644,8 +644,8 @@ V.home=()=>{
   <section class="section section-rule reveal">
     <div class="section-head">
       <div>
-        <span class="eyebrow">Chronicles &amp; Biographies</span>
-        <h2>Selected Family Stories</h2>
+        
+        <h2>Family Stories</h2>
       </div>
       <a class="link-arrow" href="#/stories">All ${D.stories.length} Stories →</a>
     </div>
@@ -665,7 +665,7 @@ V.home=()=>{
   <section class="section section-rule reveal">
     <div class="section-head">
       <div>
-        <span class="eyebrow">Visual Archive</span>
+        
         <h2>From the Family Album</h2>
       </div>
       <a class="link-arrow" href="#/album">All ${album.length} Photographs →</a>
@@ -692,7 +692,7 @@ V.home=()=>{
       <div>
         <div class="section-head">
           <div>
-            <span class="eyebrow">Family Almanac</span>
+            
             <h2>${otd.today?"On This Day in Our History":"Upcoming Anniversaries"}</h2>
           </div>
           <a class="link-arrow" href="#/timeline">Full Chronology →</a>
@@ -712,7 +712,7 @@ V.home=()=>{
 
       ${dyk.length?`
       <aside class="research-desk" aria-label="From the Research Desk">
-        <span class="eyebrow">From the Research Desk</span>
+        <span class="eyebrow">Latest Research</span>
         <blockquote id="dykText"></blockquote>
         <button type="button" class="btn ghost" id="dykNext">Another Note</button>
       </aside>`:""}
@@ -722,8 +722,8 @@ V.home=()=>{
   <section class="section section-rule reveal">
     <div class="section-head">
       <div>
-        <span class="eyebrow">Departments</span>
-        <h2>Explore the Archive</h2>
+        
+        <h2>Explore the Site</h2>
       </div>
       <a class="link-arrow" href="#/sources">${D.sources.length} Cited Sources →</a>
     </div>
@@ -762,12 +762,12 @@ V.homeAfter=()=>{
 let fanMode=store.get("fanMode","branch");
 let fanFocusBranch="";
 V.tree=()=>{ setTitle("Steven and Emmalie's family"); if(!D.slots.size) return `<h1>Steven and Emmalie's family</h1>${emptyState()}`;
- return `<header class="page-header"><span class="eyebrow">Ancestral Pedigree</span><h1>Steven and Emmalie's Family</h1><p class="lede">Centered on Steven and Emmalie's four children, each outward ring steps back one generation. Select any ancestor to read their biography, click a family line below to spotlight a quarter, or zoom in to inspect outer generations.</p></header>
+ return `<header class="page-header"><span class="eyebrow">Fan Chart</span><h1>Steven and Emmalie's Family</h1><p class="lede">Centered on Steven and Emmalie's four children, each outward ring steps back one generation. Select any ancestor to read their biography, click a family line below to spotlight a quarter, or zoom in to inspect outer generations.</p></header>
  <nav class="tree-tabs" aria-label="Tree views"><a href="#/tree" class="on" aria-current="page">Fan Chart</a><a href="#/family">Family Tree</a></nav>
  <div class="legend">${["miori","swindler","patterson","thomas"].map(b=>`<button type="button" class="chip${fanFocusBranch===b?" on":""}" data-fan-branch="${b}" aria-pressed="${fanFocusBranch===b?"true":"false"}"><i class="dot-${b}"></i>${BR[b]} line</button>`).join("")}<span class="chip">Translucent = probable or unproven</span><span class="chip">? = not yet identified</span></div>
  <div class="tree-wrap"><div class="tree-tools"><div class="seg" role="group" aria-label="Color by"><button type="button" data-mode="branch">By Family Line</button><button type="button" data-mode="confidence">By Certainty</button></div><div class="seg" role="group" aria-label="Zoom controls"><button type="button" id="fanZoomOut" aria-label="Zoom out">−</button><button type="button" id="fanZoomIn" aria-label="Zoom in">+</button><button type="button" id="fanReset">Reset View</button></div></div><svg id="fan" role="img" aria-label="Fan chart of ancestors"></svg></div>
- ${D.people.some(portraitOf)?`<section class="section tree-portraits"><div class="section-head"><div><span class="eyebrow">Archival Likenesses</span><h2>Relatives with Portraits</h2></div><a class="link-arrow" href="#/album">Open Full Album →</a></div><p class="muted">Portrait photographs linked to relatives on the tree. The fan chart itself remains typographic so every name stays legible.</p><div class="people-grid">${D.people.filter(portraitOf).map(pcard).join("")}</div></section>`:""}
- <section class="section"><span class="eyebrow">Completeness by Ring</span><h2>Generations Recorded</h2><p class="muted">Each generation back doubles the number of ancestors. Here is what the family research has documented so far.</p><div id="genCounter" class="gen-ledger"></div></section>`; };
+ ${D.people.some(portraitOf)?`<section class="section tree-portraits"><div class="section-head"><div><h2>Relatives with Portraits</h2></div><a class="link-arrow" href="#/album">Open Full Album →</a></div><p class="muted">Portrait photographs linked to relatives on the tree. The fan chart itself remains typographic so every name stays legible.</p><div class="people-grid">${D.people.filter(portraitOf).map(pcard).join("")}</div></section>`:""}
+ <section class="section"><h2>Generations Recorded</h2><p class="muted">Each generation back doubles the number of ancestors. Here is what the family research has documented so far.</p><div id="genCounter" class="gen-ledger"></div></section>`; };
 V.treeAfter=()=>{ if(!$("#fan")) return; drawFan(); $$(".seg button[data-mode]").forEach(b=>{ b.classList.toggle("on",b.dataset.mode===fanMode); b.onclick=()=>{ fanMode=b.dataset.mode; store.set("fanMode",fanMode); $$(".seg button[data-mode]").forEach(x=>x.classList.toggle("on",x.dataset.mode===fanMode)); drawFan(); }; });
   $$("[data-fan-branch]").forEach(b=>{ b.onclick=()=>{ const br=b.dataset.fanBranch; fanFocusBranch=fanFocusBranch===br?"":br; $$("[data-fan-branch]").forEach(x=>{ const on=x.dataset.fanBranch===fanFocusBranch; x.classList.toggle("on",on); x.setAttribute("aria-pressed",on?"true":"false"); }); drawFan(); }; });
   const mg=maxGen(); const rows=[]; const labels=["Steven and Emmalie's children","Parents","Grandparents","Great-grandparents"];
@@ -878,7 +878,7 @@ if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>{ _fmCach
 
 /* ----- people ----- */
 V.people=(q)=>{ setTitle("Directory of Relatives"); const params=new URLSearchParams(q||"");
- return `<header class="page-header"><span class="eyebrow">Index of Individuals</span><h1>Everyone on the Tree</h1><p class="lede">Browse all ${D.people.length} recorded relatives across the Miori, Swindler, Patterson, and Thomas lines.</p></header>
+ return `<header class="page-header"><h1>Everyone on the Tree</h1><p class="lede">Browse all ${D.people.length} recorded relatives across the Miori, Swindler, Patterson, and Thomas lines.</p></header>
  <search class="toolbar" aria-label="Filter relatives">
    <input type="search" id="pf" placeholder="Search by name or place..." aria-label="Filter people" value="${esc(params.get("q")||"")}">
    <select id="pb" aria-label="Family line"><option value="">All family lines</option>${["miori","swindler","patterson","thomas"].map(k=>`<option value="${k}" ${params.get("branch")===k?"selected":""}>${BR[k]} line</option>`).join("")}</select>
@@ -954,8 +954,8 @@ function contextFigure(ph, idx){
   </figure>`; }
 function photosHTML(p){ if(!p.photos||!p.photos.length) return "";
   const fam=famPhotos(p), ctx=ctxPhotos(p);
-  const famSec=fam.length?`<section class="section photos-section"><span class="eyebrow">Photographs</span><h2>Family Photographs</h2><div class="photo-grid ${fam.length===1?"single-photo":""}" data-gallery="person">${fam.map((ph,i)=>photoFigure(ph,p.name,i)).join("")}</div></section>`:"";
-  const ctxSec=ctx.length?`<section class="section photos-section context-section"><span class="eyebrow">Historical Context</span><h2>Places and Records</h2><p class="muted small context-intro">Historical places, maps, and parish records illustrating the era and region, not likenesses of the individual.</p><div class="photo-grid ${ctx.length===1?"single-photo":""}" data-gallery="person">${ctx.map((ph,i)=>contextFigure(ph,fam.length+i)).join("")}</div></section>`:"";
+  const famSec=fam.length?`<section class="section photos-section"><h2>Photos</h2><div class="photo-grid ${fam.length===1?"single-photo":""}" data-gallery="person">${fam.map((ph,i)=>photoFigure(ph,p.name,i)).join("")}</div></section>`:"";
+  const ctxSec=ctx.length?`<section class="section photos-section context-section"><h2>Places and Records</h2><p class="muted small context-intro">Historical places, maps, and parish records illustrating the era and region, not likenesses of the individual.</p><div class="photo-grid ${ctx.length===1?"single-photo":""}" data-gallery="person">${ctx.map((ph,i)=>contextFigure(ph,fam.length+i)).join("")}</div></section>`:"";
   return famSec+ctxSec; }
 
 function photoDecade(ph){
@@ -1023,7 +1023,7 @@ V.album=(q)=>{ setTitle("Family Album");
   const branchSel=params.get("branch")||"";
   const decadeSel=params.get("decade")||"";
   const sortSel=params.get("sort")||"added";
-  return `<header class="page-header"><span class="eyebrow">Visual Archive</span><h1>The Family Album</h1><p class="lede">Every family photograph preserved in the archive, presented uncropped at its original proportions and linked to everyone pictured.</p></header>
+  return `<header class="page-header"><h1>The Family Album</h1><p class="lede">Every family photograph preserved in the archive, presented uncropped at its original proportions and linked to everyone pictured.</p></header>
   <search class="album-tools" aria-label="Filter photographs">
     <label>Filter by relative
       <select id="album-person" aria-label="Filter by person"><option value="">All people</option>${uniq.map(p=>`<option value="${esc(p.id)}" ${personSel===p.id?"selected":""}>${esc(p.name)}</option>`).join("")}</select>
@@ -1136,8 +1136,8 @@ function biographyHTML(p){
     </div>${p.id==="sylvan"&&chapter.includes("S431")?broadcastReference()+tapsPhotograph():""}`;
   });
   return `<section class="section biography${illustrated?"":" text-only"}">
-    <span class="eyebrow">Biography</span>
-    <h2>Life &amp; Record</h2>
+    
+    <h2>Life Story</h2>
     ${sections.join("")}
     ${p.moreNotes?`<details class="archival-notes"><summary>Archival &amp; Research Notes</summary><div class="prose">${md(p.moreNotes)}</div></details>`:""}
   </section>`;
@@ -1205,7 +1205,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   ${isMichele?`
   <a class="exhibit-spread" href="michele-1903/" style="margin:1.75rem 0">
     <div class="exhibit-copy">
-      <span class="eyebrow">Dedicated Exhibition</span>
+      <span class="eyebrow">Special Exhibit</span>
       <h2>Michele Miori: The Journey to America, <em>1903</em></h2>
       <p>Follow his documented crossing aboard the SS La Bretagne from Le Havre to Ellis Island and onward to Victoria, Texas.</p>
       <span class="link-arrow">Open the Exhibition →</span>
@@ -1228,14 +1228,14 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
 
   ${p.funFacts.length?`
   <aside class="marginalia">
-    <span class="eyebrow">Marginalia</span>
-    <h3>Notes &amp; Details</h3>
+    
+    <h3>Notes</h3>
     <ul>${p.funFacts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
   </aside>`:""}
 
   <section class="section section-rule">
-    <span class="eyebrow">Immediate Kin</span>
-    <h2>Family Connections</h2>
+    
+    <h2>Family</h2>
     <div class="family-links">
       ${p.parents.length?fam("Parents",p.parents):`<div class="fam-group"><h3>Parents</h3><p class="muted small">Not yet identified in surviving records.</p></div>`}
       ${fam(spouseLabel,p.spouses)}
@@ -1246,15 +1246,15 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
 
   ${p.parents.length?`
   <section class="section section-rule">
-    <span class="eyebrow">Lineage</span>
-    <h2>Three-Generation Pedigree</h2>
+    
+    <h2>Parents and Grandparents</h2>
     <div class="mini-ped">${miniPed(p)}</div>
   </section>`:""}
 
   ${evs.length?`
   <section class="section section-rule">
-    <span class="eyebrow">Chronology</span>
-    <h2>Recorded Moments</h2>
+    
+    <h2>Timeline</h2>
     <div class="almanac-list">
       ${evs.map(e=>`
       <div class="almanac-row">
@@ -1269,8 +1269,8 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
 
   ${stories.length?`
   <section class="section section-rule">
-    <span class="eyebrow">Narratives</span>
-    <h2>Featured in Family Stories</h2>
+    
+    <h2>Stories</h2>
     <div class="story-grid">
       ${stories.map(s=>`
       <article class="story-card">
@@ -1282,8 +1282,8 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   </section>`:""}
 
   <section class="section section-rule">
-    <span class="eyebrow">Documentation</span>
-    <h2>Sources Cited</h2>
+    
+    <h2>Sources</h2>
     ${srcs.length?`<ul class="small" style="padding-left:1.2rem;line-height:1.8">${srcs.join("")}</ul>`:'<p class="muted">No individual sources listed yet for this entry.</p>'}
     ${ext.length?`<p class="small">${ext.map(([k,v])=>/^https?:/.test(v)?`<a href="${esc(v)}" target="_blank" rel="noopener">${esc(k.replace(/_/g," "))}</a>`:`${esc(k.replace(/_/g," "))}: ${esc(v)}`).join(" · ")}</p>`:""}
   </section>
@@ -1312,7 +1312,7 @@ function truncate(t,n){ t=String(t||""); return t.length>n?t.slice(0,Math.max(0,
 
 /* ----- timeline ----- */
 V.timeline=()=>{ setTitle("Chronology"); if(!D.events.length) return `<h1>Chronology</h1>${emptyState()}`;
- return `<header class="page-header"><span class="eyebrow">Historical Sequence</span><h1>Family Chronology</h1><p class="lede">${D.events.length} recorded milestones spanning ${D.events[0].year} to ${D.events[D.events.length-1].year}. Filter by family line or record type.</p></header>
+ return `<header class="page-header"><h1>Family Timeline</h1><p class="lede">${D.events.length} recorded milestones spanning ${D.events[0].year} to ${D.events[D.events.length-1].year}. Filter by family line or record type.</p></header>
  <search aria-label="Filter chronology">
    <div class="toolbar" style="margin-bottom:.75rem"><div class="chips" id="tlb">${["all","miori","swindler","patterson","thomas"].map(b=>`<button type="button" data-b="${b}" class="${b==="all"?"on":""}">${b==="all"?"All Lines":BR[b]}</button>`).join("")}</div></div>
    <div class="toolbar" style="margin-top:0"><div class="chips" id="tlk">${[["all","All Records"],["event","Historical Moments"],["birth","Births"],["marriage","Marriages"],["death","Deaths"]].map(([k,l])=>`<button type="button" data-k="${k}" class="${k==="all"?"on":""}">${l}</button>`).join("")}</div><input type="search" id="tlq" placeholder="Search dates, places, or names..." aria-label="Search the timeline"></div>
@@ -1353,9 +1353,9 @@ V.timelineAfter=()=>{ if(!$("#tl")) return; let b="all",k="all"; const draw=()=>
   $("#tlq").oninput=draw; draw(); };
 
 /* ----- map ----- */
-V.map=()=>{ setTitle("Atlas of Places"); return `<header class="page-header"><span class="eyebrow">Geography &amp; Migration</span><h1>Where We Come From</h1><p class="lede">Every marker represents a parish, town, county, or region documented in our family records. Dashed arcs trace movements from birthplace to resting place.</p></header>
+V.map=()=>{ setTitle("Atlas of Places"); return `<header class="page-header"><h1>Where We Come From</h1><p class="lede">Every marker represents a parish, town, county, or region documented in our family records. Dashed arcs trace movements from birthplace to resting place.</p></header>
  <div class="legend" id="mapLegend" aria-label="Show or hide map layers">${["miori","swindler","patterson","thomas"].map(b=>`<button type="button" class="chip map-tog" data-layer="${b}" aria-pressed="true" title="Show or hide the ${BR[b]} line"><i class="dot-${b}"></i>${BR[b]}</button>`).join("")}<button type="button" class="chip map-tog" data-layer="route" aria-pressed="true" title="Show or hide Michele's 1903 route"><i style="background:${BRCOL.center}"></i>Michele's 1903 route (overland leg inferred)</button><button type="button" class="btn ghost" id="mapPlay" style="padding:.4rem .9rem">Play Migration Arcs</button></div><div id="map" role="region" aria-label="Map of family places"></div>
- <section class="section"><span class="eyebrow">Gazetteer</span><h2>Recorded Locations</h2><div class="place-list" id="plc"></div></section>`; };
+ <section class="section"><h2>Recorded Locations</h2><div class="place-list" id="plc"></div></section>`; };
 V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState("The map library could not load."); return; } const groups=placeGroups(); const m=L.map("map",{worldCopyJump:true,zoomSnap:0.25,zoomDelta:0.5}).setView([38,-40],3); const narrow=()=>m.getSize().x<640; const fitMin=()=>{ const w=m.getSize().x; if(w>0) m.setMinZoom(Math.max(0,Math.log2(w/256))); }; fitMin(); m.on("resize",fitMin);
   fetch("assets/land-110m.geojson?v=849110c35f").then(r=>r.json()).then(g=>{ m.createPane("land"); m.getPane("land").style.zIndex=150; L.geoJSON(g,{pane:"land",interactive:false,style:{color:"#3c362c",weight:.6,fillColor:"#1e1b16",fillOpacity:1}}).addTo(m); }).catch(()=>{});
   setTimeout(()=>m.invalidateSize(),60); setTimeout(()=>m.invalidateSize(),600); if("ResizeObserver" in window) new ResizeObserver(()=>m.invalidateSize()).observe($("#map"));
@@ -1395,7 +1395,7 @@ V.stories=(id)=>{ setTitle("Family Stories"); if(!D.stories.length) return `<h1>
  if(id){ const raw=decodeURIComponent(id); const sid=STORY_ALIAS[raw]||raw;
   if(sid!==raw&&location.hash!=="#/stories/"+encodeURIComponent(sid)) history.replaceState(null,"","#/stories/"+encodeURIComponent(sid));
   const s=D.stories.find(x=>x.id===sid); if(s){ setTitle(s.title); return storyEssayHTML(s); } }
- return `<header class="page-header"><span class="eyebrow">Chronicles &amp; Oral Tradition</span><h1>Family Stories</h1><p class="lede">Documented biographies from archival records alongside cherished family accounts, each marked with its level of proof.</p>${surpriseLink()}</header>
+ return `<header class="page-header"><h1>Family Stories</h1><p class="lede">Documented biographies from archival records alongside cherished family accounts, each marked with its level of proof.</p>${surpriseLink()}</header>
   <search class="toolbar" aria-label="Filter stories"><div class="chips" id="stb">${["all","miori","swindler","patterson","thomas"].map(b=>`<button type="button" data-b="${b}" class="${b==="all"?"on":""}">${b==="all"?"All Lines":BR[b]}</button>`).join("")}</div></search>
   <div class="story-grid" id="stl"></div>`; };
 let _progCleanup=null;
@@ -1467,7 +1467,7 @@ function storyEssayHTML(s){
 /* ----- related ----- */
 V.related=()=>{ setTitle("Kinship Calculator"); if(D.people.length<2) return `<h1>Kinship</h1>${emptyState()}`;
   const opts=D.people.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<option value="${esc(p.id)}">${esc(p.name)}${p.birth.year?` (${p.birth.year})`:""}</option>`).join("");
-  return `<header class="page-header"><span class="eyebrow">Kinship &amp; Lineage</span><h1>How Are We Related?</h1><p class="lede">Choose any two individuals in the archive to trace their shared ancestor or marriage connection step by step.</p></header>
+  return `<header class="page-header"><h1>How Are We Related?</h1><p class="lede">Choose any two individuals in the archive to trace their shared ancestor or marriage connection step by step.</p></header>
   <div class="kinship-panel">
     <div class="rel-pick">
       <label>First person<select id="ra">${opts}</select></label>
@@ -1476,7 +1476,7 @@ V.related=()=>{ setTitle("Kinship Calculator"); if(D.people.length<2) return `<h
     </div>
     <div class="rel-result" id="rres" aria-live="polite"></div>
   </div>
-  <section class="section"><span class="eyebrow">Reference</span><h2>A Brief Guide to Kinship Terms</h2>
+  <section class="section"><h2>A Brief Guide to Kinship Terms</h2>
     <div class="glossary-grid">
       <div class="glossary-item"><h3>Great-Grandparents</h3><p>A grandparent's parents. Add one "great" for each generation further back; a 2x-great-grandfather is a grandparent's grandfather.</p></div>
       <div class="glossary-item"><h3>First Cousins</h3><p>Relatives who share grandparents. Their parents are brothers or sisters.</p></div>
@@ -1497,9 +1497,9 @@ V.relatedAfter=(q)=>{ const params=new URLSearchParams(q||""); const a=$("#ra"),
 
 /* ----- play ----- */
 function stampVisit(p){ const s=store.get("passport",{}); for(const k of ["birth","death","burial"]){ const g=geocode(p[k].place); if(g) s[g.name]=true; } store.set("passport",s); }
-V.play=()=>{ setTitle("Parlour Quiz & Passport"); return `<header class="page-header"><span class="eyebrow">Pastimes</span><h1>Parlour Quiz &amp; Family Passport</h1><p class="lede">For curious readers of every generation: test your familiarity with our ancestors and collect postmarks as you explore their biographies.</p></header>
- <section class="section parlour-box"><span class="eyebrow" style="text-align:center">Biographical Riddle</span><h2 style="text-align:center">Who Am I?</h2><div class="quiz" id="quiz"></div></section>
- <section class="section parlour-box"><span class="eyebrow">Travelogue</span><h2>Ancestral Place Passport</h2><p class="muted">Open relatives' biographies across the archive to collect a postmark for each birthplace and resting place.</p><div class="passport" id="pass"></div></section>`; };
+V.play=()=>{ setTitle("Parlour Quiz & Passport"); return `<header class="page-header"><h1>Family Quiz and Passport</h1><p class="lede">For curious readers of every generation: test your familiarity with our ancestors and collect postmarks as you explore their biographies.</p></header>
+ <section class="section parlour-box"><h2 style="text-align:center">Who Am I?</h2><div class="quiz" id="quiz"></div></section>
+ <section class="section parlour-box"><h2>Place Passport</h2><p class="muted">Open relatives' biographies across the archive to collect a postmark for each birthplace and resting place.</p><div class="passport" id="pass"></div></section>`; };
 V.playAfter=()=>{
   const all=placeGroups().map(g=>g.name); const got=store.get("passport",{});
   $("#pass").innerHTML=all.length?`<p class="score" style="grid-column:1/-1;margin:0 0 .5rem">${all.filter(n=>got[n]).length} of ${all.length} postmarks collected</p>`+all.map(n=>`<div class="stamp ${got[n]?"got":""}"><div><b>${got[n]?"Visited":"Unvisited"}</b>${esc(n)}</div></div>`).join(""):emptyState();
@@ -1514,7 +1514,7 @@ V.playAfter=()=>{
 
 /* ----- sources ----- */
 V.sources=()=>{ setTitle("Sources"); if(!D.sources.length) return `<h1>Sources</h1>${emptyState()}`;
- return `<header class="page-header"><span class="eyebrow">Bibliography &amp; Citations</span><h1>Archival Sources</h1><p class="lede">${D.sources.length} civil records, parish registers, census sheets, ship manifests, obituaries, and reference trees cited across the archive.</p></header>
+ return `<header class="page-header"><h1>Sources</h1><p class="lede">${D.sources.length} civil records, parish registers, census sheets, ship manifests, obituaries, and reference trees cited across the archive.</p></header>
   <search class="toolbar" aria-label="Filter sources"><input type="search" id="sq" placeholder="Filter by source ID, title, or archive..." aria-label="Filter sources" style="width:min(440px,100%)"></search>
   <div id="sl" class="sources-ledger"></div>`; };
 V.sourcesAfter=(id)=>{ if(!$("#sl")) return; const targetId=id?decodeURIComponent(id).toLowerCase():""; const draw=()=>{ const q=$("#sq").value.toLowerCase(); $("#sl").innerHTML=D.sources.filter(s=>!q||[s.id,s.title,s.repo,s.type,text(s.notes)].join(" ").toLowerCase().includes(q)).map(s=>{ const who=D.people.filter(p=>p.sourcesRaw.some(x=>String(typeof x==="object"?x.id:x)===s.id)); const hi=targetId&&s.id.toLowerCase()===targetId?" highlighted":"";
