@@ -2880,8 +2880,8 @@ blockquote.quote cite {
   position: absolute;
   left: 0;
   top: 0;
-  width: 196px;
-  height: 86px;
+  width: 220px;
+  height: 112px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -3011,7 +3011,7 @@ blockquote.quote cite {
   position: absolute;
   left: 0;
   top: 0;
-  width: 196px;
+  width: 220px;
   display: flex;
   justify-content: center;
   font: 500 11.5px/1.2 var(--sans);
@@ -3160,10 +3160,7 @@ blockquote.quote cite {
 }
 
 /* Reading columns and photographs follow the same order on small screens. */
-.biography.text-only {
-  max-width: 42rem;
-  margin-inline: auto;
-}
+.biography.text-only { max-width: 42rem; }
 .biography > h2 { margin-bottom: 1.6rem; }
 .biography .prose, .biography .archival-notes { max-width: 100%; }
 .bio-chapter + .bio-chapter { margin-top: 2rem; }
@@ -3205,7 +3202,7 @@ blockquote.quote cite {
   }
 }
 @media (max-width: 899px) {
-  .biography { max-width: 42rem; margin-inline: auto; }
+  .biography { max-width: 42rem; }
 }
 
 .bio-chapter.illustrated .bio-quote {

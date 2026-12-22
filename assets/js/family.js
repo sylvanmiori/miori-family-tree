@@ -7,7 +7,7 @@
 "use strict";
 if(!window.MFT) return;
 const {D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$}=window.MFT;
-const W=196,H=86,CG=16,SG=26,VG=60,RH=H+VG,PAD=60,MAXROW=2,DUR=420;
+const W=220,H=112,CG=16,SG=26,VG=60,RH=H+VG,PAD=60,MAXROW=2,DUR=420;
 const UPS=[[1,"Parents"],[2,"Grandparents"],[3,"Great-grandparents"]];
 let up=Math.min(3,Math.max(1,+store.get("ftUp",2)||2));
 
@@ -83,7 +83,7 @@ function relax(F){
       c.x=x; c.lo=lo; c.hi=hi; }
     /* neighbouring parent pairs share any overlap evenly */
     cs.sort((a,b)=>a.x-b.x);
-    for(let pass=0;pass<4;pass++) for(let n=1;n<cs.length;n++){ const A=cs[n-1],B=cs[n]; const o=A.x+A.span+SG-B.x; if(o<=0) continue;
+    for(let pass=0;pass<80;pass++) for(let n=1;n<cs.length;n++){ const A=cs[n-1],B=cs[n]; const o=A.x+A.span+SG-B.x; if(o<=0) continue;
       let l=Math.min(o/2,A.x-A.lo), r=Math.min(o-l,B.hi-B.x-B.span); l=Math.min(o-r,A.x-A.lo); A.x-=l; B.x+=r; }
     for(const c of cs){ c.a.x=c.x; if(c.fi&&c.mi) c.b.x=c.x+W+CG; }
   }
@@ -98,7 +98,7 @@ const colorOf=p=>BRCOL[p.branch]||(D.kids.includes(p)||p===D.father||p===D.mothe
 const initials=p=>(p.name.replace(/\([^)]*\)|"[^"]*"/g," ").trim().split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)&&!/^(Jr|Sr|II|III)\.?$/.test(w)).map(w=>w[0]).filter((c,i,a)=>i===0||i===a.length-1).join("")||"?").toUpperCase();
 function cardHTML(p){ const th=portraitOf(p), face=!th&&faceOf(p); const rel=toKids(p), yrs=p.living?"Living":life(p);
   const ini=hide=>`<span class="ft-ini" aria-hidden="true"${hide?" hidden":""}>${esc(initials(p))}</span>`;
-  return `${th?`<img class="ft-th" ${thumbAttrs(th)} alt="" loading="lazy" decoding="async">`:face?`<img class="ft-th" src="${esc(face)}" alt="" loading="lazy" decoding="async" onerror="this.nextElementSibling.hidden=false;this.remove()">${ini(true)}`:ini(false)}<span class="ft-txt"><span class="ft-name">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
+  return `${th?`<img class="ft-th" ${thumbAttrs(th)} alt="" loading="lazy" decoding="async">`:face?`<img class="ft-th" src="${esc(face)}" alt="" loading="lazy" decoding="async" onerror="this.nextElementSibling.hidden=false;this.remove()">${ini(true)}`:ini(false)}<span class="ft-txt"><span class="ft-name${p.name.length>40?" long":""}">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
 function makeCard(p){ const b=document.createElement("button"); b.type="button"; b.className="ft-card"+(p.confidence==="probable"||p.confidence==="unproven"?" unc":""); b.dataset.id=p.id; b.style.setProperty("--bc",colorOf(p)); b.innerHTML=cardHTML(p); b.title=[p.name,life(p),toKids(p)].filter(Boolean).join(" · "); return b; }
 
 function draw(focus,animate){

@@ -74,8 +74,9 @@ button.key-row:hover { background: var(--card2) !important; }
 .ft-card:hover { background: color-mix(in srgb, var(--bc, var(--accent)) 22%, var(--card)); }
 .ft-card.unc { border: 1.5px dashed color-mix(in srgb, var(--bc, var(--accent)) 55%, var(--card)); }
 .ft-card.focus { background: var(--card); box-shadow: 0 0 0 2.5px var(--accent), var(--shadow-lg); }
-.ft-rel { font: 400 12px/1.25 var(--sans); color: var(--muted); }
-.ft-name { font: 500 14.5px/1.2 var(--serif); }
+.ft-rel { font: 400 12px/1.25 var(--sans); color: var(--muted); white-space: normal; text-wrap: balance; }
+.ft-name { font: 500 14.5px/1.2 var(--serif); -webkit-line-clamp: 3; }
+.ft-name.long { font-size: 13px; -webkit-line-clamp: 4; }
 .ft-yrs { font: 400 12.5px/1.2 var(--sans); color: var(--muted); }
 .ft-open { font-size: 13px; }
 
