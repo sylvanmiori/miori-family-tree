@@ -33,7 +33,7 @@ body.full { overflow: hidden; height: 100dvh; }
 body.full main { max-width: none; padding: 0; }
 body.full .footer { display: none; }
 .fan-stage, .doc-stage, body.full .ft-view, body.full #map { position: fixed; inset: 0; width: auto; height: auto; min-height: 0; border: 0; border-radius: 0; background: var(--bg); }
-.fan-stage, .doc-stage { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; overflow: hidden; }
+.fan-stage, .doc-stage { -webkit-tap-highlight-color: transparent; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; overflow: hidden; }
 .fan-stage.drag, .doc-stage:active { cursor: grabbing; }
 .canvas-left, .canvas-right { position: fixed; bottom: 24px; z-index: 20; }
 .canvas-left { left: 24px; }
@@ -66,7 +66,7 @@ button.key-row:hover { background: var(--card2) !important; }
 .fan-stage .focus .lab:not(.on) { opacity: 0.4; }
 .fan-mid { cursor: pointer; }
 .fan-mid rect { filter: drop-shadow(0 2px 5px rgba(60, 50, 30, 0.25)); }
-.fan-mid:focus-visible { outline: 0; }
+.fan-stage .cell:focus, .fan-mid:focus { outline: 0; } /* Safari draws its own blue box after a pinch; keyboard focus has the dark outline above */
 .fan-mid:focus-visible rect { stroke: #38352d; stroke-width: 1.5; }
 
 /* cousins */
@@ -217,9 +217,10 @@ body.full .leaflet-bar a { width: 42px; height: 42px; line-height: 42px; backgro
 /* ---------- photo viewer (dark, so the photographs stand out) ---------- */
 .photo-lb { position: fixed; inset: 0; z-index: 5000; display: flex; flex-direction: column; background: #0d0c0b; color: #f3efe6; }
 body.photo-lb-open { overflow: hidden; }
-.photo-lb-status { position: absolute; left: 24px; top: 28px; z-index: 2; font: 400 15px/1 var(--sans); color: #b9b2a4; }
-.photo-lb .round-btn { position: absolute; z-index: 2; background: rgba(255, 255, 255, 0.13); color: #fff; }
-.photo-lb .round-btn:hover { background: rgba(255, 255, 255, 0.24); }
+.photo-lb-status { position: absolute; left: 18px; top: 20px; z-index: 2; padding: 9px 14px; border-radius: 99px; background: rgba(62, 58, 52, 0.82); font: 400 15px/1 var(--sans); color: #ece7dc; }
+.photo-lb-status:empty { display: none; }
+.photo-lb .round-btn { position: absolute; z-index: 2; background: rgba(62, 58, 52, 0.82); color: #fff; } /* dark enough to see over a zoomed, pale photo */
+.photo-lb .round-btn:hover { background: rgba(92, 87, 79, 0.92); }
 .photo-lb .photo-lb-close { right: 18px; top: 14px; }
 .photo-lb .photo-lb-prev { left: 18px; top: 44%; }
 .photo-lb .photo-lb-next { right: 18px; top: 44%; }
@@ -292,6 +293,33 @@ body.photo-lb-open { overflow: hidden; }
   .photo-lb-prev, .photo-lb-next { display: none !important; }
 }
 @media (prefers-reduced-motion: reduce) { .panel, .panel.open, .canvas-right, .doc-mark, .doc-card { transition: none; } }
+/* a phone turned sideways: little height, and a notch at one side */
+@media (orientation: landscape) and (max-height: 520px) {
+  .topbar { padding: 8px max(14px, env(safe-area-inset-right)) 8px max(14px, env(safe-area-inset-left)); }
+  .canvas-left, .map-pill, .key-box { left: max(14px, env(safe-area-inset-left)); }
+  .canvas-right, .map-acts { right: max(14px, env(safe-area-inset-right)); }
+  main { padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
+  body.full main { padding-left: 0; padding-right: 0; }
+  /* an open panel takes the right side, so the menu steps aside until it is closed */
+  .panel-open .canvas-right, .panel-open .topbar { visibility: hidden; }
+  .panel, body[data-view="records"] .panel { left: auto; right: max(10px, env(safe-area-inset-right)); top: 10px; bottom: 10px; width: min(400px, 46vw); height: auto; border-radius: 24px; transform: translateX(calc(100% + 90px)); }
+  body .panel.open { transform: none; }
+  .panel-grip { display: none; }
+  .panel-body { padding: 22px 22px 28px; }
+  .brand { white-space: nowrap; }
+  .topbar .nav > * { padding-inline: 9px; }
+}
+@media (orientation: landscape) and (max-height: 520px) and (min-width: 861px) {
+  .map-pill { right: calc(max(14px, env(safe-area-inset-right)) + 254px); overflow-x: auto; scrollbar-width: none; }
+}
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 860px) {
+  /* smaller phones: the tree's buttons and the menu share one row */
+  body[data-view="tree"] .nav, body[data-view="family"] .nav { left: calc(max(14px, env(safe-area-inset-left)) + 200px); right: calc(max(14px, env(safe-area-inset-right)) + 126px); height: 50px; }
+  body[data-view="family"] .nav { left: calc(max(14px, env(safe-area-inset-left)) + 226px); }
+  body[data-view="tree"] .nav > *, body[data-view="family"] .nav > * { padding: 0 4px; height: 38px; }
+  .canvas-left, .canvas-right { bottom: max(14px, env(safe-area-inset-bottom)); }
+  .key-box { bottom: calc(max(14px, env(safe-area-inset-bottom)) + 60px); width: 310px; right: auto; max-height: 60dvh; overflow: auto; }
+}
 @media print { .topbar, .panel, .photo-lb, .pill { display: none !important; } main { padding-top: 0; } }
 
 /* ---------- home, people, stories ---------- */

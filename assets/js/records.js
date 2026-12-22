@@ -31,7 +31,7 @@ V.recordsAfter=id=>{
     ${story?`<h2>Story</h2><a class="panel-story" href="#/stories/${encodeURIComponent(story.id)}">${esc(story.title)}</a>`:""}${r.link?`<a class="btn ghost panel-full" href="${esc(r.link.href)}">${esc(r.link.label)}</a>`:""}
     <p class="panel-credit">${esc(r.credit)}. ${esc(r.license)}. ${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">See the original</a> `:""}${srcLinks("("+r.sources.join(", ")+")")}</p>`,{label:r.title}); show(); $(".doc-more").onclick=()=>{ show(); bindLines(); };
   /* room not covered by the panel and the pills */
-  const free=()=>{ const w=doc.clientWidth, h=doc.clientHeight, open=Panel.isOpen(); return w<760?{x:10,y:76,w:w-20,h:(open?h*.42:h-150)-76}:{x:30,y:94,w:w-60-(open?476:0),h:h-94-90}; };
+  const free=()=>{ const w=doc.clientWidth, h=doc.clientHeight, open=Panel.isOpen(); if(h<480&&w>h) return open?{x:64,y:12,w:w-84-Math.min(400,w*.46)-64,h:h-24}:{x:20,y:66,w:w-40,h:h-132}; return w<760?{x:10,y:76,w:w-20,h:(open?h*.42:h-150)-76}:{x:30,y:94,w:w-60-(open?476:0),h:h-94-90}; };
   const zoom=d3.zoom().scaleExtent([.02,8]).on("zoom",e=>{ const t=e.transform; box.style.transform=`translate(${t.x}px,${t.y}px) scale(${t.k})`; }), sel=d3.select(doc).call(zoom).on("dblclick.zoom",null);
   zoom.extent(()=>[[0,0],[doc.clientWidth,doc.clientHeight]]).translateExtent([[-S.w*.6,-S.h*2-300],[S.w*1.6,S.h*3+300]]);
   const to=(b,ms,max=3)=>{ const f=free(), k=Math.min(max,f.w/b[2],f.h/b[3]), t=d3.zoomIdentity.translate(f.x+f.w/2-(b[0]+b[2]/2)*k,f.y+f.h/2-(b[1]+b[3]/2)*k).scale(k); (ms&&!document.hidden&&!matchMedia("(prefers-reduced-motion:reduce)").matches?sel.transition().duration(ms).ease(d3.easeCubicInOut):sel).call(zoom.transform,t); };

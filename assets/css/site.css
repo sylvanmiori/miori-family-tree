@@ -2242,7 +2242,8 @@ blockquote.quote cite {
   border: 1px solid var(--line);
   color: var(--muted);
   border-radius: var(--r-sm);
-  padding: 0.2rem 0.5rem;
+  min-height: 36px;
+  padding: 0.2rem 0.8rem;
   font: 500 0.84rem/1.2 var(--sans);
   cursor: pointer;
 }

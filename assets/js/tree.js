@@ -95,12 +95,12 @@ const vw=()=>F.stage.clientWidth, vh=()=>F.stage.clientHeight, narrow=()=>vw()<7
 function draw(){ const {T,box}=F, m=Math.min(160,vw()*.3); T.x=Math.min(vw()-m-box[0]*T.k,Math.max(m-box[2]*T.k,T.x)); T.y=Math.min(vh()-m-box[1]*T.k,Math.max(m-box[3]*T.k,T.y));
   F.W.setAttribute("transform",`translate(${T.x} ${T.y}) scale(${T.k})`); for(const c of F.cells){ const near=c.lab&&c.fs*T.k>=11.5; if(c.lab) c.lab.style.display=near?"":"none"; if(c.mini){ const on=!near&&c.fm*T.k>3.6; c.mini.style.display=on?"":"none"; if(on) c.mini.setAttribute("transform",`${c.at} scale(${Math.min(1,14/(c.fm*T.k)).toFixed(3)})`); } } /* short names stop growing at 14px, so the change to the full name is not a jump */ $("#fanPct").textContent=Math.round(T.k/F.base*100)+"%"; }
 function fit(){ const b=F.box, pad=narrow()?12:40, t=80, bot=narrow()?150:78, k=Math.min((vw()-2*pad)/(b[2]-b[0]),(vh()-t-bot)/(b[3]-b[1])); F.base=k; return {k,x:vw()/2-(b[0]+b[2])/2*k,y:t+(vh()-t-bot)/2-(b[1]+b[3])/2*k}; }
-const start=()=>{ const f=fit(); return narrow()?{k:vw()/2/425,x:vw()/2,y:vh()*.67}:f; }; /* phones open on the close family */
+const start=()=>{ const f=fit(); return vh()<480?{k:.46,x:vw()/2,y:vh()-(narrow()?92:48)}:narrow()?{k:vw()/2/425,x:vw()/2,y:vh()*.67}:f; }; /* phones, upright or sideways, open on the close family */
 function go(to,ms=850){ cancelAnimationFrame(F.anim); if(document.hidden||matchMedia("(prefers-reduced-motion:reduce)").matches){ F.T=to; return draw(); }
   const f={...F.T}, t0=performance.now(), cx=vw()/2, cy=vh()/2, me=F, wx=(cx-f.x)/f.k, wy=(cy-f.y)/f.k, zx=(cx-to.x)/to.k, zy=(cy-to.y)/to.k;
   (function step(now){ if(F!==me||!document.contains(me.stage)) return; const u=Math.min(1,Math.max(0,(now-t0)/ms)), e=u<.5?4*u**3:1-(-2*u+2)**3/2, k=f.k*(to.k/f.k)**e, q=Math.abs(to.k-f.k)<1e-6?e:(1/f.k-1/k)/(1/f.k-1/to.k); F.T={k,x:cx-(wx+(zx-wx)*q)*k,y:cy-(wy+(zy-wy)*q)*k}; draw(); if(u<1) F.anim=requestAnimationFrame(step); })(t0); }
 function zoomAt(f,x,y,soft){ const T=F.T, k=Math.min(F.base*30,Math.max(F.base*.8,T.k*f)), r=k/T.k, to={k,x:x-(x-T.x)*r,y:y-(y-T.y)*r}; if(soft) go(to,380); else { F.T=to; draw(); } }
-function see(c){ const am=(c.a0+c.a1)/2, rm=(c.r0+c.r1)/2, k=Math.min(4.2,Math.max(1.05,c.fs?15/c.fs:3)), cx=narrow()?vw()/2:(vw()-476)/2, cy=narrow()?vh()*.17+20:vh()/2; go({k,x:cx-rm*Math.cos(am)*k,y:cy-rm*Math.sin(am)*k},1000); }
+function see(c){ const am=(c.a0+c.a1)/2, rm=(c.r0+c.r1)/2, k=Math.min(4.2,Math.max(1.05,c.fs?15/c.fs:3)), low=vh()<480, cx=low?(vw()-Math.min(400,vw()*.46)-40)/2:narrow()?vw()/2:(vw()-476)/2, cy=narrow()&&!low?vh()*.17+20:vh()/2; go({k,x:cx-rm*Math.cos(am)*k,y:cy-rm*Math.sin(am)*k},1000); }
 
 function bind(){
   const st=F.stage, pts=new Map(), tip=$("#tip"), me=F; let last=null;
