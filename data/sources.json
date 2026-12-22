@@ -270,14 +270,13 @@
    "id": "S26",
    "type": "family research",
    "kind": "record",
-   "title": "United States Census, 1910, Justice Precinct 1, Victoria Co., TX, sheet 2A (NARA T624): Michael Miori household, Michael 48, Angelina 50, James 10, all born Italy.",
-   "detail": "https://www.familysearch.org/ark:/61903/1:1:M234-8QW (Angelina ...M234-8Q4; James ...M234-8QH). Joe Miori household sheet 4A: https://www.familysearch.org/ark:/61903/1:1:M234-GX4 Immigration and naturalization columns were not indexed; those fields still need the census image. We have since read the original pages from Internet Archive T624 roll 1588 (13thcensus1910po1588unit), ED 173, Justice Precinct 1. Michael sheet 2A family 19, IA n423, immigration 1903, Al (Alien), surname looks like Meori. Angelina and James also written 1903 (probable enumerator error vs 1906 landing). Joe sheet 4A family 60, IA n427, immigration 1903, Al. 1910 has no Pa column. https://archive.org/download/13thcensus1910po1588unit/page/n423_w2400.jpg and n427_w2400.jpg.",
+   "title": "1910 census, Victoria County: the Miori family",
+   "detail": "1910 United States census, Justice Precinct 1, Victoria County, Texas (film T624, roll 1588, district 173). We have read the pages themselves. Michael Miori's family is on sheet 2A, family 19, taken 30 May 1910; the surname looks like \"Meori\". Michael, 48, Angelina, 50, and James, 10, all born in Italy. Michael came in 1903, was not a citizen (\"Al\"), and owned a farm with a mortgage. Angelina had eight children, three living. The page also gives 1903 for Angelina and James, which is probably a mistake, since they landed in 1906. The next family is Frank Rossi, 23, with his wife Mary, 22, born in Austria and here since 1906, daughter Virginia, brother Edward, 17, and mother Caroline, 59. Joe Miori's family is on sheet 4A, family 60 (S433); he came in 1903 and was not a citizen. https://archive.org/download/13thcensus1910po1588unit/page/n423_w2400.jpg ; https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg ; https://www.familysearch.org/ark:/61903/1:1:M234-8QW ; https://www.familysearch.org/ark:/61903/1:1:M234-GX4",
    "urls": [
-    "https://www.familysearch.org/ark:/61903/1:1:M234-8QW",
-    "https://www.familysearch.org/ark:/61903/1:1:M234-GX4",
-    "https://archive.org/details/13thcensus1910po1588unit",
     "https://archive.org/download/13thcensus1910po1588unit/page/n423_w2400.jpg",
-    "https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg"
+    "https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg",
+    "https://www.familysearch.org/ark:/61903/1:1:M234-8QW",
+    "https://www.familysearch.org/ark:/61903/1:1:M234-GX4"
    ]
   },
   {
@@ -285,11 +284,10 @@
    "type": "family research",
    "kind": "record",
    "title": "1930 census, Victoria County: Jim and Mike Miori",
-   "detail": "1930 United States census, Precinct 1, Victoria County, Texas (film T626, roll 2405). Jim L. is on sheet 9B, line 79 (district 235-5, taken 18 Apr 1930), with the name indexed as \"Muori\". We read the page itself: it says he came to the United States in 1906 and was a naturalized citizen (\"NA\"), which matches S242 and S245. His age is written as 30, which is right for a July 1899 birthday. Mike has his own index entry, but he is not in district 235-5. We have not seen his page, or the 1930 page for Joe. https://www.familysearch.org/ark:/61903/1:1:H22J-QT2 ; https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z ; https://archive.org/download/texascensus00reel2405rs/page/n311_w2400.jpg",
+   "detail": "1930 United States census, Precinct 1, Victoria County, Texas (film T626, roll 2405). Jim L. is on sheet 9B, line 79 (district 235-5, taken 18 Apr 1930), with the name indexed as \"Muori\". We read the page itself: it says he came to the United States in 1906 and was a naturalized citizen (\"NA\"), which matches S242 and S245. His age is written as 30, which is right for a July 1899 birthday. Mike has his own index entry, but he is not in district 235-5. We have not seen his page, or the 1930 page for Joe. Also on the page: his wife, written as \"Magnia\", 31; James, 11; Reynold, 9; Genevieve, 6; Clara, 5; and Sylvan, whose age looks like 3 and a fraction. The family owned the farm and a radio. https://www.familysearch.org/ark:/61903/1:1:H22J-QT2 ; https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z ; https://archive.org/download/texascensus00reel2405rs/page/n311_w2400.jpg",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:H22J-QT2",
     "https://www.familysearch.org/ark:/61903/1:1:H2LB-G3Z",
-    "https://archive.org/details/texascensus00reel2405rs",
     "https://archive.org/download/texascensus00reel2405rs/page/n311_w2400.jpg"
    ]
   },
@@ -4315,6 +4313,17 @@
    "detail": "Texas Tech University, Southwest Collection, PDF page 11. The caption identifies Sylvan at right, in his vampire costume, talking with a student as a blood draw is prepared. The newspaper published this Associated Press photograph four weeks before the CBS broadcast (S431). The exact date of the photograph is unknown.",
    "urls": [
     "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/9dc451ca-607c-4984-a7eb-f98363f0a9a7/content#page=11"
+   ]
+  },
+  {
+   "id": "S433",
+   "type": "family research",
+   "kind": "record",
+   "title": "1910 census, Victoria County: the Magnia family and Joe Miori",
+   "detail": "1910 United States census, Justice Precinct 1, Victoria County, Texas (film T624, roll 1588, district 173), read from the pages themselves. Santino Magnia, 62, a farmer who came from Italy in 1881, is the last line of sheet 3B, family 58. His family continues on sheet 4A, taken 2 and 3 June 1910: Paulina, 44, with four children, all living; Mary, 18; and Victorina, 12. Family 60 on the same sheet is Joe Miori, 24, renting a farm, with his wife Rosie, 21, and their son Frank, a few months old. https://archive.org/download/13thcensus1910po1588unit/page/n426_w2400.jpg ; https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg",
+   "urls": [
+    "https://archive.org/download/13thcensus1910po1588unit/page/n426_w2400.jpg",
+    "https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg"
    ]
   }
  ]

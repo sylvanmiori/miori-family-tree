@@ -34,6 +34,8 @@ The same file may be listed on more than one person. Publish the JPEG once. The 
 
 ## Face pictures (`avatar`)
 
+The photo wall, home strip, story cards and record cards load a copy about 520 px high from `media/small/` (made by the same tool, never cropped). Tapping one opens the full picture: the small copy shows first and the full one replaces it. In code use `smallAttrs(src)`; it falls back to the full picture when the copy is missing.
+
 Most relatives have no solo portrait, so their card can show a small round face cut from a family photo they are already in. This is the one crop the site allows (style guide: small round thumbnails); the photo itself is never changed and still shows in full everywhere else.
 
 - Data: on the person, `"avatar": {"photo": "<photo id>", "x": 412, "y": 118, "size": 150}`. `photo` must be one of that person's own `photos` (not a context photo), and `x`, `y`, `size` are a square in pixels of that file. `tools/check_data.py` checks both.

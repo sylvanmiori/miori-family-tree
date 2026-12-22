@@ -3,7 +3,7 @@
    text moves to that line on the page. Uses the helpers app.js shares on window.MFT. */
 (function(){
 "use strict";
-const {D,V,Panel,esc,fdate,avatarHTML,plink,srcLinks,isContext,storyImageItem,openPhotoLb,setTitle,emptyState,$,$$}=window.MFT;
+const {D,V,Panel,esc,fdate,avatarHTML,plink,srcLinks,isContext,storyImageItem,smallAttrs,openPhotoLb,setTitle,emptyState,$,$$}=window.MFT;
 /* pages of one record are shown side by side at the same height */
 const sheet=r=>{ const h=Math.max(...r.pages.map(p=>p.height)); let x=0; const pages=r.pages.map(p=>{ const w=p.width*h/p.height, o={...p,x,w,h}; x+=w; return o; }); return {pages,w:x,h}; };
 function history_(){ const seen=new Map(), own=new Set(D.records.flatMap(r=>r.pages.map(p=>p.src))), fam=new Set((D.album||[]).map(p=>p.src));
@@ -14,9 +14,9 @@ V.records=id=>{
   if(id){ const r=D.records.find(x=>x.id===decodeURIComponent(id)); if(r) return `<h1 class="sr-only">${esc(r.title)}</h1><div class="doc-stage" id="doc" aria-label="${esc(r.title)}. Drag to move, scroll or pinch to zoom."><div class="doc-sheet"></div></div><div class="pill canvas-left"><a href="#/records">← All records</a><button type="button" class="doc-more">Details</button></div><div class="pill canvas-right doc-zoom"><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit</button></div>`; }
   setTitle("Records"); const h=history_();
   return `<header class="page-header"><h1>Records</h1><p class="lede">Ship lists, census pages and other papers with our family's names on them. Open one, then tap a name to find it on the page.</p></header>
-  ${D.records.length?`<div class="doc-wall">${D.records.map(r=>`<a class="doc-card" href="#/records/${encodeURIComponent(r.id)}"><span class="doc-thumb${r.pages.length>1?" stacked":""}">${r.pages.map(p=>`<img src="${esc(p.thumb||p.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.width}/${p.height}">`).join("")}</span><span class="doc-name">${esc(r.title)}</span><small>${esc([fdate(r.date),r.place].filter(Boolean).join(" · "))}</small></a>`).join("")}</div>`:emptyState()}
+  ${D.records.length?`<div class="doc-wall">${D.records.map(r=>`<a class="doc-card" href="#/records/${encodeURIComponent(r.id)}"><span class="doc-thumb${r.pages.length>1?" stacked":""}">${r.pages.map(p=>`<img ${smallAttrs(p.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.width}/${p.height}">`).join("")}</span><span class="doc-name">${esc(r.title)}</span><small>${esc([fdate(r.date),r.place].filter(Boolean).join(" · "))}</small></a>`).join("")}</div>`:emptyState()}
   <section class="section"><h2>Places and history</h2><p class="muted">The towns, buildings, ships and events around our stories. Each caption says whether it shows the real place or is only background.</p>
-  <div class="wall wall-small" id="hist">${h.map((x,i)=>{ const r=(x.width||4)/(x.height||3); return `<button type="button" class="photo-open wall-ph" data-photo-index="${i}" style="flex:${r.toFixed(3)} 1 ${(r*150).toFixed(0)}px;max-width:${(r*240).toFixed(0)}px" aria-label="Open picture: ${esc(x.caption)}"><img src="${esc(x.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`; };
+  <div class="wall wall-small" id="hist">${h.map((x,i)=>{ const r=(x.width||4)/(x.height||3); return `<button type="button" class="photo-open wall-ph" data-photo-index="${i}" style="flex:${r.toFixed(3)} 1 ${(r*150).toFixed(0)}px;max-width:${(r*240).toFixed(0)}px" aria-label="Open picture: ${esc(x.caption)}"><img ${smallAttrs(x.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`; };
 
 V.recordsAfter=id=>{
   const doc=$("#doc");
@@ -40,7 +40,7 @@ V.recordsAfter=id=>{
   if(S.w>S.h*4&&S.h>100) to([0,0,S.h*3,S.h],0); else all(0);
   const line=i=>{ const l=r.lines[i], b=[l.box[0]*S.w,l.box[1]*S.h,l.box[2]*S.w,l.box[3]*S.h]; mark.hidden=false; Object.assign(mark.style,{left:b[0]+"px",top:b[1]+"px",width:b[2]+"px",height:b[3]+"px"}); $$("[data-line]").forEach((x,j)=>x.classList.toggle("on",j===i));
     /* a census row is far wider than the screen: come in close on the names at its left end */
-    const f=free(), wide=l.box[2]===1&&b[2]>b[3]*18; const v=wide?[b[0],b[1]-b[3]*1.5,Math.min(b[2],b[3]*(f.w<500?9:15)),b[3]*4]:[b[0]-b[2]*.12,b[1]-b[3]*.6,b[2]*1.24,b[3]*2.2]; to(v,900); };
+    const f=free(), full=l.box[2]===1, phone=f.w<500, wide=(full||phone)&&b[2]>b[3]*18; const v=wide?[b[0],b[1]-b[3]*1.5,Math.min(b[2],b[3]*(!full?13:phone?9:15)),b[3]*4]:[b[0]-b[2]*.12,b[1]-b[3]*.6,b[2]*1.24,b[3]*2.2]; to(v,900); };
   const bindLines=()=>$$("#panel [data-line]").forEach((b,i)=>b.onclick=()=>line(i)); bindLines();
   $$(".doc-zoom [data-z]").forEach(b=>b.onclick=()=>{ if(b.dataset.z==="fit"){ mark.hidden=true; $$("[data-line]").forEach(x=>x.classList.remove("on")); all(500); } else sel.transition().duration(250).call(zoom.scaleBy,b.dataset.z==="in"?1.5:1/1.5); });
 };

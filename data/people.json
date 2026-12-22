@@ -6214,7 +6214,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He came to America as a 7-year-old, sailing from Genoa on the Konigin Luise with Angela and Maria and landing at Ellis Island on 30 November 1906. The passenger list and his later arrival certificate give his name as Quirino.\n\nBy the 1910 census he was James, age 10, in his parents' Victoria County household. He married Victorina Magnia on 23 November 1917 and farmed near Victoria. On 14 May 1928 he became a United States citizen, and the court legally changed his name from Quirino Miori to James Louis Miori. He left shares in First Victoria National Bank to his children (S404). Buried at Catholic Cemetery #2, Victoria.",
+   "bio": "Born in the mountain town of Mori and baptized Giacomo Giovanni (Giacomo is Italian for James). He came to America as a 7-year-old, sailing from Genoa on the Konigin Luise with Angela and Maria and landing at Ellis Island on 30 November 1906. The passenger list and his later arrival certificate give his name as Quirino.\n\nBy the 1910 census he was James, age 10, on his parents' farm in Victoria County. He worked on the farm and went to school (S26). He married Victorina Magnia on 23 November 1917 and farmed near Victoria. On 14 May 1928 he became a United States citizen, and the court legally changed his name from Quirino Miori to James Louis Miori. In April 1930 the census found the family on their own farm, with a radio and five children: James, Reynold, Genevieve, Clara and Sylvan (S27). He left shares in First Victoria National Bank to his children (S404). Buried at Catholic Cemetery #2, Victoria.",
    "notes": "The boy listed as Quirino on the 30 Nov 1906 Konigin Luise (S242) is confirmed as James Louis by his Certificate of Arrival and petition (S245). He is not a separate child. The naturalization papers do not name his father or mother. The parent link is confirmed by a chain: the 14 Jul 1899 Mori baptism of Giacomo Giovanni to Michele and Angela (S25), his own sworn birth date and place (S245), the arrival certificate matching that 1906 list (S245, S242), and James, age 10, in Michael's 1910 household (S26). The 1928 petition gives some of his children's birth dates that disagree with their birth records; the dates shown here follow the birth records. A 1973 death attached to Michele's FamilySearch tree profile GQFC-P35 is probably this James Louis record, mis-attached. Sylvan's 2014 program names his father James Louis, his mother Victorina and his stepmother Irene as having died before him, and calls his father an Italian immigrant farmer or rancher (S275). A 2001 Houston Chronicle story says he left bank shares to Sylvan and his five siblings and gives his death as 1975 (S404). His grave and the Social Security index give December 1973 (S5, S22), which is the date used here.",
    "sources": [
     "S5",
@@ -6229,7 +6229,8 @@
     "S245",
     "S275",
     "S309",
-    "S404"
+    "S404",
+    "S27"
    ],
    "spouseIds": [
     "victorina",
@@ -6284,7 +6285,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Born in Victoria, Texas, to Italian parents. She and her sister Rosie married two Miori brothers, James and Joe. Mother of seven, including Sylvan.",
+   "bio": "Born in Victoria, Texas, to Italian parents. She and her sister Rosie married two Miori brothers, James and Joe. In June 1910 the census listed her as 12, working on her parents' farm in Victoria County and going to school (S433). She married James seven years later. Mother of seven, including Sylvan.",
    "sources": [
     "S4",
     "S6",
@@ -6293,7 +6294,10 @@
     "S3",
     "S245",
     "S275",
-    "S309"
+    "S309",
+    "S433",
+    "S27",
+    "S28"
    ],
    "spouseIds": [
     "james-louis"
@@ -7447,7 +7451,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Steven's 2x-great-grandmother. Her maiden name was Dallabona. She married Michele Miori in 1885 and raised their family in Mori. After Michele went ahead to Texas, he came back for them. She sailed with him from Genoa on the Konigin Luise, with their daughter Maria and their 7-year-old son, James (listed on the ship as Quirino), and landed at Ellis Island on 30 November 1906, bound for Victoria. Michele paid her passage. Buried at Catholic Cemetery #2, Victoria. Her own baptism has not been identified yet.",
+   "bio": "Steven's 2x-great-grandmother. Her maiden name was Dallabona. She married Michele Miori in 1885 and raised their family in Mori. After Michele went ahead to Texas, he came back for them. She sailed with him from Genoa on the Konigin Luise, with their daughter Maria and their 7-year-old son, James (listed on the ship as Quirino), and landed at Ellis Island on 30 November 1906, bound for Victoria. Michele paid her passage. In the 1910 census she said she had had eight children and three were living (S26). Buried at Catholic Cemetery #2, Victoria. Her own baptism has not been identified yet.",
    "notes": "Maiden name Dallabona is confirmed (S25, S209, S208, S8). The 1906 arrival is confirmed from the original manifest image (S242). The 7-year-old son on that list, named Quirino on the image (indexed as Onirino), is confirmed as James Louis Miori by his naturalization file (S245). He is not a separate child.",
    "sources": [
     "S8",
@@ -7486,7 +7490,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "James Louis's older brother, so he is Steven's great-great-uncle. Baptized in Mori in 1886. At 17 he sailed from Le Havre on La Touraine and landed at Ellis Island on 28 November 1903. The list names his father, Michele, already in Victoria, Texas, and says Joe was going to a cousin, Ortolan Germano, in Lodi, New Jersey, so he may have gone there first. He later married Rosie Magnia, Victorina's sister, and is buried in Victoria.",
+   "bio": "James Louis's older brother, so he is Steven's great-great-uncle. Baptized in Mori in 1886. At 17 he sailed from Le Havre on La Touraine and landed at Ellis Island on 28 November 1903. The list names his father, Michele, already in Victoria, Texas, and says Joe was going to a cousin, Ortolan Germano, in Lodi, New Jersey, so he may have gone there first. He later married Rosie Magnia, Victorina's sister. In June 1910 they were renting a farm in Victoria County, with a baby son, Frank (S433). He is buried in Victoria.",
    "notes": "Identification as Michele's son is confirmed from the original 1903 manifest image (S243). A separate 1910 Ellis Island index for Giuseppe Miori (S16) is still unresolved and may be a later trip or another man.",
    "sources": [
     "S16",
@@ -7494,7 +7498,8 @@
     "S25",
     "S26",
     "S211",
-    "S243"
+    "S243",
+    "S433"
    ]
   },
   {
@@ -7523,14 +7528,15 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "James Louis's older sister, so she is Steven's great-great-aunt. Baptized Maria Vittoria Anna in Mori. She sailed from Genoa with Michele and Angela on the Konigin Luise, listed as a daughter and servant, age 19, and landed at Ellis Island on 30 November 1906. She later married and was known as Mary Rossi. She died in Victoria in 1920, at 33. Her Texas death record names her parents as Mike Miori and Angelina Dalabona.",
+   "bio": "James Louis's older sister, so she is Steven's great-great-aunt. Baptized Maria Vittoria Anna in Mori. She sailed from Genoa with Michele and Angela on the Konigin Luise, listed as a daughter and servant, age 19, and landed at Ellis Island on 30 November 1906. She later married and was known as Mary Rossi. The 1910 census lists a Mary Rossi, 22, right after Michele and Angela's family, with her husband, Frank, and their little daughter, Virginia. That is probably her (S26). She died in Victoria in 1920, at 33. Her Texas death record names her parents as Mike Miori and Angelina Dalabona.",
    "notes": "Birth-date conflict: 12 Sep 1887 (baptism index, used here), 3 Sep 1887 (death index), 13 Sep 1887 (Find a Grave index). The baptism index is the best source until an image is read.",
    "sources": [
     "S25",
     "S16",
     "S209",
     "S210",
-    "S242"
+    "S242",
+    "S26"
    ]
   },
   {
@@ -7557,11 +7563,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Italian immigrant to Victoria County by about 1885 to 1888. Father of Victorina and Rosie, who married the Miori brothers.",
+   "bio": "Italian immigrant to Victoria County by about 1885 to 1888. Father of Victorina and Rosie, who married the Miori brothers. The 1910 census lists him as a farmer, 62, with his own farm, and says he came in 1881 (S433).",
    "sources": [
     "S12",
     "S18",
-    "S19"
+    "S19",
+    "S433"
    ]
   },
   {
@@ -7588,11 +7595,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Victorina's mother, born in Italy.",
+   "bio": "Victorina's mother, born in Italy. In June 1910 she was 44, on the family farm in Victoria County with her husband, Santino, and their daughters Mary and Victorina. The census says she had four children, all living (S433).",
    "sources": [
     "S12",
     "S18",
-    "S19"
+    "S19",
+    "S433"
    ]
   },
   {

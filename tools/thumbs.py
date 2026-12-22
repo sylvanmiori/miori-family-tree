@@ -18,15 +18,24 @@ box is in the name, so moving it makes a new file and no cache serves the old
 one. This is the one crop the site allows (small round thumbnails); the
 photo itself is never changed.
 
+It also writes media/small/, a small copy of every picture shown on a wall of
+pictures (photo wall, home page, story and record cards, places and history):
+the same path as the original without the leading "media/", the whole frame,
+nothing cropped, no metadata. Tapping a picture still opens the original.
+Copies that are no longer used are only counted, never deleted.
+
 Needs Pillow. Without it this prints a warning and does nothing.
 """
-import json, os, sys
+import json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "media", "thumbs")
 FACES = os.path.join(OUT, "faces")
 EDGE = 240
 FACE = 160
+SMALL = os.path.join(ROOT, "media", "small")
+WALL_H = 520   # tall enough for a wall row on a sharp screen
+CARD_W = 760   # wide enough for a story or record card on a sharp screen
 
 
 def main():
@@ -61,7 +70,44 @@ def main():
         os.remove(os.path.join(OUT, f))
     print(f"thumbs: {len(want)} portraits, {made} written, {len(stale)} removed")
     faces(people, Image)
+    small(people, Image)
     return 0
+
+
+def small(people, Image):
+    def load(name):
+        d = json.load(open(os.path.join(ROOT, "data", name + ".json"), encoding="utf-8"))
+        return d.get(name, d) if isinstance(d, dict) else d
+    stories = load("stories")
+    wall = {ph["src"] for x in people for ph in x.get("photos") or [] if ph.get("src")}
+    wall |= {ph["src"] for s in stories for ph in s.get("images") or [] if ph.get("src")}
+    card = {s["images"][0]["src"] for s in stories if s.get("images")}
+    card |= {pg["src"] for r in load("records") for pg in r["pages"]}
+    want = {}
+    for s in sorted(wall | card):
+        if not s.startswith(("http", "/", "..")):
+            want[os.path.normpath(os.path.join(SMALL, re.sub(r"^media/", "", s)))] = s
+    made = 0
+    for dst, rel in want.items():
+        src = os.path.join(ROOT, rel)
+        if not os.path.isfile(src):
+            print(f"thumbs: missing original {rel}")
+            continue
+        if os.path.isfile(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+            continue
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        with Image.open(src) as im:
+            im = im.convert("RGB")
+            k = WALL_H / im.height
+            if rel in card:
+                k = max(k, CARD_W / im.width)
+            if k < 1:
+                im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+            im.save(dst, "JPEG", quality=80, optimize=True, progressive=True)
+        made += 1
+    unused = [f for d, _, fs in os.walk(SMALL) for f in fs if os.path.join(d, f) not in want]
+    size = sum(os.path.getsize(f) for f in want if os.path.isfile(f)) / 1e6
+    print(f"thumbs: {len(want)} small copies ({size:.1f} MB), {made} written, {len(unused)} no longer used")
 
 
 def face_name(p):

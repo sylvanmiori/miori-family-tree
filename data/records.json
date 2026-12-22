@@ -7,19 +7,402 @@
    "date": "1903-02-10",
    "place": "New York",
    "intro": "The passenger list of La Bretagne, which left Le Havre on 31 January 1903 and reached New York on 10 February. Michele is the last name on the sheet, line 30.",
-   "pages": [{"src": "michele-1903/manifest/manifest-page-1903-02-10-2400.jpg", "thumb": "michele-1903/manifest/manifest-page-1903-02-10-1200.jpg", "width": 2400, "height": 1763}],
-   "people": ["michele"],
+   "pages": [
+    {
+     "src": "michele-1903/manifest/manifest-page-1903-02-10-2400.jpg",
+     "width": 2400,
+     "height": 1763
+    }
+   ],
+   "people": [
+    "michele"
+   ],
    "lines": [
-    {"box": [0.085, 0.125, 0.76, 0.03], "title": "The ship", "text": "La Bretagne, sailing from Le Havre 31 January 1903, arriving in New York 10 February 1903."},
-    {"box": [0.1, 0.751, 0.19, 0.026], "title": "Miori, Michele, 41, married", "text": "By his 1862 baptism he was 40 that February. Ages on ship lists were often rough.", "person": "michele"},
-    {"box": [0.34, 0.751, 0.13, 0.026], "title": "From Mori, Austria", "text": "Mori was part of Austria then. It is in Italy now."},
-    {"box": [0.425, 0.751, 0.11, 0.026], "title": "Going to Victoria, Texas", "text": "A faint note beside it reads \"Italian.\""},
-    {"box": [0.53, 0.751, 0.085, 0.026], "title": "He had $25", "text": "Ditto marks say he paid his own way."}
+    {
+     "box": [
+      0.085,
+      0.125,
+      0.76,
+      0.03
+     ],
+     "title": "The ship",
+     "text": "La Bretagne, sailing from Le Havre 31 January 1903, arriving in New York 10 February 1903."
+    },
+    {
+     "box": [
+      0.1,
+      0.751,
+      0.19,
+      0.026
+     ],
+     "title": "Miori, Michele, 41, married",
+     "text": "By his 1862 baptism he was 40 that February. Ages on ship lists were often rough.",
+     "person": "michele"
+    },
+    {
+     "box": [
+      0.34,
+      0.751,
+      0.13,
+      0.026
+     ],
+     "title": "From Mori, Austria",
+     "text": "Mori was part of Austria then. It is in Italy now."
+    },
+    {
+     "box": [
+      0.425,
+      0.751,
+      0.11,
+      0.026
+     ],
+     "title": "Going to Victoria, Texas",
+     "text": "A faint note beside it reads \"Italian.\""
+    },
+    {
+     "box": [
+      0.53,
+      0.751,
+      0.085,
+      0.026
+     ],
+     "title": "He had $25",
+     "text": "Ditto marks say he paid his own way."
+    }
    ],
    "credit": "National Archives and Records Administration, via FamilySearch",
    "license": "Public domain",
-   "sources": ["S136"],
-   "link": {"href": "michele-1903/", "label": "See the 1903 journey"}
+   "sources": [
+    "S136"
+   ],
+   "link": {
+    "href": "michele-1903/",
+    "label": "See the 1903 journey"
+   }
+  },
+  {
+   "id": "census-1910-miori",
+   "title": "The Mioris on their own farm",
+   "date": "1910-05-30",
+   "place": "Victoria County, Texas",
+   "intro": "Three and a half years after the family landed at Ellis Island, the census taker found them farming near Victoria. He wrote the name more like \"Meori.\"",
+   "pages": [
+    {
+     "src": "media/history/census-1910-victoria-miori-2400.jpg",
+     "width": 2400,
+     "height": 1651
+    }
+   ],
+   "people": [
+    "michele",
+    "angela-dallabona",
+    "james-louis",
+    "mary-rossi"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0679,
+      0.271,
+      0.3649,
+      0.0163
+     ],
+     "title": "Michael Miori, 48",
+     "text": "This is Michele. He was a farmer with his own farm and a mortgage on it. The page says he came in 1903 and was not a citizen.",
+     "person": "michele"
+    },
+    {
+     "box": [
+      0.0679,
+      0.2868,
+      0.3649,
+      0.0163
+     ],
+     "title": "Angelina Miori, 50",
+     "text": "Angela, his wife. They had been married 24 years.",
+     "person": "angela-dallabona"
+    },
+    {
+     "box": [
+      0.3468,
+      0.2868,
+      0.0238,
+      0.0173
+     ],
+     "title": "Eight children, three living",
+     "text": "Angela told the census taker she had had eight children, and that three of them were alive. We know of Joe, Mary and James."
+    },
+    {
+     "box": [
+      0.0679,
+      0.3025,
+      0.3649,
+      0.0163
+     ],
+     "title": "James Miori, 10",
+     "text": "Born in Mori. He worked on the farm and went to school. The page says he came in 1903, but he landed in November 1906.",
+     "person": "james-louis"
+    },
+    {
+     "box": [
+      0.0679,
+      0.3162,
+      0.3649,
+      0.0163
+     ],
+     "title": "Frank Rossi, 23",
+     "text": "Next on the page: another farmer from Italy, who came in 1894."
+    },
+    {
+     "box": [
+      0.0679,
+      0.3314,
+      0.3649,
+      0.0163
+     ],
+     "title": "Mary Rossi, 22",
+     "text": "His wife, and probably James's sister Mary. She is the right age, was born in Austria and came in 1906.",
+     "person": "mary-rossi"
+    },
+    {
+     "box": [
+      0.0679,
+      0.3472,
+      0.3649,
+      0.0163
+     ],
+     "title": "Virginia Rossi",
+     "text": "Their daughter. The page says 7, which probably means 7 months, since Mary had been married one year."
+    },
+    {
+     "box": [
+      0.0679,
+      0.3624,
+      0.3649,
+      0.0163
+     ],
+     "title": "Edward Rossi, 17",
+     "text": "Frank's brother. An Edward P. Rossi later married Victorina's sister Mary. This may be him."
+    }
+   ],
+   "credit": "Thirteenth Census of the United States, 1910, Victoria County, Texas, enumeration district 173, sheet 2A; National Archives, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/13thcensus1910po1588unit/page/n423/mode/1up",
+   "sources": [
+    "S26",
+    "S19"
+   ],
+   "story": "miori-mountain-town-to-texas"
+  },
+  {
+   "id": "census-1910-magnia",
+   "title": "The girl James would marry",
+   "date": "1910-06-02",
+   "place": "Victoria County, Texas",
+   "intro": "A few days after he wrote down 10-year-old James Miori, the same census taker came to the Magnia farm. Victorina Magnia and James married seven years later. Her father, Santino, 62, is the last name on the page before this one.",
+   "pages": [
+    {
+     "src": "media/history/census-1910-victoria-magnia-2400.jpg",
+     "width": 2400,
+     "height": 1665
+    }
+   ],
+   "people": [
+    "pauline-chiodini",
+    "victorina",
+    "joe-miori",
+    "santino-magnia"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0686,
+      0.1859,
+      0.3649,
+      0.0167
+     ],
+     "title": "Paulina Magnia, 44",
+     "text": "Victorina's mother, Pauline. Born in Italy. She had four children, all living.",
+     "person": "pauline-chiodini"
+    },
+    {
+     "box": [
+      0.0686,
+      0.2021,
+      0.3649,
+      0.0167
+     ],
+     "title": "Mary Magnia, 18",
+     "text": "Victorina's older sister."
+    },
+    {
+     "box": [
+      0.0686,
+      0.2172,
+      0.3649,
+      0.0167
+     ],
+     "title": "Victorina Magnia, 12",
+     "text": "Born in Texas. She worked on the home farm and went to school. By her birth date she was still 11.",
+     "person": "victorina"
+    },
+    {
+     "box": [
+      0.0686,
+      0.2786,
+      0.3649,
+      0.0167
+     ],
+     "title": "Joe Miori, 24",
+     "text": "James's older brother, two families further on. He was renting a farm. He came in 1903.",
+     "person": "joe-miori"
+    },
+    {
+     "box": [
+      0.0686,
+      0.2948,
+      0.3649,
+      0.0167
+     ],
+     "title": "Rosie Miori, 21",
+     "text": "Joe's wife, and Victorina's sister. They had been married one year."
+    },
+    {
+     "box": [
+      0.0686,
+      0.3099,
+      0.3649,
+      0.0167
+     ],
+     "title": "Frank Miori",
+     "text": "Joe and Rosie's son, only a few months old."
+    }
+   ],
+   "credit": "Thirteenth Census of the United States, 1910, Victoria County, Texas, enumeration district 173, sheet 4A; National Archives, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/13thcensus1910po1588unit/page/n427/mode/1up",
+   "sources": [
+    "S433",
+    "S26",
+    "S28",
+    "S19"
+   ],
+   "story": "miori-mountain-town-to-texas"
+  },
+  {
+   "id": "census-1930-miori",
+   "title": "Sylvan at 2, on the family farm",
+   "date": "1930-04-18",
+   "place": "Victoria County, Texas",
+   "intro": "The boy who sailed from Genoa in 1906 was now 30, with his own farm and five children. The name is written more like \"Muori.\"",
+   "pages": [
+    {
+     "src": "media/history/census-1930-victoria-miori-2400.jpg",
+     "width": 2400,
+     "height": 1739
+    }
+   ],
+   "people": [
+    "james-louis",
+    "victorina",
+    "genevieve-miori-hall",
+    "sylvan"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0775,
+      0.5976,
+      0.3819,
+      0.0144
+     ],
+     "title": "Jim L. Miori, 30",
+     "text": "James Louis. He owned the farm. The page says he came in 1906 and was a citizen by now.",
+     "person": "james-louis"
+    },
+    {
+     "box": [
+      0.2903,
+      0.5966,
+      0.0128,
+      0.0153
+     ],
+     "title": "They had a radio",
+     "text": "The R in this column means the family owned a radio. The 1930 census was the first to ask."
+    },
+    {
+     "box": [
+      0.0775,
+      0.612,
+      0.3819,
+      0.0144
+     ],
+     "title": "\"Magnia\" Miori, 31",
+     "text": "This is Victorina. The census taker wrote her maiden name as her first name.",
+     "person": "victorina"
+    },
+    {
+     "box": [
+      0.0775,
+      0.6259,
+      0.3819,
+      0.0144
+     ],
+     "title": "James, 11",
+     "text": "The oldest son, James Mike."
+    },
+    {
+     "box": [
+      0.0775,
+      0.6402,
+      0.3819,
+      0.0144
+     ],
+     "title": "Reynold, 9",
+     "text": "Written more like \"Renald.\""
+    },
+    {
+     "box": [
+      0.0775,
+      0.6551,
+      0.3819,
+      0.0144
+     ],
+     "title": "Genevieve, 6",
+     "text": "Aunt Lee.",
+     "person": "genevieve-miori-hall"
+    },
+    {
+     "box": [
+      0.0775,
+      0.6704,
+      0.3819,
+      0.0144
+     ],
+     "title": "Clara, 5",
+     "text": "By her birth date she was still 4."
+    },
+    {
+     "box": [
+      0.0775,
+      0.6848,
+      0.3819,
+      0.0144
+     ],
+     "title": "Sylvan",
+     "text": "The youngest. He was 2. The age written here looks more like 3.",
+     "person": "sylvan"
+    }
+   ],
+   "credit": "Fifteenth Census of the United States, 1930, Victoria County, Texas, enumeration district 235-5, sheet 9B; National Archives, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/texascensus00reel2405rs/page/n311/mode/1up",
+   "sources": [
+    "S27",
+    "S23",
+    "S20"
+   ],
+   "story": "miori-mountain-town-to-texas"
   },
   {
    "id": "galveston-directory-1899",
@@ -27,13 +410,23 @@
    "date": "1899 to 1900",
    "place": "Galveston, Texas",
    "intro": "One line in the Galveston city directory: \"Rudwick Arthur, fireman Galv. bagging fcty.\" He was a fireman at the Galveston Bagging Factory. His home address is left off here.",
-   "pages": [{"src": "media/history/galveston-directory-1899-rudwick.jpg", "width": 571, "height": 32}],
-   "people": ["arthur-rudwick"],
+   "pages": [
+    {
+     "src": "media/history/galveston-directory-1899-rudwick.jpg",
+     "width": 571,
+     "height": 32
+    }
+   ],
+   "people": [
+    "arthur-rudwick"
+   ],
    "lines": [],
    "credit": "Morrison & Fourmy's General Directory of the City of Galveston, 1899 to 1900, page 195; Rosenberg Library, via The Portal to Texas History",
    "license": "Public domain (published 1899)",
    "url": "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/235/",
-   "sources": ["S392"],
+   "sources": [
+    "S392"
+   ],
    "story": "rudwicks-galveston-storm"
   },
   {
@@ -43,24 +436,123 @@
    "place": "Galveston, Texas",
    "intro": "The census taker wrote down the Deats, Outterside and Rudwick families one after another on 2 June 1900. The house number and street are left off here.",
    "pages": [
-    {"src": "media/history/census-1900-galveston-rudwick-left-1600.jpg", "width": 1600, "height": 505},
-    {"src": "media/history/census-1900-galveston-rudwick-right-1600.jpg", "width": 1600, "height": 436}
+    {
+     "src": "media/history/census-1900-galveston-rudwick-left-1600.jpg",
+     "width": 1600,
+     "height": 505
+    },
+    {
+     "src": "media/history/census-1900-galveston-rudwick-right-1600.jpg",
+     "width": 1600,
+     "height": 436
+    }
    ],
-   "people": ["wallen-deats", "carrie-michau", "edward-percival-outterside", "arthur-rudwick", "juanita-outterside", "eugene-rudwick", "lurella-rudwick", "manasseh-michau"],
+   "people": [
+    "wallen-deats",
+    "carrie-michau",
+    "edward-percival-outterside",
+    "arthur-rudwick",
+    "juanita-outterside",
+    "eugene-rudwick",
+    "lurella-rudwick",
+    "manasseh-michau"
+   ],
    "lines": [
-    {"box": [0, 0.02, 1, 0.1], "title": "W. S. Deats", "text": "Born July 1841 in Texas. A house carpenter.", "person": "wallen-deats"},
-    {"box": [0, 0.12, 1, 0.105], "title": "Carrie A. Deats", "text": "His wife, born in Florida.", "person": "carrie-michau"},
-    {"box": [0, 0.235, 1, 0.105], "title": "Percival Outterside", "text": "Written \"Otterside.\" 22, an undertaker, married less than a year.", "person": "edward-percival-outterside"},
-    {"box": [0, 0.455, 1, 0.105], "title": "Arthur Rudwick", "text": "Born April 1872 in Ireland. Came to the United States in 1890 and was a citizen by 1900. A fireman for a stationary engine.", "person": "arthur-rudwick"},
-    {"box": [0, 0.565, 1, 0.11], "title": "Juanita Rudwick", "text": "His wife.", "person": "juanita-outterside"},
-    {"box": [0, 0.68, 1, 0.1], "title": "Eugene A. Rudwick", "text": "2 years old.", "person": "eugene-rudwick"},
-    {"box": [0, 0.785, 1, 0.105], "title": "Lurella Rudwick", "text": "4 months old.", "person": "lurella-rudwick"},
-    {"box": [0, 0.9, 1, 0.1], "title": "Manasseh Michau", "text": "Written \"Michheu.\" 76, listed as grandfather. The census says he was born in France; his grave memorial says South Carolina.", "person": "manasseh-michau"}
+    {
+     "box": [
+      0,
+      0.02,
+      1,
+      0.1
+     ],
+     "title": "W. S. Deats",
+     "text": "Born July 1841 in Texas. A house carpenter.",
+     "person": "wallen-deats"
+    },
+    {
+     "box": [
+      0,
+      0.12,
+      1,
+      0.105
+     ],
+     "title": "Carrie A. Deats",
+     "text": "His wife, born in Florida.",
+     "person": "carrie-michau"
+    },
+    {
+     "box": [
+      0,
+      0.235,
+      1,
+      0.105
+     ],
+     "title": "Percival Outterside",
+     "text": "Written \"Otterside.\" 22, an undertaker, married less than a year.",
+     "person": "edward-percival-outterside"
+    },
+    {
+     "box": [
+      0,
+      0.455,
+      1,
+      0.105
+     ],
+     "title": "Arthur Rudwick",
+     "text": "Born April 1872 in Ireland. Came to the United States in 1890 and was a citizen by 1900. A fireman for a stationary engine.",
+     "person": "arthur-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.565,
+      1,
+      0.11
+     ],
+     "title": "Juanita Rudwick",
+     "text": "His wife.",
+     "person": "juanita-outterside"
+    },
+    {
+     "box": [
+      0,
+      0.68,
+      1,
+      0.1
+     ],
+     "title": "Eugene A. Rudwick",
+     "text": "2 years old.",
+     "person": "eugene-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.785,
+      1,
+      0.105
+     ],
+     "title": "Lurella Rudwick",
+     "text": "4 months old.",
+     "person": "lurella-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.9,
+      1,
+      0.1
+     ],
+     "title": "Manasseh Michau",
+     "text": "Written \"Michheu.\" 76, listed as grandfather. The census says he was born in France; his grave memorial says South Carolina.",
+     "person": "manasseh-michau"
+    }
    ],
    "credit": "Twelfth Census of the United States, 1900, Galveston Ward 7, enumeration district 128, sheet 3B; Allen County Public Library, via the Internet Archive",
    "license": "Public domain",
    "url": "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up",
-   "sources": ["S406"],
+   "sources": [
+    "S406"
+   ],
    "story": "rudwicks-galveston-storm"
   },
   {
@@ -70,23 +562,111 @@
    "place": "Bexar County, Texas",
    "intro": "Twenty years later Juanita is a widow who owns her home and runs a grocery, with her sons working beside her. The house numbers and street are left off here.",
    "pages": [
-    {"src": "media/history/census-1920-bexar-rudwick-left-1600.jpg", "width": 1600, "height": 325},
-    {"src": "media/history/census-1920-bexar-rudwick-right-1600.jpg", "width": 1600, "height": 296}
+    {
+     "src": "media/history/census-1920-bexar-rudwick-left-1600.jpg",
+     "width": 1600,
+     "height": 325
+    },
+    {
+     "src": "media/history/census-1920-bexar-rudwick-right-1600.jpg",
+     "width": 1600,
+     "height": 296
+    }
    ],
-   "people": ["juanita-outterside", "eugene-rudwick", "thomas-rudwick", "edwina-rudwick", "wallen-deats", "carrie-michau", "lurella-rudwick"],
+   "people": [
+    "juanita-outterside",
+    "eugene-rudwick",
+    "thomas-rudwick",
+    "edwina-rudwick",
+    "wallen-deats",
+    "carrie-michau",
+    "lurella-rudwick"
+   ],
    "lines": [
-    {"box": [0, 0, 1, 0.13], "title": "Juanita Rudwick, 41", "text": "Head of the house and a widow. Proprietor of a grocery, on her own account.", "person": "juanita-outterside"},
-    {"box": [0, 0.13, 1, 0.125], "title": "Eugene, 21", "text": "Written \"Eugin.\" A clerk in the \"Home Store.\"", "person": "eugene-rudwick"},
-    {"box": [0, 0.255, 1, 0.125], "title": "Wallan, 17", "text": "Also a clerk in the \"Home Store.\"", "person": "thomas-rudwick"},
-    {"box": [0, 0.38, 1, 0.125], "title": "Edwina, 15", "text": "Written \"Edwenia.\"", "person": "edwina-rudwick"},
-    {"box": [0, 0.505, 1, 0.125], "title": "Sparkman Deats", "text": "Listed as Juanita's father.", "person": "wallen-deats"},
-    {"box": [0, 0.63, 1, 0.12], "title": "Carrie Deats", "text": "Listed as Juanita's mother.", "person": "carrie-michau"},
-    {"box": [0, 0.755, 1, 0.245], "title": "Walter and Lurella Hay, next door", "text": "Walter was a streetcar conductor for the Public Service Company.", "person": "lurella-rudwick"}
+    {
+     "box": [
+      0,
+      0,
+      1,
+      0.13
+     ],
+     "title": "Juanita Rudwick, 41",
+     "text": "Head of the house and a widow. Proprietor of a grocery, on her own account.",
+     "person": "juanita-outterside"
+    },
+    {
+     "box": [
+      0,
+      0.13,
+      1,
+      0.125
+     ],
+     "title": "Eugene, 21",
+     "text": "Written \"Eugin.\" A clerk in the \"Home Store.\"",
+     "person": "eugene-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.255,
+      1,
+      0.125
+     ],
+     "title": "Wallan, 17",
+     "text": "Also a clerk in the \"Home Store.\"",
+     "person": "thomas-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.38,
+      1,
+      0.125
+     ],
+     "title": "Edwina, 15",
+     "text": "Written \"Edwenia.\"",
+     "person": "edwina-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.505,
+      1,
+      0.125
+     ],
+     "title": "Sparkman Deats",
+     "text": "Listed as Juanita's father.",
+     "person": "wallen-deats"
+    },
+    {
+     "box": [
+      0,
+      0.63,
+      1,
+      0.12
+     ],
+     "title": "Carrie Deats",
+     "text": "Listed as Juanita's mother.",
+     "person": "carrie-michau"
+    },
+    {
+     "box": [
+      0,
+      0.755,
+      1,
+      0.245
+     ],
+     "title": "Walter and Lurella Hay, next door",
+     "text": "Walter was a streetcar conductor for the Public Service Company.",
+     "person": "lurella-rudwick"
+    }
    ],
    "credit": "Fourteenth Census of the United States, 1920, Justice Precinct 6, Bexar County, enumeration district 111, sheet 17A; Allen County Public Library, via the Internet Archive",
    "license": "Public domain",
    "url": "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up",
-   "sources": ["S411"],
+   "sources": [
+    "S411"
+   ],
    "story": "rudwicks-galveston-storm"
   },
   {
@@ -95,17 +675,57 @@
    "date": "2003-07-18",
    "place": "Austin, Texas",
    "intro": "House Resolution 48 of the Texas House of Representatives, congratulating Sylvan and Betty Miori on 50 years of marriage. The House ordered an official copy made for them.",
-   "pages": [{"src": "media/history/texas-house-resolution-48-2003-1600.jpg", "width": 1245, "height": 1600}],
-   "people": ["sylvan", "betty-brown"],
+   "pages": [
+    {
+     "src": "media/history/texas-house-resolution-48-2003-1600.jpg",
+     "width": 1245,
+     "height": 1600
+    }
+   ],
+   "people": [
+    "sylvan",
+    "betty-brown"
+   ],
    "lines": [
-    {"box": [0.02, 0.12, 0.94, 0.095], "title": "Fifty years", "text": "Sylvan and Betty marked their anniversary on 18 June 2003.", "person": "sylvan"},
-    {"box": [0.02, 0.22, 0.94, 0.16], "title": "The wedding", "text": "Sylvan married Betty Seward Brown at Holy Family Catholic Church in Wharton. The resolution counts two children and five grandchildren.", "person": "betty-brown"},
-    {"box": [0.02, 0.55, 0.94, 0.125], "title": "The House congratulates them", "text": "\"Warmest best wishes for continued happiness.\""}
+    {
+     "box": [
+      0.02,
+      0.12,
+      0.94,
+      0.095
+     ],
+     "title": "Fifty years",
+     "text": "Sylvan and Betty marked their anniversary on 18 June 2003.",
+     "person": "sylvan"
+    },
+    {
+     "box": [
+      0.02,
+      0.22,
+      0.94,
+      0.16
+     ],
+     "title": "The wedding",
+     "text": "Sylvan married Betty Seward Brown at Holy Family Catholic Church in Wharton. The resolution counts two children and five grandchildren.",
+     "person": "betty-brown"
+    },
+    {
+     "box": [
+      0.02,
+      0.55,
+      0.94,
+      0.125
+     ],
+     "title": "The House congratulates them",
+     "text": "\"Warmest best wishes for continued happiness.\""
+    }
    ],
    "credit": "Texas House of Representatives, 78th Legislature, 1st Called Session, H.R. No. 48, Texas Legislature Online",
    "license": "Public domain (state legislative record)",
    "url": "https://capitol.texas.gov/tlodocs/781/billtext/html/HR00048F.htm",
-   "sources": ["S402"],
+   "sources": [
+    "S402"
+   ],
    "story": "betty-sylvan-wharton"
   },
   {
@@ -114,16 +734,46 @@
    "date": "2003-07-18",
    "place": "Austin, Texas",
    "intro": "Page 577 of the Texas House Journal for Friday, 18 July 2003. Sylvan and Betty are eighth in the list.",
-   "pages": [{"src": "media/history/texas-house-journal-2003-07-18-p577-1600.jpg", "width": 1129, "height": 1600}],
-   "people": ["sylvan", "betty-brown"],
+   "pages": [
+    {
+     "src": "media/history/texas-house-journal-2003-07-18-p577-1600.jpg",
+     "width": 1129,
+     "height": 1600
+    }
+   ],
+   "people": [
+    "sylvan",
+    "betty-brown"
+   ],
    "lines": [
-    {"box": [0.11, 0.377, 0.78, 0.044], "title": "HR 48, by Hegar", "text": "\"Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\"", "person": "sylvan"},
-    {"box": [0.16, 0.895, 0.47, 0.024], "title": "The last line", "text": "\"The resolutions were adopted without objection.\""}
+    {
+     "box": [
+      0.11,
+      0.377,
+      0.78,
+      0.044
+     ],
+     "title": "HR 48, by Hegar",
+     "text": "\"Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\"",
+     "person": "sylvan"
+    },
+    {
+     "box": [
+      0.16,
+      0.895,
+      0.47,
+      0.024
+     ],
+     "title": "The last line",
+     "text": "\"The resolutions were adopted without objection.\""
+    }
    ],
    "credit": "Journal of the House of Representatives of Texas, 78th Legislature, 1st Called Session, 7th Day",
    "license": "Public domain (state legislative record)",
    "url": "https://journals.house.texas.gov/hjrnl/781/pdf/day07c1final.pdf#page=13",
-   "sources": ["S403"],
+   "sources": [
+    "S403"
+   ],
    "story": "betty-sylvan-wharton"
   }
  ]

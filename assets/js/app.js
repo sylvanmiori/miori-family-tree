@@ -341,6 +341,7 @@ function buildSearch(){ SI=[];
   for(const p of D.people) SI.push({person:1,label:p.name,sub:life(p)||toKids(p)||"Relative",href:`#/person/${encodeURIComponent(p.id)}`,t:[p.name,p.nickname,p.maiden,p.birth.place,p.death.place,p.occupation,text(p.notes)].join(" ").toLowerCase()});
   for(const ph of (D.album||[])) SI.push({label:ph.caption||ph.id||"Photograph",sub:"Family photos",href:"#/album",t:[ph.caption,ph.credit,(ph.people||[]).map(x=>x.name).join(" "),ph.date].join(" ").toLowerCase()});
   for(const s of D.stories) SI.push({label:s.title,sub:"Story",href:`#/stories/${encodeURIComponent(s.id)}`,t:[s.title,s.summary,text(s.body)].join(" ").toLowerCase()});
+  for(const r of D.records) SI.push({label:r.title,sub:"Record",href:`#/records/${encodeURIComponent(r.id)}`,t:[r.title,r.place,r.date,r.intro,...r.lines.map(l=>l.title+" "+l.text)].join(" ").toLowerCase()});
   for(const s of D.sources) SI.push({label:s.title,sub:"Source "+s.id,href:`#/sources/${encodeURIComponent(s.id)}`,t:[s.id,s.title,s.repo,text(s.notes)].join(" ").toLowerCase()});
   for(const e of D.timeline) SI.push({label:e.title,sub:(e.date||"")+" · Chronology",href:`#/timeline`,t:[e.title,text(e.desc),e.place].join(" ").toLowerCase()});
   for(const g of placeGroups()) SI.push({label:g.name,sub:"Place",href:`#/map/${encodeURIComponent(g.name)}`,t:g.name.toLowerCase()});
@@ -644,7 +645,7 @@ V.home=()=>{
 
   ${stripPh.length?`
   <section class="section"><div class="section-head"><h2>Photos</h2><a class="link-arrow" href="#/album">All ${album.length} photographs →</a></div>
-    <div class="wall wall-fill">${stripPh.map(ph=>{ const r=(ph.width||4)/(ph.height||3); return `<button type="button" class="photo-open wall-ph" data-album-index="${album.indexOf(ph)}" style="flex:${r.toFixed(3)} 1 ${(r*230).toFixed(0)}px" aria-label="Open photograph: ${esc(ph.alt)}"><img src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`:""}
+    <div class="wall wall-fill">${stripPh.map(ph=>{ const r=(ph.width||4)/(ph.height||3); return `<button type="button" class="photo-open wall-ph" data-album-index="${album.indexOf(ph)}" style="flex:${r.toFixed(3)} 1 ${(r*230).toFixed(0)}px" aria-label="Open photograph: ${esc(ph.alt)}"><img ${smallAttrs(ph.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`:""}
 
   <section class="section section-rule">
     <div class="home-almanac-grid">
@@ -741,6 +742,9 @@ const portraitOf=p=>(p.photos||[]).find(ph=>ph.role==="portrait"&&String(ph.role
 const faceOf=p=>{ const a=p.avatar; if(!a||!(p.photos||[]).some(ph=>ph.id===a.photo)) return null;
   return `media/thumbs/faces/${encodeURIComponent(p.id)}-${a.x|0}-${a.y|0}-${a.size|0}.jpg`; };
 /* small avatar copy made by tools/thumbs.py; falls back to the full photo if the copy is missing */
+/* small copy for walls of pictures, also made by tools/thumbs.py; tapping still opens the full picture */
+const smallSrc=src=>/^https?:|^\//.test(src)?src:"media/small/"+String(src).replace(/^media\//,"");
+const smallAttrs=src=>`src="${esc(smallSrc(src))}" data-full="${esc(src)}" onerror="this.onerror=null;this.src=this.dataset.full"`;
 const thumbAttrs=ph=>`src="${esc(String(ph.src).replace(/^media\/people\//,"media/thumbs/"))}" data-full="${esc(ph.src)}" onerror="this.onerror=null;this.src=this.dataset.full"`;
 const pcard=p=>`<a class="pcard" href="#/person/${encodeURIComponent(p.id)}">${avatarHTML(p)}<span><b>${esc(p.name)}</b><small>${esc([toKids(p),p.living?"Living":life(p)].filter(Boolean).join(" · "))}</small>${p.birth.place&&!p.living?`<small>${esc(p.birth.place)}</small>`:""}${p.confidence&&p.confidence!=="confirmed"?badge(p.confidence):""}</span></a>`;
 V.peopleAfter=()=>{ const f=()=>{ const q=$("#pf").value.toLowerCase(), b=$("#pb").value, c=$("#pc").value, s=$("#ps").value;
@@ -883,7 +887,7 @@ V.albumAfter=(q)=>{
     const h=innerWidth<760?118:215; let undated=false;
     grid.innerHTML=items.length?items.map((ph,i)=>{ const r=(ph.width||4)/(ph.height||3), y=key.get(ph)||""; let head="";
       if(!y&&!undated&&so!=="added"){ undated=true; head=`<h2 class="wall-break">Date not known yet</h2>`; }
-      return `${head}<button type="button" class="photo-open wall-ph" data-photo-index="${i}" data-y="${y}" style="flex:${r.toFixed(4)} 1 ${(r*h).toFixed(1)}px;max-width:${(r*h*(innerWidth<=860?2.3:1.6)).toFixed(1)}px" aria-label="Open photograph: ${esc(ph.alt)}"><img src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(4)}">${ai(ph)?'<span class="wall-tag">AI Enhanced</span>':""}</button>`; }).join(""):emptyState("No photographs match those choices.");
+      return `${head}<button type="button" class="photo-open wall-ph" data-photo-index="${i}" data-y="${y}" style="flex:${r.toFixed(4)} 1 ${(r*h).toFixed(1)}px;max-width:${(r*h*(innerWidth<=860?2.3:1.6)).toFixed(1)}px" aria-label="Open photograph: ${esc(ph.alt)}"><img ${smallAttrs(ph.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(4)}">${ai(ph)?'<span class="wall-tag">AI Enhanced</span>':""}</button>`; }).join(""):emptyState("No photographs match those choices.");
     grid._items=items; bindPhotoLightbox(items);
     const usp=new URLSearchParams(); if(pid) usp.set("person",pid); if(br) usp.set("branch",br); if(dec) usp.set("decade",dec); if(so!=="oldest") usp.set("sort",so);
     const qs=usp.toString(), next="#/album"+(qs?"?"+qs:""); if(location.hash!==next) history.replaceState(null,"",next);
@@ -975,6 +979,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   const rel=toKids(p);
   const srcs=p.sourcesRaw.map(s=>{ const sid=typeof s==="object"?String(first(s,["id","ref"])||""):String(s); const S=D.srcById.get(sid)||D.srcById.get(sid.toLowerCase()); return S?`<li><a href="#/sources/${encodeURIComponent(S.id)}">${esc(S.id)}</a> · ${esc(S.title)}</li>`:`<li>${esc(typeof s==="object"?text(s):s)}</li>`; });
   const stories=D.stories.filter(s=>s.people.includes(p));
+  const recs=D.records.filter(r=>(r.people||[]).includes(p.id));
   const evs=D.timeline.filter(e=>e.people.includes(p));
   const sibs=[...new Set(p.parents.flatMap(x=>x.children))].filter(x=>x!==p);
   const isMichele=/michele/i.test(p.name)&&/miori/i.test(p.name);
@@ -1053,6 +1058,12 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   ${biographyHTML(p)}
 
   ${photosHTML(p)}
+
+  ${recs.length?`
+  <section class="section section-rule">
+    <h2>Records</h2>
+    <div class="doc-wall doc-few">${recs.map(r=>`<a class="doc-card" href="#/records/${encodeURIComponent(r.id)}"><span class="doc-thumb"><img ${smallAttrs(r.pages[0].src)} alt="" loading="lazy" decoding="async" width="${r.pages[0].width}" height="${r.pages[0].height}"></span><span class="doc-name">${esc(r.title)}</span><small>${esc([fdate(r.date),r.place].filter(Boolean).join(" \u00b7 "))}</small></a>`).join("")}</div>
+  </section>`:""}
 
   ${p.funFacts.length?`
   <aside class="marginalia">
@@ -1246,7 +1257,7 @@ V.storiesAfter=id=>{
 function storyCardHTML(s){
   const ph=(s.images&&s.images[0])||null, br=s.branch||s.people[0]?.branch||"other";
   const blurb=s.summary||truncate(text(s.body).replace(/\s*\((?:[SC]\d{1,3}(?:,\s*)?)+\)[;,]?/g,"").replace(/[*#>\[\]]/g,"").split(/\n/)[0],150);
-  return `<a class="doc-card story-tile" href="#/stories/${encodeURIComponent(s.id)}">${ph?`<span class="doc-thumb"><img src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${ph.width||4}/${ph.height||3}"></span>`:""}
+  return `<a class="doc-card story-tile" href="#/stories/${encodeURIComponent(s.id)}">${ph?`<span class="doc-thumb"><img ${smallAttrs(ph.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${ph.width||4}/${ph.height||3}"></span>`:""}
     <span class="doc-name">${esc(s.title)}</span><span class="tile-blurb">${esc(blurb)}</span><small><i class="branch-dot dot-${br}"></i>${esc(BR[br]||"Family")}${s.confidence&&s.confidence!=="confirmed"?` ${badge(s.confidence)}`:""}</small></a>`;
 }
 function storyEssayHTML(s){
@@ -1406,7 +1417,12 @@ function renderPhotoLb(){
   const items=_lbItems, i=_lbIndex, ph=items[i]; if(!ph) return;
   const img=$("#photo-lb-img"), cap=$("#photo-lb-cap"), meta=$("#photo-lb-meta"), who=$("#photo-lb-people"), st=$("#photo-lb-status");
   const lb=$("#photo-lb");
-  _lbReset(); img.src=ph.src; img.alt=ph.alt||"";
+  _lbReset(); img.alt=ph.alt||"";
+  /* the small copy the wall already loaded shows at once, at the full size, until the real picture is here */
+  const small=$$(".wall-ph img").find(x=>x.dataset.full===ph.src&&x.complete&&x.naturalWidth), full=new Image(); full.src=ph.src;
+  const size=on=>{ img.style.width=on&&ph.width?ph.width+"px":""; img.style.height=on&&ph.height?ph.height+"px":""; }; size(false);
+  if(small&&!full.complete){ const swap=()=>{ if(_lbItems[_lbIndex]===ph&&!lb.hidden){ size(false); img.src=ph.src; } }; size(true); img.src=small.currentSrc||small.src; full.onload=swap; full.onerror=swap; } else img.src=ph.src;
+  for(const d of [1,-1]){ const nx=items[(i+d+items.length)%items.length]; if(nx&&nx!==ph) new Image().src=nx.src; }
   if(cap) cap.textContent=ph.caption||ph.alt||"";
   if(meta&&ph.extSource!==undefined){ meta.innerHTML=storyCreditHTML(ph); } else if(meta) meta.innerHTML=`${ph.dateHTML||""} <span class="photo-credit">${esc(ph.credit||"Family-provided")}</span>${ph.source?` <a class="photo-src" href="#/sources/${encodeURIComponent(ph.source)}">${esc(ph.source)}</a>`:""}${ph.dateNote?`<div class="photo-note">${esc(ph.dateNote)}</div>`:""}`;
   if(who) who.innerHTML=(ph.people&&ph.people.length)?("Pictured: "+ph.people.map(p=>plink(p)).join(", ")):"";
@@ -1517,6 +1533,6 @@ window.addEventListener("hashchange",route); window.addEventListener("popstate",
 // The contact address is put together here so it is not written out in the page source for scrapers.
 $$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
 /* shared with assets/js/family.js, which adds the #/family view */
-window.MFT={Panel,avatarHTML,md,srcLinks,fdate,badge,plink,orderedPhotos,personPhotoItems,isContext,storyImageItem,openPhotoLb,bindPhotoLightbox,D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
+window.MFT={Panel,avatarHTML,md,srcLinks,fdate,badge,plink,orderedPhotos,personPhotoItems,isContext,storyImageItem,openPhotoLb,bindPhotoLightbox,D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,smallAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family tree."); });
 })();

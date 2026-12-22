@@ -161,6 +161,9 @@ body[data-view="album"] main, body[data-view="records"]:not(.full) main { max-wi
 
 /* ---------- records ---------- */
 .doc-wall { columns: 3 330px; column-gap: 24px; }
+/* the same cards on a person's page: one row of small cards */
+.doc-few { columns: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 22px; margin-top: 18px; }
+.doc-few .doc-card { margin: 0; }
 .doc-card { display: block; break-inside: avoid; margin-bottom: 26px; padding: 14px 14px 18px; border-radius: 22px; background: var(--card); box-shadow: var(--shadow); color: var(--text); text-decoration: none; transition: box-shadow 0.25s, transform 0.25s; }
 .doc-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
 .doc-thumb { display: block; border-radius: 12px; overflow: hidden; background: var(--card2); }
