@@ -1,0 +1,130 @@
+{
+ "note": "Records with the family's own names on them, for the #/records page. Each page is an image already published on this site; src must exist. h is the height each page is shown at, so the halves of one census sheet line up. Each line has box: [x, y, width, height] as fractions of all pages laid side by side, and people from people.json. Text repeats only what the image captions, the exhibit transcription and the cited sources say.",
+ "records": [
+  {
+   "id": "michele-manifest-1903",
+   "title": "Michele Miori's ship list",
+   "date": "1903-02-10",
+   "place": "New York",
+   "intro": "The passenger list of La Bretagne, which left Le Havre on 31 January 1903 and reached New York on 10 February. Michele is the last name on the sheet, line 30.",
+   "pages": [{"src": "michele-1903/manifest/manifest-page-1903-02-10-2400.jpg", "thumb": "michele-1903/manifest/manifest-page-1903-02-10-1200.jpg", "width": 2400, "height": 1763}],
+   "people": ["michele"],
+   "lines": [
+    {"box": [0.085, 0.125, 0.76, 0.03], "title": "The ship", "text": "La Bretagne, sailing from Le Havre 31 January 1903, arriving in New York 10 February 1903."},
+    {"box": [0.1, 0.742, 0.19, 0.034], "title": "Miori, Michele, 41, married", "text": "By his 1862 baptism he was 40 that February. Ages on ship lists were often rough.", "person": "michele"},
+    {"box": [0.34, 0.742, 0.13, 0.034], "title": "From Mori, Austria", "text": "Mori was part of Austria then. It is in Italy now."},
+    {"box": [0.425, 0.742, 0.11, 0.034], "title": "Going to Victoria, Texas", "text": "A faint note beside it reads \"Italian.\""},
+    {"box": [0.53, 0.742, 0.085, 0.034], "title": "He had $25", "text": "Ditto marks say he paid his own way."}
+   ],
+   "credit": "National Archives and Records Administration, via FamilySearch",
+   "license": "Public domain",
+   "sources": ["S136"],
+   "link": {"href": "michele-1903/", "label": "See the 1903 journey"}
+  },
+  {
+   "id": "galveston-directory-1899",
+   "title": "Arthur Rudwick in the city directory",
+   "date": "1899 to 1900",
+   "place": "Galveston, Texas",
+   "intro": "One line in the Galveston city directory: \"Rudwick Arthur, fireman Galv. bagging fcty.\" He was a fireman at the Galveston Bagging Factory. His home address is left off here.",
+   "pages": [{"src": "media/history/galveston-directory-1899-rudwick.jpg", "width": 571, "height": 32}],
+   "people": ["arthur-rudwick"],
+   "lines": [],
+   "credit": "Morrison & Fourmy's General Directory of the City of Galveston, 1899 to 1900, page 195; Rosenberg Library, via The Portal to Texas History",
+   "license": "Public domain (published 1899)",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth894022/m1/235/",
+   "sources": ["S392"],
+   "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "census-1900-galveston",
+   "title": "Three families in one house, months before the storm",
+   "date": "1900-06-02",
+   "place": "Galveston, Texas",
+   "intro": "The census taker wrote down the Deats, Outterside and Rudwick families one after another on 2 June 1900. The house number and street are left off here.",
+   "pages": [
+    {"src": "media/history/census-1900-galveston-rudwick-left-1600.jpg", "width": 1600, "height": 505},
+    {"src": "media/history/census-1900-galveston-rudwick-right-1600.jpg", "width": 1600, "height": 436}
+   ],
+   "people": ["wallen-deats", "carrie-michau", "edward-percival-outterside", "arthur-rudwick", "juanita-outterside", "eugene-rudwick", "lurella-rudwick", "manasseh-michau"],
+   "lines": [
+    {"box": [0, 0.02, 1, 0.1], "title": "W. S. Deats", "text": "Born July 1841 in Texas. A house carpenter.", "person": "wallen-deats"},
+    {"box": [0, 0.12, 1, 0.105], "title": "Carrie A. Deats", "text": "His wife, born in Florida.", "person": "carrie-michau"},
+    {"box": [0, 0.235, 1, 0.105], "title": "Percival Outterside", "text": "Written \"Otterside.\" 22, an undertaker, married less than a year.", "person": "edward-percival-outterside"},
+    {"box": [0, 0.455, 1, 0.105], "title": "Arthur Rudwick", "text": "Born April 1872 in Ireland. Came to the United States in 1890 and was a citizen by 1900. A fireman for a stationary engine.", "person": "arthur-rudwick"},
+    {"box": [0, 0.565, 1, 0.11], "title": "Juanita Rudwick", "text": "His wife.", "person": "juanita-outterside"},
+    {"box": [0, 0.68, 1, 0.1], "title": "Eugene A. Rudwick", "text": "2 years old.", "person": "eugene-rudwick"},
+    {"box": [0, 0.785, 1, 0.105], "title": "Lurella Rudwick", "text": "4 months old.", "person": "lurella-rudwick"},
+    {"box": [0, 0.9, 1, 0.1], "title": "Manasseh Michau", "text": "Written \"Michheu.\" 76, listed as grandfather. The census says he was born in France; his grave memorial says South Carolina.", "person": "manasseh-michau"}
+   ],
+   "credit": "Twelfth Census of the United States, 1900, Galveston Ward 7, enumeration district 128, sheet 3B; Allen County Public Library, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up",
+   "sources": ["S406"],
+   "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "census-1920-bexar",
+   "title": "Juanita's house and store",
+   "date": "1920-01-22",
+   "place": "Bexar County, Texas",
+   "intro": "Twenty years later Juanita is a widow who owns her home and runs a grocery, with her sons working beside her. The house numbers and street are left off here.",
+   "pages": [
+    {"src": "media/history/census-1920-bexar-rudwick-left-1600.jpg", "width": 1600, "height": 325},
+    {"src": "media/history/census-1920-bexar-rudwick-right-1600.jpg", "width": 1600, "height": 296}
+   ],
+   "people": ["juanita-outterside", "eugene-rudwick", "thomas-rudwick", "edwina-rudwick", "wallen-deats", "carrie-michau", "lurella-rudwick"],
+   "lines": [
+    {"box": [0, 0, 1, 0.13], "title": "Juanita Rudwick, 41", "text": "Head of the house and a widow. Proprietor of a grocery, on her own account.", "person": "juanita-outterside"},
+    {"box": [0, 0.13, 1, 0.125], "title": "Eugene, 21", "text": "Written \"Eugin.\" A clerk in the \"Home Store.\"", "person": "eugene-rudwick"},
+    {"box": [0, 0.255, 1, 0.125], "title": "Wallan, 17", "text": "Also a clerk in the \"Home Store.\"", "person": "thomas-rudwick"},
+    {"box": [0, 0.38, 1, 0.125], "title": "Edwina, 15", "text": "Written \"Edwenia.\"", "person": "edwina-rudwick"},
+    {"box": [0, 0.505, 1, 0.125], "title": "Sparkman Deats", "text": "Listed as Juanita's father.", "person": "wallen-deats"},
+    {"box": [0, 0.63, 1, 0.12], "title": "Carrie Deats", "text": "Listed as Juanita's mother.", "person": "carrie-michau"},
+    {"box": [0, 0.755, 1, 0.245], "title": "Walter and Lurella Hay, next door", "text": "Walter was a streetcar conductor for the Public Service Company.", "person": "lurella-rudwick"}
+   ],
+   "credit": "Fourteenth Census of the United States, 1920, Justice Precinct 6, Bexar County, enumeration district 111, sheet 17A; Allen County Public Library, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up",
+   "sources": ["S411"],
+   "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "house-resolution-48",
+   "title": "Texas honors Sylvan and Betty",
+   "date": "2003-07-18",
+   "place": "Austin, Texas",
+   "intro": "House Resolution 48 of the Texas House of Representatives, congratulating Sylvan and Betty Miori on 50 years of marriage. The House ordered an official copy made for them.",
+   "pages": [{"src": "media/history/texas-house-resolution-48-2003-1600.jpg", "width": 1245, "height": 1600}],
+   "people": ["sylvan", "betty-brown"],
+   "lines": [
+    {"box": [0.02, 0.12, 0.94, 0.095], "title": "Fifty years", "text": "Sylvan and Betty marked their anniversary on 18 June 2003.", "person": "sylvan"},
+    {"box": [0.02, 0.22, 0.94, 0.16], "title": "The wedding", "text": "Sylvan married Betty Seward Brown at Holy Family Catholic Church in Wharton. The resolution counts two children and five grandchildren.", "person": "betty-brown"},
+    {"box": [0.02, 0.55, 0.94, 0.125], "title": "The House congratulates them", "text": "\"Warmest best wishes for continued happiness.\""}
+   ],
+   "credit": "Texas House of Representatives, 78th Legislature, 1st Called Session, H.R. No. 48, Texas Legislature Online",
+   "license": "Public domain (state legislative record)",
+   "url": "https://capitol.texas.gov/tlodocs/781/billtext/html/HR00048F.htm",
+   "sources": ["S402"],
+   "story": "betty-sylvan-wharton"
+  },
+  {
+   "id": "house-journal-2003",
+   "title": "The day the House voted",
+   "date": "2003-07-18",
+   "place": "Austin, Texas",
+   "intro": "Page 577 of the Texas House Journal for Friday, 18 July 2003. Sylvan and Betty are eighth in the list.",
+   "pages": [{"src": "media/history/texas-house-journal-2003-07-18-p577-1600.jpg", "width": 1129, "height": 1600}],
+   "people": ["sylvan", "betty-brown"],
+   "lines": [
+    {"box": [0.11, 0.377, 0.78, 0.044], "title": "HR 48, by Hegar", "text": "\"Honoring Sylvan and Betty Miori on their 50th wedding anniversary.\"", "person": "sylvan"},
+    {"box": [0.16, 0.895, 0.47, 0.024], "title": "The last line", "text": "\"The resolutions were adopted without objection.\""}
+   ],
+   "credit": "Journal of the House of Representatives of Texas, 78th Legislature, 1st Called Session, 7th Day",
+   "license": "Public domain (state legislative record)",
+   "url": "https://journals.house.texas.gov/hjrnl/781/pdf/day07c1final.pdf#page=13",
+   "sources": ["S403"],
+   "story": "betty-sylvan-wharton"
+  }
+ ]
+}

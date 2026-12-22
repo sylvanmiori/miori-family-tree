@@ -96,7 +96,7 @@ let S=null; /* live view state */
 const nameOf=p=>p.name.replace(/"([^"]+)"/g,"“$1”");
 const colorOf=p=>BRCOL[p.branch]||(D.kids.includes(p)||p===D.father||p===D.mother?BRCOL.center:BRCOL.other);
 const initials=p=>(p.name.replace(/\([^)]*\)|"[^"]*"/g," ").trim().split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)&&!/^(Jr|Sr|II|III)\.?$/.test(w)).map(w=>w[0]).filter((c,i,a)=>i===0||i===a.length-1).join("")||"?").toUpperCase();
-function cardHTML(p){ const th=portraitOf(p), face=!th&&faceOf(p); const rel=toKids(p), yrs=life(p);
+function cardHTML(p){ const th=portraitOf(p), face=!th&&faceOf(p); const rel=toKids(p), yrs=p.living?"Living":life(p);
   const ini=hide=>`<span class="ft-ini" aria-hidden="true"${hide?" hidden":""}>${esc(initials(p))}</span>`;
   return `${th?`<img class="ft-th" ${thumbAttrs(th)} alt="" loading="lazy" decoding="async">`:face?`<img class="ft-th" src="${esc(face)}" alt="" loading="lazy" decoding="async" onerror="this.nextElementSibling.hidden=false;this.remove()">${ini(true)}`:ini(false)}<span class="ft-txt"><span class="ft-name">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
 function makeCard(p){ const b=document.createElement("button"); b.type="button"; b.className="ft-card"+(p.confidence==="probable"||p.confidence==="unproven"?" unc":""); b.dataset.id=p.id; b.style.setProperty("--bc",colorOf(p)); b.innerHTML=cardHTML(p); b.title=[p.name,life(p),toKids(p)].filter(Boolean).join(" · "); return b; }
@@ -135,16 +135,17 @@ function draw(focus,animate){
   clearTimeout(S.lineT); if(animate){ S.svg.classList.add("fading"); S.lineT=setTimeout(setLines,DUR-60); } else setLines();
   /* the open-page link travels with the focus card */
   const fi=F.items.find(i=>i.p===focus); S.open.href=`#/person/${encodeURIComponent(focus.id)}`; S.open.style.transform=`translate(${fi.px}px,${fi.py+H+5}px)`; S.open.innerHTML=`<span>Read ${esc(focus.nickname||focus.given||focus.name.split(" ")[0])}'s story →</span>`;
+  S.zoom.translateExtent([[-600,-450],[bw+600,bh+450]]); /* so the family can never be scrolled out of sight */
   S.box={w:bw,h:bh}; S.focusPt={x:fi.px+W/2,y:fi.py+H/2}; S.focus=focus;
   const cap=$("#ftCap"); if(cap) cap.textContent=`${F.items.length} relatives shown`;
-  setTitle(`${focus.name} · Family Tree`);
+  setTitle(focus.name);
 }
 
 /* ---------- camera ---------- */
 const small=()=>S.view.clientWidth<640;
 function centerOn(pt,k,ms){ const vw=S.view.clientWidth, vh=S.view.clientHeight; const ty=S.box.h*k<=vh*0.94?(vh-S.box.h*k)/2:vh*(small()?0.42:0.45)-pt.y*k; const t=d3.zoomIdentity.translate(vw/2-pt.x*k,ty).scale(k);
   const sel=d3.select(S.view); if(ms) sel.transition().duration(ms).ease(d3.easeCubicInOut).call(S.zoom.transform,t); else sel.call(S.zoom.transform,t); }
-function fitK(){ const vw=S.view.clientWidth, vh=S.view.clientHeight; return Math.min(1.1,Math.max(0.12,Math.min(vw/S.box.w,vh/S.box.h)*0.96)); }
+function fitK(){ const vw=S.view.clientWidth, vh=S.view.clientHeight; return Math.min(1.1,Math.max(0.12,Math.min(vw/S.box.w,(vh-(small()?230:170))/S.box.h)*0.96)); }
 function fit(ms){ const k=fitK(); const vw=S.view.clientWidth, vh=S.view.clientHeight; const t=d3.zoomIdentity.translate((vw-S.box.w*k)/2,(vh-S.box.h*k)/2).scale(k); const sel=d3.select(S.view); (ms?sel.transition().duration(ms).ease(d3.easeCubicInOut):sel).call(S.zoom.transform,t); }
 function startK(){ const fk=fitK(); if(small()) return Math.max(fk,0.72); return fk>=0.68?fk:0.8; }
 
@@ -156,14 +157,18 @@ function defaultFocus(){ return D.kids[0]||D.father||D.people[0]; }
 
 V.family=(id)=>{ setTitle("Family Tree"); if(!D.people.length) return `<h1>Family Tree</h1>${emptyState()}`;
   const names=D.people.map(p=>`<option value="${esc(p.name)}">${esc(life(p)||"")}</option>`).join("");
-  return `<header class="page-header"><span class="eyebrow">Family Tree</span><h1>Steven and Emmalie's Family</h1><p class="lede">Aunts, uncles and cousins, all in one place. Tap anyone to bring them to the middle, and tap the person in the middle to read their story.</p></header>
-  <nav class="tree-tabs" aria-label="Tree views"><a href="#/tree">Fan Chart</a><a href="#/family" class="on" aria-current="page">Family Tree</a></nav>
-  <div class="ft-bar">
+  return `<h1 class="sr-only">Steven and Emmalie's family, with aunts, uncles and cousins</h1>
+  <div class="ft-view" id="ftView" aria-label="Family tree"><div class="ft-stage" id="ftStage"><svg class="ft-lines" aria-hidden="true"><path class="l"/><path class="hl"/></svg><a class="ft-open" id="ftOpen" href="#/people"></a></div></div>
+  <div class="pill canvas-left"><a href="#/tree">Fan</a><a href="#/family" class="on" aria-current="page">Cousins</a><button type="button" id="ftKey" aria-expanded="false" aria-controls="ftKeyBox">Options</button></div>
+  <div class="popover key-box" id="ftKeyBox" hidden>
+    <p class="key-title">Show</p>
     <div class="seg ft-gen" role="group" aria-label="Generations shown above">${UPS.map(([n,l])=>`<button type="button" data-up="${n}" class="${n===up?"on":""}" aria-pressed="${n===up}">${l}</button>`).join("")}</div>
-    <input class="ft-find" id="ftFind" type="search" list="ftNames" placeholder="Find a relative" aria-label="Find a relative and put them in the middle" autocomplete="off"><datalist id="ftNames">${names}</datalist>
+    <input class="ft-find" id="ftFind" type="search" list="ftNames" placeholder="Put someone in the middle" aria-label="Find a relative and put them in the middle" autocomplete="off"><datalist id="ftNames">${names}</datalist>
+    ${["miori","swindler","patterson","thomas"].map(b=>`<p class="key-row"><i style="background:${BRCOL[b]}"></i>${BR[b]}</p>`).join("")}
+    <p>Tap anyone to put them in the middle. Tap the person in the middle to read their story. Green lines run straight up and down the family. A dashed card means we are less sure. A small tab means there are more relatives that way.</p>
+    <p id="ftCap" aria-live="polite"></p>
   </div>
-  <div class="ft-view" id="ftView" aria-label="Family tree"><div class="seg ft-ctrl" role="group" aria-label="View"><button type="button" id="ftHome" title="Back to Steven and Emmalie's children">Our Family</button><button type="button" id="ftFit" title="Show the whole tree">Fit</button><button type="button" id="ftOut" aria-label="Zoom out">−</button><button type="button" id="ftIn" aria-label="Zoom in">+</button></div><div class="ft-stage" id="ftStage"><svg class="ft-lines" aria-hidden="true"><path class="l"/><path class="hl"/></svg><a class="ft-open" id="ftOpen" href="#/people"></a></div><div class="ft-cap" id="ftCap" aria-live="polite"></div><div class="ft-hint">Drag or scroll to move · pinch to zoom</div></div>
-  <div class="legend ft-legend">${["miori","swindler","patterson","thomas"].map(b=>`<span class="chip"><i class="dot-${b}"></i>${BR[b]} line</span>`).join("")}<span class="chip"><i class="ft-key-gold"></i>Gold lines: straight up and down the family</span><span class="chip"><i class="ft-key-dash"></i>Dashed edge: probable or unproven</span><span class="chip"><i class="ft-key-more"></i>Small tab: more relatives that way</span></div>`; };
+  <div class="pill canvas-right"><button type="button" id="ftOut" aria-label="Zoom out">−</button><button type="button" id="ftIn" aria-label="Zoom in">+</button><button type="button" id="ftFit" title="Show the whole tree">Fit</button><button type="button" id="ftHome" title="Back to Steven and Emmalie's children">Home</button></div>`; };
 
 V.familyAfter=(id)=>{ const view=$("#ftView"); if(!view) return;
   const stage=$("#ftStage"), svg=stage.querySelector("svg");
@@ -176,6 +181,8 @@ V.familyAfter=(id)=>{ const view=$("#ftView"); if(!view) return;
   $$("[data-up]").forEach(b=>b.onclick=()=>{ up=+b.dataset.up; store.set("ftUp",up); $$("[data-up]").forEach(x=>{ const on=+x.dataset.up===up; x.classList.toggle("on",on); x.setAttribute("aria-pressed",on); }); const k=S.k; draw(S.focus,true); centerOn(S.focusPt,k,DUR); });
   $("#ftHome").onclick=()=>{ const p=defaultFocus(); if(p===S.focus) centerOn(S.focusPt,startK(),DUR); else focusOn(p,true); };
   $("#ftFit").onclick=()=>fit(450);
+  $("#ftKey").onclick=()=>{ const b=$("#ftKeyBox"); b.hidden=!b.hidden; $("#ftKey").setAttribute("aria-expanded",!b.hidden); };
+  view.addEventListener("pointerdown",()=>{ $("#ftKeyBox").hidden=true; $("#ftKey").setAttribute("aria-expanded","false"); });
   $("#ftIn").onclick=()=>d3.select(view).transition().duration(250).call(zoom.scaleBy,1.3);
   $("#ftOut").onclick=()=>d3.select(view).transition().duration(250).call(zoom.scaleBy,1/1.3);
   const find=$("#ftFind"); const go=()=>{ const v=find.value.trim().toLowerCase(); if(!v) return; const p=D.people.find(x=>x.name.toLowerCase()===v)||D.people.find(x=>x.name.toLowerCase().includes(v)); if(p){ focusOn(p,true); find.value=""; find.blur(); } };

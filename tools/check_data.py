@@ -63,6 +63,18 @@ for pid, items in site.get("biographyIllustrations", {}).items():
         elif item:
             errs.append(f"invalid illustration for {pid}")
         scan(pid, json.dumps(item, ensure_ascii=False))
+for r in json.load(open("data/records.json"))["records"]:
+    rid = r["id"]
+    need("record people", rid, r["people"] + [l["person"] for l in r["lines"] if l.get("person")], by)
+    need("record sources", rid, r["sources"], src)
+    for pg in r["pages"]:
+        with Image.open(pg["src"]) as im:
+            if im.size != (pg["width"], pg["height"]): errs.append(f"record {rid}: {pg['src']} size {im.size} != data")
+        if pg.get("thumb") and not os.path.isfile(pg["thumb"]): errs.append(f"record {rid}: missing {pg['thumb']}")
+    for l in r["lines"]:
+        x, y, w, h = l["box"]
+        if min(x, y) < 0 or min(w, h) <= 0 or x + w > 1.001 or y + h > 1.001: errs.append(f"record {rid}: box outside the page: {l['title']}")
+    scan(f"record {rid}", json.dumps(r, ensure_ascii=False))
 seen = set()
 for card in site.get("discoveries", []):
     sid = card["story"]

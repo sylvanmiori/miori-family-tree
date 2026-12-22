@@ -31,9 +31,10 @@ Everything in `bio`, `notes`, photo `caption` and `dateNote`, story text, timeli
 
 ## Design
 
-- Dark only. `color-scheme: dark`, no light theme, no `prefers-color-scheme` switch. Palette is in `:root` of `assets/css/site.css` (warm near-black `--bg #0e0d0b`, ink `--text #f2ece1`, gold accents `--gold #d4af72`).
-- Family line colors: Miori `#6eb39b`, Swindler `#d8955b`, Patterson `#7ba3cc`, Thomas `#b392c8`. Confidence colors: confirmed `#7ec495`, probable `#d9b468`, unproven `#cf867c`. Reuse the CSS variables; do not invent new colors for these meanings.
-- Fonts: Cormorant Garamond (display), Source Serif 4 (body), Inter (UI labels).
+- Light only (Steven's decision, December 2026). `color-scheme: light`, no dark theme and no switch. The one dark place is the photo viewer. The palette is in `:root` of `assets/css/site.css` (paper `--bg #f7f5ef`, cards `--card #fffefb`, ink `--text #26241f`, green accent `--accent #48604f`).
+- Family line colors: Miori `#46795f`, Swindler `#a65f27`, Patterson `#41709c`, Thomas `#85599a`, each with a pale `-soft` version for fan wedges, cards and initials. Confidence colors: confirmed `#34704b`, probable `#86600f`, unproven `#a4453a`. Reuse the CSS variables; do not invent new colors for these meanings.
+- Fonts: Source Serif 4 (headings and reading text) and Inter (buttons and small labels). No all-capitals labels, no widely spaced letters, nothing smaller than 13 px outside the fan chart.
+- Layout: `assets/css/site.css` holds the page content styles. `assets/css/shell.css` loads after it and holds the floating header, the bottom bar on phones, the full-screen tree and map, the side panel, the photo and record walls and the photo viewer. The tree, map and single records fill the window; details open in the side panel (a sheet from the bottom on phones).
 - Mobile first. Everything must work at 390 px wide and at 1440 px wide, with no horizontal scroll, no overlapping text and no clipped labels. The fan chart measures every label to fit its wedge, so test it after any name change.
 - Keep the existing accessibility basics: skip link, labelled buttons, keyboard-operable lightbox (arrows, Escape), alt text from captions.
 - Match the local code style (vanilla JS in one IIFE, strict mode, CSS custom properties). Add scoped changes. Do not introduce a framework, a bundler or a package manager.

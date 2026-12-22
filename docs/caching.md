@@ -13,7 +13,7 @@ GitHub Pages serves everything with `Cache-Control: max-age=600`. To make deploy
 
 ## Update note (assets/js/app.js `updateCheck`)
 - On load, on `visibilitychange` to visible, and on `focus` (at most once every 5 minutes) it fetches `version.json` with `cache: "no-store"`.
-- If `build` differs from the page's `site-build` meta, a small dismissible "Updated, tap to refresh" note appears (bottom center, dark style). Tapping calls `location.reload()` once; nothing reloads automatically, it is shown at most once per page load, and there is no service worker.
+- If `build` differs from the page's `site-build` meta, a small dismissible "Updated, tap to refresh" note appears (bottom center). Tapping calls `location.reload()` once; nothing reloads automatically, it is shown at most once per page load, and there is no service worker.
 
 Manual deploys: run `python3 tools/sanitize.py && python3 tools/stamp.py` before committing.
 
