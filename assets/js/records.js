@@ -11,7 +11,7 @@ function history_(){ const seen=new Map(), own=new Set(D.records.flatMap(r=>r.pa
   D.stories.forEach(s=>(s.images||[]).forEach(add)); D.people.forEach(p=>(p.photos||[]).filter(isContext).forEach(add)); return [...seen.values()]; }
 
 V.records=id=>{
-  if(id){ const r=D.records.find(x=>x.id===decodeURIComponent(id)); if(r) return `<h1 class="sr-only">${esc(r.title)}</h1><div class="doc-stage" id="doc" aria-label="${esc(r.title)}. Drag to move, scroll or pinch to zoom."><div class="doc-sheet"></div></div><div class="pill canvas-left"><a href="#/records">← All records</a></div><div class="pill canvas-right doc-zoom"><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit</button></div>`; }
+  if(id){ const r=D.records.find(x=>x.id===decodeURIComponent(id)); if(r) return `<h1 class="sr-only">${esc(r.title)}</h1><div class="doc-stage" id="doc" aria-label="${esc(r.title)}. Drag to move, scroll or pinch to zoom."><div class="doc-sheet"></div></div><div class="pill canvas-left"><a href="#/records">← All records</a><button type="button" class="doc-more">Details</button></div><div class="pill canvas-right doc-zoom"><button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="fit">Fit</button></div>`; }
   setTitle("Records"); const h=history_();
   return `<header class="page-header"><h1>Records</h1><p class="lede">Ship lists, census pages and other papers with our family's names on them. Open one, then tap a name to find it on the page.</p></header>
   ${D.records.length?`<div class="doc-wall">${D.records.map(r=>`<a class="doc-card" href="#/records/${encodeURIComponent(r.id)}"><span class="doc-thumb${r.pages.length>1?" stacked":""}">${r.pages.map(p=>`<img src="${esc(p.thumb||p.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${p.width}/${p.height}">`).join("")}</span><span class="doc-name">${esc(r.title)}</span><small>${esc([fdate(r.date),r.place].filter(Boolean).join(" · "))}</small></a>`).join("")}</div>`:emptyState()}
@@ -25,21 +25,23 @@ V.recordsAfter=id=>{
   box.style.width=S.w+"px"; box.style.height=S.h+"px";
   box.innerHTML=S.pages.map(p=>`<img src="${esc(p.src)}" alt="" draggable="false" style="left:${p.x}px;width:${p.w}px;height:${p.h}px">`).join("")+'<i class="doc-mark" hidden></i>';
   const people=(r.people||[]).map(i=>D.byId.get(i)).filter(Boolean), story=D.stories.find(s=>s.id===r.story);
-  Panel.open(`<h1>${esc(r.title)}</h1><p class="sub">${esc([fdate(r.date),r.place].filter(Boolean).join(" · "))}</p><p class="panel-note">${esc(r.intro)}</p>
+  const show=()=>Panel.open(`<h1>${esc(r.title)}</h1><p class="sub">${esc([fdate(r.date),r.place].filter(Boolean).join(" · "))}</p><p class="panel-note">${esc(r.intro)}</p>
     ${r.lines.length?`<h2>What it says</h2><div class="doc-lines">${r.lines.map((l,i)=>{ const p=D.byId.get(l.person); return `<button type="button" class="kin" data-line="${i}">${p?avatarHTML(p,"",l.title.replace(/,.*$/,"")):`<span class="avatar plain" aria-hidden="true">${i+1}</span>`}<span>${esc(l.title)}<small>${esc(l.text)}</small></span></button>`; }).join("")}</div>`:""}
     ${people.length?`<h2>People here</h2><p>${people.map(p=>plink(p)).join(", ")}</p>`:""}
     ${story?`<h2>Story</h2><a class="panel-story" href="#/stories/${encodeURIComponent(story.id)}">${esc(story.title)}</a>`:""}${r.link?`<a class="btn ghost panel-full" href="${esc(r.link.href)}">${esc(r.link.label)}</a>`:""}
-    <p class="panel-credit">${esc(r.credit)}. ${esc(r.license)}. ${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">See the original</a> `:""}${srcLinks("("+r.sources.join(", ")+")")}</p>`,{label:r.title});
+    <p class="panel-credit">${esc(r.credit)}. ${esc(r.license)}. ${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">See the original</a> `:""}${srcLinks("("+r.sources.join(", ")+")")}</p>`,{label:r.title}); show(); $(".doc-more").onclick=()=>{ show(); bindLines(); };
   /* room not covered by the panel and the pills */
   const free=()=>{ const w=doc.clientWidth, h=doc.clientHeight, open=Panel.isOpen(); return w<760?{x:10,y:76,w:w-20,h:(open?h*.42:h-150)-76}:{x:30,y:94,w:w-60-(open?476:0),h:h-94-90}; };
   const zoom=d3.zoom().scaleExtent([.02,8]).on("zoom",e=>{ const t=e.transform; box.style.transform=`translate(${t.x}px,${t.y}px) scale(${t.k})`; }), sel=d3.select(doc).call(zoom).on("dblclick.zoom",null);
   zoom.extent(()=>[[0,0],[doc.clientWidth,doc.clientHeight]]).translateExtent([[-S.w*.6,-S.h*2-300],[S.w*1.6,S.h*3+300]]);
   const to=(b,ms,max=3)=>{ const f=free(), k=Math.min(max,f.w/b[2],f.h/b[3]), t=d3.zoomIdentity.translate(f.x+f.w/2-(b[0]+b[2]/2)*k,f.y+f.h/2-(b[1]+b[3]/2)*k).scale(k); (ms&&!document.hidden&&!matchMedia("(prefers-reduced-motion:reduce)").matches?sel.transition().duration(ms).ease(d3.easeCubicInOut):sel).call(zoom.transform,t); };
-  const all=ms=>to([0,0,S.w,S.h],ms), mark=$(".doc-mark"); all(0);
+  const all=ms=>to([0,0,S.w,S.h],ms), mark=$(".doc-mark");
+  /* a long strip of a census opens on its left end, where the names are, instead of as a thin ribbon */
+  if(S.w>S.h*4&&S.h>100) to([0,0,S.h*3,S.h],0); else all(0);
   const line=i=>{ const l=r.lines[i], b=[l.box[0]*S.w,l.box[1]*S.h,l.box[2]*S.w,l.box[3]*S.h]; mark.hidden=false; Object.assign(mark.style,{left:b[0]+"px",top:b[1]+"px",width:b[2]+"px",height:b[3]+"px"}); $$("[data-line]").forEach((x,j)=>x.classList.toggle("on",j===i));
     /* a census row is far wider than the screen: come in close on the names at its left end */
-    const f=free(), wide=b[2]>b[3]*18; const v=wide?[b[0],b[1]-b[3]*1.5,Math.min(b[2],b[3]*(f.w<500?9:15)),b[3]*4]:[b[0]-b[2]*.12,b[1]-b[3]*.6,b[2]*1.24,b[3]*2.2]; to(v,900); };
-  $$("#panel [data-line]").forEach((b,i)=>b.onclick=()=>line(i));
+    const f=free(), wide=l.box[2]===1&&b[2]>b[3]*18; const v=wide?[b[0],b[1]-b[3]*1.5,Math.min(b[2],b[3]*(f.w<500?9:15)),b[3]*4]:[b[0]-b[2]*.12,b[1]-b[3]*.6,b[2]*1.24,b[3]*2.2]; to(v,900); };
+  const bindLines=()=>$$("#panel [data-line]").forEach((b,i)=>b.onclick=()=>line(i)); bindLines();
   $$(".doc-zoom [data-z]").forEach(b=>b.onclick=()=>{ if(b.dataset.z==="fit"){ mark.hidden=true; $$("[data-line]").forEach(x=>x.classList.remove("on")); all(500); } else sel.transition().duration(250).call(zoom.scaleBy,b.dataset.z==="in"?1.5:1/1.5); });
 };
 })();

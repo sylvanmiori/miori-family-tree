@@ -78,12 +78,14 @@ function storyLeadHTML(s){
   const maxSt=ph.width?` style="max-width:min(calc(100% - 1.3rem),${ph.width}px)"`:"";
   return `<a class="story-lead-plate" href="#/stories/${encodeURIComponent(s.id)}" aria-label="Read story: ${esc(s.title)}"><img src="${esc(ph.src)}" alt="${esc(ph.caption||s.title)}" loading="lazy" decoding="async"${dim}${maxSt}></a>`;
 }
-function storyGalleryHTML(s){ if(!s.images||!s.images.length) return "";
-  const multi=s.images.length>=2;
-  return `<div class="story-gallery-head"><h2>Photos</h2></div>
-  <section class="story-gallery ${multi?"multi-plate":""}" data-gallery="story" aria-label="Historical photographs">${s.images.map((ph,i)=>{ const alt=ph.caption||"Historical photograph"; const ar=(ph.width&&ph.height)?`aspect-ratio:${ph.width}/${ph.height};`:"";
-    return `<figure class="story-fig"><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
-    <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption></figure>`; }).join("")}</section>`; }
+function storyFigHTML(ph,i,cls=""){ const alt=ph.caption||"Historical photograph"; const ar=(ph.width&&ph.height)?`aspect-ratio:${ph.width}/${ph.height};`:"";
+    return `<figure class="story-fig${cls}"><button type="button" class="photo-open" data-photo-index="${i}" aria-label="Open photograph: ${esc(alt)}" style="${ph.width?`max-width:${ph.width}px;`:""}"><img src="${esc(ph.src)}" alt="${esc(alt)}" loading="lazy" decoding="async"${ph.width&&ph.height?` width="${ph.width}" height="${ph.height}"`:""} style="${ar}"></button>
+    <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption></figure>`; }
+/* the first picture opens the story; the rest follow the text */
+const storyLead=s=>s.id!=="sylvan-vampire"&&s.images&&s.images[0]&&(s.images[0].width||0)/(s.images[0].height||1)<4;
+function storyGalleryHTML(s){ const from=storyLead(s)?1:0; const rest=(s.images||[]).slice(from); if(!rest.length) return "";
+  return `<div class="story-gallery-head"><h2>${from?"More photos":"Photos"}</h2></div>
+  <section class="story-gallery ${rest.length>1?"multi-plate":""}" data-gallery="story" aria-label="Photographs">${rest.map((ph,i)=>storyFigHTML(ph,i+from)).join("")}</section>`; }
 function normPerson(p,i){
   const given=text(first(p,["given","given_name","givenName","first","first_name","firstName"]));
   const sur=text(first(p,["surname","last","last_name","lastName","family_name"]));
@@ -177,7 +179,7 @@ function genFromKids(p){ const n=D.slotOf.get(p.id); return n?Math.floor(Math.lo
 function normEvent(e,i){
   const date=text(first(e,["date","when","year"])); const year=parseYear(date)||parseYear(e.year)||parseYear(e.start);
   return {id:e.id||"e"+i,year,date:date||(year?String(year):""),md:parseMD(date),title:text(first(e,["title","event","label","name","headline"])),desc:first(e,["description","detail","text","details","summary","body"]),
-    place:text(first(e,["place","location","where"])),kind:String(first(e,["type","category","kind"])||"event").toLowerCase(),confidence:normConf(text(first(e,["confidence","status"]))),
+    place:text(first(e,["place","location","where"])),kind:String(first(e,["type","category","kind"])||(/ marries |\bget married$/.test(text(e.title))?"marriage":"event")).toLowerCase(),confidence:normConf(text(first(e,["confidence","status"]))),
     people:refIds(first(e,["people","person_ids","persons","person","who"])).map(resolve).filter(Boolean),branch:normBranch(first(e,["branch","side","line"])),
     sources:asArr(first(e,["sources","source","source_ids"])),raw:e};
 }
@@ -377,7 +379,7 @@ function dykList(){ const out=D.facts.map(f=>f.p?{t:f.t,p:f.p,l:f.l}:{t:f.t});
   for(const p of D.people) for(const f of p.funFacts) out.push({t:f,p});
   for(const s of D.stories) if(s.funFact) out.push({t:s.funFact});
   const yrs=D.people.filter(p=>p.birth.year).sort((a,b)=>a.birth.year-b.birth.year);
-  if(yrs[0]) out.push({t:`The earliest recorded birth year in the archive is ${yrs[0].birth.year}, more than ${new Date().getFullYear()-yrs[0].birth.year} years ago.`,p:yrs[0]});
+  if(yrs[0]) out.push({t:`The earliest recorded birth year on the tree is ${yrs[0].birth.year}, more than ${new Date().getFullYear()-yrs[0].birth.year} years ago.`,p:yrs[0]});
   const pg=placeGroups(); if(pg.length>2) out.push({t:`Family records map to ${pg.length} distinct towns, parishes, and counties, including ${pg.slice(0,3).map(g=>g.name).join(", ")}.`});
   const mg=maxGen(); if(mg>2) out.push({t:`The ancestral fan chart reaches back ${mg} generations. Because each generation doubles in size, generation ${mg} alone holds ${2**mg} ancestral places.`});
   return out; }
@@ -642,7 +644,7 @@ V.home=()=>{
 
   ${stripPh.length?`
   <section class="section"><div class="section-head"><h2>Photos</h2><a class="link-arrow" href="#/album">All ${album.length} photographs →</a></div>
-    <div class="wall">${stripPh.map(ph=>{ const r=(ph.width||4)/(ph.height||3); return `<button type="button" class="photo-open wall-ph" data-album-index="${album.indexOf(ph)}" style="flex:${r.toFixed(3)} 1 ${(r*230).toFixed(0)}px" aria-label="Open photograph: ${esc(ph.alt)}"><img src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`:""}
+    <div class="wall wall-fill">${stripPh.map(ph=>{ const r=(ph.width||4)/(ph.height||3); return `<button type="button" class="photo-open wall-ph" data-album-index="${album.indexOf(ph)}" style="flex:${r.toFixed(3)} 1 ${(r*230).toFixed(0)}px" aria-label="Open photograph: ${esc(ph.alt)}"><img src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`:""}
 
   <section class="section section-rule">
     <div class="home-almanac-grid">
@@ -963,9 +965,9 @@ function biographyHTML(p){
   });
   return `<section class="section biography${illustrated?"":" text-only"}">
     
-    <h2>Life Story</h2>
+    <h2>Life story</h2>
     ${sections.join("")}
-    ${p.moreNotes?`<details class="archival-notes"><summary>Archival &amp; Research Notes</summary><div class="prose">${md(p.moreNotes)}</div></details>`:""}
+    ${p.moreNotes?`<details class="archival-notes"><summary>More notes</summary><div class="prose">${md(p.moreNotes)}</div></details>`:""}
   </section>`;
 }
 
@@ -985,7 +987,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   if(p.birth.date||p.birth.place) facts.push(["Born",[fdate(p.birth.date),p.birth.place].filter(Boolean).join(", ")]);
   if(p.death.date||p.death.place) facts.push(["Died",[fdate(p.death.date),p.death.place].filter(Boolean).join(", ")]);
   if(p.burial.place||p.burial.date) facts.push(["Resting place",[p.burial.place,p.burial.date].filter(Boolean).join(", ")]);
-  if(p.parents.length&&p.parentConf) facts.push(["Parent link certainty",p.parentConf[0].toUpperCase()+p.parentConf.slice(1)]);
+  if(p.parents.length&&p.parentConf) facts.push(["How sure we are of the parents",p.parentConf[0].toUpperCase()+p.parentConf.slice(1)]);
   if(p.line&&D.lines&&D.lines[p.line]) facts.push(["Family line",D.lines[p.line]]);
   if(p.occupation) facts.push(["Occupation",p.occupation]);
   if(p.military) facts.push(["Military service",p.military]);
@@ -1140,7 +1142,7 @@ function truncate(t,n){ t=String(t||""); return t.length>n?t.slice(0,Math.max(0,
 /* ----- timeline ----- */
 const faceDot=p=>{ const th=portraitOf(p), f=!th&&faceOf(p); return th?`<img class="face-dot" ${thumbAttrs(th)} alt="" loading="lazy" decoding="async">`:f?`<img class="face-dot" src="${esc(f)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">`:""; };
 V.timeline=()=>{ setTitle("Timeline"); if(!D.events.length) return `<h1>Timeline</h1>${emptyState()}`;
- return `<header class="page-header"><h1>Family timeline</h1><p class="lede">${D.events.length} moments from ${D.events[0].year} to ${D.events[D.events.length-1].year}.</p></header>
+ return `<header class="page-header"><h1>Family timeline</h1><p class="lede" id="tlSum" aria-live="polite"></p></header>
  <search class="toolbar tl-tools" aria-label="Filter the timeline">
    <div class="chips" id="tlb">${["all","miori","swindler","patterson","thomas"].map(b=>`<button type="button" data-b="${b}" class="${b==="all"?"on":""}" aria-pressed="${b==="all"}">${b==="all"?"Everyone":BR[b]}</button>`).join("")}</div>
    <select id="tlk" aria-label="Kind of moment">${[["all","Every kind"],["event","Big moments"],["birth","Births"],["marriage","Marriages"],["death","Deaths"]].map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select>
@@ -1149,8 +1151,8 @@ V.timeline=()=>{ setTitle("Timeline"); if(!D.events.length) return `<h1>Timeline
  <div class="tl" id="tl"></div>
  <nav class="pill era-pill" id="tlEra" aria-label="Jump to a century" hidden></nav>`; };
 V.timelineAfter=()=>{ if(!$("#tl")) return; let b="all",k="all"; const draw=()=>{ const q=$("#tlq").value.toLowerCase(); let last=null; const out=[], eras=[];
-  for(const e of D.events){ if(b!=="all"&&e.branch!==b) continue; const kind=["birth","death","marriage"].includes(e.kind)?e.kind:"event"; if(k!=="all"&&kind!==k) continue; if(q&&!(e.year+" "+e.title+" "+(e.place||"")+" "+text(e.desc)).toLowerCase().includes(q)) continue;
-    const newYear=e.year!==last; last=e.year; const era=Math.floor(e.year/100)*100; let id=""; if(!eras.includes(era)){ eras.push(era); id=` id="era-${era}"`; }
+  let n=0, y0=null, y1=null; for(const e of D.events){ if(b!=="all"&&e.branch!==b) continue; const kind=["birth","death","marriage"].includes(e.kind)?e.kind:"event"; if(k!=="all"&&kind!==k) continue; if(q&&!(e.year+" "+e.title+" "+(e.place||"")+" "+text(e.desc)).toLowerCase().includes(q)) continue;
+    n++; y0=y0??e.year; y1=e.year; const newYear=e.year!==last; last=e.year; const era=Math.floor(e.year/100)*100; let id=""; if(!eras.includes(era)){ eras.push(era); id=` id="era-${era}"`; }
     const faces=(e.people||[]).slice(0,3).map(faceDot).join("");
     const dated=e.date&&!/^\d{4}$/.test(String(e.date).trim())?fdate(e.date):"";
     const plain=(e.kind==="birth"||e.kind==="death"||e.kind==="marriage")&&!e.desc;
@@ -1165,7 +1167,7 @@ V.timelineAfter=()=>{ if(!$("#tl")) return; let b="all",k="all"; const draw=()=>
       ${faces?`<div class="tl-faces" aria-hidden="true">${faces}</div>`:""}
     </article>`); }
   $("#tl").innerHTML=out.join("")||emptyState("Nothing on the timeline matches that.");
-  const rail=$("#tlEra"); rail.hidden=eras.length<2;
+  const rail=$("#tlEra"); rail.hidden=eras.length<2; $("#tlSum").textContent=n?`${n} ${n===1?"moment":"moments"}${y0===y1?` in ${y0}`:` from ${y0} to ${y1}`}.`:"Nothing matches.";
   rail.innerHTML=eras.map(x=>`<button type="button" data-era="${x}">${x}s</button>`).join("");
   $$("[data-era]",rail).forEach(btn=>btn.onclick=()=>{ const el=document.getElementById("era-"+btn.dataset.era); if(el) window.scrollTo({top:el.getBoundingClientRect().top+scrollY-110,behavior:"smooth"}); }); };
   $$("#tlb button").forEach(x=>x.onclick=()=>{ b=x.dataset.b; $$("#tlb button").forEach(y=>{ y.classList.toggle("on",y===x); y.setAttribute("aria-pressed",y===x); }); draw(); });
@@ -1175,7 +1177,7 @@ V.timelineAfter=()=>{ if(!$("#tl")) return; let b="all",k="all"; const draw=()=>
 /* ----- map ----- */
 V.map=()=>{ setTitle("Map"); return `<h1 class="sr-only">Where we come from</h1><div id="map" role="region" aria-label="Map of family places"></div>
  <div class="pill map-pill" id="mapLegend" role="group" aria-label="Show or hide family lines">${["miori","swindler","patterson","thomas"].map(b=>`<button type="button" class="map-tog" data-layer="${b}" aria-pressed="true" title="Show or hide the ${BR[b]} line"><i class="dot-${b}"></i>${BR[b]}</button>`).join("")}<button type="button" class="map-tog" data-layer="route" aria-pressed="true" title="Show or hide Michele's 1903 route"><i style="background:${BRCOL.center}"></i>1903 route</button></div>
- <div class="pill map-acts"><button type="button" id="mapPlay">Play the moves</button><button type="button" id="mapList">All places</button></div>`; };
+ <p class="map-now" id="mapNow" aria-live="off" hidden></p><div class="pill map-acts"><button type="button" id="mapPlay">Play the moves</button><button type="button" id="mapList">All places</button></div>`; };
 V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState("The map library could not load."); return; } const groups=placeGroups(); const m=L.map("map",{worldCopyJump:true,zoomControl:false,zoomSnap:0.25,zoomDelta:0.5}).setView([38,-40],3); const narrow=()=>m.getSize().x<640; const fitMin=()=>{ const w=m.getSize().x; if(w>0) m.setMinZoom(Math.max(0,Math.log2(w/256))); }; fitMin(); m.on("resize",fitMin);
   fetch("assets/land-110m.geojson?v=849110c35f").then(r=>r.json()).then(g=>{ m.createPane("land"); m.getPane("land").style.zIndex=150; L.geoJSON(g,{pane:"land",interactive:false,style:{color:"#d8d1c0",weight:.6,fillColor:"#fbfaf6",fillOpacity:1}}).addTo(m); }).catch(()=>{});
   setTimeout(()=>m.invalidateSize(),60); setTimeout(()=>m.invalidateSize(),600); if("ResizeObserver" in window) new ResizeObserver(()=>m.invalidateSize()).observe($("#map"));
@@ -1189,7 +1191,7 @@ V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState
     Panel.open(`<h1>${esc(gp.name)}</h1><p class="sub">${items.length} ${items.length===1?"moment":"moments"} in our records</p>${gp.note?`<p class="panel-note">${esc(gp.note)}</p>`:""}<div class="kin-list">${items.map(kidsRow).join("")}</div>`,{label:gp.name});
     if(fly){ const z=Math.max(m.getZoom(),6), s=m.getSize(), pt=m.project([gp.lat,gp.lng],z); pt.x+=s.x<760?0:230; pt.y+=s.x<760?s.y*.33:0; m.setView(m.unproject(pt,z),z,{animate:true}); } };
   for(const gp of groups){ const b=Object.entries(gp.branches).sort((a,c)=>c[1]-a[1])[0]?.[0]||"other";
-    mk[gp.name]=L.marker([gp.lat,gp.lng],{icon:pinIcon(gp,b),title:gp.name,alt:`${gp.name}, ${gp.items.length}`}).addTo(m).on("click",()=>showPlace(gp,false)); bounds.push([gp.lat,gp.lng]); }
+    mk[gp.name]=L.marker([gp.lat,gp.lng],{icon:pinIcon(gp,b),title:gp.name,alt:`${gp.name}, ${gp.items.length}`}).addTo(m).on("click",()=>{ showPlace(gp,false); if(m.getSize().x<760){ const c=m.latLngToContainerPoint([gp.lat,gp.lng]), s=m.getSize(); m.panBy([c.x-s.x/2,c.y-s.y*.19]); } else { const c=m.latLngToContainerPoint([gp.lat,gp.lng]), edge=m.getSize().x-520; if(c.x>edge) m.panBy([c.x-edge+60,0]); } }); bounds.push([gp.lat,gp.lng]); }
   const lines=[]; for(const p of D.people){ const a=geocode(p.birth.place),b=geocode(p.death.place); if(a&&b&&a.name!==b.name) lines.push({a,b,p}); }
   const layer=L.layerGroup().addTo(m); for(const l of lines) l.pl=L.polyline(curve(l.a,l.b),{color:BRCOL[l.p.branch]||BRCOL.other,weight:1.8,opacity:.55,dashArray:"4 6"}).addTo(layer).bindTooltip(`${l.p.name}: ${l.a.name} to ${l.b.name}`);
   const routeLayer=L.layerGroup().addTo(m);
@@ -1202,13 +1204,13 @@ V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState
   let timer=null;
   const applyLayers=()=>{ for(const [name,k] of Object.entries(mk)){ const gp=gpByName.get(name); const own=Object.entries(gp.branches).filter(([b])=>TOG.includes(b)); const shown=own.length?own.some(([b])=>isOn(b)):(/^(route|ship)$/.test(gp.group||"")?isOn("route"):true);
       if(shown){ const top=own.filter(([b])=>isOn(b)).sort((a,c)=>c[1]-a[1])[0]?.[0]||Object.entries(gp.branches).sort((a,c)=>c[1]-a[1])[0]?.[0]||"other"; k.setIcon(pinIcon(gp,top)); if(!m.hasLayer(k)) k.addTo(m); } else if(m.hasLayer(k)) m.removeLayer(k); }
-    clearInterval(timer); layer.clearLayers(); for(const l of lines) if(brOn(l.p.branch)) l.pl.addTo(layer);
+    clearInterval(timer); $("#mapNow").hidden=true; layer.clearLayers(); for(const l of lines) if(brOn(l.p.branch)) l.pl.addTo(layer);
     if(isOn("route")){ if(!m.hasLayer(routeLayer)) routeLayer.addTo(m); } else m.removeLayer(routeLayer);
     $$("#mapLegend .map-tog").forEach(b=>{ const on=isOn(b.dataset.layer); b.classList.toggle("off",!on); b.setAttribute("aria-pressed",on?"true":"false"); }); };
   $$("#mapLegend .map-tog").forEach(b=>b.onclick=()=>{ vis[b.dataset.layer]=!isOn(b.dataset.layer); try{ localStorage.setItem("mapLayers",JSON.stringify(vis)); }catch(e){} applyLayers(); });
   applyLayers();
-  $("#mapPlay").onclick=()=>{ clearInterval(timer); layer.clearLayers(); const ls=lines.filter(l=>brOn(l.p.branch)).slice().sort((x,y)=>(x.p.birth.year||0)-(y.p.birth.year||0)); let i=0;
-    const step=()=>{ if(i>=ls.length||!document.getElementById("map")) return; const l=ls[i++]; const pts=curve(l.a,l.b); const pl=L.polyline([pts[0]],{color:BRCOL[l.p.branch]||BRCOL.other,weight:2.8,opacity:.92}).addTo(layer).bindTooltip(`${l.p.name}${l.p.birth.year?" ("+l.p.birth.year+")":""}: ${l.a.name} to ${l.b.name}`); let j=1; timer=setInterval(()=>{ if(j>=pts.length){ clearInterval(timer); step(); return;} pl.addLatLng(pts[j++]); },22); }; step(); };
+  $("#mapPlay").onclick=()=>{ Panel.close(); const now=$("#mapNow"); clearInterval(timer); layer.clearLayers(); const ls=lines.filter(l=>brOn(l.p.branch)).slice().sort((x,y)=>(x.p.birth.year||0)-(y.p.birth.year||0)); let i=0;
+    const step=()=>{ if(!document.getElementById("map")) return; if(i>=ls.length){ now.hidden=true; return; } const l=ls[i++]; now.hidden=false; now.innerHTML=`<b>${esc(l.p.name)}</b>${l.p.birth.year&&!l.p.living?`, born ${l.p.birth.year}`:""}<small>${esc(l.a.name)} to ${esc(l.b.name)}</small>`; const pts=curve(l.a,l.b); const pl=L.polyline([pts[0]],{color:BRCOL[l.p.branch]||BRCOL.other,weight:2.8,opacity:.92}).addTo(layer).bindTooltip(`${l.p.name}${l.p.birth.year?" ("+l.p.birth.year+")":""}: ${l.a.name} to ${l.b.name}`); let j=1; timer=setInterval(()=>{ if(j>=pts.length){ clearInterval(timer); step(); return;} pl.addLatLng(pts[j++]); },22); }; step(); };
   $("#mapList").onclick=()=>{ Panel.open(`<h1>All places</h1><p class="sub">${groups.length} places named in our records</p><div class="kin-list">${groups.slice().sort((a,b)=>b.items.length-a.items.length).map(gp=>`<button type="button" class="place-row" data-pl="${esc(gp.name)}"><span class="place-row-name">${esc(gp.name)}</span><span class="place-row-count">${gp.items.length}</span></button>`).join("")}</div>`,{label:"All places"});
     $$("#panel [data-pl]").forEach(b=>b.onclick=()=>{ const gp=gpByName.get(b.dataset.pl), k=mk[gp.name]; if(!m.hasLayer(k)){ for(const br of Object.keys(gp.branches)) if(TOG.includes(br)) vis[br]=true; try{ localStorage.setItem("mapLayers",JSON.stringify(vis)); }catch(e){} applyLayers(); } showPlace(gp,true); }); };
   if(focus){ const gp=gpByName.get(decodeURIComponent(focus)); if(gp) setTimeout(()=>showPlace(gp,true),300); } };
@@ -1235,7 +1237,7 @@ function bindReadingProgress(){
 }
 V.storiesAfter=id=>{
   if(id==="cora-selma") mountSelmaRates();
-  if($(".story-gallery")){ const sid=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const s=D.stories.find(x=>x.id===sid); if(s) bindPhotoLightbox(s.images.map(storyImageItem)); }
+  if($(".story-fig")){ const sid=decodeURIComponent((location.hash.split("/")[2]||"").split("?")[0]||""); const s=D.stories.find(x=>x.id===sid); if(s) bindPhotoLightbox(s.images.map(storyImageItem)); }
   if($("#essayProg")) bindReadingProgress();
   $$("[data-print-page]").forEach(b=>b.onclick=()=>window.print());
   if(!$("#stl")) return;
@@ -1266,17 +1268,18 @@ function storyEssayHTML(s){
     </header>
     ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" style="margin:0 0 1.75rem;border:1px solid var(--line)">`:""}
     ${s.id==="sylvan-vampire"?broadcastReference()+tapsPhotograph():""}
+    ${storyLead(s)?storyFigHTML(s.images[0],0," lead"):""}
     <div class="prose">${md(s.body||s.summary)}</div>
     ${storyGalleryHTML(s)}
     ${s.quote&&s.quote.text?`<blockquote class="quote">"${esc(s.quote.text)}"${s.quote.cite?`<cite>${md(s.quote.cite).replace(/^<p>|<\/p>\s*$/g,"")}</cite>`:""}</blockquote>`:""}
     <div class="essay-actions">
-      ${s.link?`<a class="btn" href="${esc(s.link)}">${/michele/.test(s.link)?"See the 1903 journey":"Explore Further"} →</a>`:""}
-      <button type="button" class="btn ghost" data-print-page>Print Story</button>
+      ${s.link?`<a class="btn" href="${esc(s.link)}">${/michele/.test(s.link)?"See the 1903 journey":"Read more"} →</a>`:""}
+      <button type="button" class="btn ghost" data-print-page>Print this story</button>
     </div>
     <footer class="essay-footer">
       ${s.people.length?`<p><b>Relatives mentioned:</b> ${s.people.map(p=>plink(p)).join(", ")}</p>`:""}
       ${srcl.length?`<p><b>Sources cited:</b> ${srcl.join(", ")}</p>`:""}
-      ${(prevS||nextS)?`<nav class="essay-nav" aria-label="More family stories">${prevS?`<a class="prev" href="#/stories/${encodeURIComponent(prevS.id)}"><small>← Previous Story</small><b>${esc(prevS.title)}</b></a>`:`<span></span>`}${nextS?`<a class="next" href="#/stories/${encodeURIComponent(nextS.id)}"><small>Next Story →</small><b>${esc(nextS.title)}</b></a>`:""}</nav>`:""}
+      ${(prevS||nextS)?`<nav class="essay-nav" aria-label="More family stories">${prevS?`<a class="prev" href="#/stories/${encodeURIComponent(prevS.id)}"><small>← Previous story</small><b>${esc(prevS.title)}</b></a>`:`<span></span>`}${nextS?`<a class="next" href="#/stories/${encodeURIComponent(nextS.id)}"><small>Next story →</small><b>${esc(nextS.title)}</b></a>`:""}</nav>`:""}
     </footer>
   </article>`;
 }
@@ -1309,17 +1312,17 @@ V.relatedAfter=(q)=>{ const params=new URLSearchParams(q||""); const a=$("#ra"),
   b.value=has(params.get("b"))?params.get("b"):(params.get("a")?(D.kids[0]?.id||D.people[1].id):(mich?.id||D.people[1].id));
   if(a.value===b.value) b.value=(D.kids[1]||D.people.find(p=>p.id!==a.value)).id;
   const go=()=>{ const A=D.byId.get(a.value),B=D.byId.get(b.value); const r=relate(A,B);
-   $("#rres").innerHTML=r?`<p class="muted" style="margin-bottom:.1rem">${esc(A.name)} is ${esc(B.given)}'s</p><div class="big">${esc(r.label)}</div><div class="path">${r.path.map((p,i)=>`${i?'<span class="arrow" aria-hidden="true">→</span>':""}${plink(p)}`).join("")}</div>${r.da>0&&r.db>0?`<p class="muted small" style="margin-top:.75rem">Closest shared ancestor: <strong>${esc(r.path[r.da].name)}</strong> (${r.da} generation${r.da>1?"s":""} above ${esc(A.given)}, ${r.db} above ${esc(B.given)}).</p>`:""}`:`<p class="muted">We have not found a link between these two people yet.</p>`; };
+   $("#rres").innerHTML=r?`<p class="muted" style="margin-bottom:.1rem">${esc(A.name)} is ${esc(B.given)}'s</p><div class="big">${esc(r.label)}</div><div class="path">${r.path.map((p,i)=>`${i?'<span class="arrow" aria-hidden="true">→</span>':""}${plink(p)}`).join("")}</div>${r.da>0&&r.db>0?`<p class="muted small" style="margin-top:.75rem">Closest shared ancestor: <strong>${esc(r.path[r.da].name)}</strong> (${r.da} generation${r.da>1?"s":""} above ${esc(A.given)}, ${r.db} above ${esc(B.given)}).</p>`:""}`:(()=>{ const t=[stevenOf(),emmalieOf(),D.kids[0]].find(x=>{ if(!x) return false; const m=ancestorsOf(x); return m.has(A.id)&&m.has(B.id); }); return t?`<p class="muted" style="margin-bottom:.1rem">${esc(A.name)} and ${esc(B.name)}</p><div class="big">both ancestors of ${esc(t.given)}</div><p class="muted">They come from different sides of the family.</p>`:`<p class="muted">We have not found a link between these two people yet.</p>`; })(); };
   a.onchange=b.onchange=go; $("#rswap").onclick=()=>{ const t=a.value; a.value=b.value; b.value=t; go(); }; go(); };
 
 /* ----- play ----- */
 function stampVisit(p){ const s=store.get("passport",{}); for(const k of ["birth","death","burial"]){ const g=geocode(p[k].place); if(g) s[g.name]=true; } store.set("passport",s); }
 V.play=()=>{ setTitle("Quiz and passport"); return `<header class="page-header"><h1>Quiz and passport</h1><p class="lede">Guess who said it, then collect a stamp for every place as you read about people.</p></header>
  <section class="section parlour-box"><h2 style="text-align:center">Who am I?</h2><div class="quiz" id="quiz"></div></section>
- <section class="section parlour-box"><h2>Place Passport</h2><p class="muted">Open relatives' biographies across the archive to collect a postmark for each birthplace and resting place.</p><div class="passport" id="pass"></div></section>`; };
+ <section class="section parlour-box"><h2>Passport</h2><p class="muted">Read about someone to collect a stamp for the places they were born and buried.</p><div class="passport" id="pass"></div></section>`; };
 V.playAfter=()=>{
   const all=placeGroups().map(g=>g.name); const got=store.get("passport",{});
-  $("#pass").innerHTML=all.length?`<p class="score" style="grid-column:1/-1;margin:0 0 .5rem">${all.filter(n=>got[n]).length} of ${all.length} postmarks collected</p>`+all.map(n=>`<div class="stamp ${got[n]?"got":""}"><div><b>${got[n]?"Visited":"Unvisited"}</b>${esc(n)}</div></div>`).join(""):emptyState();
+  $("#pass").innerHTML=all.length?`<p class="score" style="grid-column:1/-1;margin:0 0 .5rem">${all.filter(n=>got[n]).length} of ${all.length} stamps collected</p>`+all.map(n=>`<div class="stamp ${got[n]?"got":""}"><div><b>${got[n]?"Visited":"Not yet"}</b>${esc(n)}</div></div>`).join(""):emptyState();
   let score=store.get("score",0); const pool=D.people.filter(p=>p.birth.year&&!D.kids.includes(p));
   const ask=()=>{ if(pool.length<3){ $("#quiz").innerHTML=emptyState("More biographical details are needed before the quiz can begin."); return; } const p=pool[Math.floor(Math.random()*pool.length)];
     const clues=[p.birth.place?`I was born in ${p.birth.place} in ${p.birth.year}.`:`I was born in ${p.birth.year}.`]; if(p.occupation) clues.push(`My occupation: ${p.occupation}.`); else if(p.death.place&&p.death.place!==p.birth.place) clues.push(`I died in ${p.death.place}.`);
@@ -1332,7 +1335,7 @@ V.playAfter=()=>{
 /* ----- sources ----- */
 V.sources=()=>{ setTitle("Sources"); if(!D.sources.length) return `<h1>Sources</h1>${emptyState()}`;
  return `<header class="page-header"><h1>Sources</h1><p class="lede">${D.sources.length} civil records, parish registers, census sheets, ship manifests, obituaries, and reference trees cited across the archive.</p></header>
-  <search class="toolbar" aria-label="Filter sources"><input type="search" id="sq" placeholder="Filter by source ID, title, or archive..." aria-label="Filter sources" style="width:min(440px,100%)"></search>
+  <search class="toolbar" aria-label="Filter sources"><input type="search" id="sq" placeholder="Search the sources" aria-label="Filter sources" style="width:min(440px,100%)"></search>
   <div id="sl" class="sources-ledger"></div>`; };
 V.sourcesAfter=(id)=>{ if(!$("#sl")) return; const targetId=id?decodeURIComponent(id).toLowerCase():""; const draw=()=>{ const q=$("#sq").value.toLowerCase(); $("#sl").innerHTML=D.sources.filter(s=>!q||[s.id,s.title,s.repo,s.type,text(s.notes)].join(" ").toLowerCase().includes(q)).map(s=>{ const who=D.people.filter(p=>p.sourcesRaw.some(x=>String(typeof x==="object"?x.id:x)===s.id)); const hi=targetId&&s.id.toLowerCase()===targetId?" highlighted":"";
    return `<div class="src${hi}" id="src-${esc(s.id)}"><code>${esc(s.id)}</code><div class="src-body"><div><b>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</b>${s.type?` <span class="chip" style="margin-left:.4rem">${esc(s.type)}</span>`:""}</div><div class="small muted">${esc([s.repo,s.date,s.accessed?"accessed "+s.accessed:""].filter(Boolean).join(" · "))}</div>${s.notes?`<div class="small">${md(s.notes)}</div>`:""}${who.length?`<div class="small muted">Cited for: ${who.map(p=>plink(p)).join(", ")}</div>`:""}</div></div>`; }).join("")||emptyState("No sources match that filter."); };
@@ -1354,7 +1357,7 @@ $("#panel-close").onclick=()=>Panel.close();
 function closeNav(){ $("#more-menu").hidden=true; $("#more").setAttribute("aria-expanded","false"); }
 let _view="";
 function route(){
-  if(!_ready){ $("#main").innerHTML='<div class="loading">Opening the family archive...</div>'; return; }
+  if(!_ready){ $("#main").innerHTML='<div class="loading">Opening the family tree...</div>'; return; }
   if(_progCleanup){ _progCleanup(); _progCleanup=null; }
   const h=location.hash.replace(/^#\/?/,"");
   const [path,query]=h.split("?");
@@ -1387,7 +1390,7 @@ function lbFocusables(){
 }
 function closePhotoLb(){
   const lb=$("#photo-lb"); if(!lb||lb.hidden) return;
-  lb.hidden=true;
+  lb.hidden=true; if(history.state&&history.state.photo) history.back();
   document.body.classList.remove("photo-lb-open");
   const img=$("#photo-lb-img"); if(img){ img.removeAttribute("src"); img.alt=""; }
   const cap=$("#photo-lb-cap"), meta=$("#photo-lb-meta"), who=$("#photo-lb-people"), st=$("#photo-lb-status");
@@ -1418,6 +1421,7 @@ function openPhotoLb(items, index, from){
   const lb=$("#photo-lb"); if(!lb||!items||!items.length) return;
   _lbItems=items; _lbIndex=Math.max(0, Math.min(index||0, items.length-1));
   _lbReturn=from||document.activeElement;
+  if(lb.hidden) history.pushState({photo:1},"",location.href); /* so the Back button closes the photo, not the page */
   lb.hidden=false;
   document.body.classList.add("photo-lb-open");
   renderPhotoLb();
@@ -1483,6 +1487,7 @@ document.addEventListener("keydown",e=>{
   }
   const s=$("#search");
   if(e.key==="Escape"&&!$("#more-menu").hidden){ closeNav(); $("#more").focus(); return; }
+  const pop=$(".key-box:not([hidden])"); if(e.key==="Escape"&&s.hidden&&pop){ const t=$(`[aria-controls="${pop.id}"]`); t.click(); t.focus(); return; }
   if(e.key==="Escape"&&s.hidden&&Panel.isOpen()){ Panel.close(); return; }
   if(e.key==="/"&&s.hidden&&!/input|select|textarea/i.test(document.activeElement.tagName)){ e.preventDefault(); openSearch(); }
   else if(e.key==="Escape"&&!s.hidden) closeSearch();
@@ -1494,7 +1499,7 @@ $("#search").addEventListener("click",e=>{ if(e.target.id==="search"||e.target.c
 $("#searchInput").addEventListener("input",e=>renderSearch(e.target.value));
 $("#more").onclick=()=>{ const on=$("#more-menu").hidden; $("#more-menu").hidden=!on; $("#more").setAttribute("aria-expanded",on); };
 document.addEventListener("click",e=>{ if(!e.target.closest("#nav")) closeNav(); });
-window.addEventListener("hashchange",route);
+window.addEventListener("hashchange",route); window.addEventListener("popstate",()=>{ if(!(history.state&&history.state.photo)) closePhotoLb(); });
 /* ----- update check: version.json vs the build stamped into index.html (tools/stamp.py) ----- */
 (function updateCheck(){
   const meta=document.querySelector('meta[name="site-build"]'); const mine=meta&&meta.content; if(!mine) return;
@@ -1510,5 +1515,5 @@ window.addEventListener("hashchange",route);
 $$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
 /* shared with assets/js/family.js, which adds the #/family view */
 window.MFT={Panel,avatarHTML,md,srcLinks,fdate,badge,plink,orderedPhotos,personPhotoItems,isContext,storyImageItem,openPhotoLb,bindPhotoLightbox,D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
-load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family archive."); });
+load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family tree."); });
 })();

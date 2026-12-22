@@ -48,7 +48,7 @@ V.treeAfter=id=>{
   F={stage,W,cells,bySlot,T:{x:0,y:0,k:1},base:1,sel:null,moved:false};
   for(const c of cells){ const {a0,a1,r0,r1}=c, big=a1-a0>Math.PI?1:0;
     c.el=el("path",{d:`M${pt(r0,a0)}A${r0} ${r0} 0 ${big} 1 ${pt(r0,a1)}L${pt(r1,a1)}A${r1} ${r1} 0 ${big} 0 ${pt(r1,a0)}Z`,fill:fillOf(c),class:"cell"+(c.p.confidence==="unproven"?" un":""),tabindex:c.g<4?0:-1,role:"button","aria-label":[c.p.name,toKids(c.p),years(c.p)].filter(Boolean).join(", ")}); c.el._c=c; }
-  center(el);
+  center(el); F.ring=el("path",{class:"ring","aria-hidden":"true"});
   labels(el); if(document.fonts&&document.fonts.load) document.fonts.load('400 20px "Source Serif 4"').then(()=>{ if(F&&F.W===W&&document.contains(W)){ labels(el); draw(); if(F.sel) mark(F.sel); } });
   const xs=[0], ys=[90]; cells.forEach(c=>[c.a0,(c.a0+c.a1)/2,c.a1].forEach(a=>{ xs.push(c.r1*Math.cos(a)); ys.push(c.r1*Math.sin(a)); })); F.box=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
   bind(); F.T=start(); draw();
@@ -60,12 +60,13 @@ V.treeUpdate=id=>{ if(!F||!document.contains(F.stage)) return false; if(id){ if(
 /* every name is measured, then turned and sized to fit its own cell */
 const cv=document.createElement("canvas").getContext("2d");
 function labels(el){
-  F.W.querySelectorAll(".lab").forEach(e=>e.remove()); cv.font='400 100px "Source Serif 4", Georgia, serif'; const w=t=>cv.measureText(t).width/100;
+  F.W.querySelectorAll(".lab").forEach(e=>e.remove()); cv.font='400 16px "Source Serif 4", Georgia, serif'; const w=t=>cv.measureText(t).width/16; /* near the drawn size: the font is wider when small */
   for(const c of F.cells){ const am=(c.a0+c.a1)/2, rm=(c.r0+c.r1)/2, arc=(c.a1-c.a0)*rm, dep=c.r1-c.r0, tan=arc>dep*1.25;
-    const along=(tan?2*rm*Math.sin(Math.min(Math.PI/2,(c.a1-c.a0)/2))*.8:dep)*.86, across=(tan?dep*.62:arc)*.8;
+    const along=(tan?2*rm*Math.sin(Math.min(Math.PI/2,(c.a1-c.a0)/2))*.8:dep)*.83, across=(tan?dep*.62:arc)*.8;
     const nm=shortName(c.p.name), ws=nm.split(" "), y=years(c.p); let lines=[nm];
-    if(across/along>.42&&ws.length>1){ let b=1,bw=1/0; for(let i=1;i<ws.length;i++){ const q=Math.max(w(ws.slice(0,i).join(" ")),w(ws.slice(i).join(" "))); if(q<bw){ bw=q; b=i; } } lines=[ws.slice(0,b).join(" "),ws.slice(b).join(" ")]; }
-    const yrs=y&&across>15, h=lines.length*1.12+(yrs?.95:0), fs=Math.min({1:21,2:21,3:19}[c.g]||15.5,along/Math.max(...lines.map(w)),across/h); c.lab=null; c.fs=0; if(fs<1.2) continue;
+    const size=l=>{ const t=y&&across>15; return Math.min({1:21,2:21,3:19}[c.g]||15.5,along/Math.max(...l.map(w)),across/(l.length*1.12+(t?.95:0))); };
+    if(ws.length>1){ let b=1,bw=1/0; for(let i=1;i<ws.length;i++){ const q=Math.max(w(ws.slice(0,i).join(" ")),w(ws.slice(i).join(" "))); if(q<bw){ bw=q; b=i; } } const two=[ws.slice(0,b).join(" "),ws.slice(b).join(" ")]; if(across/along>.42||size(two)>size(lines)*1.15) lines=two; }
+    const yrs=y&&across>15, h=lines.length*1.12+(yrs?.95:0), fs=size(lines); c.lab=null; c.fs=0; if(fs<1.2) continue;
     let deg=am*180/Math.PI+(tan?90:0); deg=((deg+180)%360+360)%360-180; if(deg>90||deg<-90) deg+=180; const [x,Y]=pt(rm,am).split(" ");
     const g=el("g",{class:"lab",transform:`translate(${x} ${Y}) rotate(${deg.toFixed(2)})`,"aria-hidden":"true"}); let yy=-(h*fs)/2+fs*.85;
     lines.forEach(l=>{ el("text",{y:yy.toFixed(2),"font-size":fs.toFixed(2)},g).textContent=l; yy+=fs*1.12; }); if(yrs) el("text",{y:(yy+fs*.02).toFixed(2),"font-size":(fs*.68).toFixed(2),class:"yr"},g).textContent=y; c.lab=g; c.fs=fs; }
@@ -81,7 +82,7 @@ function center(el){
 /* ---------- camera ---------- */
 const vw=()=>F.stage.clientWidth, vh=()=>F.stage.clientHeight, narrow=()=>vw()<760;
 function draw(){ const {T,box}=F, m=Math.min(160,vw()*.3); T.x=Math.min(vw()-m-box[0]*T.k,Math.max(m-box[2]*T.k,T.x)); T.y=Math.min(vh()-m-box[1]*T.k,Math.max(m-box[3]*T.k,T.y));
-  F.W.setAttribute("transform",`translate(${T.x} ${T.y}) scale(${T.k})`); for(const c of F.cells) if(c.lab) c.lab.style.display=c.fs*T.k>6.8?"":"none"; $("#fanPct").textContent=Math.round(T.k/F.base*100)+"%"; }
+  F.W.setAttribute("transform",`translate(${T.x} ${T.y}) scale(${T.k})`); for(const c of F.cells) if(c.lab) c.lab.style.display=c.fs*T.k>4.4?"":"none"; $("#fanPct").textContent=Math.round(T.k/F.base*100)+"%"; }
 function fit(){ const b=F.box, pad=narrow()?12:40, t=88, bot=narrow()?150:84, k=Math.min((vw()-2*pad)/(b[2]-b[0]),(vh()-t-bot)/(b[3]-b[1])); F.base=k; return {k,x:vw()/2-(b[0]+b[2])/2*k,y:t+(vh()-t-bot)/2-(b[1]+b[3])/2*k}; }
 const start=()=>{ const f=fit(); return narrow()?{k:vw()/2/425,x:vw()/2,y:vh()*.58}:f; }; /* phones open on the close family */
 function go(to,ms=850){ cancelAnimationFrame(F.anim); if(document.hidden||matchMedia("(prefers-reduced-motion:reduce)").matches){ F.T=to; return draw(); }
@@ -103,12 +104,14 @@ function bind(){
   window.addEventListener("pointermove",move); window.addEventListener("pointerup",up); window.addEventListener("pointercancel",up);
   st.addEventListener("wheel",e=>{ e.preventDefault(); cancelAnimationFrame(F.anim); hint(); if(e.ctrlKey||e.metaKey||(!e.deltaX&&Math.abs(e.deltaY)>=100)) zoomAt(Math.exp(-e.deltaY*(e.ctrlKey?.012:.0022)),e.clientX,e.clientY); else { F.T.x-=e.deltaX; F.T.y-=e.deltaY; draw(); } },{passive:false});
   F.W.addEventListener("click",e=>{ const c=e.target._c; if(c&&!F.moved) select(c.p.id,true,c); });
-  F.W.addEventListener("keydown",e=>{ const c=e.target._c; if(c&&(e.key==="Enter"||e.key===" ")){ e.preventDefault(); select(c.p.id,true,c); } });
-  $$("[data-z]").forEach(b=>b.onclick=()=>{ if(b.dataset.z==="fit"){ Panel.close(); go(fit()); } else zoomAt(b.dataset.z==="in"?1.43:.7,vw()/2,vh()/2,true); });
+  F.W.addEventListener("keydown",e=>{ const c=e.target._c; if(c&&(e.key==="Enter"||e.key===" ")){ e.preventDefault(); select(c.p.id,true,c); F.back=c.el; $("#panel-close").focus({preventScroll:true}); } });
+  /* the focus outline is drawn on top, so neighbouring cells cannot hide it */
+  F.W.addEventListener("focusin",e=>F.ring.setAttribute("d",e.target._c&&e.target.matches(":focus-visible")?e.target.getAttribute("d"):"")); F.W.addEventListener("focusout",()=>F.ring.setAttribute("d",""));
+  $$("[data-z]").forEach(b=>b.onclick=()=>{ if(b.dataset.z==="fit"){ Panel.close(); go(start()); } else zoomAt(b.dataset.z==="in"?1.43:.7,vw()/2,vh()/2,true); });
   $("#fanKey").onclick=()=>keyBox($("#fanKeyBox").hidden);
   $$("#fanKeyBox [data-mode]").forEach(b=>b.onclick=()=>{ mode=b.dataset.mode; store.set("fanMode",mode); F.cells.forEach(c=>c.el.setAttribute("fill",fillOf(c))); showMode(); }); showMode();
-  $$("#fanKeyBox [data-line]").forEach(b=>b.onclick=()=>{ const cs=F.cells.filter(c=>c.g>1&&c.line===b.dataset.line), xs=[], ys=[]; cs.forEach(c=>[c.a0,c.a1].forEach(a=>[c.r0,c.r1].forEach(r=>{ xs.push(r*Math.cos(a)); ys.push(r*Math.sin(a)); })));
-    const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),k=Math.min((vw()-60)/(x1-x0),(vh()-180)/(y1-y0)); Panel.close(); go({k,x:vw()/2-(x0+x1)/2*k,y:vh()/2-(y0+y1)/2*k},1000); if(narrow()) keyBox(false); });
+  $$("#fanKeyBox [data-line]").forEach(b=>b.onclick=()=>{ const cs=F.cells.filter(c=>c.g>1&&c.g<(narrow()?5:99)&&c.line===b.dataset.line), xs=[], ys=[]; cs.forEach(c=>[c.a0,c.a1].forEach(a=>[c.r0,c.r1].forEach(r=>{ xs.push(r*Math.cos(a)); ys.push(r*Math.sin(a)); })));
+    const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),left=narrow()?0:350,k=Math.min((vw()-left-60)/(x1-x0),(vh()-180)/(y1-y0)); Panel.close(); go({k,x:left+(vw()-left)/2-(x0+x1)/2*k,y:vh()/2-(y0+y1)/2*k},1000); if(narrow()) keyBox(false); });
   new ResizeObserver(()=>{ if(F!==me||!document.contains(st)) return; if(!F.sel) F.T=start(); draw(); }).observe(st);
 }
 function keyBox(on){ const b=$("#fanKeyBox"); if(!b) return; b.hidden=!on; $("#fanKey").setAttribute("aria-expanded",on); }
@@ -144,7 +147,7 @@ function personPanel(p,c){
   Panel.open(`<header class="panel-head">${avatarHTML(p,"big")}<div><h1>${esc(p.name)}</h1><p class="sub">${esc([toKids(p),years(p)].filter(Boolean).join(" · "))}</p>${p.confidence&&p.confidence!=="confirmed"?badge(p.confidence):""}</div></header>
     <div class="seg panel-tabs" role="tablist">${[["story","Story"],["family","Family"],["sources","Sources"]].map(([k,l])=>`<button type="button" role="tab" data-tab="${k}">${l}</button>`).join("")}</div><div id="panel-tab" role="tabpanel"></div>
     <a class="btn ghost panel-full" href="#/person/${encodeURIComponent(p.id)}">Open ${esc(first(p))}'s full page</a>`,
-    {label:p.name,onclose:()=>{ if(!F||!document.contains(F.stage)) return; clear(); if(/^#\/tree\/./.test(location.hash)) history.replaceState(null,"","#/tree"); }});
+    {label:p.name,onclose:()=>{ if(!F||!document.contains(F.stage)) return; clear(); if(F.back){ F.back.focus({preventScroll:true}); F.back=null; } if(/^#\/tree\/./.test(location.hash)) history.replaceState(null,"","#/tree"); }});
   show();
   $("#panel-body").onclick=e=>{ const b=e.target.closest("button"); if(!b) return; if(b.dataset.tab){ tab=b.dataset.tab; show(); } else if(b.dataset.ph) openPhotoLb(personPhotoItems(p),+b.dataset.ph,b); else if("more" in b.dataset){ $(".panel-bio").classList.remove("short"); b.remove(); } };
 }

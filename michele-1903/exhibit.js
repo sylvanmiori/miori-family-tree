@@ -16,7 +16,7 @@ function marks(h){
   h=h.replace(re,(m,tag,pre,a,b,c,d)=>{ const k=(a||b||c||d||"").toLowerCase(); const cl=MARKS[k]; if(!cl) return m; return `<${tag} class="p-${cl}">${pre}<span class="mark ${cl}">${MARKLABEL[cl]}</span> `; });
   h=h.replace(new RegExp("\\[("+K+")\\]","gi"),(m,k)=>{ const cl=MARKS[k.toLowerCase()]; return cl?`<span class="mark ${cl}">${MARKLABEL[cl]}</span>`:m; });
   return h; }
-const md=t=>{ if(!t) return ""; try{ return marks(srcLinks(DOMPurify.sanitize(marked.parse(Array.isArray(t)?t.join("\n\n"):String(t))))); }catch(e){ return `<p>${esc(t)}</p>`; } };
+const md=t=>{ if(!t) return ""; try{ return marks(srcLinks(DOMPurify.sanitize(marked.parse((Array.isArray(t)?t.join("\n\n"):String(t)).replace(/; grade: (\w+)([^)]*)\)/g,(m,g)=>g==="confirmed"?")":`) (${g})`))))); }catch(e){ return `<p>${esc(t)}</p>`; } };
 
 /* images */
 let IMGS=[];

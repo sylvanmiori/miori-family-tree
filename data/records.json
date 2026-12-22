@@ -11,10 +11,10 @@
    "people": ["michele"],
    "lines": [
     {"box": [0.085, 0.125, 0.76, 0.03], "title": "The ship", "text": "La Bretagne, sailing from Le Havre 31 January 1903, arriving in New York 10 February 1903."},
-    {"box": [0.1, 0.742, 0.19, 0.034], "title": "Miori, Michele, 41, married", "text": "By his 1862 baptism he was 40 that February. Ages on ship lists were often rough.", "person": "michele"},
-    {"box": [0.34, 0.742, 0.13, 0.034], "title": "From Mori, Austria", "text": "Mori was part of Austria then. It is in Italy now."},
-    {"box": [0.425, 0.742, 0.11, 0.034], "title": "Going to Victoria, Texas", "text": "A faint note beside it reads \"Italian.\""},
-    {"box": [0.53, 0.742, 0.085, 0.034], "title": "He had $25", "text": "Ditto marks say he paid his own way."}
+    {"box": [0.1, 0.751, 0.19, 0.026], "title": "Miori, Michele, 41, married", "text": "By his 1862 baptism he was 40 that February. Ages on ship lists were often rough.", "person": "michele"},
+    {"box": [0.34, 0.751, 0.13, 0.026], "title": "From Mori, Austria", "text": "Mori was part of Austria then. It is in Italy now."},
+    {"box": [0.425, 0.751, 0.11, 0.026], "title": "Going to Victoria, Texas", "text": "A faint note beside it reads \"Italian.\""},
+    {"box": [0.53, 0.751, 0.085, 0.026], "title": "He had $25", "text": "Ditto marks say he paid his own way."}
    ],
    "credit": "National Archives and Records Administration, via FamilySearch",
    "license": "Public domain",
