@@ -902,6 +902,60 @@
    ]
   },
   {
+   "date": "1930-04-08",
+   "year": 1930,
+   "title": "The Bauers are on their farm near Ardmore, with Uncle Eb",
+   "detail": "The census finds Fred and Emma Bauer with five children and Fred's uncle, Eb Gates. Cora is born four months later.",
+   "side": "patterson",
+   "people": [
+    "fredrick-aron-bauer",
+    "emma-boesswetter",
+    "nora-bauer",
+    "artie-bauer",
+    "annie-lee-bauer",
+    "paul-bauer",
+    "carl-bauer"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S434"
+   ]
+  },
+  {
+   "date": "1930-04-10",
+   "year": 1930,
+   "title": "Four generations of the Reach family on one census page",
+   "detail": "In Vance, Alabama, the census lists Pauline, 3, with her parents, Earnest and Jessie, next to her grandfather Osco's farm and close to her great-grandmother Fereba, 79.",
+   "side": "thomas",
+   "people": [
+    "pearl-pauline-reach",
+    "earnest-t-reach",
+    "jessie-naomi-lagrone",
+    "osco-reach",
+    "fereba-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S157"
+   ]
+  },
+  {
+   "date": "1930-04-12",
+   "year": 1930,
+   "title": "Robert Thomas is a schoolboy in Millville, Alabama",
+   "detail": "The census finds him on the farm of his parents, Frank and Martha.",
+   "side": "thomas",
+   "people": [
+    "robert-houston-thomas",
+    "william-franklin-thomas",
+    "martha-eliza-garrett"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S150"
+   ]
+  },
+  {
    "date": "1930-04-18",
    "year": 1930,
    "title": "The Mioris have their own farm, and a radio",

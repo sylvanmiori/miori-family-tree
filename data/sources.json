@@ -811,7 +811,7 @@
    "type": "family research",
    "kind": "obituary",
    "title": "Obituary, Cora Bauer Patterson, Quad Cities Daily, 2 Dec 2024.",
-   "detail": "The obituary from Spry Funeral Home names Ardmore High School in Alabama and says Cora moved to Selma after graduation and worked for Bell Telephone. It gives no graduation year. Her son dates the move to 1949 (S322).",
+   "detail": "The obituary from Spry Funeral Home names Ardmore High School in Alabama and says Cora moved to Selma after graduation and worked for Bell Telephone. It gives no graduation year. Her son dates the move to 1949 (S322). It lists the brothers and sisters who died before her: Nora Ferguson, Annie Lee Ferguson, Artie Bauer, Paul Bauer, Carl Bauer, Walter Bauer and Alma Williams.",
    "urls": [
     "https://quadcitiesdaily.com/cora-bauer-patterson/"
    ]
@@ -1817,10 +1817,11 @@
    "id": "S150",
    "type": "family research",
    "kind": "record",
-   "title": "1930 U.S. census, Millville, Precinct 7, Lamar Co., AL: Frank Thomas household, including Robert H, age 8, born Mississippi. Index only.",
-   "detail": null,
+   "title": "1930 census, Millville, Alabama: the Thomas family",
+   "detail": "1930 United States census, Millville, precinct 7, Lamar County, Alabama (film T626, roll 21, district 38-9, sheet 3, family 41), taken 12 April 1930 and read from the page itself. Frank Thomas, 52, a farmer who owned his home, born in Mississippi, father born in Alabama, mother in Tennessee; Martha, 37; Robert H., written as 8; and three other children. Robert was born in Mississippi. https://www.familysearch.org/ark:/61903/1:1:32WX-CZM ; https://archive.org/details/15thcensus21usce/page/n352/mode/1up",
    "urls": [
-    "https://www.familysearch.org/ark:/61903/1:1:32WX-CZM"
+    "https://www.familysearch.org/ark:/61903/1:1:32WX-CZM",
+    "https://archive.org/details/15thcensus21usce/page/n352/mode/1up"
    ]
   },
   {
@@ -1888,10 +1889,11 @@
    "id": "S157",
    "type": "family research",
    "kind": "record",
-   "title": "1930 U.S. census, Vance, Tuscaloosa Co., AL: Earnest Reach, Jessie, and Pauline, age 3. Index only.",
-   "detail": null,
+   "title": "1930 census, Vance, Alabama: the Reach family",
+   "detail": "1930 United States census, Vance, precinct 13, Tuscaloosa County, Alabama (film T626, roll 51, district 63-18, sheet 11A), taken 10 April 1930 and read from the page itself. Line 34: Earnest Reach, 28, renting, laborer, odd jobs; Jessie, 23; Pauline, 3. Line 37: \"Oscar C.\" Reach, 52, a farmer on his own farm, and Mary, 50. Line 29: Pier Reach, 44, a farmer, with his wife and daughter and his mother, 79 and widowed, whose name is written like \"Ferby C.\" That is Fereba: the 1900 census lists Osco and Pier as children of Jerry and Fereba C. Reach (S233). https://www.familysearch.org/ark:/61903/1:1:3G9G-93Z ; https://archive.org/details/15thcensus51usce/page/n401/mode/1up",
    "urls": [
-    "https://www.familysearch.org/ark:/61903/1:1:3G9G-93Z"
+    "https://www.familysearch.org/ark:/61903/1:1:3G9G-93Z",
+    "https://archive.org/details/15thcensus51usce/page/n401/mode/1up"
    ]
   },
   {
@@ -4324,6 +4326,16 @@
    "urls": [
     "https://archive.org/download/13thcensus1910po1588unit/page/n426_w2400.jpg",
     "https://archive.org/download/13thcensus1910po1588unit/page/n427_w2400.jpg"
+   ]
+  },
+  {
+   "id": "S434",
+   "type": "census",
+   "kind": "record",
+   "title": "1930 census, near Ardmore, Alabama: the Bauer family",
+   "detail": "1930 United States census, Sand Springs, precinct 3, Limestone County, Alabama (film T626, roll 35, district 42-10, sheet 4B, lines 56 to 63), taken 8 April 1930 and read from the page itself. Fred A. Bauer, spelled \"Bower\" or \"Bouer,\" 43, a farmer who owned his home, born in Alabama, father born in \"Hidelber Germany,\" mother in Alabama; Emma, 34, both parents born in \"Sexton Germany\"; five children; and Eb S. Gates, 66, a widowed lodger and farm laborer, born in Indiana. Other records say Fred's mother was born in Indiana, so the birthplaces of parents on this page are not always right. https://archive.org/details/15thcensus35usce/page/n836/mode/1up",
+   "urls": [
+    "https://archive.org/details/15thcensus35usce/page/n836/mode/1up"
    ]
   }
  ]

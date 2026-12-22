@@ -1,9 +1,9 @@
 /* The fan chart (#/tree and #/tree/<person id>): a full-screen half circle you can drag and zoom.
-   Each parent gets room in proportion to how many ancestors we know behind them, so the
-   well-researched lines have space to be read. Uses the helpers app.js shares on window.MFT. */
+   Room is shared so that the names on the outside edge all get about the same width, and each name has
+   two versions: a big one without years for when the chart is small, and the full one for up close. Uses the helpers app.js shares on window.MFT. */
 (function(){
 "use strict";
-const {D,V,Panel,store,esc,life,toKids,avatarHTML,md,fdate,badge,plink,orderedPhotos,personPhotoItems,openPhotoLb,isContext,BR,setTitle,emptyState,$,$$}=window.MFT;
+const {D,V,Panel,store,esc,life,toKids,avatarHTML,smallAttrs,md,fdate,badge,plink,orderedPhotos,personPhotoItems,openPhotoLb,isContext,BR,setTitle,emptyState,$,$$}=window.MFT;
 const NS="http://www.w3.org/2000/svg";
 const TINT={miori:["#c3dccb","#46705a"],swindler:["#efd2b8","#8d5527"],patterson:["#c4d6e6","#3f6486"],thomas:["#dccbe2","#74517f"]};
 const SURE={confirmed:"#bcd8c4",probable:"#f0dea6",unproven:"#ecc4bb"};
@@ -12,16 +12,18 @@ const LINES=["miori","swindler","patterson","thomas"];
 const lineOf=n=>{ const g=Math.floor(Math.log2(n)); return g<2?(n===2?"miori":"patterson"):LINES[(n>>(g-2))-4]; };
 const shortName=n=>n.replace(/\s*\([^)]*\)/g,"").replace(/\s*"[^"]*"/g,"").replace(/\s+/g," ").trim();
 const years=p=>{ if(p.living) return "Living"; const b=p.birth.year, d=p.death.year; return b&&d?`${b} to ${d}`:b?`Born ${b}`:d?`Died ${d}`:""; };
-const rad=g=>g<3?92+(g-1)*112:316+(g-3)*122;
+/* rings get shallower past the ninth, where only two long branches go, so they do not shrink everyone else */
+const rad=g=>g<3?92+(g-1)*112:316+Math.min(6,g-3)*122+Math.max(0,g-9)*94;
 const SWEEP=214*Math.PI/180;
 let F=null; /* the chart on screen */
 let mode=store.get("fanMode","branch")==="confidence"?"confidence":"branch";
 
 function layout(){
   const cells=[], bySlot=new Map();
-  const count=n=>D.slots.has(n)?1+count(2*n)+count(2*n+1):0;
+  /* the angle a person's branch needs, if every cell is to be equally wide on its own ring */
+  const need=(n,g)=>D.slots.has(n)?Math.max((g<4?1.5:1)/(rad(g)+rad(g+1)),need(2*n,g+1)+need(2*n+1,g+1)):0;
   const lay=(n,g,a0,a1)=>{ const p=D.slots.get(n); if(!p) return; const c={n,p,g,a0,a1,r0:rad(g),r1:rad(g+1),line:lineOf(n)}; cells.push(c); bySlot.set(n,c);
-    const f=count(2*n), m=count(2*n+1); let t=f&&m?Math.sqrt(f)/(Math.sqrt(f)+Math.sqrt(m)):f?1:0; if(f&&m) t=g===1?.5:Math.min(.78,Math.max(.22,t)); const mid=a0+(a1-a0)*t;
+    const f=need(2*n,g+1), m=need(2*n+1,g+1), mid=a0+(a1-a0)*(f+m?f/(f+m):1);
     lay(2*n,g+1,a0,mid); lay(2*n+1,g+1,mid,a1); };
   const top=-Math.PI/2; lay(2,1,top-SWEEP/2,top); lay(3,1,top,top+SWEEP/2);
   return {cells,bySlot};
@@ -57,19 +59,28 @@ V.treeAfter=id=>{
 /* called by the router when only the person in the address changes (Back button, links inside the panel) */
 V.treeUpdate=id=>{ if(!F||!document.contains(F.stage)) return false; if(id){ if(select(decodeURIComponent(id),false)===false) return false; } else { Panel.close(true); clear(); } return true; };
 
-/* every name is measured, then turned and sized to fit its own cell */
+/* every name is measured, then turned and sized to fit its own cell, twice: with years (c.lab) and,
+   for when the chart is small, as large as it will go without them (c.mini) */
 const cv=document.createElement("canvas").getContext("2d");
+/* "Edgar Joseph Swindler Jr." to "Edgar Swindler Jr." */
+const firstLast=n=>{ const w=n.split(" "), tail=/^(jr|sr|ii|iii|iv)\.?$/i.test(w[w.length-1])?w.splice(-1):[], head=/^(rev|dr)\.?$/i.test(w[0])?w.splice(0,1):[]; return w.length>2?[...head,w[0],w[w.length-1],...tail].join(" "):n; };
+/* when two people would shorten to the same name, a middle initial tells them apart: "Seth S. Cole" */
+const withInitial=n=>{ const w=n.split(" "); return w.length===3&&/^\w/.test(w[1])?`${w[0]} ${w[1][0]}. ${w[2]}`:n; };
+/* every way to break a name into one, two or three lines */
+const breaks=n=>{ const w=n.split(" "), out=[[n]], j=(a,b)=>w.slice(a,b).join(" "); for(let i=1;i<w.length;i++){ out.push([j(0,i),j(i)]); for(let k=i+1;k<w.length;k++) out.push([j(0,i),j(i,k),j(k)]); } return out; };
 function labels(el){
   F.W.querySelectorAll(".lab").forEach(e=>e.remove()); cv.font='400 16px "Source Serif 4", Georgia, serif'; const w=t=>cv.measureText(t).width/16; /* near the drawn size: the font is wider when small */
-  for(const c of F.cells){ const am=(c.a0+c.a1)/2, rm=(c.r0+c.r1)/2, arc=(c.a1-c.a0)*rm, dep=c.r1-c.r0, tan=arc>dep*1.25;
-    const along=(tan?2*rm*Math.sin(Math.min(Math.PI/2,(c.a1-c.a0)/2))*.8:dep)*.83, across=(tan?dep*.62:arc)*.8;
-    const nm=shortName(c.p.name), ws=nm.split(" "), y=years(c.p); let lines=[nm];
-    const size=l=>{ const t=y&&across>15; return Math.min({1:21,2:21,3:19}[c.g]||15.5,along/Math.max(...l.map(w)),across/(l.length*1.12+(t?.95:0))); };
-    if(ws.length>1){ let b=1,bw=1/0; for(let i=1;i<ws.length;i++){ const q=Math.max(w(ws.slice(0,i).join(" ")),w(ws.slice(i).join(" "))); if(q<bw){ bw=q; b=i; } } const two=[ws.slice(0,b).join(" "),ws.slice(b).join(" ")]; if(across/along>.42||size(two)>size(lines)*1.15) lines=two; }
-    const yrs=y&&across>15, h=lines.length*1.12+(yrs?.95:0), fs=size(lines); c.lab=null; c.fs=0; if(fs<1.2) continue;
+  const short={}; F.cells.forEach(c=>{ const s=firstLast(shortName(c.p.name)); short[s]=(short[s]||0)+1; });
+  for(const c of F.cells){ const am=(c.a0+c.a1)/2, rm=(c.r0+c.r1)/2, arc=(c.a1-c.a0)*rm, dep=c.r1-c.r0, tan=arc>dep*1.25, y=years(c.p), nm=shortName(c.p.name);
     let deg=am*180/Math.PI+(tan?90:0); deg=((deg+180)%360+360)%360-180; if(deg>90||deg<-90) deg+=180; const [x,Y]=pt(rm,am).split(" ");
-    const g=el("g",{class:"lab",transform:`translate(${x} ${Y}) rotate(${deg.toFixed(2)})`,"aria-hidden":"true"}); let yy=-(h*fs)/2+fs*.85;
-    lines.forEach(l=>{ el("text",{y:yy.toFixed(2),"font-size":fs.toFixed(2)},g).textContent=l; yy+=fs*1.12; }); if(yrs) el("text",{y:(yy+fs*.02).toFixed(2),"font-size":(fs*.68).toFixed(2),class:"yr"},g).textContent=y; c.lab=g; c.fs=fs; }
+    /* the largest size at which these lines fit; a turned name also has to clear the narrow, inner end of its cell */
+    const fit=(l,max,yr,pad)=>{ const h=l.length*1.1+(yr?.95:0), len=Math.max(...l.map(w)); if(tan){ const half=Math.min(Math.PI/2,(c.a1-c.a0)/2); let f=Math.min(max,dep*pad/h); for(let k=0;k<4;k++) f=Math.min(f,2*(rm-h*f/2)*Math.sin(half)*pad/len,(dep*pad-(rm-rm*Math.cos(Math.min(half,len*f/2/rm))))/h); return f; }
+      let f=Math.min(max,dep*pad/len); for(let k=0;k<4;k++) f=Math.min(f,(c.a1-c.a0)*(rm-len*f/2)*pad/h); return f; };
+    const best=(names,max,yr,pad)=>names.flatMap((n,i)=>breaks(n).map(l=>({l,f:fit(l,max,yr,pad),s:i?.87:1}))).map(o=>({...o,v:o.f*o.s*(1-.04*o.l.length)*(o.l.length===2&&!/ /.test(o.l[0])&&/ /.test(o.l[1])?.88:1)})).sort((a,b)=>b.v-a.v)[0];
+    const put=(o,yr,cls)=>{ if(!o||o.f<1.2) return null; const {l,f}=o, g=el("g",{class:"lab"+cls,transform:`translate(${x} ${Y}) rotate(${deg.toFixed(2)})`,"aria-hidden":"true"}); let yy=-(l.length*1.1+(yr?.95:0))*f/2+f*.83;
+      l.forEach(t=>{ el("text",{y:yy.toFixed(2),"font-size":f.toFixed(2)},g).textContent=t; yy+=f*1.1; }); if(yr) el("text",{y:(yy+f*.03).toFixed(2),"font-size":(f*.68).toFixed(2),class:"yr"},g).textContent=y; return g; };
+    const top={1:21,2:21,3:19}[c.g]||16, full=best([nm],top,!!y,.8), mini=best([...new Set([nm,short[firstLast(nm)]>1?withInitial(nm):firstLast(nm)])],24,false,.88);
+    c.lab=put(full,!!y,""); c.fs=c.lab?full.f:0; c.mini=put(mini,false," mini"); c.fm=c.mini?mini.f:0; if(c.mini) c.at=c.mini.getAttribute("transform"); }
 }
 /* the middle: the four children, from a whole family photograph (never cropped) */
 function center(el){
@@ -82,9 +93,9 @@ function center(el){
 /* ---------- camera ---------- */
 const vw=()=>F.stage.clientWidth, vh=()=>F.stage.clientHeight, narrow=()=>vw()<760;
 function draw(){ const {T,box}=F, m=Math.min(160,vw()*.3); T.x=Math.min(vw()-m-box[0]*T.k,Math.max(m-box[2]*T.k,T.x)); T.y=Math.min(vh()-m-box[1]*T.k,Math.max(m-box[3]*T.k,T.y));
-  F.W.setAttribute("transform",`translate(${T.x} ${T.y}) scale(${T.k})`); for(const c of F.cells) if(c.lab) c.lab.style.display=c.fs*T.k>4.4?"":"none"; $("#fanPct").textContent=Math.round(T.k/F.base*100)+"%"; }
-function fit(){ const b=F.box, pad=narrow()?12:40, t=88, bot=narrow()?150:84, k=Math.min((vw()-2*pad)/(b[2]-b[0]),(vh()-t-bot)/(b[3]-b[1])); F.base=k; return {k,x:vw()/2-(b[0]+b[2])/2*k,y:t+(vh()-t-bot)/2-(b[1]+b[3])/2*k}; }
-const start=()=>{ const f=fit(); return narrow()?{k:vw()/2/425,x:vw()/2,y:vh()*.58}:f; }; /* phones open on the close family */
+  F.W.setAttribute("transform",`translate(${T.x} ${T.y}) scale(${T.k})`); for(const c of F.cells){ const near=c.lab&&c.fs*T.k>=11.5; if(c.lab) c.lab.style.display=near?"":"none"; if(c.mini){ const on=!near&&c.fm*T.k>3.6; c.mini.style.display=on?"":"none"; if(on) c.mini.setAttribute("transform",`${c.at} scale(${Math.min(1,14/(c.fm*T.k)).toFixed(3)})`); } } /* short names stop growing at 14px, so the change to the full name is not a jump */ $("#fanPct").textContent=Math.round(T.k/F.base*100)+"%"; }
+function fit(){ const b=F.box, pad=narrow()?12:40, t=80, bot=narrow()?150:78, k=Math.min((vw()-2*pad)/(b[2]-b[0]),(vh()-t-bot)/(b[3]-b[1])); F.base=k; return {k,x:vw()/2-(b[0]+b[2])/2*k,y:t+(vh()-t-bot)/2-(b[1]+b[3])/2*k}; }
+const start=()=>{ const f=fit(); return narrow()?{k:vw()/2/425,x:vw()/2,y:vh()*.67}:f; }; /* phones open on the close family */
 function go(to,ms=850){ cancelAnimationFrame(F.anim); if(document.hidden||matchMedia("(prefers-reduced-motion:reduce)").matches){ F.T=to; return draw(); }
   const f={...F.T}, t0=performance.now(), cx=vw()/2, cy=vh()/2, me=F, wx=(cx-f.x)/f.k, wy=(cy-f.y)/f.k, zx=(cx-to.x)/to.k, zy=(cy-to.y)/to.k;
   (function step(now){ if(F!==me||!document.contains(me.stage)) return; const u=Math.min(1,Math.max(0,(now-t0)/ms)), e=u<.5?4*u**3:1-(-2*u+2)**3/2, k=f.k*(to.k/f.k)**e, q=Math.abs(to.k-f.k)<1e-6?e:(1/f.k-1/k)/(1/f.k-1/to.k); F.T={k,x:cx-(wx+(zx-wx)*q)*k,y:cy-(wy+(zy-wy)*q)*k}; draw(); if(u<1) F.anim=requestAnimationFrame(step); })(t0); }
@@ -119,7 +130,7 @@ function showMode(){ $$("#fanKeyBox [data-mode]").forEach(b=>{ b.classList.toggl
 
 /* ---------- choosing a person ---------- */
 function clear(){ F.sel=null; F.W.classList.remove("focus"); F.W.querySelectorAll(".on,.sel").forEach(e=>e.classList.remove("on","sel")); setTitle("Family tree"); }
-function mark(c){ clear(); F.sel=c; F.W.classList.add("focus"); for(let n=c.n;n>=2;n>>=1){ const k=F.bySlot.get(n); if(k){ k.el.classList.add("on"); if(k.lab) k.lab.classList.add("on"); } } c.el.classList.add("sel"); F.W.insertBefore(c.el,F.W.querySelector(".fan-mid")); }
+function mark(c){ clear(); F.sel=c; F.W.classList.add("focus"); for(let n=c.n;n>=2;n>>=1){ const k=F.bySlot.get(n); if(k){ k.el.classList.add("on"); for(const l of [k.lab,k.mini]) if(l) l.classList.add("on"); } } c.el.classList.add("sel"); F.W.insertBefore(c.el,F.W.querySelector(".fan-mid")); }
 function select(id,push,cell){ const p=D.byId.get(id); if(!p) return false; $("#tip").hidden=true; keyBox(false);
   const c=cell||F.bySlot.get(D.slotOf.get(p.id)), url="#/tree/"+encodeURIComponent(p.id);
   if(push&&location.hash!==url) history[/^#\/tree\/./.test(location.hash)?"replaceState":"pushState"](null,"",url);
@@ -140,7 +151,7 @@ function personPanel(p,c){
     if(tab==="sources") return p.sourcesRaw.map(s=>D.srcById.get(String(typeof s==="object"?s.id:s))).filter(Boolean).map(s=>`<a class="panel-src" href="#/sources/${encodeURIComponent(s.id)}"><small>${esc(s.id)}</small>${esc(s.title)}</a>`).join("")||`<p class="sub">No sources listed yet.</p>`;
     let h=""; if(c&&c.n>=4){ const names=[]; for(let n=c.n;n>=2;n>>=1) names.push(first(D.slots.get(n))); h+=`<p class="descent" style="background:${tint[0]}66;color:${tint[1]}">${names.map(esc).join(" → ")} → the children</p>`; }
     const bio=md(p.notes||""), long=bio.replace(/<[^>]+>/g,"").length>900; h+=`<div class="panel-bio${long?" short":""}">${bio||"<p>We are still looking for this story.</p>"}</div>${long?'<button type="button" class="panel-more" data-more>Read the whole story</button>':""}`;
-    const ph=orderedPhotos(p); if(ph.length) h+=`<h2>Photos and records <small>${ph.length}</small></h2><div class="strip">${ph.map((x,i)=>`<button type="button" data-ph="${i}" aria-label="Open photograph: ${esc(x.caption||p.name)}"><img loading="lazy" decoding="async" src="${esc(x.src)}" alt="" style="aspect-ratio:${x.width||4}/${x.height||3};width:${Math.round(Math.min(360,150*(x.width||4)/(x.height||3)))}px"></button>`).join("")}</div>`;
+    const ph=orderedPhotos(p); if(ph.length) h+=`<h2>Photos and records <small>${ph.length}</small></h2><div class="strip">${ph.map((x,i)=>`<button type="button" data-ph="${i}" aria-label="Open photograph: ${esc(x.caption||p.name)}"><img loading="lazy" decoding="async" ${smallAttrs(x.src)} alt="" style="aspect-ratio:${x.width||4}/${x.height||3};width:${Math.round(Math.min(360,150*(x.width||4)/(x.height||3)))}px"></button>`).join("")}</div>`;
     const st=D.stories.filter(s=>s.people.includes(p)); if(st.length) h+=`<h2>Stories</h2>${st.map(s=>`<a class="panel-story" href="#/stories/${encodeURIComponent(s.id)}">${esc(s.title)}</a>`).join("")}`;
     return h+events(); };
   const show=()=>{ $("#panel-tab").innerHTML=body(); $$("#panel [data-tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===tab)); };

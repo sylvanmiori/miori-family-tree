@@ -5960,8 +5960,11 @@
    "name": "Nora Elizabeth (Bauer) Ferguson",
    "knownAs": null,
    "sex": "F",
-   "living": true,
-   "birth": null,
+   "living": false,
+   "birth": {
+    "date": "1917-06-17",
+    "place": null
+   },
    "death": null,
    "fatherId": "fredrick-aron-bauer",
    "motherId": "emma-boesswetter",
@@ -5973,10 +5976,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. (S322, S357)",
+   "bio": "Daughter of Fredrick and Emma Bauer, and a sister of Cora Patterson, Emmalie's grandmother. In April 1930 she was at home on the family farm near Ardmore, the oldest child there (S434). She died before Cora did (S78). (S322, S357)",
    "sources": [
     "S322",
-    "S357"
+    "S357",
+    "S78",
+    "S434"
    ],
    "siblingOrder": 1,
    "spouseIds": null,
@@ -5996,7 +6001,8 @@
      "date": "about 1950 to 1953",
      "dateNote": "The family says it was taken before Cora, Net and Alma married."
     }
-   ]
+   ],
+   "notes": "She is named in Cora's 2024 obituary among the brothers and sisters who died before her (S78). The date is not known yet."
   },
   {
    "id": "annie-lee-bauer",
@@ -6026,7 +6032,8 @@
    "sources": [
     "S322",
     "S357",
-    "S102"
+    "S102",
+    "S434"
    ],
    "siblingOrder": 3,
    "spouseIds": null,
@@ -6053,8 +6060,11 @@
    "name": "Artie Aaron Bauer",
    "knownAs": null,
    "sex": "M",
-   "living": true,
-   "birth": null,
+   "living": false,
+   "birth": {
+    "date": "1921-02-17",
+    "place": null
+   },
    "death": null,
    "fatherId": "fredrick-aron-bauer",
    "motherId": "emma-boesswetter",
@@ -6066,10 +6076,12 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322, S357)",
+   "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. In April 1930 he was at home on the family farm near Ardmore, the oldest son there (S434). He died before Cora did (S78). (S322, S357)",
    "sources": [
     "S322",
-    "S357"
+    "S357",
+    "S78",
+    "S434"
    ],
    "siblingOrder": 2,
    "spouseIds": null,
@@ -6089,7 +6101,8 @@
      "date": "about 1950 to 1953",
      "dateNote": "The family says it was taken before Cora, Net and Alma married."
     }
-   ]
+   ],
+   "notes": "He is named in Cora's 2024 obituary among the brothers and sisters who died before her (S78). The date is not known yet."
   },
   {
    "id": "carl-bauer",
@@ -6118,7 +6131,8 @@
    "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. (S322, S357)",
    "sources": [
     "S322",
-    "S357"
+    "S357",
+    "S434"
    ],
    "siblingOrder": 5,
    "spouseIds": null,
@@ -6167,7 +6181,8 @@
    "bio": "Son of Fredrick and Emma Bauer, and a brother of Cora Patterson, Emmalie's grandmother. His dates come from a family history by his cousin Dee Verle Bauer. (S322, S357)",
    "sources": [
     "S322",
-    "S357"
+    "S357",
+    "S434"
    ],
    "siblingOrder": 4,
    "spouseIds": null,
@@ -7044,14 +7059,15 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III, the third man of that name in the family. He was the oldest of the nine children of Frederick and Elizabeth Bauer. He married Emma Boesswetter on 5 March 1916, the date given both by a typed family tree and by a family history written by his nephew, Dee Verle Bauer. Buried at Germantown Cemetery. (S78, S323, S357)",
+   "bio": "Cora's father; her obituary calls him Fredrick Aaron Bauer III, the third man of that name in the family. He was the oldest of the nine children of Frederick and Elizabeth Bauer. He married Emma Boesswetter on 5 March 1916, the date given both by a typed family tree and by a family history written by his nephew, Dee Verle Bauer. In April 1930 he was farming his own land near Ardmore, with Emma, five of their children and his mother's brother, Eb Gates, in the house (S434). Buried at Germantown Cemetery. (S78, S323, S357)",
    "sources": [
     "S78",
     "S88",
     "S102",
     "S126",
     "S323",
-    "S357"
+    "S357",
+    "S434"
    ],
    "notes": "The family history lists his brothers and sisters: John Herman (1888 to 1932), Silas Andrew (1890 to 1974), William Alphus (1891 to 1985), Edna (1892 to 1918), Emma (1894 to 1982), Jessie Lee (1896 to 1981), Tera (1897 to 1990) and Paul Stephen (1899 to 1993). Its list gives his death as 28 February 1939; the Alabama death index and his Find a Grave memorial give 28 April 1939, the date shown here. (S357, S126, S88)",
    "photos": [
@@ -7123,7 +7139,8 @@
     "S94",
     "S322",
     "S323",
-    "S357"
+    "S357",
+    "S434"
    ],
    "photos": [
     {
@@ -8701,9 +8718,10 @@
     "S90",
     "S322",
     "S323",
-    "S357"
+    "S357",
+    "S434"
    ],
-   "notes": "Records have not yet shown his German hometown. The typed family tree and the family history say \"Whittenburg\", while one cousin, and the book itself in one place, say the family lived near Hamburg. The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
+   "notes": "His German hometown is not settled. The 1930 census of his son's family says he was born in Heidelberg (S434), which is in the southwest, not far from Heilbronn. He had died 27 years before, so this is what the family remembered. The typed family tree and the family history say \"Whittenburg\", while one cousin, and the book itself in one place, say the family lived near Hamburg. The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
    "photos": [
     {
      "id": "bauer-family-c1887",
@@ -8840,15 +8858,16 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Born in Indiana. A family history by her grandson Dee Verle Bauer says she was living in Giles County, Tennessee, just over the state line from Ardmore, when she met and married Frederick Bauer. After Frederick died in 1903, she and her brother Ebenezer Gates, \"Uncle Eb\", with help from the older children, built a large two-story house on the Bauer farm. She died in 1907, at 49, and is buried at Germantown Cemetery. Frederick's brother John and his wife Terry then moved in and raised her younger children until all of them were grown. (S91, S357)",
+   "bio": "Born in Indiana. A family history by her grandson Dee Verle Bauer says she was living in Giles County, Tennessee, just over the state line from Ardmore, when she met and married Frederick Bauer. After Frederick died in 1903, she and her brother Ebenezer Gates, \"Uncle Eb\", with help from the older children, built a large two-story house on the Bauer farm. She died in 1907, at 49, and is buried at Germantown Cemetery. Frederick's brother John and his wife Terry then moved in and raised her younger children until all of them were grown. Uncle Eb was still living with her son Fredrick's family in 1930 (S434). (S91, S357)",
    "sources": [
     "S91",
     "S101",
     "S126",
     "S323",
-    "S357"
+    "S357",
+    "S434"
    ],
-   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. The records used here name her mother as Rachel (Hunt) Gates, who died in 1857, the year Elizabeth was born. The family history calls her mother Polly Gates, who lived with Elizabeth's brother Elijah, died about 1900 at Elizabeth's home, and was buried without a marker in Gatlin Cemetery near Ardmore. Polly may have been a stepmother who raised her; no record of a second marriage for Merrill Gates has been found yet. (S91, S101, S126, S323, S357)",
+   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. The records used here name her mother as Rachel (Hunt) Gates, who died in 1857, the year Elizabeth was born. The family history calls her mother Polly Gates, who lived with Elizabeth's brother Elijah, died about 1900 at Elizabeth's home, and was buried without a marker in Gatlin Cemetery near Ardmore. Polly may have been a stepmother who raised her; no record of a second marriage for Merrill Gates has been found yet. The 1930 census gives Uncle Eb's age as 66, so he was born about 1864, after Rachel died. He may have been Elizabeth's half brother (S434). (S91, S101, S126, S323, S357)",
    "photos": [
     {
      "id": "bauer-family-c1887",
@@ -8917,7 +8936,8 @@
     "S92",
     "S94",
     "S322",
-    "S354"
+    "S354",
+    "S434"
    ],
    "photos": [
     {
@@ -8941,7 +8961,7 @@
     "y": 81,
     "size": 233
    },
-   "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet, so Germany stays the only birthplace shown."
+   "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet. The 1930 census says both of Emma's parents were born in \"Sexton Germany,\" probably meant for Saxony (S434)."
   },
   {
    "id": "ida-john",
@@ -11481,7 +11501,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Emmalie's grandfather. He was born in Fulton, Mississippi. Drafted into the U.S. Army in 1942, he served in World War II as an infantry Private First Class. National Archives records show he was a prisoner of war of Germany, held at Stalag IV-B in Muhlberg, Saxony, and reported returned to military control in April 1945. His family confirms he received the Purple Heart, and his marker at Tuscaloosa Memorial Park reads Purple Heart. After the war he married Pauline Reach and they made their home in Vance, near Tuscaloosa.",
+   "bio": "Emmalie's grandfather. He was born in Fulton, Mississippi. In April 1930 he was a schoolboy on his parents' farm at Millville, in Lamar County, Alabama (S150). Drafted into the U.S. Army in 1942, he served in World War II as an infantry Private First Class. National Archives records show he was a prisoner of war of Germany, held at Stalag IV-B in Muhlberg, Saxony, and reported returned to military control in April 1945. His family confirms he received the Purple Heart, and his marker at Tuscaloosa Memorial Park reads Purple Heart. After the war he married Pauline Reach and they made their home in Vance, near Tuscaloosa.",
    "id": "robert-houston-thomas",
    "name": "Robert Houston Thomas",
    "sex": "M",
@@ -11609,7 +11629,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Emmalie's grandmother. She grew up in the Reach family of Vance, Alabama, and married Robert Thomas in 1947. Her obituary says she was a faithful prayer warrior who hoped everyone would know Jesus. Her stone gives her name as Pearl Pauline Reach Thomas.",
+   "bio": "Emmalie's grandmother. She grew up in the Reach family of Vance, Alabama. In April 1930, when she was 3, her grandfather Osco was farming right next door and her great-grandmother Fereba was close by, all on one census page (S157). She married Robert Thomas in 1947. Her obituary says she was a faithful prayer warrior who hoped everyone would know Jesus. Her stone gives her name as Pearl Pauline Reach Thomas.",
    "id": "pearl-pauline-reach",
    "name": "Pearl Pauline (Reach) Thomas",
    "sex": "F",
@@ -11832,7 +11852,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "probable",
-   "bio": "Pauline's father. He lived in Vance, Alabama. The 1950 census writes his middle initial as I, but other records say T.",
+   "bio": "Pauline's father. He lived in Vance, Alabama. In 1930 he was renting a home there and working odd jobs, next to his father's farm (S157). The 1950 census writes his middle initial as I, but other records say T.",
    "id": "earnest-t-reach",
    "name": "Earnest T. Reach",
    "sex": "M",
@@ -12003,7 +12023,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, was widowed in 1908, and later married again. He is buried at Ada Chapel in Bibb County, Alabama.",
+   "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, was widowed in 1908, and later married again. In 1930 he and his wife Mary were on their own farm in Vance, next to Earnest's family (S157). He is buried at Ada Chapel in Bibb County, Alabama.",
    "id": "osco-reach",
    "name": "Osco Reach",
    "sex": "M",
@@ -12027,7 +12047,8 @@
     "S206",
     "S232",
     "S233",
-    "S234"
+    "S234",
+    "S157"
    ]
   },
   {
@@ -12205,7 +12226,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
-   "bio": "Osco's mother. Later records of her children name her as Fereba Hubbard, so Hubbard is her family name. She and Jerry had married about 1871, and they are buried together at Ada Chapel Cemetery in Bibb County.",
+   "bio": "Osco's mother. Later records of her children name her as Fereba Hubbard, so Hubbard is her family name. In 1930 she was 79 and a widow, living in Vance with her son Pier, close to Osco and Earnest (S157). She and Jerry had married about 1871, and they are buried together at Ada Chapel Cemetery in Bibb County.",
    "id": "fereba-reach",
    "name": "Fereba C. (Hubbard) Reach",
    "sex": "F",
@@ -12229,7 +12250,8 @@
     "S233",
     "S234",
     "S235",
-    "S236"
+    "S236",
+    "S157"
    ]
   },
   {
