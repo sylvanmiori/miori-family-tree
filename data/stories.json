@@ -90,6 +90,117 @@
    ]
   },
   {
+   "id": "miori-lane",
+   "title": "Miori Lane",
+   "side": "miori",
+   "people": [
+    "james-louis",
+    "sylvan",
+    "irene-albrecht-miori"
+   ],
+   "confidence": "probable",
+   "summary": "A street in Victoria, Texas carries the family's name, and the football stadium is on it. Here is what we know about how it got there.",
+   "paragraphs": [
+    "In Victoria, Texas, there is a street called Miori Lane. It runs for a little over a mile on the northeast side of town, and the high school football stadium stands beside it. In 1952 it was a farm road with no name on the map. (S456, S459, S466)",
+    "## The farm",
+    "Steven's great-grandfather James Louis Miori came to Victoria from Italy at age 7 and farmed near town for decades. In April 1950 the census found him at 50, still farming, with his second wife, Irene. He had worked 48 hours that week. (S242, S454)",
+    "A note in the margin, hard to read, seems to put the farm about half a mile off Radio Range Road. We have not found that road on a map, so we can't yet prove the farm was on what is now Miori Lane. The 1953 photograph does show a group of buildings just past the creek, in the same spot where the family's plumbing company is today, but it can't tell us whose they were. (S454, S457, S464)",
+    "## The plumbers",
+    "Two of James Louis's sons, James Michael and Reynold, lived next to each other on Radio Range Road in 1950. Both were plumbers with their own business, and both had worked 60 hours that week. (S455)",
+    "Miori Plumbing dates its start to 1946, according to the Better Business Bureau. No record we have names the founder, but the two brothers are the likely ones. The company is still on Miori Lane, and in 2019 it was named Best Plumber in the Victoria Advocate's Best of the Best awards. (S463, S464)",
+    "## The school and the stadium",
+    "In 1953 the corner of Sam Houston Drive and the lane was a field. By May 1958 Victoria High School stood there, with rows of new houses just to the north. Steven's grandfather Sylvan had graduated from Victoria High in 1945, before any of it was built. (S457, S460, S2)",
+    "Memorial Stadium came next. The school district's own report says 1965 on one page and 1966 on another. Its biggest nights were the games between Victoria High and Stroman High, which drew crowds of about 10,000. The last one was in 1999. (S459, S461, S462)",
+    "James Louis died in December 1973. A photograph taken a year later shows the stadium near one end of the lane and open land toward the other. Houses fill much of that land now. (S5, S457, S458)",
+    "## Who is it named for?",
+    "Probably this family, but we have not found a record that says so. The oldest use of the name found so far is from July 1966, when a property advertisement in the Victoria Advocate seems to give a Miori Lane address. We have seen only a computer-read copy of that page. City council minutes or the county's land records from the years before that should show who chose the name, and for which Miori. (S465)",
+    "Whoever chose it, on game nights the crowd still parks beside a street with the family's name on it."
+   ],
+   "sources": [
+    "S454",
+    "S455",
+    "S456",
+    "S457",
+    "S458",
+    "S459",
+    "S460",
+    "S461",
+    "S462",
+    "S463",
+    "S464",
+    "S465",
+    "S466",
+    "S242",
+    "S2",
+    "S5"
+   ],
+   "images": [
+    {
+     "id": "miori-lane-2022",
+     "src": "media/history/miori-lane-2022-1600.jpg",
+     "width": 1600,
+     "height": 1200,
+     "caption": "Miori Lane and Memorial Stadium from the air on 5 June 2022. The former Victoria High School is at the lower left of the stadium. The other aerial photographs in this story show the same ground. The labels were added.",
+     "credit": "United States Department of Agriculture; United States Geological Survey",
+     "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "2022-06-05"
+    },
+    {
+     "id": "miori-lane-1953",
+     "src": "media/history/miori-lane-1953-1600.jpg",
+     "width": 1600,
+     "height": 1200,
+     "caption": "2 February 1953. The lane crosses open fields. The buildings just past the creek, near the top, are where Miori Plumbing is today. The bright bar at the bottom is a staple in the original sheet. The label was added.",
+     "credit": "United States Department of Agriculture; Texas Geographic Information Office",
+     "source": "https://data.geographic.texas.gov/collection/?c=4ccd1bb0-62f0-4ce1-a5a0-67a9a5f725f6",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1953-02-02",
+     "after": 4
+    },
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "caption": "The James Miori family, about 1938 to 1941. The two sons who became plumbers are in the back row: Jimmy (James Michael) at far left and Reynold at far right. James Louis and his first wife, Victorina, are seated, with Sylvan at left.",
+     "credit": "Miori family photograph",
+     "source": null,
+     "license": "Family photograph, shared by Steven Miori",
+     "scope": "family",
+     "after": 6
+    },
+    {
+     "id": "miori-lane-1958",
+     "src": "media/history/miori-lane-1958-1600.jpg",
+     "width": 1600,
+     "height": 1200,
+     "caption": "7 May 1958. The new high school is at the lower left, and new houses fill the upper left. The large 58 is part of the date written on the photograph. The thick dark line at the right looks like an old pen mark. The labels were added.",
+     "credit": "United States Department of Agriculture; Texas Geographic Information Office",
+     "source": "https://data.geographic.texas.gov/collection/?c=60e45fb1-32ac-4840-9fea-75beec91f12b",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1958-05-07",
+     "after": 9
+    },
+    {
+     "id": "miori-lane-1974",
+     "src": "media/history/miori-lane-1974-1600.jpg",
+     "width": 1600,
+     "height": 1200,
+     "caption": "17 December 1974. The stadium is the oval between two pale parking lots. Past the creek, the land is still mostly open. The labels were added.",
+     "credit": "United States Department of Agriculture; Texas Geographic Information Office",
+     "source": "https://data.geographic.texas.gov/collection/?c=f73fad58-5534-4512-b21e-1cabba53669c",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1974-12-17",
+     "after": 11
+    }
+   ]
+  },
+  {
    "id": "sylvan-vampire",
    "title": "Sylvan Miori, the blood-drive vampire",
    "side": "miori",
