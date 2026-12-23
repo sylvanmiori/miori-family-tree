@@ -413,6 +413,8 @@ body.photo-lb-open { overflow: hidden; }
 .story-fig.lead { margin: 0 auto 34px; text-align: center; }
 .story-fig.lead .photo-open { width: auto; display: inline-block; background: none; }
 .story-fig.lead img { width: auto; max-width: 100%; max-height: min(68dvh, 620px); }
+.story-fig.lead .photo-caption { max-width: 44rem; margin-inline: auto; text-wrap: balance; }
+.story-fig.lead .photo-meta { justify-content: center; }
 .essay-header { border: 0; text-align: center; }
 .essay-header h1 { margin-inline: auto; letter-spacing: -0.025em; text-wrap: balance; }
 .essay-header .story-card-kicker { justify-content: center; }
