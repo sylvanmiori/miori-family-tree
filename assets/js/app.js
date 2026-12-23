@@ -68,7 +68,7 @@ function normPhotos(p){
       added:text(first(ph,["added","addedDate","dateAdded","added_at"])),license:text(ph.license)};
   }).filter(Boolean);
 }
-function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope)}; }); }
+function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope),after:Math.min(+r.after||0,asArr(s.paragraphs).length)}; }); }
 function storyImageItem(ph){ return {src:ph.src,id:ph.id,width:ph.width,height:ph.height,caption:ph.caption||"",alt:ph.caption||"Historical photograph",credit:ph.credit||"",extSource:ph.source||"",license:ph.license||"",dateHTML:"",dateNote:"",source:"",people:[]}; }
 function storyCreditHTML(ph){ return `<span class="photo-credit">${/^https?:\/\//i.test(ph.source||ph.extSource||"")?`<a class="story-img-credit" href="${esc(ph.source||ph.extSource)}" rel="noopener" target="_blank">${esc(photoCredit(ph))}</a>`:esc(photoCredit(ph))}</span>${ph.license?` <span class="story-img-license">${esc(ph.license)}</span>`:""}`; }
 function storyLeadHTML(s){
@@ -83,9 +83,13 @@ function storyFigHTML(ph,i,cls=""){ const alt=ph.caption||"Historical photograph
     <figcaption class="photo-cap">${ph.caption?`<div class="photo-caption">${esc(ph.caption)}</div>`:""}<div class="photo-meta">${storyCreditHTML(ph)}</div></figcaption></figure>`; }
 /* the first picture opens the story; the rest follow the text */
 const storyLead=s=>s.id!=="sylvan-vampire"&&s.images&&s.images[0]&&(s.images[0].width||0)/(s.images[0].height||1)<4;
-function storyGalleryHTML(s){ const from=storyLead(s)?1:0; const rest=(s.images||[]).slice(from); if(!rest.length) return "";
+function storyGalleryHTML(s){ const from=storyLead(s)?1:0; const rest=(s.images||[]).map((ph,i)=>({ph,i})).slice(from).filter(x=>!x.ph.after); if(!rest.length) return "";
   return `<div class="story-gallery-head"><h2>${from?"More photos":"Photos"}</h2></div>
-  <section class="story-gallery ${rest.length>1?"multi-plate":""}" data-gallery="story" aria-label="Photographs">${rest.map((ph,i)=>storyFigHTML(ph,i+from)).join("")}</section>`; }
+  <section class="story-gallery ${rest.length>1?"multi-plate":""}" data-gallery="story" aria-label="Photographs">${rest.map(x=>storyFigHTML(x.ph,x.i)).join("")}</section>`; }
+/* a picture with "after: n" sits right below the nth paragraph; the lead picture never does */
+function storyBodyHTML(s){ const from=storyLead(s)?1:0, inl=(s.images||[]).map((ph,i)=>({ph,i})).filter(x=>x.i>=from&&x.ph.after);
+  if(!inl.length||!Array.isArray(s.body)) return md(s.body||s.summary);
+  return s.body.map((p,n)=>{ const f=inl.filter(x=>x.ph.after===n+1); return md(p)+(f.length?`<div class="story-inline${f.length>1?" pair":""}">${f.map(x=>storyFigHTML(x.ph,x.i)).join("")}</div>`:""); }).join(""); }
 function normPerson(p,i){
   const given=text(first(p,["given","given_name","givenName","first","first_name","firstName"]));
   const sur=text(first(p,["surname","last","last_name","lastName","family_name"]));
@@ -185,7 +189,7 @@ function normEvent(e,i){
 }
 function normStory(s,i){ return {images:normStoryImages(s),id:String(s.id||slug(s.title)||"s"+i),title:text(first(s,["title","name","headline"]))||"A family story",body:first(s,["body","paragraphs","text","content","story","markdown","description"]),quote:s.quote&&typeof s.quote==="object"?s.quote:(s.quote?{text:String(s.quote)}:null),link:text(s.link),
   summary:text(first(s,["summary","teaser","kid_version","short"])),year:text(first(s,["year","date","era"])),confidence:normConf(text(first(s,["confidence","status"]))),
-  people:refIds(first(s,["people","person_ids","persons","person"])).map(resolve).filter(Boolean),branch:normBranch(first(s,["branch","side","line"])),
+  people:refIds(first(s,["people","person_ids","persons","person"])).map(resolve).filter(Boolean),branch:normBranch(first(s,["branch","side","line"])),allLines:s.side==="all",
   tags:asArr(first(s,["tags","tag","category"])).map(text),image:text(first(s,["image","photo"])),sources:asArr(first(s,["sources","source","source_ids"])),funFact:text(first(s,["fun_fact","did_you_know"]))}; }
 function normSource(s,i){ if(typeof s==="string") return {id:"S"+(i+1),title:s}; return {id:String(first(s,["id","key","ref"])??"S"+(i+1)),title:text(first(s,["title","name","citation","label"]))||"Source",url:text(first(s,["url","link","href"]))||text(asArr(s.urls)[0]),urls:asArr(s.urls).map(String),
   type:text(first(s,["kind","type","category"])),repo:text(first(s,["repository","publisher","site","archive"])),notes:first(s,["notes","note","detail","description","summary"]),accessed:text(first(s,["accessed","date_accessed","retrieved"])),date:text(first(s,["date","year"]))}; }
@@ -1258,8 +1262,10 @@ function storyCardHTML(s){
   const ph=(s.images&&s.images[0])||null, br=s.branch||s.people[0]?.branch||"other";
   const blurb=s.summary||truncate(text(s.body).replace(/\s*\((?:[SC]\d{1,3}(?:,\s*)?)+\)[;,]?/g,"").replace(/[*#>\[\]]/g,"").split(/\n/)[0],150);
   return `<a class="doc-card story-tile" href="#/stories/${encodeURIComponent(s.id)}">${ph?`<span class="doc-thumb"><img ${smallAttrs(ph.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${ph.width||4}/${ph.height||3}"></span>`:""}
-    <span class="doc-name">${esc(s.title)}</span><span class="tile-blurb">${esc(blurb)}</span><small><i class="branch-dot dot-${br}"></i>${esc(BR[br]||"Family")}${s.confidence&&s.confidence!=="confirmed"?` ${badge(s.confidence)}`:""}</small></a>`;
+    <span class="doc-name">${esc(s.title)}</span><span class="tile-blurb">${esc(blurb)}</span><small>${s.allLines?"":`<i class="branch-dot dot-${br}"></i>`}${esc(s.allLines?"All four lines":BR[br]||"Family")}${s.confidence&&s.confidence!=="confirmed"?` ${badge(s.confidence)}`:""}</small></a>`;
 }
+/* a story marked side "all" belongs to every line on the tree */
+const storyLines=(s,br)=>s.allLines?"All four family lines":(BR[br]||"Family")+" line";
 function storyEssayHTML(s){
   const br=s.branch||s.people[0]?.branch||"other";
   const srcl=s.sources.map(x=>{ const sid=String(typeof x==="object"?(x.id||""):x); const S=D.srcById.get(sid)||D.srcById.get(sid.toLowerCase()); return S?`<a href="#/sources/${encodeURIComponent(S.id)}">${esc(S.id)}</a>`:esc(text(x)); });
@@ -1273,14 +1279,14 @@ function storyEssayHTML(s){
   <article class="essay ${hasGal?"has-gallery":""}">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="#/stories">← All stories</a></nav>
     <header class="essay-header">
-      <div class="story-card-kicker"><i class="branch-dot dot-${br}"></i><span>${esc(BR[br]||"Family")} line</span>${s.year?`<span>· ${esc(s.year)}</span>`:""} ${badge(s.confidence)}</div>
+      <div class="story-card-kicker">${s.allLines?"":`<i class="branch-dot dot-${br}"></i>`}<span>${esc(storyLines(s,br))}</span>${s.year?`<span>· ${esc(s.year)}</span>`:""} ${badge(s.confidence)}</div>
       <h1>${esc(s.title)}</h1>
       <div class="essay-meta-line">${mins} min read${s.images&&s.images.length?` · ${s.images.length} ${s.images.length===1?"photo":"photos"}`:""}${srcl.length?` · ${srcl.length} ${srcl.length===1?"source":"sources"} cited`:""}</div>
     </header>
     ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" style="margin:0 0 1.75rem;border:1px solid var(--line)">`:""}
     ${s.id==="sylvan-vampire"?broadcastReference()+tapsPhotograph():""}
     ${storyLead(s)?storyFigHTML(s.images[0],0," lead"):""}
-    <div class="prose">${md(s.body||s.summary)}</div>
+    <div class="prose">${storyBodyHTML(s)}</div>
     ${storyGalleryHTML(s)}
     ${s.quote&&s.quote.text?`<blockquote class="quote">"${esc(s.quote.text)}"${s.quote.cite?`<cite>${md(s.quote.cite).replace(/^<p>|<\/p>\s*$/g,"")}</cite>`:""}</blockquote>`:""}
     <div class="essay-actions">

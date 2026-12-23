@@ -416,3 +416,10 @@ body.photo-lb-open { overflow: hidden; }
 .essay-header { border: 0; text-align: center; }
 .essay-header h1 { margin-inline: auto; letter-spacing: -0.025em; text-wrap: balance; }
 .essay-header .story-card-kicker { justify-content: center; }
+/* a long story: headings between its parts, pictures beside the words they belong to */
+.essay .prose h2 { margin: 2.6rem 0 .8rem; color: var(--text); font-size: clamp(1.5rem, 1.3rem + .8vw, 1.95rem); line-height: 1.2; text-wrap: balance; }
+.story-inline { margin: 1.9rem 0 2.2rem; }
+.story-inline .photo-open { width: auto; margin: 0; background: none; }
+.story-inline .story-fig img { width: auto; max-width: 100%; max-height: min(74dvh, 640px); }
+.story-inline.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+@media (max-width: 760px) { .story-inline.pair { grid-template-columns: 1fr; } }

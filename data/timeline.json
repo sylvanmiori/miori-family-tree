@@ -59,6 +59,50 @@
    ]
   },
   {
+   "date": "1808-01-31",
+   "year": 1808,
+   "title": "George Kornegay's will",
+   "detail": "In Duplin County, North Carolina, he left his daughter Civil the use of an enslaved woman named Easter, all of her children, and a boy named Jack.",
+   "side": "thomas",
+   "people": [
+    "george-kornegay",
+    "civil-kornegay",
+    "john-kornegay"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S439"
+   ]
+  },
+  {
+   "date": "1810-08-25",
+   "year": 1810,
+   "title": "Cicile, about nine, is sold",
+   "detail": "In West Baton Rouge, Louisiana, the widow of Michel Maher sold an enslaved girl named Cicile to Elizabeth Maher, who may be Elizabeth Mahier Swindler.",
+   "side": "swindler",
+   "people": [
+    "elizabeth-mahiers"
+   ],
+   "confidence": "unproven",
+   "sources": [
+    "S440"
+   ]
+  },
+  {
+   "date": "1816-04-04",
+   "year": 1816,
+   "title": "Dorsey Swindler buys Prince",
+   "detail": "In West Baton Rouge, Louisiana, he bought an enslaved man named Prince, about 25, from the estate of Marguerite Theriot.",
+   "side": "swindler",
+   "people": [
+    "dorsey-swindler"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S440"
+   ]
+  },
+  {
    "date": "1826-12-20",
    "year": 1826,
    "title": "Vittoria Manzana is born in Mori",
@@ -71,6 +115,21 @@
    "sources": [
     "S25",
     "FST"
+   ]
+  },
+  {
+   "date": "1828-10-01",
+   "year": 1828,
+   "title": "Civil Kornegay goes to court",
+   "detail": "In Bibb County, Alabama, she sued over the sale of enslaved people her father had left in trust. The papers name sixteen people, Easter and Jack among them.",
+   "side": "thomas",
+   "people": [
+    "civil-kornegay",
+    "felix-barney-kornegay"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S439"
    ]
   },
   {
@@ -116,6 +175,20 @@
    "confidence": "probable",
    "sources": [
     "S71"
+   ]
+  },
+  {
+   "date": "1851-04-07",
+   "year": 1851,
+   "title": "Ben and Frank are sold",
+   "detail": "At Independence, Texas, Samuel Seward sold two enslaved boys, Ben, 14, and Frank, 12, to his son John.",
+   "side": "miori",
+   "people": [
+    "samuel-seward"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S443"
    ]
   },
   {
@@ -1034,6 +1107,20 @@
    "sources": [
     "S193",
     "S145"
+   ]
+  },
+  {
+   "date": "1936-02-01",
+   "year": 1936,
+   "title": "Nathan Stokes dies in Austin",
+   "detail": "He had been enslaved by the Littlefields from childhood, and stayed with them after freedom. He is buried in their plot at Oakwood Cemetery.",
+   "side": "swindler",
+   "people": [
+    "george-w-littlefield"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S445"
    ]
   },
   {

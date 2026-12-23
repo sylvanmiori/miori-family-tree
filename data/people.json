@@ -6400,13 +6400,14 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
+   "parentLinkConfidence": "probable",
    "bio": "Betty Brown's mother, confirmed by family testimony (S279). She and John Edgar Brown lived at Newgulf, where he worked for Gulf Sulphur, and later moved to Wharton. Her birth and death years come from family trees.",
-   "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Her own parents (William George Thornhill and Tassie Clay) are still from trees only. The trees differ on her birth year: one says 1899 and another says 1900 (S1, FST).",
+   "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Find a Grave lists her as a daughter of William George and Tassie (Clay) Thornhill, who both died at Newgulf, where she and John lived (S441). The trees differ on her birth year: one says 1899 and another says 1900 (S1, FST).",
    "sources": [
     "FST",
     "S1",
-    "S279"
+    "S279",
+    "S441"
    ]
   },
   {
@@ -7685,12 +7686,12 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1862",
-    "place": null
+    "date": "1862-02-22",
+    "place": "Washington County, Texas"
    },
    "death": {
-    "date": "1939",
-    "place": null
+    "date": "1939-03-04",
+    "place": "Newgulf, Wharton Co., Texas"
    },
    "fatherId": "samuel-fisher-thornhill",
    "motherId": "eliza-lydia-felder",
@@ -7700,13 +7701,15 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "Family trees list William George Thornhill as the father of Pauline Mary (Thornhill) Brown. We have not found the original records yet.",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline Brown's father, called Willy. He grew up on his father's farm in Washington County, Texas, where the 1870 census lists him at age 9. He married Tassie Clay. He died at Newgulf, where Pauline's family lived, and is buried at Old Independence Cemetery. (S441)",
    "sources": [
+    "S441",
     "S1",
     "FST"
-   ]
+   ],
+   "notes": "His stone gives the years 1862 and 1939. The full dates, and the names of his parents, are from his Find a Grave memorial (S441)."
   },
   {
    "id": "tassie-clay",
@@ -7715,12 +7718,12 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1868",
-    "place": null
+    "date": "1868-03-08",
+    "place": "Independence, Washington County, Texas"
    },
    "death": {
-    "date": "1946",
-    "place": null
+    "date": "1946-07-30",
+    "place": "Newgulf, Wharton Co., Texas"
    },
    "fatherId": "tacitus-thomas-clay",
    "motherId": "elizabeth-seward",
@@ -7730,13 +7733,15 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "Family trees list Tassie Elizabeth (Clay) Thornhill as the mother of Pauline Mary (Thornhill) Brown. We have not found the original records yet.",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline Brown's mother, and the grandmother of Betty Brown Miori. She was born at Independence, Texas, in March 1868, the year her father died. In 1870 and 1880 she, her mother Bettie and her brother and sisters were living with her grandmother, Ann Seward. She married William George Thornhill. She died at Newgulf, where her daughter Pauline's family lived, and is buried with him at Old Independence Cemetery. (S441)",
    "sources": [
+    "S441",
     "S1",
     "FST"
-   ]
+   ],
+   "notes": "Her dates are from her stone, and her parents are named on her Find a Grave memorial, which copies out the 1870 and 1880 censuses (S441). We have not looked at the census pages themselves."
   },
   {
    "id": "james-merrill-swindler",
@@ -9207,8 +9212,14 @@
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
-   "death": null,
+   "birth": {
+    "date": "1810-11-16",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1887-11-15",
+    "place": "Washington County, Texas"
+   },
    "fatherId": null,
    "motherId": null,
    "generation": 7,
@@ -9217,12 +9228,15 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Samuel Fisher Thornhill as the father of William George Thornhill. We have not found the original records yet.",
+   "bio": "William George Thornhill's father, a farmer in Washington County, Texas. The 1860 and 1870 censuses both say he was born in Virginia, and his son's memorial says he was from Warrenton. He is buried in the Thornhill Family Cemetery at Chappell Hill. (S449, S441)\n\nIn 1870, five years after slavery ended, the census lists two Black children in his household under the name Thornhill: R. S., a girl of 7 born in Texas, and James, 13, born in Georgia. It does not say who their parents were or why they were living there. (S441)",
    "sources": [
+    "S449",
+    "S441",
     "FST"
-   ]
+   ],
+   "notes": "His dates are from a Find a Grave memorial (S449). The place of his death is taken from where he is buried. Whether he enslaved anyone before 1865 is not known."
   },
   {
    "id": "eliza-lydia-felder",
@@ -9230,8 +9244,14 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
-   "death": null,
+   "birth": {
+    "date": "1828-03-04",
+    "place": "Orangeburg County, South Carolina"
+   },
+   "death": {
+    "date": "1870-04-02",
+    "place": "Chappell Hill, Washington County, Texas"
+   },
    "fatherId": null,
    "motherId": null,
    "generation": 7,
@@ -9240,12 +9260,15 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Eliza Lydia (Felder) Thornhill as the mother of William George Thornhill. We have not found the original records yet.",
+   "bio": "William George Thornhill's mother. She was born in South Carolina, married Samuel Fisher Thornhill, and had twelve children. She is buried in the Thornhill Family Cemetery at Chappell Hill, Texas. (S449)",
    "sources": [
+    "S449",
+    "S441",
     "FST"
-   ]
+   ],
+   "notes": "From a Find a Grave memorial (S449), which says her father was Dr. Edmund Junius Felder and gives two different names for her mother."
   },
   {
    "id": "tacitus-thomas-clay",
@@ -9253,22 +9276,30 @@
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "birth": {
+    "date": "1824",
+    "place": "Kentucky"
+   },
+   "death": {
+    "date": "1868",
+    "place": "Texas"
+   },
+   "fatherId": "nestor-clay",
+   "motherId": "nancy-johnson-clay",
    "generation": 7,
    "ahnentafel": 78,
    "relationToKids": "great-great-great-great-grandparent",
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Tacitus Thomas Clay as the father of Tassie Elizabeth (Clay) Thornhill. We have not found the original records yet.",
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Tassie Thornhill's father, called Tas. He was a merchant at Independence, Texas, in 1860. In the Civil War he was captain of Company I, 5th Texas Infantry, in the Confederate army. He died in 1868, the year Tassie was born, and is buried at Old Independence Cemetery. (S441)",
    "sources": [
+    "S441",
     "FST"
-   ]
+   ],
+   "notes": "His years and his service are from his stones (S441). The memorial and the Texas State Cemetery memorials link him to Nestor and Nancy Clay; no record naming them as his parents has been read yet."
   },
   {
    "id": "elizabeth-seward",
@@ -9276,22 +9307,31 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "birth": {
+    "date": "1837-04-16",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1882-11-15",
+    "place": "Texas"
+   },
+   "fatherId": "samuel-seward",
+   "motherId": "anna-seward",
    "generation": 7,
    "ahnentafel": 79,
    "relationToKids": "great-great-great-great-grandparent",
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Elizabeth (Seward) Clay as the mother of Tassie Elizabeth (Clay) Thornhill. We have not found the original records yet. Betty Brown's middle name, Seward, may echo hers.",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Tassie Thornhill's mother, called Bettie. She grew up in Samuel Seward's household at Independence, Texas, married Tacitus Thomas Clay, and was widowed at 31. In 1870 and 1880 she and her children were living with her mother. She is buried at Old Independence Cemetery. Betty Brown Miori's middle name, Seward, may echo hers. (S441)\n\nHer father and her brothers enslaved people at Independence. What the records say about them is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S442)",
    "sources": [
+    "S441",
+    "S442",
     "FST"
-   ]
+   ],
+   "notes": "Her dates are from her stone. The 1880 census entry copied on her memorial lists her as Ann Seward's daughter (S441)."
   },
   {
    "id": "james-dorsey-swindler",
@@ -9967,7 +10007,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known.\n\nHe was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22.\n\nHe had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nWilliam Lenoir was a slaveholder.\n\nThe appraisal of his estate in February 1849 lists four enslaved people by name: Jack, Wiley and Perry, each listed as a boy, and a woman named Cillar. The estate's accounts also show that an enslaved person named Will was hired out to Alex Smith in 1851 and to A. Findley in 1852, with the money going to the estate. Their names are written here so that their own families, searching for them, can find them. (S359)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
+   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known.\n\nHe was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22.\n\nHe had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nWilliam Lenoir was a slaveholder.\n\nThe appraisal of his estate in February 1849 lists four enslaved people by name: Jack, Wiley and Perry, each listed as a boy, and a woman named Cillar. The estate's accounts also show that an enslaved person named Will was hired out to Alex Smith in 1851 and to A. Findley in 1852, with the money going to the estate. Their names are written here so that their own families, searching for them, can find them. More is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S359)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
    "notes": "His parents are not known. Margie Nell Smitherman's Bibb County history says so plainly, and warns that a second William Lenoir, William R. Lenoir (1791 to 1856) of neighboring Dallas County, lived nearby at the same time. The LeNoir family book's charts name Isaac Lenoir Sr. (1743 to 1808) and Martha English as his parents, and carry the line back to a Huguenot preacher of Nantes, France, whose family is said to have fled to America after 1685. No records are given for those links, so they are left off the tree for now. (S359, S358)",
    "sources": [
     "S359",
@@ -10278,13 +10318,14 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "A planter in West Baton Rouge, Louisiana. Christening and death records name him, with Elizabeth Mahier, as the father of Juan Eugene, Josef Tonson and Gilbert, so they are a documented couple. A newspaper death index gives his death as 4 February 1828. That he was the father of James Dorsey Swindler comes from a compiled tree only and is still unproven.",
+   "bio": "A planter in West Baton Rouge, Louisiana. Christening and death records name him, with Elizabeth Mahier, as the father of Juan Eugene, Josef Tonson and Gilbert, so they are a documented couple. A newspaper death index gives his death as 4 February 1828. That he was the father of James Dorsey Swindler comes from a compiled tree only and is still unproven.\n\nOn 4 April 1816 he bought an enslaved man named Prince, about 25 years old, from the estate of Marguerite Theriot. More about it is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S440)",
    "sources": [
     "S41",
     "S176",
     "S178",
     "S218",
-    "S220"
+    "S220",
+    "S440"
    ]
   },
   {
@@ -10311,7 +10352,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Christening and death records name her, with Dorsey P. Swindler, as the mother of Juan Eugene, Josef Tonson and Gilbert, so they are a documented couple. A compiled family tree names her father as Dr. Michel Mahier, a French doctor who laid out the town of St. Michel, the first settlement on the site of Port Allen, Louisiana. The doctor is documented, and a Find a Grave memorial places his burial in 1830 at Saint Joseph Catholic Cemetery in Baton Rouge, with no marker and no family links. That Elizabeth was his daughter is still the tree's claim only.",
+   "bio": "Christening and death records name her, with Dorsey P. Swindler, as the mother of Juan Eugene, Josef Tonson and Gilbert, so they are a documented couple. A compiled family tree names her father as Dr. Michel Mahier, a French doctor who laid out the town of St. Michel, the first settlement on the site of Port Allen, Louisiana. The doctor is documented, and he died about 1810 (S179, S440). That Elizabeth was his daughter is not proven.\n\nIn August 1810 an Elizabeth Maher, who may be her, bought an enslaved girl named Cicile, about nine years old, from the doctor's widow. More about it is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S440)",
    "sources": [
     "S41",
     "S1",
@@ -10319,8 +10360,10 @@
     "S179",
     "S218",
     "S220",
-    "S222"
-   ]
+    "S222",
+    "S440"
+   ],
+   "notes": "A Find a Grave memorial for a Michel Mahier buried in Baton Rouge in October 1830 (S222) must be for someone else of that name, since the doctor's estate and his widow are both in the records of 1810 (S440)."
   },
   {
    "id": "jacques-andre",
@@ -10712,10 +10755,11 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "He married Mildred, a widow whose family objected, and in 1850 they moved from Mississippi to a plantation near Belmont, Gonzales County, Texas. Father of George W. Littlefield.",
+   "bio": "He was a plantation overseer in Mississippi who married the owner, Mildred, a widow whose family objected. In 1850 they moved to a plantation near Belmont, Gonzales County, Texas, worked by enslaved people. He died there in 1853. Father of Milly and of George W. Littlefield. More is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S71, S446)",
    "sources": [
     "S70",
-    "S71"
+    "S71",
+    "S446"
    ]
   },
   {
@@ -10742,10 +10786,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Mother of Milly and of George W. Littlefield.",
+   "bio": "Mother of Milly and of George W. Littlefield. She was widowed twice, and after Fleming died in 1853 she ran the family's plantation near Belmont, Gonzales County, Texas. One account of the 1860 census says thirty enslaved people were counted as her property. The one whose name we know is Nathan Stokes. His story is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S446, S445)",
    "sources": [
     "S70",
-    "S71"
+    "S71",
+    "S446",
+    "S445"
    ]
   },
   {
@@ -11436,10 +11482,11 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Milly Littlefield's brother, so he is Steven's great-great-great-great-uncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him.",
+   "bio": "Milly Littlefield's brother, so he is Steven's great-great-great-great-uncle. He rode with Terry's Texas Rangers in the Civil War, became a cattle baron, founded American National Bank in Austin, owned the Driskill Hotel, and was a University of Texas regent and major donor. The town of Littlefield, Texas is named for him. Nathan Stokes, who had been enslaved by the family since childhood, nursed George back to health after he was wounded in 1863 and is buried beside him in Austin. (S445)",
    "sources": [
     "S71",
-    "S306"
+    "S306",
+    "S445"
    ],
    "photos": [
     {
@@ -11501,7 +11548,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Emmalie's grandfather. He was born in Fulton, Mississippi. In April 1930 he was a schoolboy on his parents' farm at Millville, in Lamar County, Alabama (S150). Drafted into the U.S. Army in 1942, he served in World War II as an infantry Private First Class. National Archives records show he was a prisoner of war of Germany, held at Stalag IV-B in Muhlberg, Saxony, and reported returned to military control in April 1945. His family confirms he received the Purple Heart, and his marker at Tuscaloosa Memorial Park reads Purple Heart. After the war he married Pauline Reach and they made their home in Vance, near Tuscaloosa.",
+   "bio": "Emmalie's grandfather. He was born in Fulton, Mississippi. In April 1930 he was a schoolboy on his parents' farm at Millville, in Lamar County, Alabama (S150). Drafted into the U.S. Army in 1942, he served in World War II as an infantry Private First Class. National Archives records show he was a prisoner of war of Germany, held at Stalag IV-B in Muhlberg, Saxony, and reported returned to military control in April 1945. His family confirms he received the Purple Heart, and his marker at Tuscaloosa Memorial Park reads Purple Heart. After the war he married Pauline Reach and they made their home in Vance, near Tuscaloosa. Robert told his family there was Cherokee ancestry on the Massengill side. No record has been found to support it (S450).",
    "id": "robert-houston-thomas",
    "name": "Robert Houston Thomas",
    "sex": "M",
@@ -11538,7 +11585,8 @@
     "S271",
     "S272",
     "S314",
-    "S325"
+    "S325",
+    "S450"
    ],
    "photos": [
     {
@@ -14372,14 +14420,15 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
    "bio": "Edith's father, known as Barney. He came to Alabama as a young man with his parents and married Sarah Lee in Bibb County on 3 March 1821. He is buried at Haysop Baptist Church Cemetery, where his stone reads Barney Kornegay. (S340, S334)",
-   "notes": "Dates and marriage from a Find a Grave memorial (S340); Rebecca's tree agrees on 1798 to 1848 (S334). The memorial's mention of Confederate service belongs to his son Barney S. Kornegay, who died in 1862.",
+   "notes": "Dates and marriage from a Find a Grave memorial (S340); Rebecca's tree agrees on 1798 to 1848 (S334). The memorial's mention of Confederate service belongs to his son Barney S. Kornegay, who died in 1862. His parents are named in his mother's 1828 court case, which made him her trustee (S439).",
    "sources": [
     "S340",
     "S334",
-    "S342"
+    "S342",
+    "S439"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14430,7 +14479,7 @@
     "place": "Duplin Co., North Carolina"
    },
    "death": {
-    "date": "1823",
+    "date": "1823-03-20",
     "place": "Bibb Co., Alabama"
    },
    "fatherId": null,
@@ -14441,13 +14490,14 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Felix Barney Kornegay's father. Family histories say he married his cousin Civil Kornegay in Duplin County, North Carolina, in 1783, moved to Tennessee about 1810, and came to Bibb County, Alabama, about 1818, settling near Haysop Creek. (S341, S334)",
-   "notes": "From a compiled Find a Grave memorial (S341) and Rebecca's tree (S334). His grave marker is lost.",
+   "bio": "Felix Barney Kornegay's father. He married Civil Kornegay in Duplin County, North Carolina, in the early 1780s. They moved to Smith County, Tennessee, about 1810 and to Bibb County, Alabama, in 1819, settling near Haysop Creek. He died there on 20 March 1823. (S439, S341)\n\nAbout 1818 to 1820 he sold the enslaved people his wife's father had left in trust for her, among them a woman named Easter, her children, and Jack. More about them is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S439)",
+   "notes": "Family histories say he and Civil were cousins (S341). His memorial says they came to Bibb County about 1818; the court papers say 1819 (S341, S439). His grave marker is lost.",
    "sources": [
     "S341",
-    "S334"
+    "S334",
+    "S439"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14460,11 +14510,11 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1765",
+    "date": "about 1765",
     "place": "North Carolina"
    },
    "death": null,
-   "fatherId": null,
+   "fatherId": "george-kornegay",
    "motherId": null,
    "generation": 10,
    "ahnentafel": 1005,
@@ -14472,13 +14522,14 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Felix Barney Kornegay's mother. She was born a Kornegay and married her cousin John Kornegay in 1783. After John died she lived with her son Barney. (S341, S334)",
-   "notes": "Rebecca's tree gives her as 1765 to 1783 (S334), but 1783 is the year of her marriage (S341), not her death, since her son Felix was born in 1798. Her death date is unknown. Her first name is also spelled Sevil and Cevill.",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Felix Barney Kornegay's mother. She was born a Kornegay, the daughter of George Kornegay of Duplin County, North Carolina, and married John Kornegay in the early 1780s. They moved to Smith County, Tennessee, about 1810, and to Bibb County, Alabama, in 1819. (S439, S341)\n\nHer father's will left her the use of an enslaved woman named Easter, Easter's children, and a boy named Jack. John sold them. In 1828, aged 63 and unable to earn a living, Civil went to court over the sale, and the court made her son Barney her trustee. More about it is in [The people our families enslaved](#/stories/people-our-families-enslaved). After John died she lived with Barney. (S439, S341)",
+   "notes": "Her age of 63 in October 1828 puts her birth about 1765 (S439), which agrees with Rebecca's tree (S334). The court papers say she married in 1782, and John's memorial says 2 August 1783 (S439, S341). Her death date is unknown. Her first name is also spelled Civill, Siville, Sevil and Cevill.",
    "sources": [
     "S341",
-    "S334"
+    "S334",
+    "S439"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14626,6 +14677,175 @@
     "S166",
     "S334",
     "S350"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "samuel-seward",
+   "name": "Samuel Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1794-12-29",
+    "place": "Pennsylvania"
+   },
+   "death": {
+    "date": "1870-05-25",
+    "place": "Independence, Washington County, Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 158,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Bettie Clay's father. He was born in Pennsylvania, served with the Ohio militia in the War of 1812, and settled near Independence, Texas, by the middle of the 1830s. He farmed, bought and sold land, and had an interest in a store in the town. (S444, S441, S442)\n\nHe was a slaveholder. By 1850 he held thirteen people, seven of them 18 or younger, and in April 1851 he sold two boys, Ben, 14, and Frank, 12, to his son John. More about them is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S442, S443)",
+   "notes": "Accounts of when he came to Texas differ: 1828 or 1835 in the Handbook of Texas (S444), and 1833 in the history of the Seward Plantation (S442).",
+   "sources": [
+    "S444",
+    "S441",
+    "S442",
+    "S443"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "anna-seward",
+   "name": "Anna Seward",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1800",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1882",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 159,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Bettie Clay's mother and the wife of Samuel Seward. After he died in 1870 she kept a home at Independence, Texas, for Bettie and her children, and in 1880 for several other grandchildren too. Her maiden name is not known. (S441)",
+   "notes": "The records call her Mary in 1850 and Ann or Anna later, and the history of the Seward Plantation calls her Mary Anne Elizabeth (S441, S442). Her census ages do not agree, so her birth year is approximate.",
+   "sources": [
+    "S441",
+    "S442",
+    "S444"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "nestor-clay",
+   "name": "Nestor Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1799-01-06",
+    "place": "Daviess County, Kentucky"
+   },
+   "death": {
+    "date": "1835-10-31",
+    "place": "Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 156,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Believed to be Tacitus Thomas Clay's father. He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441)",
+   "notes": "The Handbook of Texas says he and Nancy had three children but does not name them (S444). That Tacitus Thomas was one of them comes from grave memorials (S441).",
+   "sources": [
+    "S444",
+    "S441"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "nancy-johnson-clay",
+   "name": "Nancy Wilson (Johnson) Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1806-03-30",
+    "place": "Kentucky"
+   },
+   "death": {
+    "date": "1834-07-11",
+    "place": "Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 157,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Believed to be Tacitus Thomas Clay's mother. She married Nestor Clay in Kentucky as a teenager and came to Texas with him in 1824. She died in 1834, a year before he did. (S444, S441)",
+   "notes": "Her dates are from the stone she shares with Nestor at the Texas State Cemetery (S441).",
+   "sources": [
+    "S444",
+    "S441"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "george-kornegay",
+   "name": "George Kornegay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "after 1808-01-31",
+    "place": "Duplin Co., North Carolina"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 2010,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Civil Kornegay's father, of Duplin County, North Carolina. His will of 31 January 1808 names his wife Mourning, his sons George, Daniel, David, Basil and Jacob, and Civil and her husband John.\n\nHe was a slaveholder. The will left Civil the use of a woman named Easter, all of Easter's children, and a boy named Jack. More about them is in [The people our families enslaved](#/stories/people-our-families-enslaved). (S439)",
+   "notes": "The will is known from a copy in his daughter's court case (S439). The summary does not say whether Mourning was Civil's mother.",
+   "sources": [
+    "S439"
    ],
    "siblingOrder": null,
    "spouseIds": null,

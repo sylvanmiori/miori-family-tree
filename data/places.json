@@ -572,6 +572,24 @@
    "group": "thomas",
    "coordSource": "https://en.wikipedia.org/wiki/Durant,_Oklahoma",
    "note": "William and Mary Massengill moved here from Mississippi in 1902, when it was in the Choctaw Nation, Indian Territory. Both are buried here."
+  },
+  {
+   "id": "independence-tx",
+   "name": "Independence, Washington County, Texas",
+   "lat": 30.31944,
+   "lon": -96.34667,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/Independence,_Texas",
+   "note": "Home of the Seward and Clay families from the 1820s and 1830s. Tassie Clay was born here and is buried at Old Independence Cemetery."
+  },
+  {
+   "id": "chappell-hill-tx",
+   "name": "Chappell Hill, Washington County, Texas",
+   "lat": 30.14278,
+   "lon": -96.25694,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/Chappell_Hill,_Texas",
+   "note": "The Thornhill Family Cemetery is here."
   }
  ]
 }

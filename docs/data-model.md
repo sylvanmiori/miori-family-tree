@@ -132,12 +132,12 @@ Top level: `{note, stories: [...]}`. Story record:
 |---|---|
 | `id` | kebab-case, permanent. |
 | `title` | Plain title, third person. |
-| `side` | `miori`, `swindler`, `patterson` or `thomas`. Used for the filter chips and the colored dot. |
+| `side` | `miori`, `swindler`, `patterson` or `thomas`. Used for the filter chips and the colored dot. Use `all` for a story that belongs to every line: it is labelled "All four family lines", has no dot, and shows under each line that has a person in `people`. |
 | `people` | Array of person ids. Unresolvable ids are dropped silently, so check them. |
 | `confidence` | Grade for the story as a whole (the weakest important claim decides). |
-| `paragraphs` | Array of strings, markdown allowed. Put `(S12, S34)` citations at the end of sentences. The first paragraph gets a drop cap. |
+| `paragraphs` | Array of strings, markdown allowed. Put `(S12, S34)` citations at the end of sentences. The first paragraph gets a drop cap. A long story can start an entry with `## Heading`, a blank line, then the text. |
 | `sources` | Array of source ids, listed under "Sources cited". |
-| `images` | Optional array of photos, shown after the text in order, in a captioned gallery with a lightbox. Shape below. |
+| `images` | Optional array of photos. The first one opens the story and the rest follow the text in order, in a captioned gallery with a lightbox. A photo with `after` sits beside the text instead. Shape below. |
 | `link` | Optional relative URL (the Michele story uses `michele-1903/`) shown as a button. |
 | `quote` | Optional `{text, cite}`. |
 | `summary`, `year` | Optional card teaser and era label. Not used in current data. |
@@ -151,6 +151,7 @@ Story image shape (`images[]`):
 - `scope: "family"`: the file is a family photograph already published under `media/people/` (listed on a person's `photos`). `source` may be null. `credit` still required (`"Miori family photograph"` style) and `license` says who shared it.
 - Any other `scope` (the current data uses `background`, and `stalag-ivb` for images taken at that camp): a historical image in `media/history/` that needs an http or https `source` URL, `credit` and `license`.
 - `width` and `height` must equal the real file size or the build fails.
+- `after` (optional): a number. `after: 3` puts the picture right below the third entry in `paragraphs`. Two pictures with the same number sit side by side. If you add or remove a paragraph, check these numbers.
 
 ## timeline.json
 
