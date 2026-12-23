@@ -11991,9 +11991,13 @@
     "place": "Mississippi",
     "note": "September 1862 from the 1900 census; the 1910 census says 1863. Middle initial J from the 1910 census."
    },
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "death": {
+    "date": "1936-12-28",
+    "place": "Detroit, Lamar Co., Alabama",
+    "note": "From her grave memorial. This is a town in Lamar County, not the city in Michigan."
+   },
+   "fatherId": "william-reddick-massengill",
+   "motherId": "mary-fletcher-williams",
    "generation": 6,
    "ahnentafel": 59,
    "relationToKids": "great-great-great-grandparent",
@@ -12001,16 +12005,114 @@
    "line": "thomas",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Martha's mother. She was born Sarah Jane Massengill in Mississippi about 1862 and married William N. Garrett in Itawamba County on 3 January 1889. By 1900 she was a widow there, living near the Thomas family with her daughters Archie, Lula and Martha. In 1910 she was still there, with her daughter Lula Lantrip. (S352, S195, S227)",
-   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. Records differ on her birth year: the 1900 census gives September 1862 (S195), and the 1910 census gives 1863 (S227). Her maiden name is spelled Massengill on her marriage record and Massengale on her daughters' marriage records (S352). Rebecca's tree gives Sara Massengill (S334).",
+   "parentLinkConfidence": "probable",
+   "bio": "Martha's mother. She was born Sarah Jane Massengill in Mississippi about 1862 and married William N. Garrett in Itawamba County on 3 January 1889. By 1900 she was a widow there, living near the Thomas family with her daughters Archie, Lula and Martha. In 1910 she was still there, with her daughter Lula Lantrip. She died in Detroit, Alabama, in December 1936 and is buried at Turon Cemetery in Itawamba County. (S352, S195, S227, S435)",
+   "notes": "The 1900 census says her father was born in Georgia and her mother in Tennessee, and that the girls' father was born in Alabama. Records differ on her birth year: the 1900 census gives September 1862 (S195), and the 1910 census gives 1863 (S227). Her maiden name is spelled Massengill on her marriage record and Massengale on her daughters' marriage records (S352). Rebecca's tree gives Sara Massengill (S334). Her grave memorial names her parents as William and Mary Massengale, which fits those birthplaces (S435).",
    "sources": [
     "S195",
     "S227",
     "S334",
     "S344",
-    "S352"
+    "S352",
+    "S435"
    ]
+  },
+  {
+   "id": "william-reddick-massengill",
+   "name": "William Reddick Massengill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1828-05-13",
+    "place": "Georgia",
+    "note": "Date from his grave memorial. The 1900 census says May 1828, Georgia."
+   },
+   "death": {
+    "date": "1903-07-02",
+    "place": "Durant, Indian Territory (now Oklahoma)"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 118,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Sarah's father. He was born in Georgia in May 1828 and farmed in Itawamba County, Mississippi, where he married Mary Fletcher Williams in 1861. In 1900 he and Mary were still there, sharing a home with their grown children Susie and Walter and Susie's husband. In 1902, when he was in his seventies, he and Mary moved with Susie and her husband to Durant, then in the Choctaw Nation in Indian Territory and now in Oklahoma. He died there the next summer and is buried at Highland Cemetery. (S435, S436)",
+   "notes": "His link to Sarah is probable. It rests on their grave memorials (S435), and it fits her 1900 census entry, which says her father was born in Georgia and her mother in Tennessee (S195). No record naming him as her father has been read yet. His last name is also spelled Massengale and Massingal. In 1850 he was in the household of Reddick Massengill in Itawamba County, and family trees say Reddick was his father, but that is not proven (S438). One tree gives his birth year as 1825 (S438).",
+   "sources": [
+    "S435",
+    "S436",
+    "S437",
+    "S438",
+    "S195"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "marriage": {
+    "spouseId": "mary-fletcher-williams",
+    "spouse": "Mary Fletcher Williams",
+    "date": "1861-03-28",
+    "place": "Itawamba Co., Mississippi",
+    "confidence": "probable",
+    "sources": [
+     "S437",
+     "S438"
+    ]
+   }
+  },
+  {
+   "id": "mary-fletcher-williams",
+   "name": "Mary Fletcher (Williams) Massengill",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1846-08-13",
+    "place": null,
+    "note": "Date from her grave memorial. The 1900 census says August 1842."
+   },
+   "death": {
+    "date": "1924-02-13",
+    "place": "Durant, Bryan Co., Oklahoma"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 119,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Sarah's mother. She married William Massengill in Itawamba County, Mississippi, in 1861. She moved with him to Durant, in what is now Oklahoma, in 1902 and was widowed the next year. In 1910 and 1920 she was living there with her daughter Susie. She died in February 1924 and is buried in the same plot as William at Highland Cemetery. (S435, S436)",
+   "notes": "Her link to Sarah is probable and rests on their grave memorials (S435). Records differ on when and where she was born. The 1900 census says August 1842 in Tennessee, which matches what Sarah's own census entries say about her mother (S436, S195, S227). Her grave memorial says 13 August 1846 in Russellville, Alabama, and the 1910 and 1920 censuses also say Alabama (S435, S436). Her parents are not known.",
+   "sources": [
+    "S435",
+    "S436",
+    "S437",
+    "S438",
+    "S195",
+    "S227"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "marriage": {
+    "spouseId": "william-reddick-massengill",
+    "spouse": "William Reddick Massengill",
+    "date": "1861-03-28",
+    "place": "Itawamba Co., Mississippi",
+    "confidence": "probable",
+    "sources": [
+     "S437",
+     "S438"
+    ]
+   }
   },
   {
    "knownAs": null,

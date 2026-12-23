@@ -4337,6 +4337,48 @@
    "urls": [
     "https://archive.org/details/15thcensus35usce/page/n836/mode/1up"
    ]
+  },
+  {
+   "id": "S435",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorials for William Reddic Massengale (1828 to 1903), Mary Fletcher Williams Massengale (1846 to 1924) and their daughter Sarah Jane Massengale Garrett (1862 to 1936).",
+   "detail": "William, born 13 May 1828, died 2 July 1903, and Mary, born 13 August 1846 in Russellville, Alabama, died 13 February 1924 in Durant, are both at Highland Cemetery, Durant, Bryan County, Oklahoma. Sarah died 28 December 1936 in Detroit, Lamar County, Alabama, and is at Turon Cemetery, Itawamba County, Mississippi. The memorials link Sarah to William and Mary as their daughter. The links and dates were added by volunteers. https://www.findagrave.com/memorial/39437802/william_reddic-massengale ; https://www.findagrave.com/memorial/38203403/mary_fletcher-massengale ; https://www.findagrave.com/memorial/121815320/sarah_jane-garrett",
+   "urls": [
+    "https://www.findagrave.com/memorial/39437802/william_reddic-massengale",
+    "https://www.findagrave.com/memorial/38203403/mary_fletcher-massengale",
+    "https://www.findagrave.com/memorial/121815320/sarah_jane-garrett"
+   ]
+  },
+  {
+   "id": "S436",
+   "type": "family research",
+   "kind": "grave memorial",
+   "title": "Find a Grave memorial 95815465, Susannah Elizabeth \"Susie\" Massengale Haskett (1879 to 1946), with a family biography that quotes census records.",
+   "detail": "Quotes the 1900 census for Beat 4, Itawamba County, Mississippi: William Massengale, 75, a farmer, born May 1828 in Georgia, and Mary, 57, born August 1842 in Tennessee, with their daughter Susie, her husband and their son Walter. Says Susie, her husband and her parents moved to Durant, Indian Territory, in 1902, and that William died there on 2 July 1903. In the 1910 and 1920 censuses Mary lived with Susie in Durant and her birthplace is given as Alabama. The census pages themselves have not been read. https://www.findagrave.com/memorial/95815465/susannah-elizabeth-haskett",
+   "urls": [
+    "https://www.findagrave.com/memorial/95815465/susannah-elizabeth-haskett"
+   ]
+  },
+  {
+   "id": "S437",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Itawamba County, Mississippi, Marriage Book 6 (1861 to 1866) index, Itawamba Historical Society: Massengill to Williams, page 37.",
+   "detail": "The index gives surnames and the page only. Family trees give the date as 28 March 1861. The marriage page itself has not been read. https://www.itawambahistory.org/marriage1/",
+   "urls": [
+    "https://www.itawambahistory.org/marriage1/"
+   ]
+  },
+  {
+   "id": "S438",
+   "type": "family research",
+   "kind": "record",
+   "title": "WikiTree profile Massengill-138, William R. Massengill (1825 to 1903), a volunteer family tree page.",
+   "detail": "Gives his marriage to Mary Fletcher Williams on 28 March 1861 in Itawamba County, Mississippi, and cites the 1850 census, where he is in the household of Redick Massingal in Itawamba County. It names Reddick as his father. https://www.wikitree.com/wiki/Massengill-138",
+   "urls": [
+    "https://www.wikitree.com/wiki/Massengill-138"
+   ]
   }
  ]
 }

@@ -563,6 +563,15 @@
    "group": "swindler",
    "coordSource": "https://en.wikipedia.org/wiki/Miller_County,_Arkansas",
    "note": "County center; the record names only the county."
+  },
+  {
+   "id": "durant-ok",
+   "name": "Durant, Bryan County, Oklahoma",
+   "lat": 33.99972,
+   "lon": -96.38472,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Durant,_Oklahoma",
+   "note": "William and Mary Massengill moved here from Mississippi in 1902, when it was in the Choctaw Nation, Indian Territory. Both are buried here."
   }
  ]
 }

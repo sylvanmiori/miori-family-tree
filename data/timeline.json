@@ -168,6 +168,22 @@
    ]
   },
   {
+   "date": "1861-03-28",
+   "year": 1861,
+   "title": "William Massengill marries Mary Fletcher Williams",
+   "detail": "They married in Itawamba County, Mississippi. The county index lists the marriage, and family trees give the date.",
+   "side": "thomas",
+   "people": [
+    "william-reddick-massengill",
+    "mary-fletcher-williams"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S437",
+    "S438"
+   ]
+  },
+  {
    "date": "1862-12-09",
    "year": 1862,
    "title": "Michele Miori is born in Mori",
@@ -545,6 +561,21 @@
    "confidence": "probable",
    "sources": [
     "S162"
+   ]
+  },
+  {
+   "date": "1902",
+   "year": 1902,
+   "title": "The Massengills move to Durant, Indian Territory",
+   "detail": "William, in his seventies, and Mary left Mississippi with their daughter Susie and her husband for Durant, in the Choctaw Nation, five years before Oklahoma became a state.",
+   "side": "thomas",
+   "people": [
+    "william-reddick-massengill",
+    "mary-fletcher-williams"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S436"
    ]
   },
   {
