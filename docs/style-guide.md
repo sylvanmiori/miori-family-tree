@@ -26,7 +26,7 @@ Everything in `bio`, `notes`, photo `caption` and `dateNote`, story text, timeli
 - Dates in prose: day month year ("17 December 1995", "5 Oct 1942" in compact notes). In data fields use `YYYY`, `YYYY-MM` or `YYYY-MM-DD`.
 - Grade words are lowercase in data (`confirmed`, `probable`, `unproven`) and capitalized in badges.
 - Names: nicknames in straight double quotes inside the name (`Nicole "Nikki" Hartman`). Keep a person's published spelling consistent across people, stories, captions and timeline text. Emmalie is spelled Emmalie.
-- Stories: a human hook in the title, 1 to 6 short paragraphs (longer only when Steven asks, as with "The people our families enslaved"), citations at sentence ends as `(S12, S34)`. Start with the person, not with the research.
+- Stories: a human hook in the title, 1 to 6 short paragraphs (longer only when Steven asks, as with "Slavery"), citations at sentence ends as `(S12, S34)`. Start with the person, not with the research.
 - Do not pad. If a fact is unknown, leave it out or say it plainly once.
 
 ## Design

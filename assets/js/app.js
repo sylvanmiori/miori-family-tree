@@ -1232,7 +1232,7 @@ V.mapAfter=(focus)=>{ if(typeof L==="undefined"){ $("#map").innerHTML=emptyState
 function curve(a,b){ const pts=[]; const mx=(a.lat+b.lat)/2+Math.abs(a.lng-b.lng)*0.12, my=(a.lng+b.lng)/2; for(let i=0;i<=40;i++){ const t=i/40; pts.push([(1-t)*(1-t)*a.lat+2*(1-t)*t*mx+t*t*b.lat,(1-t)*(1-t)*a.lng+2*(1-t)*t*my+t*t*b.lng]); } return pts; }
 
 /* ----- stories ----- */
-const STORY_ALIAS={"grandpa-baptized-dad":"louis-baptizes-steven"};
+const STORY_ALIAS={"grandpa-baptized-dad":"louis-baptizes-steven","people-our-families-enslaved":"slavery"};
 V.stories=(id)=>{ setTitle("Family Stories"); if(!D.stories.length) return `<h1>Family Stories</h1>${emptyState()}`;
  if(id){ const raw=decodeURIComponent(id); const sid=STORY_ALIAS[raw]||raw;
   if(sid!==raw&&location.hash!=="#/stories/"+encodeURIComponent(sid)) history.replaceState(null,"","#/stories/"+encodeURIComponent(sid));
