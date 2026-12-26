@@ -149,6 +149,22 @@
    ]
   },
   {
+   "date": "1826-05-09",
+   "year": 1826,
+   "title": "Samuel White marries Phereby Bass in Jefferson County, Alabama",
+   "detail": "His mother, Nancy White, is named with him. They were soon in Bibb County, where they stayed.",
+   "side": "thomas",
+   "people": [
+    "samuel-white",
+    "pheriba-bass",
+    "nancy-white"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S647"
+   ]
+  },
+  {
    "date": "1828-10-01",
    "year": 1828,
    "title": "Civil Kornegay goes to court",
@@ -390,6 +406,21 @@
    "confidence": "probable",
    "sources": [
     "S69"
+   ]
+  },
+  {
+   "date": "1858-11-19",
+   "year": 1858,
+   "title": "The White brothers and sisters sign over William White's estate",
+   "detail": "William had asked that his father, Samuel, settle his business. Minerva and her husband, Hosea Hubbard, are very likely among the signers.",
+   "side": "thomas",
+   "people": [
+    "samuel-white",
+    "minerva-white"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S646"
    ]
   },
   {

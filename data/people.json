@@ -16004,8 +16004,8 @@
     "date": "1900",
     "place": null
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "samuel-white",
+   "motherId": "pheriba-bass",
    "generation": 8,
    "ahnentafel": 243,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -16013,18 +16013,20 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "probable",
    "siblingOrder": null,
    "spouseIds": null,
    "bio": "Fereba's mother. She married Hosea Hubbard in 1845 and was widowed in July 1861, with a family of young children. In November 1870 five of them were still living with her, Fereba among them. Her story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S532, S533, S534)",
-   "notes": "Fereba's death record gives her family name and says she was born in Bibb County (S528). Her year of birth is worked out from her age in the 1850 and 1860 censuses (S533). The year she died comes only from Find a Grave (S535).",
+   "notes": "Fereba's death record gives her family name and says she was born in Bibb County (S528). Her year of birth is worked out from her age in the 1850 and 1860 censuses (S533). The year she died comes only from Find a Grave (S535). Her parents are worked out from a paper of 1858, in which Samuel White's children signed for their brother's estate with her husband among them (S646). The clerk wrote her last name as Howard, which looks like a slip for Hubbard. Three of her children were called Samuel, Fereba and Nancy (S533), the names of her father, her mother and her father's mother (S647).",
    "sources": [
     "S528",
     "S532",
     "S533",
     "S534",
     "S536",
-    "S535"
+    "S535",
+    "S646",
+    "S647"
    ],
    "photos": null
   },
@@ -19915,6 +19917,95 @@
    "sources": [
     "S644",
     "S645"
+   ]
+  },
+  {
+   "id": "samuel-white",
+   "name": "Samuel White",
+   "sex": "M",
+   "birth": {
+    "date": "about 1806",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "ahnentafel": 486,
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "fatherId": null,
+   "motherId": "nancy-white",
+   "parentLinkConfidence": "probable",
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "bio": "Minerva's father. He married Phereby Bass in Jefferson County, Alabama, on 9 May 1826, and by 1830 he was in Bibb County. He was still there fifty years later. (S647)\n\nHis son William died young and had asked that his father settle his affairs. In November 1858 the brothers and sisters signed everything over to Samuel. (S646)\n\nIn 1880 he was 74, still down as a farmer, and living with a grandson, James Lewis, and his young family. (S647)",
+   "notes": "His ages in the censuses of 1850, 1860 and 1880 point to 1807, 1806 and 1806 (S647).",
+   "sources": [
+    "S646",
+    "S647"
+   ],
+   "spouseIds": [
+    "pheriba-bass"
+   ]
+  },
+  {
+   "id": "pheriba-bass",
+   "name": "Phereby (Bass) White",
+   "sex": "F",
+   "birth": {
+    "date": "about 1808",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "ahnentafel": 487,
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "bio": "Minerva's mother. She married Samuel White in Jefferson County, Alabama, in May 1826, and they were in Bibb County together in 1850 and 1860. Her granddaughter Fereba Hubbard, who married Jerry Reach, very likely had her name. (S647, S233)",
+   "notes": "Her first name is written Phereby at her marriage, Pheriba in 1850 and Ferby in 1860 (S647). The paper of 1858 names Samuel as the father but does not mention her (S646).",
+   "sources": [
+    "S647",
+    "S646"
+   ],
+   "spouseIds": [
+    "samuel-white"
+   ]
+  },
+  {
+   "id": "nancy-white",
+   "name": "Nancy White",
+   "sex": "F",
+   "birth": {
+    "date": "about 1780",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "ahnentafel": 973,
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 10,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "bio": "Samuel's mother. Her name was written down with his when he married in 1826. In 1850 a Nancy White, 70, was living two houses from Samuel in Bibb County, with Hiram White and his family. She is very likely the same woman. (S647)",
+   "notes": "White was her married name. Her birth family is not known. Her year and place of birth come from the 1850 census line and depend on this being the same Nancy (S647).",
+   "sources": [
+    "S647"
    ]
   }
  ]

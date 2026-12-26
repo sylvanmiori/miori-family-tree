@@ -7036,6 +7036,34 @@
     "https://www.familysearch.org/ark:/61903/3:1:3QHK-935W-HLKB"
    ],
    "confidence": null
+  },
+  {
+   "id": "S646",
+   "type": "probate",
+   "kind": "record",
+   "title": "Estate of William G. White, Bibb County, Alabama, 1858 to 1861",
+   "detail": "On 19 November 1858 the heirs gave up their shares to Samuel White, because William had asked \"that Samuel White his father should settle his business.\" The signers were S. P. White, J. M. White, John W. White, Nancy Lewis and a woman the clerk copied as Manerva Howard. William H. Hubbard and Daniel Lewis signed with them. Hubbard was Minerva White's husband (S532), so Howard looks like a slip for Hubbard. Samuel's final account is dated 18 February 1861. The page with the signatures was read from the image, the other from the computer transcript, on FamilySearch, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-N3ZL-65LB",
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-N3ZL-6YH4"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S647",
+   "type": "census",
+   "kind": "record",
+   "title": "Samuel White and Phereby Bass: marriage, Jefferson County, Alabama, 1826, and Bibb County censuses, 1830 to 1880",
+   "detail": "Marriage index: Samuel White and Phereby Bass, 9 May 1826, with Nancy White named as his mother; another entry says 29 June. 1830: Samuel White in Bibb County. 1850, house 223: Samuel, 43, born in South Carolina; Pheriba, 42, born in North Carolina; William, 18; Samuel P., 16; James M., 14. Two houses on, at 225, Nancy White, 70, born in South Carolina, is with Hiram White. 1860, west side of the Cahaba River: Samuel, 54, and Ferby, 52. 1880, Scottsville: Samuel, 74, a farmer, listed as grandfather in the house of James B. Lewis. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QKZS-5HMV",
+    "https://www.familysearch.org/ark:/61903/1:1:XHPL-74M",
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-J5K",
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-JRC",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-KKN",
+    "https://www.familysearch.org/ark:/61903/1:1:M4N1-JY8"
+   ],
+   "confidence": null
   }
  ]
 }
