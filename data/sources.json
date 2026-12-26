@@ -7457,6 +7457,31 @@
     "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SL-N9SD-7"
    ],
    "confidence": null
+  },
+  {
+   "id": "S678",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, Itawamba County, Mississippi: Redick Massingal household",
+   "detail": "House 100: Redick, 61, and Francis, 57, both born in North Carolina, Nancy, 31, born in North Carolina, William, 22, James, 20, and Anna, 16, all born in Georgia, and William Brasil, 12, born in Alabama. The census does not say how they were related. Index only.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M4LZ-BGK"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S679",
+   "type": "index",
+   "kind": "record",
+   "title": "Reddick Massengill in earlier indexes: the War of 1812 and Troup County, Georgia",
+   "detail": "The index to War of 1812 service records has a Reddick Masengale. The 1830 census lists a Reddick Massingale in Troup County, Georgia, and a tax list has a Reddick Masengil in Putnam County, Georgia. The grave index lists a James Reddick Massingale, born 1789, at Dyer Cemetery in Itawamba County. The indexes do not prove that these are all one man.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q29K-FX6C",
+    "https://www.familysearch.org/ark:/61903/1:1:XHGB-NCL",
+    "https://www.familysearch.org/ark:/61903/1:1:6ZRG-QM39",
+    "https://www.familysearch.org/ark:/61903/1:1:QK16-2X5Q"
+   ],
+   "confidence": null
   }
  ]
 }

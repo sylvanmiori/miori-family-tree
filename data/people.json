@@ -12395,8 +12395,8 @@
     "date": "1903-07-02",
     "place": "Durant, Indian Territory (now Oklahoma)"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "reddick-massengill",
+   "motherId": "frances-massengill",
    "generation": 7,
    "ahnentafel": 118,
    "relationToKids": "great-great-great-great-grandparent",
@@ -12404,15 +12404,16 @@
    "line": "thomas",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Sarah's father. He was born in Georgia in May 1828 and farmed in Itawamba County, Mississippi, where he married Mary Fletcher Williams in 1861. In 1900 he and Mary were still there, sharing a home with their grown children Susie and Walter and Susie's husband. In 1902, when he was in his seventies, he and Mary moved with Susie and her husband to Durant, then in the Choctaw Nation in Indian Territory and now in Oklahoma. He died there the next summer and is buried at Highland Cemetery. (S435, S436)",
-   "notes": "His link to Sarah is probable. It rests on their grave memorials (S435), and it fits her 1900 census entry, which says her father was born in Georgia and her mother in Tennessee (S195). No record naming him as her father has been read yet. His last name is also spelled Massengale and Massingal. In 1850 he was in the household of Reddick Massengill in Itawamba County, and family trees say Reddick was his father, but that is not proven (S438). One tree gives his birth year as 1825 (S438).",
+   "notes": "His link to Sarah is probable. It rests on their grave memorials (S435), and it fits her 1900 census entry, which says her father was born in Georgia and her mother in Tennessee (S195). No record naming him as her father has been read yet. His last name is also spelled Massengale and Massingal. In 1850 he was 22 and living with Reddick and Frances Massengill in Itawamba County (S678). They are listed as his parents because of that, his age and his middle name, and family trees agree (S438), but no paper that calls him their son has been found. One tree gives his birth year as 1825 (S438).",
    "sources": [
     "S435",
     "S436",
     "S437",
     "S438",
-    "S195"
+    "S195",
+    "S678"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -12427,6 +12428,68 @@
      "S438"
     ]
    }
+  },
+  {
+   "id": "reddick-massengill",
+   "name": "Reddick Massengill",
+   "sex": "M",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 8,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1789",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "ahnentafel": 236,
+   "confidence": "unproven",
+   "bio": "Very likely William's father, though no paper found so far says so. He was born in North Carolina about 1789. In 1850 he and Frances were living in Itawamba County, Mississippi, with William, 22, James, 20, and Anna, 16, all three born in Georgia, and Nancy, 31, born in North Carolina. William's middle name was Reddick. (S678, S438)\n\nThe 1830 census lists a man of his name in Troup County, Georgia, which fits, since William was born in Georgia in 1828. A Reddick Massengill also served in the War of 1812. That may have been him. (S679)",
+   "notes": "The census spells the name Redick Massingal. A grave index lists a James Reddick Massingale, born in 1789, at Dyer Cemetery in Itawamba County (S679). His parents are not known.",
+   "sources": [
+    "S678",
+    "S679",
+    "S438"
+   ]
+  },
+  {
+   "id": "frances-massengill",
+   "name": "Frances Massengill",
+   "sex": "F",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "thomas",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 8,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1793",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "ahnentafel": 237,
+   "confidence": "unproven",
+   "bio": "Very likely William's mother, though no paper found so far says so. She was born in North Carolina about 1793. In 1850 she was living with Reddick in Itawamba County, Mississippi, and William, James and Anna were at home with them. (S678)",
+   "notes": "The census spells her name Francis. Her last name at birth is not known.",
+   "sources": [
+    "S678"
+   ]
   },
   {
    "id": "mary-fletcher-williams",
