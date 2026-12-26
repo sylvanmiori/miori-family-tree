@@ -590,6 +590,15 @@
    "group": "miori",
    "coordSource": "https://en.wikipedia.org/wiki/Chappell_Hill,_Texas",
    "note": "The Thornhill Family Cemetery is here."
+  },
+  {
+   "id": "magenta",
+   "name": "Magenta, near Milan, Italy",
+   "lat": 45.4667,
+   "lon": 8.8833,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/Magenta%2C_Lombardy",
+   "note": "Pauline (Chiodini) Magnia and her oldest daughter, Theresa, were born here (S504, S503)."
   }
  ]
 }

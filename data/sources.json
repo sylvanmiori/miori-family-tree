@@ -4929,7 +4929,7 @@
    "type": "alien registration index",
    "kind": "record",
    "title": "Alien registration index, 1940 to 1955: Pauline M. Magnia and Theresa Magnia of Victoria",
-   "detail": "National Archives, Flexoline Index Data File, 1940 to 1955 (Record Group 566), a government index of people registered as non-citizens. Pauline M. Magnia, born in 1865 in Italy, and Theresa Magnia, born in 1885 in Italy, were both registered at Victoria, Texas. Pauline's name, town and birth are close to those of Pauline Mary (Chiodini) Magnia, whose other records give 1866. Who Theresa was is not known. Read 25 Dec 2026. File numbers are left out.",
+   "detail": "National Archives, Flexoline Index Data File, 1940 to 1955 (Record Group 566), a government index of people registered as non-citizens. Pauline M. Magnia, born in 1865 in Italy, and Theresa Magnia, born in 1885 in Italy, were both registered at Victoria, Texas. Pauline's name, town and birth are close to those of Pauline Mary (Chiodini) Magnia, whose death notice also gives 1865 (S504). Theresa is probably her daughter, Theresa (Magnia) Sisti, who was born in Italy in 1885 (S503). Read 25 Dec 2026. File numbers are left out.",
    "urls": [
     "https://aad.archives.gov/aad/"
    ],
@@ -5043,6 +5043,457 @@
     "https://www.familysearch.org/en/search/collection/1420440"
    ],
    "confidence": "probable"
+  },
+  {
+   "id": "S494",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death record of John Edgar Brown, Wharton, Texas, 8 September 1970; and his 1942 draft card",
+   "detail": "Texas Deaths index: John E. Brown, 68 and married, born 26 August 1902 in El Campo, Texas; father John W. Brown, mother Elizabeth McMahon. A draft card index has him registering at Newgulf on 16 February 1942, with the same birth date. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K36Z-T9R",
+    "https://www.familysearch.org/ark:/61903/1:1:QL3X-XH1F"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S495",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Marriage of John E. Brown and Pauline M. Thornhill, Wharton County, Texas, 16 June 1925",
+   "detail": "Texas County Marriages index. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K61V-5SY"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S496",
+   "type": "census",
+   "kind": "record",
+   "title": "1940 and 1950 censuses, Wharton County, Texas: the Brown family of Newgulf",
+   "detail": "1940, Justice Precinct 3: John Edgar Brown, 37; Pauline, 40; Pat, 12; Betty Seward, 10; and Pauline's mother, Tassie Thornhill, 72. They were in the same house in 1935. In April 1950 John and Pauline were still at Newgulf. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K4QD-37P",
+    "https://www.familysearch.org/ark:/61903/1:1:K4QD-375",
+    "https://www.familysearch.org/ark:/61903/1:1:6XP9-WW98"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S497",
+   "type": "birth and death records",
+   "kind": "record",
+   "title": "Pauline Mary Thornhill Brown: baptism, censuses and death, 1899 to 1979",
+   "detail": "Born 10 August 1899 in Independence, Texas, and baptized in Brenham on 10 October 1899, the daughter of W. G. Thornhill and Tassie Elizabeth Clay. The 1910 and 1920 censuses find the family in Matagorda County. She died on 21 June 1979 in Wharton (Texas Death Index), and a grave index places her at Evergreen Memorial Park, Wharton. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:F65C-23G",
+    "https://www.familysearch.org/ark:/61903/1:1:4LCQ-MS3",
+    "https://www.familysearch.org/ark:/61903/1:1:M2SF-CLJ",
+    "https://www.familysearch.org/ark:/61903/1:1:MH1J-13Y",
+    "https://www.familysearch.org/ark:/61903/1:1:VZZC-KLW",
+    "https://www.familysearch.org/ark:/61903/1:1:QVLL-9TVQ"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S498",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death records of William George Thornhill (1939), Tassie Clay Thornhill (1946) and their son William George (1967)",
+   "detail": "Texas Deaths index. William George Thornhill died at Newgulf on 4 March 1939; born 22 February 1862 in Washington County; parents Samuel Fisher Thornhill and Eliza Felder. Tassie Clay Thornhill died at Newgulf on 30 July 1946; born 8 March 1868; parents Tacitus Clay and Betty Seward. Their son William George was born on 7 December 1901 in Independence and died in Wharton on 17 June 1967. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3MZ-4K8",
+    "https://www.familysearch.org/ark:/61903/1:1:K39X-6CQ",
+    "https://www.familysearch.org/ark:/61903/1:1:K36H-YZS"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S499",
+   "type": "birth index",
+   "kind": "record",
+   "title": "Birth of Pat Brown at Gulf, Matagorda County, Texas, 17 September 1927",
+   "detail": "Texas Birth Index, with John and Pauline Brown as his parents. He is Pat, 12, in the 1940 census. A national index of Social Security claims gives his death as 12 July 1998. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:VDDQ-HNQ"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S500",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Marriage of John W. Brown and Lizzie McMahon, Hill County, Texas, 28 September 1892",
+   "detail": "Texas County Marriages index, three entries for the same marriage. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QK8T-RDW1",
+    "https://www.familysearch.org/ark:/61903/1:1:QV14-DX5P",
+    "https://www.familysearch.org/ark:/61903/1:1:V2M3-JZ1"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S501",
+   "type": "census",
+   "kind": "record",
+   "title": "1910 census, Wharton County, Texas: Lizzie Brown and her children",
+   "detail": "Justice Precinct 5. Lizzie Brown, 36, a widow born in Tennessee, was head of the house, with Eva, 16, Mack, 13, Vera, 9, and John, 8. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M2Q9-BQF"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S502",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death records of John Edgar Brown's sisters and brother: Eva, Mack and Vera",
+   "detail": "Texas Deaths index. Julia Evlyn (Eva) Cousins Stark, born 5 July 1893 in Itasca, died 19 March 1951 in El Campo; parents John Brown and Mary Elizabeth McMahon. Mack N. Brown, born 6 March 1897, died 6 March 1963 in Bay City, buried at Matagorda. Vera Brown Nini, born 24 December 1901 in El Campo, died 13 March 1968 in Houston. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3CK-S3W",
+    "https://www.familysearch.org/ark:/61903/1:1:KSYL-D95",
+    "https://www.familysearch.org/ark:/61903/1:1:KS1D-W98"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S503",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death records of the four Magnia sisters: Theresa Sisti, Rosie Miori, Mary Rossi and Victorina Miori",
+   "detail": "Texas Deaths index. Each one names her parents as Santino Magnia and Pauline Chiodini, with small changes in spelling. Theresa Sisti: born 12 January 1885 in \"Maginta, Italy\", died 11 September 1954 in Victoria. Rosie Miori: born 23 October 1887, died 1 July 1947 in San Antonio. Mary Rossi: born 7 June 1891, died 4 January 1952. Victorina Miori: born 8 August 1898, died 3 April 1945 in Victoria. A marriage index has Mary Magnia and Edward Rossi in Victoria on 27 October 1912. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K37P-ZCS",
+    "https://www.familysearch.org/ark:/61903/1:1:K39J-52F",
+    "https://www.familysearch.org/ark:/61903/1:1:K3ZQ-3R9",
+    "https://www.familysearch.org/ark:/61903/1:1:KS17-K26",
+    "https://www.familysearch.org/ark:/61903/1:1:Q2ZY-2TJ"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S504",
+   "type": "newspaper index",
+   "kind": "record",
+   "title": "Newspaper death notices for Santino Magnia (1935), Pauline Magnia (1944) and Theresa Sisti (1954), Victoria, Texas",
+   "detail": "Pauline's notice, 26 June 1944, says she was born on 18 September 1865 at Magenta, Milan, in Lombardy, Italy. It names her husband, Santino; Mrs. Rossi, Mrs. Miori and Mrs. Sisti; and Antonio and August Chiodini. Santino's, 5 November 1935, gives his birth as 1 November 1850 in Italy. Theresa's notices also give her birthplace as Magenta, and one gives her birthday as 13 September 1885. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XH49-SN83",
+    "https://www.familysearch.org/ark:/61903/1:1:XHQL-FBF7",
+    "https://www.familysearch.org/ark:/61903/1:1:XH4H-3K2B",
+    "https://www.familysearch.org/ark:/61903/1:1:XHCC-V54G"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S505",
+   "type": "death and marriage records",
+   "kind": "record",
+   "title": "Other Magnia and Chiodini families of Victoria, Texas, 1888 to 1958",
+   "detail": "Leads, not proven relatives. Kyte (Cayetano) Magnia and Mary Chiodini were the parents of Dubaldo Charles \"Charlie\" Magnia (1886 to 1952) and probably of Angelo Joseph Magnia (1888 to 1958) and of Josephine, who married Daniel Moscatelli in 1904. Mary later married Anton Innocenti. Antonio Chiodini married Carolina Pozzi in Victoria in December 1896, and August Chiodini married Antonia Pozzi in November 1893; both families later moved to Rockford, Illinois. A Mrs. Chiodini died in Victoria in May 1888. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KSBN-XWS",
+    "https://www.familysearch.org/ark:/61903/1:1:K33T-8PK",
+    "https://www.familysearch.org/ark:/61903/1:1:K3C9-365",
+    "https://www.familysearch.org/ark:/61903/1:1:QVPQ-G2M",
+    "https://www.familysearch.org/ark:/61903/1:1:XH4F-K2V"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S506",
+   "type": "birth and death record",
+   "kind": "record",
+   "title": "Mary Virginia Miori, Victoria, Texas, 28 October to 2 November 1929",
+   "detail": "Texas Deaths index: the infant daughter of James and Victorina Miori. Her grave (S9) and her sister Clara's obituary (S312) also name her. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K7DN-K91"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S507",
+   "type": "birth, marriage and death records",
+   "kind": "record",
+   "title": "James Michael and Reynold Miori: birth, marriage, draft and death indexes, 1918 to 1986",
+   "detail": "Both named James Louis Miori and Victorina Magnia as their parents. James: birth certificate 7 July 1918, but his draft card, grave and death index all say 7 August; married in Victoria on 5 June 1940; died 6 September 1982. Reynold: born 10 November 1920; died 6 May 1986. The 1940 census has both at home on their parents' farm. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:X22G-XBD",
+    "https://www.familysearch.org/ark:/61903/1:1:QL3X-5639",
+    "https://www.familysearch.org/ark:/61903/1:1:Q2ZY-GSB8",
+    "https://www.familysearch.org/ark:/61903/1:1:QV2S-NMTX",
+    "https://www.familysearch.org/ark:/61903/1:1:X2RQ-9VF",
+    "https://www.familysearch.org/ark:/61903/1:1:QV2S-NMTK",
+    "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZCS"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S508",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death records of Joe Miori (1963), James Louis Miori (1973) and Mary Miori Rossi (1920)",
+   "detail": "Texas Deaths index. All three name the same parents, Michele (Michael, Mike) Miori and Angela (Angelina) Dallabona. The index places Joe's death in Van Zandt County, though his grave is in Victoria. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KSBX-L92",
+    "https://www.familysearch.org/ark:/61903/1:1:K365-V29",
+    "https://www.familysearch.org/ark:/61903/1:1:K36M-VYD"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S509",
+   "type": "marriage and baptism records",
+   "kind": "record",
+   "title": "Giacomo Miori and Louisa Andreis in San Antonio, Texas, 1886 to 1901",
+   "detail": "Married in Bexar County on 14 August 1886. The indexes spell him \"Jacomine\" and her \"Andres\" or \"Andreis\". Five children were baptized in San Antonio: Jose Juan (1887), Maria Olimpia (1888), Giovani (1893), Ricardo (1896) and Luisa (1898). Tax rolls list him in 1889 and 1890. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QV14-31RQ",
+    "https://www.familysearch.org/ark:/61903/1:1:VK1P-TWM",
+    "https://www.familysearch.org/ark:/61903/1:1:F6PV-8LN",
+    "https://www.familysearch.org/ark:/61903/1:1:F6PV-XZN",
+    "https://www.familysearch.org/ark:/61903/1:1:F6PV-KJC",
+    "https://www.familysearch.org/ark:/61903/1:1:F6PV-5QS",
+    "https://www.familysearch.org/ark:/61903/1:1:F6PV-BLQ",
+    "https://www.familysearch.org/ark:/61903/1:1:QJ8G-7RL"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S510",
+   "type": "census and death record",
+   "kind": "record",
+   "title": "Manuel Miori of San Antonio, Texas, 1891 to 1938",
+   "detail": "Emmanuel Miori, 27, from Austria, landed in New York in 1891 on La Normandie. The 1900 census has Manuel Miori, single, born in Austria in March 1864, in San Antonio. He died there on 24 February 1938; the record names his father as Jake Miori. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QVS2-JSGS",
+    "https://www.familysearch.org/ark:/61903/1:1:M325-F5D",
+    "https://www.familysearch.org/ark:/61903/1:1:K3MS-H5N"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S511",
+   "type": "baptism index",
+   "kind": "record",
+   "title": "Two baptisms at Mori: Giacomo Francesco Miori (1857) and Emmanuele Miori (1863)",
+   "detail": "Both were sons of Giacomo Miori and Maria Dal Molin. Their names and ages fit the two Mioris who went to San Antonio. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-TZX",
+    "https://www.familysearch.org/ark:/61903/1:1:XVRL-7XB"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S512",
+   "type": "baptism index",
+   "kind": "record",
+   "title": "Five baptisms at Mori, 1842 to 1847: children of Giacomo Melchiorre Miori and Chiara Stella Manzana",
+   "detail": "The children of Giacomo Melchiorre Miori and Vittoria Manzana follow from 1849 to 1872. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-9YT",
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-QN5",
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-WHC",
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-HB7",
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-DMQ",
+    "https://www.familysearch.org/ark:/61903/1:1:XVR2-FT5"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S513",
+   "type": "death record",
+   "kind": "record",
+   "title": "Bradner J. Dulin, died at Gruver, Hansford County, Texas, 13 October 1934; and Dulin graves",
+   "detail": "Texas Deaths index: born 22 February 1849 in Texas; parents Dan Dulin and Dorcas McCall. Grave indexes list him as Joseph Bradner Dulin at Gruver Cemetery, where Jessie Evans Dulin (1863 to 1946) is also buried, and Daniel Dulin (1823 to 1887) at Pine Grove Cumberland Presbyterian Cemetery, Pinehill, Rusk County. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K34P-6DL",
+    "https://www.familysearch.org/ark:/61903/1:1:QVV4-GN7N",
+    "https://www.familysearch.org/ark:/61903/1:1:QVKN-7NBH",
+    "https://www.familysearch.org/ark:/61903/1:1:Q2S3-X9P3"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S514",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death and grave records of the Cole family: Seth Emmett, Hulda, John Richey and Mildred",
+   "detail": "Seth Emmett Cole: born 16 November 1864, died 15 April 1944 in Goliad; parents S. H. Cole and Hulda Simmons. Hulda E. Simmons Cole: August 1835 to 20 October 1917, Red Bluff Cemetery, Vanderbilt, Jackson County. John Richey Cole, born 14 March 1876: parents S. E. Cole and Hulda \"Karnes\". Mildred Cole Dulin: 28 October 1896 to 17 December 1975, Glendale Cemetery, Goliad. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KSBY-MY8",
+    "https://www.familysearch.org/ark:/61903/1:1:QV2V-VD8C",
+    "https://www.familysearch.org/ark:/61903/1:1:K39B-MJM",
+    "https://www.familysearch.org/ark:/61903/1:1:QVLQ-JBNB"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S515",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death records of Georgia Harral Cole (1930) and Martha Mildred Littlefield Harral (1919)",
+   "detail": "Texas Deaths index. Georgia: born 18 October 1872, died 18 July 1930; mother Mildred Harral. Martha Mildred: born 8 February 1844 in Panola County, Mississippi, died 18 February 1919 in Gonzales; parents Fleming Littlefield and Mildred T., with a surname that is a mangled form of Satterwhite. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K33P-WMT",
+    "https://www.familysearch.org/ark:/61903/1:1:K3SR-5CL"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S516",
+   "type": "death record",
+   "kind": "record",
+   "title": "William Whitefield Harral, died in Houston, Texas, 10 January 1913",
+   "detail": "Texas Deaths index: born 8 October 1840; parents Whitefield Harral and Louise Graham, with a surname that looks like Hotchkiss. His son was named Jared Hotchkiss Harral. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3W9-HY6",
+    "https://www.familysearch.org/ark:/61903/1:1:K3HB-FY3"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S517",
+   "type": "death record",
+   "kind": "record",
+   "title": "Death records of Percy Outterside (1958) and Clarence E. Outterside (1945); other Outterside deaths in Texas",
+   "detail": "Percy (E. P.) Outterside: born 27 August 1877 in Dickinson, died 9 December 1958; parents \"Sam\" Outterside and Carrie Michaux. Clarence E. Outterside: born 23 July 1899 in Galveston, died 17 November 1945. Two other men, George W. (born 1854, parents George Outterside and Anna Warner) and Andrew Jackson Outterside (born 1853, mother Ann), may be relatives; that is not proven. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:K3CS-9B7",
+    "https://www.familysearch.org/ark:/61903/1:1:K3ST-2NY",
+    "https://www.familysearch.org/ark:/61903/1:1:K3W6-LWG",
+    "https://www.familysearch.org/ark:/61903/1:1:K39L-MYX"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S518",
+   "type": "state yearbook",
+   "kind": "record",
+   "title": "Alabama Official and Statistical Register, 1919, 1923, 1927 and 1931: Nathaniel Edmond Stewart of Bibb County",
+   "detail": "The state yearbook printed a short life of every legislator. His names his parents, George and Elizabeth Jane (Steele) Stewart; his grandparents John and Nancy Steele; his wife, Amanda, daughter of John Archibald and Martha J. (Mink) Wood; and nine children, Mary Pearl among them. It says he was elected to the House in 1919, 1923, 1927 and 1930. The 1927 volume gives him 854 votes in the 1926 election. Pages read on the Internet Archive, 25 Dec 2026.",
+   "urls": [
+    "https://archive.org/download/alabama-official-statistical-register-1923/page/leaf124_w1600.jpg",
+    "https://archive.org/details/alabama-official-statistical-register-1919",
+    "https://archive.org/details/alabama-official-statistical-register-1927",
+    "https://archive.org/details/alabama-official-statistical-register-1931"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S519",
+   "type": "legislative journal",
+   "kind": "record",
+   "title": "Journals of the Alabama House of Representatives, 1919 to 1931: Nathaniel Stewart's bills",
+   "detail": "County money reports: H. 237 (1919, pages 303 and 442), H. 628 (1923), H. 42 (1927, pages 94 to 847) and H. 56 (1931, pages 97 to 755). Company checks: H. 1017 (1927, page 1939). The horse of Mrs. Sam Lewis: H. 1017 (1923, page 2110). Two paid offices: H. R. 21 (1931). Text read on the Internet Archive, 25 Dec 2026.",
+   "urls": [
+    "https://archive.org/details/alabama-house-journal-1919-v1",
+    "https://archive.org/details/alabama-house-journal-1923-v2",
+    "https://archive.org/details/alabama-house-journal-1927-v1",
+    "https://archive.org/details/alabama-house-journal-1927-v2",
+    "https://archive.org/details/alabama-house-journal-1931-v1"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S520",
+   "type": "legislative journal",
+   "kind": "record",
+   "title": "The Alabama House votes on the Nineteenth Amendment, 17 September 1919",
+   "detail": "House Journal, 1919, volume 2, pages 2274 to 2277. The House voted 59 to 31 to reject the amendment. Stewart is listed with the 59.",
+   "urls": [
+    "https://archive.org/download/alabama-house-journal-1919-v2/page/leaf1084_w1600.jpg"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S521",
+   "type": "state law",
+   "kind": "record",
+   "title": "Acts of Alabama, 1931: No. 129, \"H. 56, Stewart\", and its repeal, No. 360",
+   "detail": "Act No. 129, approved 9 March 1931 (pages 191 and 192), made county officers who handled public money report every three months where the public could read it. Act No. 360, approved 6 July 1931, repealed it. The House Journal for 2 July 1931, page 2343, lists the three votes against the repeal: Jack, McClendon and Stewart.",
+   "urls": [
+    "https://archive.org/download/alabama-acts-1931_general/page/leaf244_w1600.jpg",
+    "https://archive.org/download/alabama-acts-1931_general/page/leaf245_w1600.jpg",
+    "https://archive.org/download/alabama-house-journal-1931-v2/page/leaf906_w1600.jpg"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S522",
+   "type": "election returns",
+   "kind": "record",
+   "title": "Democratic primary, 1 May 1934, Bibb County, Alabama",
+   "detail": "Votes for the House: L. S. Moore 997, V. M. Ashworth 977, A. L. Arnold 548, N. E. Stewart 195. Alabama Official and Statistical Register, 1935, page 612.",
+   "urls": [
+    "https://archive.org/download/alabama-official-statistical-register-1935/page/leaf613_w1600.jpg"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S523",
+   "type": "census",
+   "kind": "record",
+   "title": "1860, 1880 and 1900 censuses, Bibb County, Alabama: George Stewart and Nancy Steele",
+   "detail": "1860: George Stewart, Elizabeth, 32, and seven children, Nathaniel, 5, among them, with Nancy Steele, 56, born in South Carolina, in the same household. 1900: George, 83, a farmer born in Georgia in August 1817, and Elizabeth, 72, married 55 years. The 1880 census says his mother was born in Maryland, and the 1900 census says Georgia. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-B9M",
+    "https://www.familysearch.org/ark:/61903/1:1:M4N1-KSQ",
+    "https://www.familysearch.org/ark:/61903/1:1:M9ZP-XV1"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S524",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Marriage of George Stewart and Elizabeth Steele, Bibb County, Alabama",
+   "detail": "Indexes give three dates: 28 October 1843, 30 October 1845 and 28 October 1854. The 1900 census, which says they had been married 55 years, fits 1845. Death records of two more of their children, Martha A. Bowman and Virgil Albert Stewart, name them as parents. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FQDC-7Z6",
+    "https://www.familysearch.org/ark:/61903/1:1:XTW2-NTY",
+    "https://www.familysearch.org/ark:/61903/1:1:XTWR-4YC",
+    "https://www.familysearch.org/ark:/61903/1:1:JD5L-7S8",
+    "https://www.familysearch.org/ark:/61903/1:1:JK33-W7T"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S525",
+   "type": "marriage, death and grave records",
+   "kind": "record",
+   "title": "John A. Wood, Martha Mink and their daughter Sarah Amanda, Bibb County, Alabama",
+   "detail": "Marriage index: 22 November 1849 (another entry says 18 November). Martha Wood, born 20 March 1831, died 26 June 1875, is in a grave index at Scottsville Cemetery. The 1940 death record of Sarah Amanda Stewart names her parents as John A. Wood and Martha Mink, and her husband as N. E. Stewart. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FQDC-4Q9",
+    "https://www.familysearch.org/ark:/61903/1:1:XTW2-RQV",
+    "https://www.familysearch.org/ark:/61903/1:1:QVGC-HFFX",
+    "https://www.familysearch.org/ark:/61903/1:1:JDB9-YHN"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S526",
+   "type": "article",
+   "kind": "reference",
+   "title": "Alabama and the 19th Amendment, National Park Service",
+   "detail": "Alabama rejected the amendment in September 1919 and ratified it on 8 September 1953.",
+   "urls": [
+    "https://www.nps.gov/articles/alabama-and-the-19th-amendment.htm"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S527",
+   "type": "article",
+   "kind": "reference",
+   "title": "Populism in Alabama, Encyclopedia of Alabama",
+   "detail": "The Populist Party of the 1890s drew small farmers, sharecroppers, tenant farmers and coal miners. The Farmers' Alliance came before it.",
+   "urls": [
+    "https://encyclopediaofalabama.org/article/populism-in-alabama/"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }

@@ -19,7 +19,8 @@
     "His dad, Michele, went ahead to Texas. A passenger list shows him landing at Ellis Island on 10 February 1903, on the French steamship La Bretagne from Le Havre, bound for Victoria. The list from his return trip says he had already been in Texas from 1902 to 1906, so we keep both dates in view. Joe, then 17, followed that November. (S136, S242, S243)",
     "In 1906 Michele went back to Mori and brought the family over himself. He, Angela, their daughter Maria, and their 7-year-old son sailed from Genoa on the Konigin Luise and landed at Ellis Island on 30 November, bound for Victoria. The boy's name on that list looks like Quirino. Years later, when James became a citizen, the government matched that arrival record to him and the court legally changed his name from Quirino Miori to James Louis Miori. A Zandonatti family from Mori, including Beniamino, was on the same page, also headed to Victoria. By 1910 the Mioris were farming in Victoria County, and James was listed as 10. (S242, S245, S26)",
     "On 14 May 1928, in the federal court at Victoria, James became a United States citizen. He signed the oath with both names, Quirino Miori and James Louis Miori. Two years later the census found him on his own farm, with Victorina, five children and a radio. Sylvan, the youngest, was 2. (S245, S27)",
-    "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. Around the start of June 1910, James was 10 and Victorina was 11, on two farms in the same part of the county. James and Victorina married in 1917. Mary, James's sister, died in Victoria in 1920, at 33. (S19, S26, S433, S28, S209)"
+    "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. Around the start of June 1910, James was 10 and Victorina was 11, on two farms in the same part of the county. James and Victorina married in 1917. Mary, James's sister, died in Victoria in 1920, at 33. (S19, S26, S433, S28, S209) The Magnias had come from Magenta, a town near Milan, where the oldest sister, Theresa, was born in 1885. (S503, S504)",
+    "Michele was not the first Miori in Texas. A Giacomo Miori married Louisa Andreis in San Antonio in August 1886, and five of their children were baptized there. Manuel Miori, who landed in New York in 1891, was living in San Antonio by 1900. They were probably the two sons of another Mori family, baptized there in 1857 and 1863. How they were related to Michele is not known yet. (S509, S510, S511)"
    ],
    "sources": [
     "S25",
@@ -36,7 +37,12 @@
     "S245",
     "S309",
     "S27",
-    "S433"
+    "S433",
+    "S503",
+    "S504",
+    "S509",
+    "S510",
+    "S511"
    ],
    "link": "michele-1903/",
    "images": [
@@ -1290,6 +1296,91 @@
      "license": "Family photograph, shared by Steven Miori",
      "scope": "family",
      "date": "2026-05-10"
+    }
+   ]
+  },
+  {
+   "id": "nathaniel-stewart-legislator",
+   "title": "Nathaniel Stewart goes to Montgomery",
+   "side": "thomas",
+   "people": [
+    "nathaniel-stewart",
+    "sarah-amanda-wood",
+    "george-stewart",
+    "elizabeth-jane-steele",
+    "pearl-stewart"
+   ],
+   "confidence": "confirmed",
+   "summary": "A Bibb County farmer spent twelve years on one law about public money. It lasted 119 days.",
+   "paragraphs": [
+    "Nathaniel Stewart was a farmer near Scottsville, in Bibb County, Alabama. He was 64 when he first went to Montgomery as a member of the Alabama House of Representatives, in January 1919. He was elected four times, the last at 76, and he ran once more at 79, when he came last of four. He was the father of Pearl Stewart Reach and the great-grandfather of Pauline Reach Thomas. (S518, S522, S350)",
+    "He came from a family that did county work. His father, George, had been a county commissioner in the 1870s and 1880s. Nathaniel was one for three terms and sat on the county school board for years. In the 1890s he had been a Populist, in a party of small farmers and coal miners. (S518, S527)",
+    "He brought the same bill to every one of his four terms. It said that county officers who handled public money must report every three months what came in, what went out, who was paid and what for, and that anyone could read the reports. It failed in 1919, 1923 and 1927. In 1931 he tried again. The House passed it on 18 February, 58 to 4, and it was approved on 9 March as Act No. 129. An officer who did not report could be fined from 10 to 500 dollars. (S519, S521)",
+    "It lasted 119 days. That summer another bill was brought to repeal it. On 2 July the House voted 72 to 3 for the repeal, and Nathaniel was one of the three who voted no. The law ended on 6 July 1931. (S521)",
+    "His other bills were often about ordinary people. In 1923 he asked the state to pay Mrs. Sam Lewis of Bibb County 60 dollars, because her horse had died after a dog bit it. In 1927 he wanted companies that paid workers in checks for the company store to redeem them at full value. That one was voted down in committee. (S519)",
+    "One of his votes reads differently today. On 17 September 1919 the House voted 59 to 31 to reject the Nineteenth Amendment, which gave women the right to vote, and Nathaniel voted with the 59. The amendment became part of the Constitution the next year without Alabama, which did not ratify it until 1953. (S520, S526)"
+   ],
+   "sources": [
+    "S518",
+    "S519",
+    "S520",
+    "S521",
+    "S522",
+    "S526",
+    "S527",
+    "S350"
+   ],
+   "images": [
+    {
+     "id": "alabama-house-chamber-1910s-604",
+     "src": "media/history/alabama-house-chamber-1910s-604.jpg",
+     "width": 604,
+     "height": 471,
+     "caption": "The House chamber in the Alabama State Capitol, Montgomery, in the 1910s. Nathaniel Stewart first took his seat in the House in January 1919.",
+     "credit": "Herbert Phillip Tresslar; Alabama Department of Archives and History",
+     "source": "https://commons.wikimedia.org/wiki/File:House_of_Representatives_Chamber_at_Alabama_State_Capitol.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "about 1910 to 1919"
+    },
+    {
+     "id": "stewart-alabama-register-1923-1600",
+     "src": "media/history/stewart-alabama-register-1923-1600.jpg",
+     "width": 1600,
+     "height": 651,
+     "caption": "His entry in the 1923 state yearbook, one part of page 125. It names his parents, his wife and her parents.",
+     "credit": "State of Alabama; Internet Archive",
+     "source": "https://archive.org/download/alabama-official-statistical-register-1923/page/leaf124_w1600.jpg",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1923",
+     "after": 1
+    },
+    {
+     "id": "stewart-act-129-1931-1600",
+     "src": "media/history/stewart-act-129-1931-1600.jpg",
+     "width": 1600,
+     "height": 789,
+     "caption": "The start of his law in the printed Acts of 1931, one part of page 191. \"H. 56, Stewart\" means House bill 56, by Stewart.",
+     "credit": "State of Alabama; Internet Archive",
+     "source": "https://archive.org/download/alabama-acts-1931_general/page/leaf244_w1600.jpg",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1931-03-09",
+     "after": 3
+    },
+    {
+     "id": "stewart-house-journal-1931-1584",
+     "src": "media/history/stewart-house-journal-1931-1584.jpg",
+     "width": 1584,
+     "height": 680,
+     "caption": "The vote to repeal it, 2 July 1931, one part of page 2343 of the House Journal. \"Nays\" are the votes against: Jack, McClendon and Stewart.",
+     "credit": "State of Alabama; Internet Archive",
+     "source": "https://archive.org/download/alabama-house-journal-1931-v2/page/leaf906_w1600.jpg",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1931-07-02",
+     "after": 4
     }
    ]
   },

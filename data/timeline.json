@@ -346,6 +346,20 @@
    ]
   },
   {
+   "date": "1865-09-18",
+   "year": 1865,
+   "title": "Pauline Chiodini is born at Magenta, near Milan",
+   "detail": "She married Santino Magnia, and their daughters Rosie and Victorina married the Miori brothers.",
+   "side": "miori",
+   "people": [
+    "pauline-chiodini"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S504"
+   ]
+  },
+  {
    "date": "1868-04-22",
    "year": 1868,
    "title": "James Frank Patterson is born in Alabama",
@@ -514,6 +528,19 @@
    "confidence": "confirmed",
    "sources": [
     "S25"
+   ]
+  },
+  {
+   "date": "1886-08-14",
+   "year": 1886,
+   "title": "A Miori marries in San Antonio, before Michele came",
+   "detail": "Giacomo Miori married Louisa Andreis. He was probably from another Miori family of Mori.",
+   "side": "miori",
+   "people": [],
+   "confidence": "probable",
+   "sources": [
+    "S509",
+    "S511"
    ]
   },
   {
@@ -910,6 +937,21 @@
    ]
   },
   {
+   "date": "1919-01",
+   "year": 1919,
+   "title": "Nathaniel Stewart takes his seat in the Alabama House",
+   "detail": "A farmer from Bibb County, he was 64. He served four terms between 1919 and 1931.",
+   "side": "thomas",
+   "people": [
+    "nathaniel-stewart"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S518",
+    "S519"
+   ]
+  },
+  {
    "date": "1920-01-22",
    "year": 1920,
    "title": "The census finds Juanita running her own grocery",
@@ -1153,6 +1195,21 @@
     "S76",
     "S77",
     "S261"
+   ]
+  },
+  {
+   "date": "1931-03-09",
+   "year": 1931,
+   "title": "Nathaniel Stewart's bill on county money becomes law",
+   "detail": "He had brought it to every term since 1919. It was repealed 119 days later, on 6 July.",
+   "side": "thomas",
+   "people": [
+    "nathaniel-stewart"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S521",
+    "S519"
    ]
   },
   {

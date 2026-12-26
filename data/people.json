@@ -4403,8 +4403,8 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos. The 1950 yearbook shows her as a junior and a member of the Shakespeare Literary Society (S377), and the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369)\n\nShe moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. She volunteered as a caregiver for the Houston Hospice Care Center and said her patients gave her far more than she could give them.\n\nShe and Sylvan helped underwrite shows at Wharton's Plaza Theatre, among them Evita, The King and I, Beauty and the Beast, Grease and Steel Magnolias, and the theater named them its Lamplighters of the Year for 2004 to 2005 (S401). For their 50th wedding anniversary the Texas House of Representatives adopted House Resolution 48 in their honor on 18 July 2003 (S402, S403).\n\nIn July 2006, the college foundation’s summer gala brought Sylvan and Betty to the Wharton Civic Center. The next spring, during Wharton County Junior College’s 60th-anniversary celebrations, they presented two $500 scholarships to students in the annual Speak Out! public-speaking competition, which they had supported for years. The college’s reports include photographs from both events. (S452, S453)\n\nMother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
-   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), and Find a Grave says Wharton County (S11), probably where she grew up. Boling High School's Class of 1947 list gives her full name as Betty Seward Brown (S371), and her college yearbook calls her Betty S. Brown (S369).",
+   "bio": "Born in Gulf, Texas, and raised in New Gulf near Boling, with her older brother, Pat. She graduated from Boling High School in 1947 (S371) and went on to Southwest Texas State Teachers College in San Marcos. The 1950 yearbook shows her as a junior and a member of the Shakespeare Literary Society (S377), and the 1951 yearbook lists her among the seniors with a B.B.A. in business administration. She was on the staff of that yearbook, the Pedagog. (S369)\n\nShe moved to Wharton after college, met Sylvan Miori there, and married him on 18 June 1953 at Holy Family Catholic Church. They lived in Wharton for the rest of their lives. She volunteered as a caregiver for the Houston Hospice Care Center and said her patients gave her far more than she could give them.\n\nShe and Sylvan helped underwrite shows at Wharton's Plaza Theatre, among them Evita, The King and I, Beauty and the Beast, Grease and Steel Magnolias, and the theater named them its Lamplighters of the Year for 2004 to 2005 (S401). For their 50th wedding anniversary the Texas House of Representatives adopted House Resolution 48 in their honor on 18 July 2003 (S402, S403).\n\nIn July 2006, the college foundation’s summer gala brought Sylvan and Betty to the Wharton Civic Center. The next spring, during Wharton County Junior College’s 60th-anniversary celebrations, they presented two $500 scholarships to students in the annual Speak Out! public-speaking competition, which they had supported for years. The college’s reports include photographs from both events. (S452, S453)\n\nMother of Louis and Marsha. Her grandchildren called her Grandmom. Her program remembers her as fun, creative and charming, with a gift for interior design, and says she loved Matagorda Beach and looking for shells and sea glass.",
+   "notes": "Her parents' names are not in her funeral program (S274). Her son Louis confirms through Steven that her parents were John Edgar Brown and Pauline Mary Thornhill (S279). The middle name Seward comes from Steven's tree and compiled trees (S1, S21); her program and Find a Grave use Betty Brown Miori. A different Betty Miori (wife of Jimmy Miori) lived in Victoria; do not confuse. Records differ on where she was born: her funeral program says Gulf, Texas (S274), most likely the Matagorda County company town of that name (S276), where her brother Pat was born two years earlier (S499), and Find a Grave says Wharton County (S11), probably where she grew up. Boling High School's Class of 1947 list gives her full name as Betty Seward Brown (S371), and her college yearbook calls her Betty S. Brown (S369).",
    "sources": [
     "S11",
     "S2",
@@ -4425,7 +4425,9 @@
     "S402",
     "S403",
     "S452",
-    "S453"
+    "S453",
+    "S496",
+    "S499"
    ],
    "photos": [
     {
@@ -6251,7 +6253,10 @@
     "S404",
     "S27",
     "S454",
-    "S455"
+    "S455",
+    "S508",
+    "S507",
+    "S506"
    ],
    "spouseIds": [
     "victorina",
@@ -6294,7 +6299,7 @@
    },
    "death": {
     "date": "1945-04-03",
-    "place": null
+    "place": "Victoria, Texas"
    },
    "fatherId": "santino-magnia",
    "motherId": "pauline-chiodini",
@@ -6304,8 +6309,8 @@
    "side": "miori",
    "line": "magnia",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
    "bio": "Born in Victoria, Texas, to Italian parents. She and her sister Rosie married two Miori brothers, James and Joe. In June 1910 the census listed her as 12, working on her parents' farm in Victoria County and going to school (S433). She married James seven years later. Mother of seven, including Sylvan.",
    "sources": [
     "S4",
@@ -6318,7 +6323,8 @@
     "S309",
     "S433",
     "S27",
-    "S28"
+    "S28",
+    "S503"
    ],
    "spouseIds": [
     "james-louis"
@@ -6345,7 +6351,8 @@
     "x": 625,
     "y": 702,
     "size": 176
-   }
+   },
+   "siblingOrder": 4
   },
   {
    "id": "john-edgar-brown",
@@ -6354,14 +6361,12 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1902",
-    "place": "",
-    "note": "Ancestry tree says 1903; FamilySearch tree says 1902. Dates are tree-only (S1, FST). Family says he died at 68 (S279), which fits 1902 or 1903 to 1970."
+    "date": "1902-08-26",
+    "place": "El Campo, Texas"
    },
    "death": {
-    "date": "1970",
-    "place": null,
-    "note": "Year from the family trees; family says he died soon after he retired, at 68 (S279)."
+    "date": "1970-09-08",
+    "place": "Wharton, Texas"
    },
    "fatherId": "john-w-brown",
    "motherId": "mary-mcmahon",
@@ -6372,14 +6377,29 @@
    "line": "brown",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
-   "bio": "Betty Brown's father, confirmed by family testimony (S279). He worked for Gulf Sulphur at Newgulf, Texas, the company town near Boling, and retired from there; he and his wife then moved to Wharton. He died a short time later. His birth and death years come from family trees.",
-   "notes": "Identity and the father-daughter link are confirmed by family testimony (S279). His own parents (John W. Brown and Mary McMahon) are still from trees only. The trees differ on his birth year: one says 1902 and another says 1903 (S1, FST).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Betty Brown's father. He was born in El Campo, Texas, on 26 August 1902. By 1910 his mother, Lizzie, was a widow raising four children in Wharton County, and John, at 8, was the youngest. (S494, S501)\n\nHe married Pauline Thornhill in Wharton County on 16 June 1925. He worked for Gulf Sulphur at Newgulf, the company town near Boling. In 1940 the census found John and Pauline there with Pat, 12, Betty, 10, and Pauline's mother, Tassie. (S495, S496, S279)\n\nWhen he retired, he and Pauline moved to Wharton. He died there soon after, on 8 September 1970, at 68. (S494, S279)",
+   "notes": "His grandson Louis confirmed who he was (S279). His death record names his parents as John W. Brown and Elizabeth McMahon (S494). His sister Vera's records give her birthday as 24 December 1901, only eight months before his, so one of the two dates is probably wrong (S502).",
    "sources": [
     "FST",
     "S1",
-    "S279"
-   ]
+    "S279",
+    "S494",
+    "S495",
+    "S496",
+    "S501",
+    "S502"
+   ],
+   "marriage": {
+    "spouseId": "pauline-thornhill",
+    "spouse": "Pauline M. Thornhill",
+    "date": "1925-06-16",
+    "place": "Wharton County, Texas",
+    "confidence": "confirmed",
+    "sources": [
+     "S495"
+    ]
+   }
   },
   {
    "id": "pauline-thornhill",
@@ -6388,14 +6408,12 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1899",
-    "place": "",
-    "note": "Ancestry tree says 1900; FamilySearch tree says 1899. Dates are tree-only (S1, FST). Family says she died at 79 or 80 (S279), which fits 1899 or 1900 to 1979."
+    "date": "1899-08-10",
+    "place": "Independence, Texas"
    },
    "death": {
-    "date": "1979",
-    "place": null,
-    "note": "Year from the family trees; family says she died at 79 or 80, in the late 1970s (S279)."
+    "date": "1979-06-21",
+    "place": "Wharton, Texas"
    },
    "fatherId": "william-george-thornhill",
    "motherId": "tassie-clay",
@@ -6406,14 +6424,18 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
-   "bio": "Betty Brown's mother, confirmed by family testimony (S279). She and John Edgar Brown lived at Newgulf, where he worked for Gulf Sulphur, and later moved to Wharton. Her birth and death years come from family trees.",
-   "notes": "Identity and the mother-daughter link are confirmed by family testimony (S279). Find a Grave lists her as a daughter of William George and Tassie (Clay) Thornhill, who both died at Newgulf, where she and John lived (S441). The trees differ on her birth year: one says 1899 and another says 1900 (S1, FST).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Betty Brown's mother. She was born at Independence, Texas, on 10 August 1899 and baptized in Brenham that October. By 1910 the Thornhills were living in Matagorda County, near the coast. (S497)\n\nShe married John Edgar Brown on 16 June 1925, and they raised Pat and Betty at Newgulf, where John worked for Gulf Sulphur. Her mother, Tassie, was living with them in 1940. (S495, S496, S279)\n\nShe and John later moved to Wharton. She died there on 21 June 1979, at 79. A grave index places her at Evergreen Memorial Park in Wharton. (S497)",
+   "notes": "Her baptism record names her parents as W. G. Thornhill and Tassie Elizabeth Clay (S497), which agrees with Find a Grave (S441) and with Tassie living in her home in 1940 (S496).",
    "sources": [
     "FST",
     "S1",
     "S279",
-    "S441"
+    "S441",
+    "S497",
+    "S498",
+    "S495",
+    "S496"
    ]
   },
   {
@@ -6707,7 +6729,8 @@
    "sources": [
     "S58",
     "S66",
-    "S106"
+    "S106",
+    "S514"
    ]
   },
   {
@@ -7539,7 +7562,12 @@
     "S471",
     "S472",
     "S473",
-    "S487"
+    "S487",
+    "S508",
+    "S503"
+   ],
+   "spouseIds": [
+    "rosie-magnia"
    ]
   },
   {
@@ -7591,7 +7619,7 @@
    },
    "death": {
     "date": "1935-11-04",
-    "place": null
+    "place": "Victoria, Texas"
    },
    "fatherId": "pavolo-magnia",
    "motherId": "maria-maddalena-colombo",
@@ -7601,15 +7629,18 @@
    "side": "miori",
    "line": "magnia",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "Italian immigrant to Victoria County by about 1885 to 1888. Father of Victorina and Rosie, who married the Miori brothers. The 1910 census lists him as a farmer, 62, with his own farm, and says he came in 1881 (S433).",
+   "bio": "Father of the four Magnia sisters: Theresa, Rosie, Mary and Victorina. Rosie and Victorina married the two Miori brothers. (S503)\n\nSantino was born in Italy in 1850. His oldest daughter was born at Magenta, a town near Milan, in 1885, and his second in Texas about three years later. The 1910 census lists him as a farmer with his own farm in Victoria County. He died in November 1935, at 85. (S503, S504, S433)",
    "sources": [
     "S12",
     "S18",
     "S19",
-    "S433"
-   ]
+    "S433",
+    "S503",
+    "S504"
+   ],
+   "notes": "The 1910 census says he came from Italy in 1881 (S433). That does not fit easily with a daughter born in Italy in 1885, unless he came first and went back. It also gives his age as 62, which would make him about two years older than his grave and death notice say."
   },
   {
    "id": "pauline-chiodini",
@@ -7618,12 +7649,12 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1866-09-18",
-    "place": "Italy"
+    "date": "1865-09-18",
+    "place": "Magenta, near Milan, Italy"
    },
    "death": {
     "date": "1944-06-25",
-    "place": null
+    "place": "Victoria, Texas"
    },
    "fatherId": "angelo-chiodini",
    "motherId": null,
@@ -7633,16 +7664,19 @@
    "side": "miori",
    "line": "magnia",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "Victorina's mother, born in Italy. In June 1910 she was 44, on the family farm in Victoria County with her husband, Santino, and their daughters Mary and Victorina. The census says she had four children, all living (S433).\n\nBetween 1940 and 1944 she was very likely the Pauline M. Magnia who was registered in Victoria as a non-citizen, born in Italy in 1865. (S486)",
+   "bio": "Mother of the four Magnia sisters: Theresa, Rosie, Mary and Victorina. Her death notice in the Victoria paper says she was born at Magenta, a town near Milan, on 18 September 1865. (S504, S503)\n\nIn June 1910 she was 44, on the family farm in Victoria County with Santino, Mary and Victorina. The census says she had four children, all living. (S433)\n\nBetween 1940 and 1944 she was very likely the Pauline M. Magnia who was registered in Victoria as a non-citizen, born in Italy in 1865. (S486) She died on 25 June 1944, at 78.",
    "sources": [
     "S12",
     "S18",
     "S19",
     "S433",
-    "S486"
-   ]
+    "S486",
+    "S503",
+    "S504"
+   ],
+   "notes": "Her grave gives her birth year as 1866 (S12). Her death notice, the registration and her age in 1910 all fit 1865, which is used here (S504, S486, S433). Her notice also names Antonio and August Chiodini, who were probably her brothers (S504, S505)."
   },
   {
    "id": "john-w-brown",
@@ -7666,22 +7700,37 @@
    "side": "miori",
    "line": "brown",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "The FamilySearch family tree, which anyone can edit, lists John W. Brown as the father of John Edgar Brown. We have not found the original records yet.",
+   "bio": "John Edgar Brown's father. John W. Brown married Lizzie McMahon in Hill County, Texas, on 28 September 1892. Their first child, Eva, was born at Itasca the next summer. By the end of 1901 they had moved south to El Campo. Lizzie was a widow by 1910. (S500, S502, S501)",
    "sources": [
-    "FST"
-   ]
+    "FST",
+    "S494",
+    "S500",
+    "S502",
+    "S501"
+   ],
+   "notes": "The death records of his son John and daughter Eva name him as their father (S494, S502). His birth and death years, 1869 and 1903, and the names of his own parents come only from a family tree that anyone can edit (FST).",
+   "marriage": {
+    "spouseId": "mary-mcmahon",
+    "spouse": "Lizzie McMahon",
+    "date": "1892-09-28",
+    "place": "Hill County, Texas",
+    "confidence": "probable",
+    "sources": [
+     "S500"
+    ]
+   }
   },
   {
    "id": "mary-mcmahon",
    "name": "Mary Elizabeth (McMahon) Brown",
-   "knownAs": null,
+   "knownAs": "Lizzie",
    "sex": "F",
    "living": false,
    "birth": {
     "date": "1874",
-    "place": null
+    "place": "Tennessee"
    },
    "death": {
     "date": "1956",
@@ -7695,12 +7744,17 @@
    "side": "miori",
    "line": "brown",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Mary Elizabeth (McMahon) Brown as the mother of John Edgar Brown. We have not found the original records yet.",
+   "bio": "John Edgar Brown's mother, called Lizzie. She was born in Tennessee and married John W. Brown in Hill County, Texas, in 1892. In 1910 she was 36, a widow and the head of her own house in Wharton County, with Eva, Mack, Vera and John. (S500, S501)",
    "sources": [
-    "FST"
-   ]
+    "FST",
+    "S494",
+    "S500",
+    "S502",
+    "S501"
+   ],
+   "notes": "Her children's death records call her Elizabeth McMahon and Mary Elizabeth McMahon (S494, S502). Her birth year fits her age in 1910. Her death year, 1956, comes only from a family tree that anyone can edit (FST)."
   },
   {
    "id": "william-george-thornhill",
@@ -7724,15 +7778,17 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
    "bio": "Pauline Brown's father, called Willy. He grew up on his father's farm in Washington County, Texas, where the 1870 census lists him at age 9. He married Tassie Clay. He died at Newgulf, where Pauline's family lived, and is buried at Old Independence Cemetery. (S441)",
    "sources": [
     "S441",
     "S1",
-    "FST"
+    "FST",
+    "S498",
+    "S497"
    ],
-   "notes": "His stone gives the years 1862 and 1939. The full dates, and the names of his parents, are from his Find a Grave memorial (S441)."
+   "notes": "His stone gives the years 1862 and 1939 (S441). His death record gives the full dates and names his parents as Samuel Fisher Thornhill and Eliza Felder (S498)."
   },
   {
    "id": "tassie-clay",
@@ -7756,15 +7812,18 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Pauline Brown's mother, and the grandmother of Betty Brown Miori. She was born at Independence, Texas, in March 1868, the year her father died. In 1870 and 1880 she, her mother Bettie and her brother and sisters were living with her grandmother, Ann Seward. She married William George Thornhill. She died at Newgulf, where her daughter Pauline's family lived, and is buried with him at Old Independence Cemetery. (S441)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Pauline Brown's mother, and the grandmother of Betty Brown Miori. She was born at Independence, Texas, in March 1868, the year her father died. In 1870 and 1880 she, her mother Bettie and her brother and sisters were living with her grandmother, Ann Seward. She married William George Thornhill. In 1940 she was living at Newgulf with Pauline, John, Pat and Betty (S496). She died there in 1946 and is buried with him at Old Independence Cemetery. (S441)",
    "sources": [
     "S441",
     "S1",
-    "FST"
+    "FST",
+    "S498",
+    "S497",
+    "S496"
    ],
-   "notes": "Her dates are from her stone, and her parents are named on her Find a Grave memorial, which copies out the 1870 and 1880 censuses (S441). We have not looked at the census pages themselves."
+   "notes": "Her death record gives the same dates as her stone and names her parents as Tacitus Clay and Betty Seward (S498). Her Find a Grave memorial copies out the 1870 and 1880 censuses, which show her growing up with her mother and grandmother (S441)."
   },
   {
    "id": "james-merrill-swindler",
@@ -7990,14 +8049,15 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
    "bio": "Juanita's older brother, born in Dickinson, in Galveston County, on 27 August 1877 (S407). The 1899 to 1900 Galveston directory lists him as E. Percy Outterside, assistant undertaker and also manager of Wolston's livery stable, at the same home address as Arthur Rudwick and Wallen Deats (S409). He married Lottie Haley in Galveston on 30 May 1900 (S407), and three days later the census found the newlyweds in the house the whole family shared, with Percy listed as an undertaker (S406). He is not in the 1901 to 1902 Galveston directory (S410). On 27 April 1942, at 64, he registered in the Old Man's Draft. He was living in San Antonio and working for the Auge Packing Company, and he named Lottie as his contact. (S474, S487) He died in San Antonio on 9 December 1958 and is buried at San Jose Burial Park there. (S407)",
-   "notes": "The parent link rests on his grave memorial's family links (S407), with support from the 1900 census, which puts him in the same house as his mother, Carrie, who then had two living children (S406). The memorial's short bio calls his father \"Sam\"; its family links name Edward S. Outterside. The memorial links his wife as Charlotte \"Lotta or Lottie\" Haley Outterside, 1875 to 1959; the census gives her birth as October 1877. It also links three children, Clarence Edward (1899 to 1945), Edward Percy (1910 to 1932) and Beverly Young (1914 to 1961). No child is listed with Percy and Lottie in June 1900, so Clarence's 1899 birth year needs checking. The census writes the surname \"Otterside.\" His 1942 draft card gives the same birthday as his grave memorial, 27 August 1877, but says Galveston, where the memorial says Dickinson (S474, S407). Dickinson is in Galveston County, so both may be true.",
+   "notes": "The parent link rests on his grave memorial's family links (S407), with support from the 1900 census, which puts him in the same house as his mother, Carrie, who then had two living children (S406). His death record and the memorial's short bio both call his father \"Sam\" (S517); the memorial's family links name Edward S. Outterside, so the S may stand for Samuel. The memorial links his wife as Charlotte \"Lotta or Lottie\" Haley Outterside, 1875 to 1959; the census gives her birth as October 1877. It also links three children, Clarence Edward (1899 to 1945), Edward Percy (1910 to 1932) and Beverly Young (1914 to 1961). A death record says Clarence was born in Galveston on 23 July 1899 (S517), but no child is listed with Percy and Lottie in June 1900. The census writes the surname \"Otterside.\" His 1942 draft card gives the same birthday as his grave memorial, 27 August 1877, but says Galveston, where the memorial says Dickinson (S474, S407). Dickinson is in Galveston County, so both may be true.",
    "sources": [
     "S407",
     "S406",
     "S409",
     "S410",
     "S474",
-    "S487"
+    "S487",
+    "S517"
    ]
   },
   {
@@ -8030,7 +8090,8 @@
     "S60",
     "S64",
     "S104",
-    "S175"
+    "S175",
+    "S513"
    ]
   },
   {
@@ -8090,8 +8151,10 @@
    "parentLinkConfidence": "probable",
    "bio": "Father of six, including Mildred and George Littlefield Cole. Buried at Glendale Cemetery, Goliad.",
    "sources": [
-    "S66"
-   ]
+    "S66",
+    "S514"
+   ],
+   "notes": "His death record says 15 April 1944; the date shown here, 14 April, is from his memorial (S66). The record names his parents as S. H. Cole and Hulda Simmons (S514)."
   },
   {
    "id": "georgia-harral",
@@ -8121,7 +8184,8 @@
    "sources": [
     "S67",
     "S69",
-    "S71"
+    "S71",
+    "S515"
    ]
   },
   {
@@ -9066,12 +9130,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Michele's father, named on Michele's 1862 baptism in Mori. He and Vittoria baptized at least 13 children at Santo Stefano between 1849 and 1872.",
+   "bio": "Michele's father, named on Michele's 1862 baptism in Mori. He and Vittoria baptized at least 13 children at Santo Stefano between 1849 and 1872. Before that, from 1842 to 1847, five children were baptized there to Giacomo Melchiorre Miori and Chiara Stella Manzana. She was probably his first wife. (S512)",
    "notes": "Michele's 1940 death index names the father as Pietro Miori (S207). That conflicts with this baptism evidence and is treated as an error (the mother's name on the same index looks like Michele's wife). Pietro is not added to the tree. If that identification had been right, Pietro would have been Steven's 3x-great-grandfather, the same ahnentafel slot (64) this person already holds.",
    "sources": [
     "S25",
     "S32",
-    "S207"
+    "S207",
+    "S512"
    ]
   },
   {
@@ -9547,11 +9612,13 @@
    "bio": "Buried at Lakeview Cemetery, Galveston.",
    "sources": [
     "S50",
-    "S51"
+    "S51",
+    "S517"
    ],
    "spouseIds": [
     "carrie-michau"
-   ]
+   ],
+   "notes": "His children's death records do not agree on his first name. Percy's says Sam (S517) and Juanita's says William (S414). His grave says Edward S. (S50)."
   },
   {
    "id": "carrie-michau",
@@ -9663,8 +9730,10 @@
     "S60",
     "S62",
     "S64",
-    "S175"
-   ]
+    "S175",
+    "S513"
+   ],
+   "notes": "He died in Miller County, Arkansas, and is buried at Pine Grove Cumberland Presbyterian Cemetery, Pinehill, in Rusk County, Texas (S62)."
   },
   {
    "id": "dorcas-mccall",
@@ -9672,7 +9741,10 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1833",
+    "place": "South Carolina"
+   },
    "death": null,
    "fatherId": null,
    "motherId": null,
@@ -9682,14 +9754,16 @@
    "side": "swindler",
    "line": "dulin",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "She appears in the 1860 Rusk County census as Dorcas, age 27, born in South Carolina. Her maiden name, McCall, comes from a family tree only.",
+   "bio": "She appears in the 1860 Rusk County census as Dorcas, age 27, born in South Carolina, with Daniel and a one-year-old Robert. (S175) The 1934 death record of her son Bradner gives his mother's name as Dorcas McCall. (S513)",
    "sources": [
     "S63",
     "S64",
-    "S175"
-   ]
+    "S175",
+    "S513"
+   ],
+   "notes": "Her birth year is worked out from her age in 1860. A John Dulin, 16 and born in Georgia, was in the same household (S175). He was too old to be her son."
   },
   {
    "id": "seth-singleton-cole",
@@ -9728,11 +9802,11 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1835",
+    "date": "1835-08",
     "place": null
    },
    "death": {
-    "date": "1917",
+    "date": "1917-10-20",
     "place": null
    },
    "fatherId": null,
@@ -9743,12 +9817,14 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Married Seth Singleton Cole in 1856.",
+   "bio": "Married Seth Singleton Cole in 1856. (S68) The death record of her son Seth Emmett names her as Hulda Simmons. She is buried at Red Bluff Cemetery, Vanderbilt, in Jackson County, Texas. (S514)",
    "sources": [
-    "S68"
-   ]
+    "S68",
+    "S514"
+   ],
+   "notes": "The death record of John Richey Cole, probably another son, gives her maiden name as Karnes (S514)."
   },
   {
    "id": "theophilus-harral",
@@ -9805,7 +9881,7 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Mother of 11 and sister of the cattleman George W. Littlefield. Her father's 1853 will calls her Martha Mildred. (S69, S71, S489)\n\nIn August 1854, when she was ten, the court divided his estate, and five enslaved people were written into her share: Mack, Sam, Ann, Eliza and Rachel. More is in the story [Slavery](#/stories/slavery). (S489)",
    "sources": [
@@ -9813,7 +9889,8 @@
     "S70",
     "S71",
     "S489",
-    "S477"
+    "S477",
+    "S515"
    ]
   },
   {
@@ -10739,9 +10816,10 @@
     "S69",
     "S72",
     "S477",
-    "S485"
+    "S485",
+    "S516"
    ],
-   "notes": "No record that names him as Theo's father has been found. In 1860 Theo had a household of his own in the same county, with a W. W. Harral, 25, born in Alabama (S485)."
+   "notes": "No record that names him as Theo's father has been found. The 1913 death record of William Whitefield Harral, born in 1840, names Whitefield Harral and Louise Graham as his parents (S516). In 1860 Theo had a household of his own in the same county, with a W. W. Harral, 25, born in Alabama (S485)."
   },
   {
    "id": "louisa-hotchkiss",
@@ -10767,10 +10845,11 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Find a Grave and WikiTree list Louisa Graham (Hotchkiss) Harral as the mother of Theophilus Eugene \"Theo\" Harral Sr. We have not found the original records yet.",
+   "bio": "Find a Grave and WikiTree list Louisa Graham (Hotchkiss) Harral as the mother of Theophilus Eugene \"Theo\" Harral Sr. (S69, S72) The 1913 death record of William Whitefield Harral names his parents as Whitefield Harral and Louise Graham, with a surname that looks like Hotchkiss, which supports the couple. No record found so far names them as Theo's parents. (S516)",
    "sources": [
     "S69",
-    "S72"
+    "S72",
+    "S516"
    ]
   },
   {
@@ -12257,7 +12336,7 @@
     "date": "1908-07-12",
     "place": "Bibb Co., Alabama"
    },
-   "notes": "Records differ on her birth year: a cemetery transcription gives 17 March 1882 (S166) and the 1900 census gives March 1882 (S350), while Find a Grave gives 1881 (S149). In 1900 she was Mary P. Stewart, 18, living with her parents, Nathaniel E. and Sarah A. Stewart, near Scottsville (S350), so Mary was her first name and Pearl her middle name. Her baby son's stone calls his mother M. P. (S166). Another Pearl Stewart, born in 1881 and died in 1901, lived in Bibb County at the same time and is a different person (S350).",
+   "notes": "Records differ on her birth year: a cemetery transcription gives 17 March 1882 (S166) and the 1900 census gives March 1882 (S350), while Find a Grave gives 1881 (S149). In 1900 she was Mary P. Stewart, 18, living with her parents, Nathaniel E. and Sarah A. Stewart, near Scottsville (S350), so Mary was her first name and Pearl her middle name. Her baby son's stone calls his mother M. P. (S166). Another Pearl Stewart, born in 1881 and died in 1901, lived in Bibb County at the same time and is a different person (S350). The 1931 state yearbook lists Mary Pearl among Nathaniel's nine children (S518).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
@@ -12277,7 +12356,7 @@
    "relationToKids": "great-great-great-grandparent",
    "side": "thomas",
    "line": "reach",
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
     "S149",
     "S162",
@@ -12285,7 +12364,8 @@
     "S232",
     "S334",
     "S343",
-    "S350"
+    "S350",
+    "S518"
    ]
   },
   {
@@ -14667,7 +14747,7 @@
   },
   {
    "id": "nathaniel-stewart",
-   "name": "Nathaniel Edward Stewart",
+   "name": "Nathaniel Edmond Stewart",
    "knownAs": null,
    "sex": "M",
    "living": false,
@@ -14679,8 +14759,8 @@
     "date": "1940-01-17",
     "place": "West Blocton, Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "george-stewart",
+   "motherId": "elizabeth-jane-steele",
    "generation": 7,
    "ahnentafel": 122,
    "relationToKids": "great-great-great-great-grandparent",
@@ -14688,14 +14768,19 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Pearl's father. He was born in Bibb County, Alabama, in 1854, married Sarah Amanda Wood there on 29 August 1876, and raised a large family near Scottsville. He died at West Blocton in 1940, and he and Sarah are buried at Ada Chapel, where Pearl is buried too. (S350, S343, S166)",
-   "notes": "His dates are from his stone (S166, S343); the 1900 census gives October 1854 (S350). The 1900 census lists Mary P., born March 1882, as his daughter (S350). His death record names his parents as George Stewart and Elizabeth Steele (S350); they are not added here yet. Pearl's baby son, who died in 1907, was named Myrtie Nathaniel (S166).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Pearl's father, a farmer who served four terms in the Alabama House of Representatives. He was born near Scottsville, in Bibb County, in 1854, and married Sarah Amanda Wood in August 1876. They had nine children. (S518, S350)\n\nBibb County sent him to Montgomery in 1919, 1923, 1927 and 1931. He spent twelve years on one idea: that county officers should show the public what they did with its money. It became law in March 1931 and was repealed 119 days later. The story is told in [Nathaniel Stewart goes to Montgomery](#/stories/nathaniel-stewart-legislator). (S519, S521)\n\nHe died at West Blocton in 1940, at 85. He and Sarah are buried at Ada Chapel, where Pearl is buried too. (S343, S166)",
+   "notes": "His dates are from his stone (S166, S343); the 1900 census gives October 1854 (S350). The 1900 census lists Mary P., born March 1882, as his daughter (S350). His death record names his parents as George Stewart and Elizabeth Steele (S350). Pearl's baby son, who died in 1907, was named Myrtie Nathaniel (S166). The state yearbooks call him Nathaniel Edmond (S518); his death record and grave memorial say Nathaniel Edward (S350, S343). The yearbooks give his wedding day as 31 August 1876, and the marriage index says 29 August.",
    "sources": [
     "S343",
     "S166",
     "S334",
-    "S350"
+    "S350",
+    "S518",
+    "S519",
+    "S520",
+    "S521",
+    "S522"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14725,8 +14810,8 @@
     "date": "1940-08-19",
     "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "john-archibald-wood",
+   "motherId": "martha-jane-mink",
    "generation": 7,
    "ahnentafel": 123,
    "relationToKids": "great-great-great-great-grandparent",
@@ -14734,14 +14819,16 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Pearl's mother. She married Nathaniel Edward Stewart in Bibb County, Alabama, on 29 August 1876, and is buried beside him at Ada Chapel. (S350, S343, S166)",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Pearl's mother. She grew up near Scottsville, in Bibb County, Alabama, and married Nathaniel Stewart there in August 1876. She died in 1940, seven months after he did, and is buried beside him at Ada Chapel. (S350, S343, S166)",
    "notes": "Dates from her stone (S166, S343). The marriage index gives her name as Sarah A. Wood (S350); Rebecca's tree gives Sarah Wood (S334).",
    "sources": [
     "S343",
     "S166",
     "S334",
-    "S350"
+    "S350",
+    "S525",
+    "S518"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14917,6 +15004,729 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "pat-brown",
+   "name": "Pat Brown",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1927-09-17",
+    "place": "Gulf, Matagorda County, Texas"
+   },
+   "death": {
+    "date": "1998-07-12",
+    "place": null
+   },
+   "fatherId": "john-edgar-brown",
+   "motherId": "pauline-thornhill",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Betty's older brother. He was born at Gulf, a sulphur company town in Matagorda County, and grew up with her at Newgulf. He was 12 in the 1940 census. (S499, S496)",
+   "notes": null,
+   "sources": [
+    "S499",
+    "S496"
+   ],
+   "photos": null
+  },
+  {
+   "id": "eva-brown",
+   "name": "Julia Evlyn \"Eva\" (Brown) Stark",
+   "knownAs": "Eva",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1893-07-05",
+    "place": "Itasca, Texas"
+   },
+   "death": {
+    "date": "1951-03-19",
+    "place": "El Campo, Texas"
+   },
+   "fatherId": "john-w-brown",
+   "motherId": "mary-mcmahon",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "John Edgar Brown's oldest sister. She was 16 and living with her widowed mother in Wharton County in 1910. Her death record gives her surnames as Cousins and Stark, so she probably married twice. (S501, S502)",
+   "notes": null,
+   "sources": [
+    "S502",
+    "S501"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mack-brown",
+   "name": "Mack N. Brown",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1897-03-06",
+    "place": null
+   },
+   "death": {
+    "date": "1963-03-06",
+    "place": "Bay City, Texas"
+   },
+   "fatherId": "john-w-brown",
+   "motherId": "mary-mcmahon",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "John Edgar Brown's older brother. He was 13 in the 1910 census. He died on his 66th birthday and is buried at Matagorda. (S501, S502)",
+   "notes": null,
+   "sources": [
+    "S502",
+    "S501"
+   ],
+   "photos": null
+  },
+  {
+   "id": "vera-brown",
+   "name": "Vera (Brown) Nini",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1901-12-24",
+    "place": "El Campo, Texas"
+   },
+   "death": {
+    "date": "1968-03-13",
+    "place": "Houston, Texas"
+   },
+   "fatherId": "john-w-brown",
+   "motherId": "mary-mcmahon",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "John Edgar Brown's sister. She was 9 in the 1910 census. (S501, S502)",
+   "notes": "Her records give a birthday only eight months before John's, so one of the two dates is probably wrong. An age of 9 in 1910 fits a birth in 1900.",
+   "sources": [
+    "S502",
+    "S501"
+   ],
+   "photos": null
+  },
+  {
+   "id": "theresa-magnia",
+   "name": "Theresa (Magnia) Sisti",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1885",
+    "place": "Magenta, near Milan, Italy"
+   },
+   "death": {
+    "date": "1954-09-11",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "santino-magnia",
+   "motherId": "pauline-chiodini",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Victorina's oldest sister, and the only one of the four born in Italy. Her death record and her notice in the Victoria paper both say she was born at Magenta, near Milan. (S503, S504)\n\nBetween 1940 and 1944 she was probably the Theresa Magnia who was registered in Victoria as a non-citizen, born in Italy in 1885. (S486)",
+   "notes": "Her birthday is 12 January 1885 on her death record and 13 September 1885 in one newspaper notice (S503, S504). A grave index calls her Theresa Pozzi Sisti, so she may have been married before.",
+   "sources": [
+    "S503",
+    "S504",
+    "S19",
+    "S486"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rosie-magnia",
+   "name": "Rosie (Magnia) Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1888-10-23",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1947-07-01",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "santino-magnia",
+   "motherId": "pauline-chiodini",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": [
+    "joe-miori"
+   ],
+   "bio": "Victorina's older sister. She married Joe Miori, and Victorina married his brother James. In June 1910 she and Joe were renting a farm in Victoria County, with a baby son, Frank. (S19, S433)\n\nShe was born in Texas, but between 1940 and 1944 she was registered as a non-citizen. From 1907 to 1922 an American woman who married a foreigner lost her citizenship, and that is probably what happened to her. (S467, S471) She is buried in Victoria. (S12)",
+   "notes": "Her death record gives her birth as 23 October 1887 (S503). Her grave says 1888 (S12), and her age of 21 in June 1910 fits 1888.",
+   "sources": [
+    "S503",
+    "S12",
+    "S19",
+    "S433",
+    "S467",
+    "S469",
+    "S471"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-magnia",
+   "name": "Mary (Magnia) Rossi",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1891-06-07",
+    "place": "Victoria County, Texas"
+   },
+   "death": {
+    "date": "1952-01-04",
+    "place": null
+   },
+   "fatherId": "santino-magnia",
+   "motherId": "pauline-chiodini",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "magnia",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Victorina's older sister. She was 18 and living on the family farm in June 1910. She married Edward Rossi in Victoria on 27 October 1912. (S433) (S503)",
+   "notes": "Two women in this family were called Mary Rossi. The other was born Mary Miori, Joe and James Louis's sister, and married Frank Rossi.",
+   "sources": [
+    "S503",
+    "S19",
+    "S433"
+   ],
+   "photos": null
+  },
+  {
+   "id": "james-michael-miori",
+   "name": "James Michael \"Jimmy\" Miori",
+   "knownAs": "Jimmy",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1918-08-07",
+    "place": "Victoria, Texas"
+   },
+   "death": {
+    "date": "1982-09-06",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "james-louis",
+   "motherId": "victorina",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-granduncle",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Sylvan's oldest brother, called Jimmy. He married in Victoria on 5 June 1940. In April 1950 he and Reynold were next-door neighbors near Victoria, both plumbers, each with his own business. (S455) (S507)",
+   "notes": "His birth certificate says 7 July 1918. His draft card, grave and death index say 7 August, which is used here (S507).",
+   "sources": [
+    "S507",
+    "S3",
+    "S12",
+    "S20",
+    "S22",
+    "S27",
+    "S309",
+    "S312",
+    "S455"
+   ],
+   "photos": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The James Miori family in a studio portrait. Back row, left to right: Jimmy (James Michael), Genevieve (Aunt Lee), Clara and Reynold. In front, James and Victorina are seated, with Sylvan, Steven's grandfather, at left and the youngest, Lillian, whom the family called \"Baby\", at right.",
+     "credit": "Family photograph",
+     "source": "S309",
+     "date": "about 1938 to 1941",
+     "dateConfidence": "inference",
+     "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
+     "role": "family",
+     "added": "2026-12-05"
+    }
+   ],
+   "avatar": {
+    "photo": "james-miori-family-studio-portrait",
+    "x": 156,
+    "y": 462,
+    "size": 168
+   }
+  },
+  {
+   "id": "reynold-miori",
+   "name": "Reynold Samuel Miori",
+   "knownAs": "Reynold",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1920-11-10",
+    "place": "Victoria, Texas"
+   },
+   "death": {
+    "date": "1986-05-06",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "james-louis",
+   "motherId": "victorina",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-granduncle",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Sylvan's older brother. In April 1950 he was a plumber with his own business in Victoria, next door to his brother Jimmy. (S455) He is buried at Resurrection Catholic Cemetery. (S12)",
+   "notes": null,
+   "sources": [
+    "S507",
+    "S3",
+    "S12",
+    "S20",
+    "S22",
+    "S27",
+    "S309",
+    "S312",
+    "S455"
+   ],
+   "photos": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The James Miori family in a studio portrait. Back row, left to right: Jimmy (James Michael), Genevieve (Aunt Lee), Clara and Reynold. In front, James and Victorina are seated, with Sylvan, Steven's grandfather, at left and the youngest, Lillian, whom the family called \"Baby\", at right.",
+     "credit": "Family photograph",
+     "source": "S309",
+     "date": "about 1938 to 1941",
+     "dateConfidence": "inference",
+     "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
+     "role": "family",
+     "added": "2026-12-05"
+    }
+   ],
+   "avatar": {
+    "photo": "james-miori-family-studio-portrait",
+    "x": 832,
+    "y": 446,
+    "size": 172
+   }
+  },
+  {
+   "id": "clara-miori-berkman",
+   "name": "Clara (Miori) Berkman",
+   "knownAs": "Clara",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1925-07-11",
+    "place": "Victoria, Texas"
+   },
+   "death": {
+    "date": "2019-12-21",
+    "place": null
+   },
+   "fatherId": "james-louis",
+   "motherId": "victorina",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-grandaunt",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Sylvan's older sister, the fourth child in the family. She was 5 in the 1930 census, on the farm near Victoria. (S312, S27)",
+   "notes": null,
+   "sources": [
+    "S312",
+    "S12",
+    "S20",
+    "S27",
+    "S275",
+    "S309"
+   ],
+   "photos": [
+    {
+     "id": "james-miori-family-studio-portrait",
+     "src": "media/people/james-miori-family-studio-portrait-1600.jpg",
+     "width": 1200,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The James Miori family in a studio portrait. Back row, left to right: Jimmy (James Michael), Genevieve (Aunt Lee), Clara and Reynold. In front, James and Victorina are seated, with Sylvan, Steven's grandfather, at left and the youngest, Lillian, whom the family called \"Baby\", at right.",
+     "credit": "Family photograph",
+     "source": "S309",
+     "date": "about 1938 to 1941",
+     "dateConfidence": "inference",
+     "dateNote": "Inference from Sylvan's apparent age (he was born in August 1927 and looks about 11 to 13 here). Not dated on the print.",
+     "role": "family",
+     "added": "2026-12-05"
+    }
+   ],
+   "avatar": {
+    "photo": "james-miori-family-studio-portrait",
+    "x": 596,
+    "y": 520,
+    "size": 165
+   }
+  },
+  {
+   "id": "mary-virginia-miori",
+   "name": "Mary Virginia Miori",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1929-10-28",
+    "place": "Victoria, Texas"
+   },
+   "death": {
+    "date": "1929-11-02",
+    "place": "Victoria, Texas"
+   },
+   "fatherId": "james-louis",
+   "motherId": "victorina",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-grandaunt",
+   "side": "miori",
+   "line": "miori",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 6,
+   "spouseIds": null,
+   "bio": "Sylvan's baby sister. She lived for five days, in the fall of 1929. Her sisters' obituaries, written more than eighty years later, both name her. (S3, S312, S9) (S506)",
+   "notes": null,
+   "sources": [
+    "S506",
+    "S9",
+    "S3",
+    "S312"
+   ],
+   "photos": null
+  },
+  {
+   "id": "bradner-dulin",
+   "name": "Joseph Bradner Dulin",
+   "knownAs": "Bradner",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1857",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1934-10-13",
+    "place": "Gruver, Texas"
+   },
+   "fatherId": "daniel-dulin",
+   "motherId": "dorcas-mccall",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Older brother of Dr. Robert Duff Dulin. In 1860 he was the three-year-old J. B. in the household of Daniel and Dorcas Dulin in Rusk County, and his death record names them as his parents. He died at Gruver, in the Texas Panhandle. Robert's widow, Jessie, and son Costa are buried in the same cemetery. (S175, S513, S57)",
+   "notes": "His death record gives his birth as 22 February 1849 (S513). The 1860 census says he was 3, which fits 1857 and is used here (S175).",
+   "sources": [
+    "S513",
+    "S57",
+    "S175"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-stewart",
+   "name": "George Stewart",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1817-08-13",
+    "place": "Jones County, Georgia"
+   },
+   "death": {
+    "date": "1900-10-22",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 244,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Nathaniel's father, a farmer. He was born in Georgia and moved to Scottsville, in Bibb County, Alabama. He was a county commissioner there from 1874 to 1877 and again from 1880 to 1884, and he served in the home guards during the Civil War. (S518, S523)\n\nIn 1900 he was 83, and he and Elizabeth had been married 55 years. He died that October and is buried at Ada Chapel. (S523, S166)",
+   "notes": "The state yearbook says the Stewarts were of Irish descent, as the family told it (S518). The 1900 census says his father was born in Virginia. A family tree gives his middle name as Jefferson, and the cemetery's other name is George J. Stewart (S166, FST).",
+   "sources": [
+    "S518",
+    "S523",
+    "S524",
+    "S166",
+    "S350"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "elizabeth-jane-steele",
+    "spouse": "Elizabeth Steele",
+    "date": "1845-10-30",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S524",
+     "S523"
+    ]
+   }
+  },
+  {
+   "id": "elizabeth-jane-steele",
+   "name": "Elizabeth Jane (Steele) Stewart",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1828",
+    "place": "Alabama"
+   },
+   "death": null,
+   "fatherId": "john-steele",
+   "motherId": "nancy-steele",
+   "generation": 8,
+   "ahnentafel": 245,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Nathaniel's mother. She married George Stewart about 1845 and raised a large family near Scottsville. In 1860 Nancy Steele, her mother, was living in the same house. In 1900 Elizabeth was 72. (S523, S524, S518)",
+   "notes": "The birth year is worked out from her ages of 32 in 1860 and 72 in 1900. Marriage indexes give three dates, in 1843, 1845 and 1854; 1845 fits the 1900 census (S524, S523).",
+   "sources": [
+    "S518",
+    "S523",
+    "S524",
+    "S350"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-steele",
+   "name": "John Steele",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 490,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Elizabeth's father. The state yearbook says he and Nancy lived near Scottsville, in Bibb County, and that the Steeles were of Scottish descent. (S518)",
+   "notes": null,
+   "sources": [
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "nancy-steele",
+   "name": "Nancy Steele",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1804",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 491,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Elizabeth's mother. In 1860 she was 56 and living with George and Elizabeth Stewart and their children, Nathaniel among them. Her maiden name is not known. (S518, S523)",
+   "notes": "The birth year is worked out from her age in 1860.",
+   "sources": [
+    "S518",
+    "S523"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-archibald-wood",
+   "name": "John Archibald Wood",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1828",
+    "place": null
+   },
+   "death": {
+    "date": "1881",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 246,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Sarah Amanda's father. He married Martha Mink in Bibb County, Alabama, in November 1849, and they lived near Scottsville. (S518, S525)",
+   "notes": "His birth and death years come only from a family tree that anyone can edit (FST).",
+   "sources": [
+    "S518",
+    "S525",
+    "FST"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "martha-jane-mink",
+    "spouse": "Martha Mink",
+    "date": "1849-11-22",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S525"
+    ]
+   }
+  },
+  {
+   "id": "martha-jane-mink",
+   "name": "Martha Jane (Mink) Wood",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1831-03-20",
+    "place": null
+   },
+   "death": {
+    "date": "1875-06-26",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 247,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Sarah Amanda's mother. She died in June 1875, a year before Sarah Amanda's wedding. A grave index places her at Scottsville Cemetery. (S525, S518)",
+   "notes": null,
+   "sources": [
+    "S518",
+    "S525"
+   ],
    "photos": null
   }
  ]
