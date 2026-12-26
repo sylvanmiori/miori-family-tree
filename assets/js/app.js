@@ -645,7 +645,7 @@ V.home=()=>{
 
   ${featuredStories.length?`
   <section class="section"><div class="section-head"><h2>Stories</h2><a class="link-arrow" href="#/stories">All ${D.stories.length} stories →</a></div>
-    <div class="doc-wall">${featuredStories.slice(0,3).map(storyCardHTML).join("")}</div></section>`:""}
+    <div class="doc-wall doc-three">${featuredStories.slice(0,3).map(storyCardHTML).join("")}</div></section>`:""}
 
   ${stripPh.length?`
   <section class="section"><div class="section-head"><h2>Photos</h2><a class="link-arrow" href="#/album">All ${album.length} photographs →</a></div>
