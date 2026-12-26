@@ -172,14 +172,16 @@ body[data-view="album"] main, body[data-view="records"]:not(.full) main { max-wi
 
 /* ---------- records ---------- */
 .doc-wall { columns: 3 330px; column-gap: 24px; }
+/* Safari counts the shadow of an inline-block card when it fills the columns, so pointing at a card moved others about.
+   A plain block round each card, with the gap inside it, keeps the columns still and starts them all at the same height. */
+.doc-cell { display: block; break-inside: avoid; padding-bottom: 26px; }
 /* the same cards on a person's page: one row of small cards */
 .doc-three { columns: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
-.doc-three .doc-card { margin-bottom: 0; }
 @media (max-width: 700px) { .doc-three { grid-template-columns: minmax(0, 1fr); } }
 .doc-few { columns: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 22px; margin-top: 18px; }
-.doc-few .doc-card { margin: 0; }
-.doc-card { display: inline-block; width: 100%; vertical-align: top; break-inside: avoid; margin-bottom: 26px; padding: 14px 14px 18px; border-radius: 22px; background: var(--card); box-shadow: var(--shadow); color: var(--text); text-decoration: none; transition: box-shadow 0.25s, transform 0.25s; }
-.doc-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+.doc-card { display: block; padding: 14px 14px 18px; border-radius: 22px; background: var(--card); box-shadow: var(--shadow); color: var(--text); text-decoration: none; transition: box-shadow 0.25s; }
+/* no transform here: in Safari a card that moves inside CSS columns disappears while it moves */
+.doc-card:hover { box-shadow: var(--shadow-lg); }
 .doc-thumb { display: block; border-radius: 12px; overflow: hidden; background: var(--card2); }
 .doc-thumb img { display: block; width: 100%; height: auto; }
 .doc-thumb.stacked img + img { margin-top: 3px; }

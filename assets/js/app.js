@@ -1256,7 +1256,7 @@ V.storiesAfter=id=>{
   if($("#essayProg")) bindReadingProgress();
   $$("[data-print-page]").forEach(b=>b.onclick=()=>window.print());
   if(!$("#stl")) return;
-  const draw=b=>{ $("#stl").innerHTML=D.stories.filter(s=>b==="all"||s.branch===b||s.people.some(p=>p.branch===b)).map(storyCardHTML).join("")||emptyState("No stories recorded for this line yet."); };
+  const draw=b=>{ $("#stl").innerHTML=D.stories.filter(s=>b==="all"||s.branch===b||s.people.some(p=>p.branch===b)).map(s=>`<div class="doc-cell">${storyCardHTML(s)}</div>`).join("")||emptyState("No stories recorded for this line yet."); };
   $$("#stb button").forEach(x=>x.onclick=()=>{ $$("#stb button").forEach(y=>y.classList.toggle("on",y===x)); draw(x.dataset.b); }); draw("all"); };
 function storyCardHTML(s){
   const ph=(s.images&&s.images[0])||null, br=s.branch||s.people[0]?.branch||"other";
