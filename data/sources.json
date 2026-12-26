@@ -6961,7 +6961,7 @@
    "type": "census",
    "kind": "record",
    "title": "The family of Henry and Martha Hollis in the censuses of 1850 to 1900",
-   "detail": "1850, Troup County, Georgia: Henry, 32, born in North Carolina, and Martha, 30, born in Georgia, with four children, one of them a girl of 6 whose name is indexed as Slatia. 1860, Dale County, Alabama: Henry, 45, and Martha, 42, with seven children, among them Stacy A., 14, born in Georgia. 1880, Daleville, Dale County: Henry, 62, and Martha E., 61. 1900, Center, Shelby County, Texas: Henry, born August 1816, and Martha, born July 1817, married in 1840, with a son, B. L. Read from the FamilySearch index, 26 Dec 2026.",
+   "detail": "1850, Troup County, Georgia: Henry, 32, born in North Carolina, and Martha, 30, born in Georgia, with four children, one of them a girl of 6 whose name is indexed as Slatia. 1860, Dale County, Alabama: Henry, 45, and Martha, 42, with seven children, among them Stacy A., 14, and Rebecca C., 9, both born in Georgia. 1880, Daleville, Dale County: Henry, 62, and Martha E., 61. 1900, Center, Shelby County, Texas: Henry, born August 1816, and Martha, born July 1817, married in 1840, with a son, B. L. Read from the FamilySearch index, 26 Dec 2026.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:MZY8-4RY",
     "https://www.familysearch.org/ark:/61903/1:1:MHD8-43J",
@@ -7023,6 +7023,17 @@
     "https://www.familysearch.org/ark:/61903/3:1:3QS7-89G4-9FFQ",
     "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYFZ-9BZ",
     "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYFZ-SNL"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S645",
+   "type": "letter",
+   "kind": "record",
+   "title": "Letter from Florida B. Segrest to the Rev. Franklin S. Moseley about Dale County families, 3 January 1968",
+   "detail": "She was tracing the Thomas family of Newton, Dale County, Alabama, and wrote that Green B. Thomas \"married Rebecca Caroline Hollis whose father was Henry Hollis the son of Brinson Hollis.\" She does not say how she knew. She also wrote that Dale County's records had been destroyed, so she was working from cemeteries, churches and the census. Rebecca C., 9, is in Henry's household in the 1860 census (S640). Read from the page image on FamilySearch, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QHK-935W-HLKB"
    ],
    "confidence": null
   }

@@ -19693,11 +19693,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "bio": "Stacy's father. He was born in North Carolina and had a family in Troup County, Georgia, by 1850. In the early 1850s they moved to Dale County, Alabama. In 1900 he was 83 and living at Center, Texas, with Martha, and the census says they had been married since 1840. (S640)",
-   "notes": "The 1900 census says he was born in August 1816. His ages in 1850, 1860 and 1880 point to 1818, 1815 and 1818 (S640). A shared family tree calls him William Henry and gives Craven County, North Carolina, for his birth (S641). The FamilySearch tree gives his parents as Brinson Hollis and Jennet Anderson. The dates and places fit, but no record seen so far names him as their son (S641, S643).",
+   "notes": "The 1900 census says he was born in August 1816. His ages in 1850, 1860 and 1880 point to 1818, 1815 and 1818 (S640). A shared family tree calls him William Henry and gives Craven County, North Carolina, for his birth (S641). The FamilySearch tree gives his parents as Brinson Hollis and Jennet Anderson. A letter written in 1968 by a researcher of Dale County families also calls him the son of Brinson, and the dates and places fit. She did not say how she knew, and no record from their lifetimes that says so has been found (S641, S643, S645).",
    "sources": [
     "S640",
     "S641",
-    "S643"
+    "S643",
+    "S645"
    ]
   },
   {
@@ -19844,12 +19845,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Possibly Henry's father. When his own father, Isaac, died in 1814, Brinson was left the blacksmith's tools and, after his father's widow, the home land in Craven County, North Carolina. (S644)\n\nHe married Jennet Anderson there in January 1815. By 1850 they were in Dale County, Alabama, and two years later he bought about 54 acres there for $65. (S643)",
-   "notes": "The link to Henry comes from the FamilySearch tree and is not proven (S641). It fits: Henry was born in North Carolina in 1816 and was in Dale County by 1860 (S640). The Brinson in Isaac's will and the Brinson in Dale County are taken to be the same man because the name is rare, both were from North Carolina, and Jennet is his wife in the 1815 marriage and in the 1850 census (S643, S644).",
+   "bio": "Very likely Henry's father, though no record from the time says so. When his own father, Isaac, died in 1814, Brinson was left the blacksmith's tools and, after his father's widow, the home land in Craven County, North Carolina. (S644)\n\nHe married Jennet Anderson there in January 1815. By 1850 they were in Dale County, Alabama, and two years later he bought about 54 acres there for $65. (S643)",
+   "notes": "A letter of 1968 calls Henry the son of Brinson Hollis, and the FamilySearch tree agrees (S645, S641). It fits: Henry was born in North Carolina in 1816 and was in Dale County by 1860 (S640). The Brinson in Isaac's will and the Brinson in Dale County are taken to be the same man because the name is rare, both were from North Carolina, and Jennet is his wife in the 1815 marriage and in the 1850 census (S643, S644).",
    "sources": [
     "S643",
     "S641",
-    "S644"
+    "S644",
+    "S645"
    ],
    "spouseIds": [
     "jennet-anderson"
@@ -19876,11 +19878,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Possibly Henry's mother. She married Brinson Hollis in Craven County, North Carolina, on 19 January 1815, and was with him in Dale County, Alabama, in 1850. (S643)",
-   "notes": "The link to Henry comes from the FamilySearch tree and is not proven (S641). Her age in the 1850 census would make her about 15 when she married (S643).",
+   "bio": "Very likely Henry's mother, though no record from the time says so. She married Brinson Hollis in Craven County, North Carolina, on 19 January 1815, and was with him in Dale County, Alabama, in 1850. (S643)",
+   "notes": "A letter of 1968 calls Henry the son of Brinson Hollis, and he was born the year after Brinson and Jennet married (S645, S640, S643). The FamilySearch tree names her as his mother (S641). Her age in the 1850 census would make her about 15 when she married (S643).",
    "sources": [
     "S643",
-    "S641"
+    "S641",
+    "S645"
    ],
    "spouseIds": [
     "brinson-hollis"
@@ -19908,9 +19911,10 @@
    "confidence": "probable",
    "parentLinkConfidence": null,
    "bio": "Brinson's father. He made his will in September 1814 and died that December. He owned land in Craven County, North Carolina, some of it on Dawsons Creek. Brinson got his blacksmith's tools, James his watch and Zachariah his musket. (S644)\n\nThe will also hands three enslaved people, Bill, Light and Rose, to his family. They are part of the story called [Slavery](#/stories/slavery). (S644)",
-   "notes": "His tie to Emmalie's family depends on Brinson being Henry Hollis's father, which is not proven (S641, S643). His wife at the time of the will was Martha. The papers do not say whether she was Brinson's mother (S644).",
+   "notes": "His tie to Emmalie's family depends on Brinson being Henry Hollis's father, which is likely but not proven. It rests on a letter of 1968 (S645). His wife at the time of the will was Martha. The papers do not say whether she was Brinson's mother (S644).",
    "sources": [
-    "S644"
+    "S644",
+    "S645"
    ]
   }
  ]
