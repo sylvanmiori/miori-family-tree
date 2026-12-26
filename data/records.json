@@ -1502,6 +1502,7 @@
   },
   {
    "id": "map-1878-maury",
+   "kind": "map",
    "title": "Maury County, Tennessee, in 1878",
    "date": "1878",
    "place": "Maury County, Tennessee",
@@ -1585,6 +1586,734 @@
     "S593"
    ],
    "story": "lizzies-boarding-house"
+  },
+  {
+   "id": "map-1750s-loewenstein",
+   "kind": "map",
+   "title": "Löwenstein in the 1750s",
+   "date": "1751 to 1759",
+   "place": "Löwenstein, Württemberg",
+   "intro": "A map of the town and its woods, streams and vineyards, drawn and colored by hand. South is at the top. The Bauers were in this parish by 1815. The ancestors we can name from the 1750s were a few miles to the west, at Abstatt.",
+   "pages": [
+    {
+     "src": "media/history/map-1750s-loewenstein.jpg",
+     "width": 3000,
+     "height": 2277
+    }
+   ],
+   "people": [
+    "frederick-bauer-1817",
+    "frederike-bauer",
+    "michael-conrad-bauer",
+    "johannes-roehrich-1742"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.3453,
+      0.4522,
+      0.1947,
+      0.0878
+     ],
+     "title": "Löwenstein",
+     "text": "The town on its hill. In 1847 the wedding of Johann Friedrich Bauer and Friederike Röhrich was announced here, in the groom's parish.",
+     "person": "frederick-bauer-1817"
+    },
+    {
+     "box": [
+      0.49,
+      0.4873,
+      0.1033,
+      0.2063
+     ],
+     "title": "The slopes below the town",
+     "text": "The rows of small plants look like vines. The Bauers' own village, Hößlinsülz, lived from fruit and wine."
+    },
+    {
+     "box": [
+      0.3853,
+      0.5461,
+      0.06,
+      0.0378
+     ],
+     "title": "Kirchhoff",
+     "text": "The graveyard, outside the walls."
+    },
+    {
+     "box": [
+      0.0867,
+      0.6102,
+      0.1033,
+      0.0439
+     ],
+     "title": "Nach Heilbronn",
+     "text": "The road to Heilbronn, the nearest city."
+    }
+   ],
+   "credit": "Artist not named; State Archive of Wertheim, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Karte_von_L%C3%B6wenstein_und_Umgebung_1750s.jpg",
+   "sources": [
+    "S599",
+    "S578",
+    "S579",
+    "S582"
+   ],
+   "story": "bauers-hoesslinsuelz"
+  },
+  {
+   "id": "map-1880-weinsberg",
+   "kind": "map",
+   "title": "The country the Bauers left",
+   "date": "about 1880",
+   "place": "Weinsberg district, Württemberg",
+   "intro": "A schoolteacher named Bauser drew this map of the district and published it himself. It was made a few years before Johann Friedrich Bauer left for Alabama, and all three of the family's places are on it by name.",
+   "pages": [
+    {
+     "src": "media/history/map-1880-weinsberg.jpg",
+     "width": 1920,
+     "height": 1726
+    }
+   ],
+   "people": [
+    "frederick-bauer-1817",
+    "frederike-bauer",
+    "michael-conrad-bauer",
+    "johannes-roehrich-1777",
+    "rosine-bauer-rupp"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.3133,
+      0.5527,
+      0.0733,
+      0.0208
+     ],
+     "title": "Höslensülz",
+     "text": "Hößlinsülz, the Bauers' village. Two of Johann Friedrich Bauer's sisters were born here, and very likely he was too.",
+     "person": "frederick-bauer-1817"
+    },
+    {
+     "box": [
+      0.3973,
+      0.6157,
+      0.0973,
+      0.0356
+     ],
+     "title": "Löwenstein",
+     "text": "The town with the family's church. Johann Friedrich and Friederike's daughter Rosine was married here in 1873.",
+     "person": "rosine-bauer-rupp"
+    },
+    {
+     "box": [
+      0.184,
+      0.7455,
+      0.054,
+      0.0289
+     ],
+     "title": "Abstatt",
+     "text": "Friederike Röhrich's village. She was born here on 3 April 1823 and married Johann Friedrich Bauer in 1847.",
+     "person": "frederike-bauer"
+    }
+   ],
+   "credit": "Georg Wilhelm Bauser, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Karte_Oberamt_Weinsberg.jpg",
+   "sources": [
+    "S600",
+    "S578",
+    "S579",
+    "S573"
+   ],
+   "story": "bauers-hoesslinsuelz"
+  },
+  {
+   "id": "map-1857-lavaca-bay",
+   "kind": "map",
+   "title": "Lavaca Bay in 1857",
+   "date": "1857",
+   "place": "Calhoun County, Texas",
+   "intro": "A sailing chart of the Texas coast, with the depth of the water marked in small numbers. About forty years later the Dulins and the Coles were living beside this bay.",
+   "pages": [
+    {
+     "src": "media/history/map-1857-lavaca-bay.jpg",
+     "width": 3200,
+     "height": 1968
+    }
+   ],
+   "people": [
+    "robert-duff-dulin",
+    "robert-dacosta-dulin",
+    "seth-emmett-cole",
+    "mildred-cole"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.5308,
+      0.2025,
+      0.0462,
+      0.0563
+     ],
+     "title": "Lavaca",
+     "text": "The town now called Port Lavaca."
+    },
+    {
+     "box": [
+      0.8369,
+      0.0413,
+      0.1431,
+      0.2275
+     ],
+     "title": "The east side of the bay",
+     "text": "By 1900 the Dulins and the Coles were farming on this side of the bay, near the new Swedish settlement of Olivia. The chart stops just short of it.",
+     "person": "robert-duff-dulin"
+    },
+    {
+     "box": [
+      0.3462,
+      0.2625,
+      0.1477,
+      0.2125
+     ],
+     "title": "The Coast Survey",
+     "text": "The chart was made by the United States Coast Survey, which measured the whole coast for ships."
+    }
+   ],
+   "credit": "United States Coast Survey; Geographicus Rare Antique Maps, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:1857_U.S._Coast_Survey_Map_of_Matagorda_Bay_and_Lavaca_Bay,_Texas_-_Geographicus_-_MatagordaBay-uscs-1857.jpg",
+   "sources": [
+    "S601",
+    "S551",
+    "S557"
+   ]
+  },
+  {
+   "id": "map-1886-san-antonio",
+   "kind": "map",
+   "title": "San Antonio in 1886",
+   "date": "1886",
+   "place": "San Antonio, Texas",
+   "intro": "Drawn by hand, as if from the air, and looking northeast. Arthur and Juanita Rudwick were living in San Antonio by January 1902, when their son Thomas was born there. Their daughter Edwina married Edgar Swindler in the county in 1923.",
+   "pages": [
+    {
+     "src": "media/history/map-1886-san-antonio.jpg",
+     "width": 3200,
+     "height": 2452
+    }
+   ],
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside",
+    "edwina-rudwick",
+    "edgar-swindler-sr",
+    "thomas-rudwick"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.6059,
+      0.4198,
+      0.0159,
+      0.0169
+     ],
+     "title": "The Alamo",
+     "text": "The old mission church, facing Alamo Plaza. It is number 56 in the key."
+    },
+    {
+     "box": [
+      0.6471,
+      0.7521,
+      0.3424,
+      0.2034
+     ],
+     "title": "The south edge of town",
+     "text": "Harlandale, where the Rudwicks were living in 1915, was farther out on this side.",
+     "person": "arthur-rudwick"
+    },
+    {
+     "box": [
+      0.0118,
+      0.3745,
+      0.0647,
+      0.0668
+     ],
+     "title": "A train",
+     "text": "It is coming into town with its smoke trailing behind."
+    },
+    {
+     "box": [
+      0.0765,
+      0.9609,
+      0.8882,
+      0.0384
+     ],
+     "title": "The key",
+     "text": "It numbers 93 places, among them the Alamo, the breweries, the flour mills and the schools."
+    }
+   ],
+   "credit": "Augustus Koch; Witte Museum, San Antonio, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:San_Antonio,_Texas_in_1886.jpg",
+   "sources": [
+    "S602",
+    "S400",
+    "S419"
+   ],
+   "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "map-1902-gonzales",
+   "kind": "map",
+   "title": "Gonzales, Texas, in 1902",
+   "date": "1902-01",
+   "place": "Gonzales, Texas",
+   "intro": "In 1880 Mildred Cole's parents were both children in Gonzales: Seth Emmett Cole was 16 and Georgia Harral was 6. This is the town 22 years later.",
+   "pages": [
+    {
+     "src": "media/history/map-1902-gonzales.jpg",
+     "width": 2400,
+     "height": 2847
+    }
+   ],
+   "people": [
+    "seth-emmett-cole",
+    "georgia-harral",
+    "seth-singleton-cole",
+    "theophilus-harral"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.8083,
+      0.0211,
+      0.1392,
+      0.123
+     ],
+     "title": "Gonzales, January 1902",
+     "text": "The map gives the town 5,500 people."
+    },
+    {
+     "box": [
+      0.1767,
+      0.2867,
+      0.0367,
+      0.0295
+     ],
+     "title": "The courthouse square",
+     "text": "It stands in the middle of town, with a church square and a jail square beside it."
+    },
+    {
+     "box": [
+      0.1125,
+      0.7646,
+      0.2625,
+      0.1574
+     ],
+     "title": "The Gonzales Cotton Mills",
+     "text": "They were brand new. The map says the machinery was still being put in."
+    },
+    {
+     "box": [
+      0.0117,
+      0.35,
+      0.0317,
+      0.1033
+     ],
+     "title": "The Guadalupe River",
+     "text": "The same river runs down to Victoria, where the Mioris settled."
+    }
+   ],
+   "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Gonzales,_Gonzales_County,_Texas,_1902,_Plate_0001.jpg",
+   "sources": [
+    "S603",
+    "S552"
+   ]
+  },
+  {
+   "id": "map-1906-wharton",
+   "kind": "map",
+   "title": "Wharton, Texas, in 1906",
+   "date": "1906-01",
+   "place": "Wharton, Texas",
+   "intro": "Sylvan Miori moved to Wharton in 1951, married Betty Brown there in 1953 and stayed for the rest of his life. This is the town 45 years before he came.",
+   "pages": [
+    {
+     "src": "media/history/map-1906-wharton.jpg",
+     "width": 2400,
+     "height": 2847
+    }
+   ],
+   "people": [
+    "sylvan",
+    "betty-brown",
+    "john-edgar-brown",
+    "pauline-thornhill"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.8208,
+      0.0506,
+      0.1308,
+      0.1181
+     ],
+     "title": "Wharton, January 1906",
+     "text": "The map gives the town 2,000 people."
+    },
+    {
+     "box": [
+      0.4458,
+      0.1054,
+      0.0475,
+      0.0295
+     ],
+     "title": "The courthouse",
+     "text": "It is in the middle of its own square. Betty's parents, John and Pauline Brown, were married in this county in 1925.",
+     "person": "john-edgar-brown"
+    },
+    {
+     "box": [
+      0.2583,
+      0.1954,
+      0.3067,
+      0.0942
+     ],
+     "title": "The Colorado River",
+     "text": "The town sits right in the bend."
+    },
+    {
+     "box": [
+      0.2875,
+      0.6711,
+      0.6542,
+      0.2776
+     ],
+     "title": "The Peoples Oil and Cotton Company",
+     "text": "A cotton gin and a mill that pressed oil from the seed. It is the largest thing on the sheet."
+    }
+   ],
+   "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Wharton,_Wharton_County,_Texas,_1906,_Plate_0001.jpg",
+   "sources": [
+    "S604",
+    "S2",
+    "S402",
+    "S495"
+   ],
+   "story": "betty-sylvan-wharton"
+  },
+  {
+   "id": "map-1910-athens",
+   "kind": "map",
+   "title": "Athens, Alabama, in 1910",
+   "date": "1910-08",
+   "place": "Athens, Limestone County, Alabama",
+   "intro": "The Bauers came here from Württemberg and the Boesswetters from Saxony. They farmed out in the county, and Athens was the county seat. The plan of the town is on the left, and the middle of town is on the right.",
+   "pages": [
+    {
+     "src": "media/history/map-1910-athens-1.jpg",
+     "width": 2200,
+     "height": 2609
+    },
+    {
+     "src": "media/history/map-1910-athens-2.jpg",
+     "width": 2200,
+     "height": 2609
+    }
+   ],
+   "people": [
+    "john-carl-bauer",
+    "frederick-bauer-1817",
+    "frederick-a-bauer",
+    "adolph-boesswetter",
+    "ida-john"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.404,
+      0.0253,
+      0.066,
+      0.1254
+     ],
+     "title": "Athens, August 1910",
+     "text": "The map gives the town 2,000 people."
+    },
+    {
+     "box": [
+      0.725,
+      0.7056,
+      0.0858,
+      0.0415
+     ],
+     "title": "The passenger depot",
+     "text": "John Bauer was 15 when he stepped off the train in Athens with his father and sisters, in December 1885. This is the depot that stood here in 1910.",
+     "person": "john-carl-bauer"
+    },
+    {
+     "box": [
+      0.15,
+      0.2811,
+      0.0127,
+      0.0236
+     ],
+     "title": "The courthouse",
+     "text": "The county court house, one block from the tracks."
+    },
+    {
+     "box": [
+      0.325,
+      0.597,
+      0.0723,
+      0.1551
+     ],
+     "title": "The Planters Gin Company",
+     "text": "One of the two cotton gins named in the index."
+    }
+   ],
+   "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Athens,_Limestone_County,_Alabama,_1910,_Plate_0001.jpg",
+   "sources": [
+    "S605",
+    "S357",
+    "S323"
+   ],
+   "story": "germantown-bauers"
+  },
+  {
+   "id": "map-1912-el-campo",
+   "kind": "map",
+   "title": "El Campo, Texas, in 1912",
+   "date": "1912-03",
+   "place": "El Campo, Wharton County, Texas",
+   "intro": "Betty Miori's father, John Edgar Brown, was born in El Campo in 1902, and his mother, Lizzie, ran a boarding house here. The map was made two years after the census found her with nine boarders.",
+   "pages": [
+    {
+     "src": "media/history/map-1912-el-campo.jpg",
+     "width": 2400,
+     "height": 2847
+    }
+   ],
+   "people": [
+    "mary-mcmahon",
+    "john-edgar-brown",
+    "eva-brown"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.825,
+      0.0211,
+      0.1458,
+      0.1279
+     ],
+     "title": "El Campo, March 1912",
+     "text": "The map gives the town 2,500 people."
+    },
+    {
+     "box": [
+      0.2858,
+      0.61,
+      0.2908,
+      0.0661
+     ],
+     "title": "The waterworks",
+     "text": "The round water tank, marked W.T., is probably the standpipe. Three of Lizzie's boarders were boilermakers working on it in May 1910."
+    },
+    {
+     "box": [
+      0.7833,
+      0.6887,
+      0.0683,
+      0.13
+     ],
+     "title": "El Campo Public School",
+     "text": "In 1910 the census marked Mack, Vera and John Brown as being in school. They were 13, 9 and 8.",
+     "person": "john-edgar-brown"
+    },
+    {
+     "box": [
+      0.54,
+      0.7309,
+      0.1808,
+      0.0422
+     ],
+     "title": "The depot",
+     "text": "Freight on the left and passengers on the right."
+    }
+   ],
+   "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_El_Campo,_Wharton_County,_Texas,_1912,_Plate_0001.jpg",
+   "sources": [
+    "S598",
+    "S501",
+    "S494"
+   ],
+   "story": "lizzies-boarding-house"
+  },
+  {
+   "id": "map-1912-victoria",
+   "kind": "map",
+   "title": "Victoria, Texas, in 1912",
+   "date": "1912-03",
+   "place": "Victoria, Texas",
+   "intro": "Michele Miori was in Victoria by November 1903, and his wife, Angela, and their younger children came in 1906. By 1910 the family was farming out in the county. This was their town.",
+   "pages": [
+    {
+     "src": "media/history/map-1912-victoria.jpg",
+     "width": 2400,
+     "height": 2847
+    }
+   ],
+   "people": [
+    "michele",
+    "angela-dallabona",
+    "james-louis",
+    "joe-miori",
+    "santino-magnia",
+    "mary-magnia"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.5833,
+      0.0309,
+      0.3887,
+      0.249
+     ],
+     "title": "Victoria, March 1912",
+     "text": "The map gives the town 7,500 people."
+    },
+    {
+     "box": [
+      0.0187,
+      0.0045,
+      0.456,
+      0.6239
+     ],
+     "title": "The town",
+     "text": "Mary Magnia married Edward Rossi in Victoria on 27 October 1912, seven months after this map was made.",
+     "person": "mary-magnia"
+    },
+    {
+     "box": [
+      0.0233,
+      0.5497,
+      0.198,
+      0.1894
+     ],
+     "title": "The Guadalupe River",
+     "text": "It runs along the edge of town."
+    },
+    {
+     "box": [
+      0.308,
+      0.5711,
+      0.1547,
+      0.0146
+     ],
+     "title": "The railroads",
+     "text": "This line is the St. Louis, Brownsville and Mexico. The Southern Pacific came through town too."
+    }
+   ],
+   "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Victoria,_Victoria_County,_Texas,_1912,_Plate_0001.jpg",
+   "sources": [
+    "S606",
+    "S503",
+    "S433"
+   ],
+   "story": "miori-mountain-town-to-texas"
+  },
+  {
+   "id": "map-1919-calhoun",
+   "kind": "map",
+   "title": "Calhoun County, Texas, in 1919",
+   "date": "1919-11",
+   "place": "Calhoun County, Texas",
+   "intro": "A blueprint from the state land office. It names the first owner of each piece of land, not the people living there in 1919. The whole county is on the left, and the part around Keller's Bay, where the Dulins and the Coles lived in 1900, is on the right.",
+   "pages": [
+    {
+     "src": "media/history/map-1919-calhoun.jpg",
+     "width": 2400,
+     "height": 2840
+    },
+    {
+     "src": "media/history/map-1919-calhoun-kellers-bay.jpg",
+     "width": 1182,
+     "height": 1318
+    }
+   ],
+   "people": [
+    "robert-duff-dulin",
+    "robert-dacosta-dulin",
+    "seth-singleton-cole",
+    "seth-emmett-cole",
+    "mildred-cole"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.7091,
+      0.2162,
+      0.1111,
+      0.0607
+     ],
+     "title": "Sam Houston",
+     "text": "This is the Sam Houston who led the Texas army. In December 1832 he asked Stephen F. Austin for the land between Keller's Bay and Karankawa Bay. His survey is dated 9 January 1833, the date printed here. He later swore that he had paid 375 dollars for it and had never lived in the colony."
+    },
+    {
+     "box": [
+      0.7025,
+      0.4135,
+      0.0762,
+      0.1214
+     ],
+     "title": "Olivia, about here",
+     "text": "The map does not mark the town. A state historical marker says it had a doctor's office and a grocery store. Costa Dulin's father is remembered as a doctor, and Mildred Cole's grandfather was a grocer.",
+     "person": "robert-duff-dulin"
+    },
+    {
+     "box": [
+      0.7091,
+      0.6108,
+      0.0784,
+      0.0607
+     ],
+     "title": "Keller's Bay",
+     "text": "Costa and Mildred were small children near this water. In 1900 he was nine and she was three, and their families were next door to each other.",
+     "person": "robert-dacosta-dulin"
+    },
+    {
+     "box": [
+      0.2411,
+      0.785,
+      0.2182,
+      0.095
+     ],
+     "title": "Calhoun County",
+     "text": "Drawn in November 1919 by the Texas General Land Office."
+    }
+   ],
+   "credit": "G. T. Wicker, Texas General Land Office; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Calhoun_Co._LOC_2012590174.jpg",
+   "sources": [
+    "S607",
+    "S608",
+    "S609",
+    "S551",
+    "S60"
+   ]
   }
  ]
 }

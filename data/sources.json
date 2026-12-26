@@ -6464,6 +6464,128 @@
     "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_El_Campo,_Wharton_County,_Texas,_1912,_Plate_0001.jpg"
    ],
    "confidence": null
+  },
+  {
+   "id": "S599",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Löwenstein and its surroundings, 1751 to 1759",
+   "detail": "Drawn by hand, artist not named. South is at the top. State Archive of Wertheim, F K 263, by way of LEO-BW and Wikimedia Commons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Karte_von_L%C3%B6wenstein_und_Umgebung_1750s.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S600",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of the Weinsberg district, Württemberg, about 1880",
+   "detail": "By Georg Wilhelm Bauser, a schoolteacher in Dürrwangen, in his Hand-Atlas von dem Königreiche Württemberg, 1882. It names Löwenstein, Höslensülz (Hößlinsülz) and Abstatt.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Karte_Oberamt_Weinsberg.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S601",
+   "type": "map",
+   "kind": "reference",
+   "title": "United States Coast Survey chart of Matagorda Bay and Lavaca Bay, Texas, 1857",
+   "detail": "Three maps on one sheet, with the depth of the water, the towns and the shoreline.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:1857_U.S._Coast_Survey_Map_of_Matagorda_Bay_and_Lavaca_Bay,_Texas_-_Geographicus_-_MatagordaBay-uscs-1857.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S602",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of San Antonio, Texas, 1886",
+   "detail": "Drawn by Augustus Koch, looking northeast. The key at the bottom numbers 93 places. Witte Museum, San Antonio, by way of the Amon Carter Museum and Wikimedia Commons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:San_Antonio,_Texas_in_1886.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S603",
+   "type": "map",
+   "kind": "reference",
+   "title": "Fire insurance map of Gonzales, Texas, January 1902",
+   "detail": "Published by the Sanborn Map Company, New York. Library of Congress. Sheet 1 gives the population as 5,500 and shows the Gonzales Cotton Mills with the machinery \"being placed\".",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Gonzales,_Gonzales_County,_Texas,_1902,_Plate_0001.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S604",
+   "type": "map",
+   "kind": "reference",
+   "title": "Fire insurance map of Wharton, Texas, January 1906",
+   "detail": "Published by the Sanborn Map Company, New York. Library of Congress. Sheet 1 has a plan of the town and gives the population as 2,000.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Wharton,_Wharton_County,_Texas,_1906,_Plate_0001.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S605",
+   "type": "map",
+   "kind": "reference",
+   "title": "Fire insurance map of Athens, Alabama, August 1910",
+   "detail": "Published by the Sanborn Map Company, New York. Library of Congress. Sheet 1 has a plan of the town and gives the population as 2,000. Sheet 2 shows the middle of town with the Louisville and Nashville passenger depot.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Athens,_Limestone_County,_Alabama,_1910,_Plate_0001.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Athens,_Limestone_County,_Alabama,_1910,_Plate_0002.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S606",
+   "type": "map",
+   "kind": "reference",
+   "title": "Fire insurance map of Victoria, Texas, March 1912",
+   "detail": "Published by the Sanborn Map Company, New York. Library of Congress. Sheet 1 has a plan of the town and gives the population as 7,500.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Victoria,_Victoria_County,_Texas,_1912,_Plate_0001.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S607",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Calhoun County, Texas, November 1919",
+   "detail": "Blueprint by G. T. Wicker for the Texas General Land Office. Library of Congress. It names the first owner of each piece of land. On Keller's Bay and Karankawa Bay it shows Sam Houston, with the date 9 January 1833.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Calhoun_Co._LOC_2012590174.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S608",
+   "type": "book",
+   "kind": "secondary",
+   "title": "The Writings of Sam Houston, volume 1, pages 271 and 272",
+   "detail": "Houston's application of 24 December 1832 to Stephen F. Austin's colony, for land between \"Caranchuas Bay\" and \"the little Bay called Kellers Bay\". The notes say the survey was dated 9 January 1833, and that in 1849 Houston swore he had bought the land for 375 dollars and had never lived in the colony. The pages were read, 26 Dec 2026.",
+   "urls": [
+    "https://archive.texashistorytrust.org/view/727898972/293/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S609",
+   "type": "marker",
+   "kind": "secondary",
+   "title": "Texas historical marker: Olivia",
+   "detail": "Marker 3855, put up in 1992. The town was settled in 1892 by Swedish families from the Midwest. By 1900 other families had come too. It had a hotel, a doctor's office, a grocery store, a blacksmith shop and a cotton gin.",
+   "urls": [
+    "https://atlas.thc.texas.gov/Details/5057003855"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }

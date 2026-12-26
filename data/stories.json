@@ -1147,7 +1147,8 @@
     "S580",
     "S581",
     "S582",
-    "S583"
+    "S583",
+    "S600"
    ],
    "images": [
     {
@@ -1161,6 +1162,19 @@
      "license": "CC BY-SA 3.0",
      "scope": "actual-place",
      "date": "2007-03-13"
+    },
+    {
+     "id": "map-1880-weinsberg",
+     "src": "media/history/map-1880-weinsberg.jpg",
+     "width": 1920,
+     "height": 1726,
+     "caption": "The Weinsberg district about 1880, a few years before Johann Friedrich Bauer left. Höslensülz, their village, is left of the middle. Löwenstein is below it to the right, and Abstatt is at the lower left.",
+     "credit": "Georg Wilhelm Bauser, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Karte_Oberamt_Weinsberg.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1880",
+     "after": 1
     },
     {
      "id": "frederick-bauer-and-john-c1886",
