@@ -2198,7 +2198,7 @@
    "summary": "Before 1865, families on every side of this tree enslaved people. Here is what the records say, with the names found so far.",
    "paragraphs": [
     "Looking back through a family's history turns up things to be proud of and things that are not. This is one of the things that are not, and it is part of the story too.\n\nBefore slavery ended in 1865, several families on this tree enslaved people. The records found so far show it on all four sides: the Kornegays, the Millers and the Lenoirs in Emmalie's family, and the Swindlers, the Littlefields, the Harrals, the Sewards, the Clays, the Thornhills, the Wellses and the Evanses in Steven's.",
-    "This page sets down what those records say. Most were written by the people who claimed to own others, so they give prices and ages and leave out nearly everything else. Every name we have found so far for these families is here, so that descendants who are looking have a better chance of finding them. Where a family link is not proven, the page says so.\n\nIn 1850 and 1860 the census counted enslaved people on pages of their own. The owner's name is written out. Each enslaved person gets one line, with an age, a sex and a color, and almost never a name. In 1860 those pages list 190 people under twelve names from the households this tree comes from, though not every match is certain. Brothers, uncles and grown sons held more. Most of the names below come from court papers instead, because the courts listed people when an owner died. (S476, S477, S478, S624)",
+    "This page sets down what those records say. Most were written by the people who claimed to own others, so they give prices and ages and leave out nearly everything else. Every name we have found so far for these families is here, so that descendants who are looking have a better chance of finding them. Where a family link is not proven, the page says so.\n\nIn 1850 and 1860 the census counted enslaved people on pages of their own. The owner's name is written out. Each enslaved person gets one line, with an age, a sex and a color, and almost never a name. In 1860 those pages list 190 people under twelve names from the households this tree comes from, though not every match is certain. Brothers, uncles and grown sons held more. Most of the names below come from court papers instead, because the courts listed people when an owner died. (S476, S477, S478, S624)\n\nA [map made from the 1860 census](#/records/map-1861-slavery) gives the share of enslaved people in every county. (S633)",
     "## Easter, Jack and fourteen others\n\n**The Kornegays: North Carolina, Tennessee and Alabama.** On 31 January 1808 George Kornegay of Duplin County, North Carolina, signed his will. He left his daughter Civil and her husband John Kornegay the use of a woman named Easter, all of her children, and a boy named Jack. Civil's brother Daniel was to be in charge of them, and the profits of their work were to support Civil. When she died they were to be divided among her children. (S439)",
     "Civil and John are believed to be Emmalie's sixth great-grandparents. About 1810 they moved to Smith County, Tennessee. Daniel would not let Easter and the others be taken there until John's brother-in-law, John Ward, agreed to be responsible for them. Then, about 1818 to 1820, John sold them, and Ward himself bought several. John and Civil moved on to Bibb County, Alabama, where John died in 1823. (S439)",
     "In October 1828 Civil went to court. She was 63, and she said she could no longer earn a living and that John had never had the right to sell. She was not asking for anyone's freedom. She said she needed the property, by which she meant the people. She asked for her son Barney to take Daniel's place as trustee, and a year later the court agreed. The papers name sixteen enslaved people: Easter, Jack, Bob, Cato, Charles, Guff, Harriet, Jenny, Jim, Matthews, Mingo, Silvy, Tom, Tony, Violet and Will. The summary we have read does not say which of them were Easter's children, or what became of any of them. (S439)",
@@ -2272,7 +2272,8 @@
     "S613",
     "S614",
     "S624",
-    "S626"
+    "S626",
+    "S633"
    ],
    "images": [
     {
@@ -2298,7 +2299,12 @@
      "license": "Public domain",
      "scope": "background",
      "date": "1861-09",
-     "after": 2
+     "after": 2,
+     "large": {
+      "src": "media/history/map-1861-slavery.jpg",
+      "width": 3840,
+      "height": 3064
+     }
     },
     {
      "id": "kornegay-appraisal-1848",

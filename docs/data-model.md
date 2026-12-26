@@ -151,6 +151,7 @@ Story image shape (`images[]`):
 - `scope: "family"`: the file is a family photograph already published under `media/people/` (listed on a person's `photos`). `source` may be null. `credit` still required (`"Miori family photograph"` style) and `license` says who shared it.
 - Any other `scope` (the current data uses `background`, and `stalag-ivb` for images taken at that camp): a historical image in `media/history/` that needs an http or https `source` URL, `credit` and `license`.
 - `width` and `height` must equal the real file size or the build fails.
+- `large` (optional): `{src, width, height}` of a bigger copy of the same picture. The page shows `src`; the photo viewer opens `large`, so small print can be read when zoomed in. Use it for maps and documents.
 - `after` (optional): a number. `after: 3` puts the picture right below the third entry in `paragraphs`. Two pictures with the same number sit side by side. If you add or remove a paragraph, check these numbers.
 
 ## timeline.json

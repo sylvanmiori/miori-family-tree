@@ -68,8 +68,9 @@ function normPhotos(p){
       added:text(first(ph,["added","addedDate","dateAdded","added_at"])),license:text(ph.license)};
   }).filter(Boolean);
 }
-function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope),after:Math.min(+r.after||0,asArr(s.paragraphs).length)}; }); }
-function storyImageItem(ph){ return {src:ph.src,id:ph.id,width:ph.width,height:ph.height,caption:ph.caption||"",alt:ph.caption||"Historical photograph",credit:ph.credit||"",extSource:ph.source||"",license:ph.license||"",dateHTML:"",dateNote:"",source:"",people:[]}; }
+function normStoryImages(s){ const raw=asArr(s.images); return normPhotos({photos:raw}).map((ph,i)=>{ const r=raw.find(x=>x&&String(x.id)===ph.id)||{}; return {...ph,license:text(r.license),scope:text(r.scope),large:r.large||null,after:Math.min(+r.after||0,asArr(s.paragraphs).length)}; }); }
+/* `large`: a bigger copy that only the photo viewer opens, so small print can be read when zoomed in */
+function storyImageItem(ph){ const L=ph.large||ph; return {src:L.src,preview:ph.src,id:ph.id,width:L.width,height:L.height,caption:ph.caption||"",alt:ph.caption||"Historical photograph",credit:ph.credit||"",extSource:ph.source||"",license:ph.license||"",dateHTML:"",dateNote:"",source:"",people:[]}; }
 function storyCreditHTML(ph){ return `<span class="photo-credit">${/^https?:\/\//i.test(ph.source||ph.extSource||"")?`<a class="story-img-credit" href="${esc(ph.source||ph.extSource)}" rel="noopener" target="_blank">${esc(photoCredit(ph))}</a>`:esc(photoCredit(ph))}</span>${ph.license?` <span class="story-img-license">${esc(ph.license)}</span>`:""}`; }
 function storyLeadHTML(s){
   const ph=(s.images&&s.images[0])||(s.image?{src:s.image,caption:s.title,width:0,height:0}:null);
@@ -1425,7 +1426,7 @@ function renderPhotoLb(){
   const lb=$("#photo-lb");
   _lbReset(); img.alt=ph.alt||"";
   /* the small copy the wall already loaded shows at once, at the full size, until the real picture is here */
-  const small=$$(".wall-ph img").find(x=>x.dataset.full===ph.src&&x.complete&&x.naturalWidth), full=new Image(); full.src=ph.src;
+  const small=$$(".wall-ph img").find(x=>x.dataset.full===(ph.preview||ph.src)&&x.complete&&x.naturalWidth)||(ph.preview&&ph.preview!==ph.src&&$$(".story-fig img").find(x=>x.getAttribute("src")===ph.preview&&x.complete&&x.naturalWidth)), full=new Image(); full.src=ph.src;
   const size=on=>{ img.style.width=on&&ph.width?ph.width+"px":""; img.style.height=on&&ph.height?ph.height+"px":""; }; size(false);
   if(small&&!full.complete){ const swap=()=>{ if(_lbItems[_lbIndex]===ph&&!lb.hidden){ size(false); img.src=ph.src; } }; size(true); img.src=small.currentSrc||small.src; full.onload=swap; full.onerror=swap; } else img.src=ph.src;
   for(const d of [1,-1]){ const nx=items[(i+d+items.length)%items.length]; if(nx&&nx!==ph) new Image().src=nx.src; }

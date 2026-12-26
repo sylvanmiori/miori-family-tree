@@ -18,7 +18,8 @@ for s in stories:
 for e in events:
     need("event people", e["date"], e["people"], by); need("event sources", e["date"], e["sources"], src)
 images = [(p["id"], ph) for p in people for ph in p.get("photos") or []] + [(s["id"], ph) for s in stories for ph in s.get("images") or []]
-for owner, ph in images:
+larges = [(o, {**ph["large"], "id": ph["id"] + " (large)", "caption": "-"}) for o, ph in images if ph.get("large")]
+for owner, ph in images + larges:
     with Image.open(ph["src"]) as im:
         if im.size != (ph["width"], ph["height"]): errs.append(f"{owner} {ph['id']}: size {im.size} != data")
         if im.getexif() or any(k in im.info for k in ("exif", "xmp", "photoshop", "iptc")): errs.append(f"{owner} {ph['id']}: metadata present")

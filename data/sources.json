@@ -6868,6 +6868,18 @@
     "https://javelinagiving.org/impact/annual-report/"
    ],
    "confidence": "probable"
+  },
+  {
+   "id": "S633",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of the slave population of the Southern States, 1861",
+   "detail": "\"Map showing the distribution of the slave population of the Southern States of the United States, compiled from the census of 1860.\" Drawn by E. Hergesheimer, engraved by Th. Leonhardt, dated Washington, September 1861. The figure in each county is the number of enslaved people in every 100 inhabitants. Library of Congress, Geography and Map Division.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Map_showing_the_distribution_of_the_slave_population_of_the_southern_states_of_the_United_States._Compiled_from_the_census_of_1860_LOC_99447026.jpg",
+    "https://www.loc.gov/item/99447026/"
+   ],
+   "confidence": null
   }
  ]
 }

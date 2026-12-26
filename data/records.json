@@ -3267,6 +3267,131 @@
     "S564"
    ],
    "story": "nathaniel-stewart-legislator"
+  },
+  {
+   "id": "map-1861-slavery",
+   "kind": "map",
+   "title": "Slavery by county in 1860",
+   "date": "September 1861",
+   "place": "Southern United States",
+   "intro": "The number in each county is how many of every 100 people were enslaved, from the 1860 census. The darker the county, the higher the number. The map was drawn in Washington in 1861 and sold to help sick and wounded soldiers of the U.S. Army. Numbers 1 to 9 mark counties where families on this tree enslaved people.",
+   "pages": [
+    {
+     "src": "media/history/map-1861-slavery.jpg",
+     "width": 3840,
+     "height": 3064
+    }
+   ],
+   "people": [],
+   "lines": [
+    {
+     "box": [
+      0.2036,
+      0.6126,
+      0.0315,
+      0.016
+     ],
+     "title": "Washington County, Texas: 52",
+     "text": "The Sewards, the Clays and the Thornhills lived here."
+    },
+    {
+     "box": [
+      0.1617,
+      0.6374,
+      0.0276,
+      0.0369
+     ],
+     "title": "Gonzales County, Texas: 39",
+     "text": "The Littlefields and the Harrals."
+    },
+    {
+     "box": [
+      0.2755,
+      0.5101,
+      0.0125,
+      0.0251
+     ],
+     "title": "Rusk County, Texas: 39",
+     "text": "The Wellses and the Evanses, after they came from Georgia."
+    },
+    {
+     "box": [
+      0.3893,
+      0.6142,
+      0.0135,
+      0.0117
+     ],
+     "title": "West Baton Rouge, Louisiana: 74",
+     "text": "The Mahiers had a plantation here, across the river from Baton Rouge."
+    },
+    {
+     "box": [
+      0.4388,
+      0.4093,
+      0.019,
+      0.0206
+     ],
+     "title": "Panola County, Mississippi: 62",
+     "text": "The Littlefields lived here before they moved to Texas."
+    },
+    {
+     "box": [
+      0.5365,
+      0.4847,
+      0.0266,
+      0.0242
+     ],
+     "title": "Bibb County, Alabama: 32",
+     "text": "The Kornegays, the Millers and the Lenoirs."
+    },
+    {
+     "box": [
+      0.6484,
+      0.4683,
+      0.0112,
+      0.0104
+     ],
+     "title": "Butts County, Georgia: 48",
+     "text": "The Evanses probably lived here before they moved to Texas."
+    },
+    {
+     "box": [
+      0.5815,
+      0.3114,
+      0.0125,
+      0.0147
+     ],
+     "title": "Smith County, Tennessee: 26",
+     "text": "John and Civil Kornegay lived here from about 1810, before they went to Alabama."
+    },
+    {
+     "box": [
+      0.8471,
+      0.3538,
+      0.0214,
+      0.0242
+     ],
+     "title": "Duplin County, North Carolina: 46",
+     "text": "George Kornegay signed his will here in 1808."
+    },
+    {
+     "box": [
+      0.8568,
+      0.7196,
+      0.0703,
+      0.2056
+     ],
+     "title": "The shades of gray",
+     "text": "The lightest counties had fewer than 10 enslaved people in every 100. The darkest had 80 or more."
+    }
+   ],
+   "credit": "Drawn by E. Hergesheimer; Library of Congress, Geography and Map Division, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Map_showing_the_distribution_of_the_slave_population_of_the_southern_states_of_the_United_States._Compiled_from_the_census_of_1860_LOC_99447026.jpg",
+   "sources": [
+    "S633"
+   ],
+   "story": "slavery"
   }
  ]
 }
