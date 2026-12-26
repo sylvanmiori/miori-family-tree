@@ -678,6 +678,15 @@
    "group": "miori",
    "coordSource": "https://en.wikipedia.org/wiki/Maury_County,_Tennessee",
    "note": "Home of Henderson McMahon and his family in 1850 and 1870 (S592)."
+  },
+  {
+   "id": "macon-ms",
+   "name": "Macon, Noxubee County, Mississippi",
+   "lat": 33.1125,
+   "lon": -88.56111,
+   "group": "thomas",
+   "coordSource": "https://en.wikipedia.org/wiki/Macon,_Mississippi",
+   "note": "The county seat of Noxubee County, where David and Christina LaGrone lived by 1850 and where the court settled his estate."
   }
  ]
 }

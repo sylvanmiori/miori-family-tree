@@ -1756,6 +1756,171 @@
    "story": "jeremiah-reach-junior"
   },
   {
+   "id": "lagrone-notice-1871",
+   "title": "A notice to N. C. Lagrone",
+   "date": "1871",
+   "place": "Noxubee County, Mississippi",
+   "intro": "A page from the court's book about the estate of David LaGrone. It was sent to family who had moved away, and it shows that Nicholas LaGrone of Bibb County, Alabama, was one of David's children.",
+   "pages": [
+    {
+     "src": "media/history/lagrone-notice-1871.jpg",
+     "width": 779,
+     "height": 472
+    }
+   ],
+   "people": [
+    "nicholas-lagrone",
+    "david-lagrone"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.13,
+      0.105,
+      0.75,
+      0.095
+     ],
+     "title": "The court",
+     "text": "\"In the Chancery Court of said County and State, January Term A.D. 1871.\""
+    },
+    {
+     "box": [
+      0.13,
+      0.197,
+      0.75,
+      0.056
+     ],
+     "title": "N. C. Lagrone",
+     "text": "\"Of Scottsville, Bibb County, Ala.\" The 1880 census finds Nicholas and his family at Scottsville too.",
+     "person": "nicholas-lagrone"
+    },
+    {
+     "box": [
+      0.13,
+      0.248,
+      0.75,
+      0.1
+     ],
+     "title": "His sister Mary",
+     "text": "\"Mary J. Creech and her husband Bryant Creech,\" of Marion, in Perry County, Alabama."
+    },
+    {
+     "box": [
+      0.13,
+      0.34,
+      0.77,
+      0.095
+     ],
+     "title": "Family in Texas",
+     "text": "Sallie, Hope and Nannie Lagrone, of Centerville in Leon County, Texas. They were the widow and children of his brother David."
+    },
+    {
+     "box": [
+      0.13,
+      0.655,
+      0.75,
+      0.095
+     ],
+     "title": "David Lagrone's estate",
+     "text": "His sons William and Adam were ready to close their father's estate.",
+     "person": "david-lagrone"
+    }
+   ],
+   "credit": "Noxubee County Chancery Court, via FamilySearch",
+   "license": "Public domain (written in 1871)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99QX-4SLB",
+   "sources": [
+    "S663"
+   ]
+  },
+  {
+   "id": "lagrone-pension-1885",
+   "title": "Nicholas LaGrone's signature",
+   "date": "1885-06-06",
+   "place": "Bibb County, Alabama",
+   "intro": "A form that Nicholas LaGrone signed before the county judge in 1885, asking for the help Alabama gave to soldiers wounded in the Civil War. He was the grandfather of Jessie LaGrone Reach.",
+   "pages": [
+    {
+     "src": "media/history/lagrone-pension-1885.jpg",
+     "width": 703,
+     "height": 965
+    }
+   ],
+   "people": [
+    "nicholas-lagrone"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.125,
+      0.16,
+      0.78,
+      0.042
+     ],
+     "title": "N. C. Lagrone",
+     "text": "He swore to the facts before Judge John S. Gardner.",
+     "person": "nicholas-lagrone"
+    },
+    {
+     "box": [
+      0.125,
+      0.195,
+      0.78,
+      0.062
+     ],
+     "title": "A private in the cavalry",
+     "text": "Company F, 1st Regiment of Mississippi Cavalry."
+    },
+    {
+     "box": [
+      0.125,
+      0.256,
+      0.78,
+      0.06
+     ],
+     "title": "Wounded in Tennessee",
+     "text": "On 1 September 1862, at Denmark. The Battle of Britton's Lane was fought near there that day."
+    },
+    {
+     "box": [
+      0.125,
+      0.34,
+      0.78,
+      0.074
+     ],
+     "title": "A farmer at Scottsville",
+     "text": "He was 56 years old and lived in western Bibb County."
+    },
+    {
+     "box": [
+      0.125,
+      0.505,
+      0.4,
+      0.036
+     ],
+     "title": "The date",
+     "text": "6 June 1885."
+    },
+    {
+     "box": [
+      0.55,
+      0.508,
+      0.35,
+      0.052
+     ],
+     "title": "His own signature",
+     "text": "\"N. C. Lagrone.\""
+    }
+   ],
+   "credit": "Alabama Pension Commission, via FamilySearch",
+   "license": "Public domain (written in 1885)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SC-29WX-X",
+   "sources": [
+    "S667",
+    "S670"
+   ]
+  },
+  {
    "id": "map-1878-maury",
    "kind": "map",
    "title": "Maury County, Tennessee, in 1878",

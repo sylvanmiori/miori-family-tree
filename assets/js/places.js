@@ -48,6 +48,8 @@ window.GAZETTEER = [
   ["Sevier County, Tennessee", 35.78, -83.52, ["sevier co","sevier county"]],
   ["Crab Orchard, Kentucky", 37.4626, -84.5049, ["crab orchard"]],
   ["Miller County, Arkansas", 33.31, -93.89, ["miller co., arkansas","miller county, arkansas"]],
+  ["Noxubee County, Mississippi", 33.11, -88.57, ["noxubee co","noxubee county"]],
+  ["Perry County, Alabama", 32.63583, -87.29194, ["perry co., alabama","perry county, alabama"]],
   ["Panola County, Mississippi", 34.36, -89.96, ["panola co., mississippi","panola county, mississippi"]],
   ["St. Landry Parish, Louisiana", 30.59, -92.00, ["st. landry","saint landry"]],
   ["False River, Louisiana", 30.65, -91.45, ["false river"]],

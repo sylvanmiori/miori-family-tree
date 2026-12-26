@@ -12587,7 +12587,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Jessie's father. He was born in April 1880 in Bibb County, Alabama, the son of Nicholas C. LaGrone and Elizabeth Frances Miller, and the 1880 census lists him there as a baby one month old. In January 1906 he married Marcella Hubbard in Centreville. The 1910 census calls him Robert B. Lagrone and the 1920 census calls him Bruce Legrone, and his children's records show that they are the same man. (S564) The family lived in Blocton and later Eoline, in Bibb County. He died in July 1920, at about 40, and is buried in an unmarked grave at Haysop Baptist Church Cemetery near Eoline, where his parents are buried too. (S345, S347, S335, S337)",
-   "notes": "The 1910 and 1920 censuses list Jessie as his daughter (S198, S199). Records of two of her brothers and sisters name their parents as Bruce, or Robert Bruce, LaGrone and Marcella Hubbard (S564). His birth and death dates (27 April 1880 to 15 July 1920) are from Find a Grave, where the grave is unmarked and the source of the dates is not given (S335); Rebecca's tree agrees on 1880 to 1920 (S334). His parents are confirmed by the 1880 census, which lists him as Nicolas C. Lagrone's son (S345), and by his brothers' death records, which name their parents as Nicholas LaGrone and Fannie Miller (S346). The marriage index gives 28 January 1906, with one entry dated 26 January (S347).",
+   "notes": "The 1910 and 1920 censuses list Jessie as his daughter (S198, S199). Records of two of her brothers and sisters name their parents as Bruce, or Robert Bruce, LaGrone and Marcella Hubbard (S564). His birth and death dates (27 April 1880 to 15 July 1920) are from Find a Grave, where the grave is unmarked and the source of the dates is not given (S335); Rebecca's tree agrees on 1880 to 1920 (S334). His parents are confirmed by the 1880 census, which lists him as Nicolas C. Lagrone's son (S345), and by his brothers' death records, which name their parents as Nicholas LaGrone and Fannie Miller (S346). The marriage index gives 28 January 1906, with one entry dated 26 January (S347). A court paper of April 1893 lists \"Bruce Lagrone - twelve years of age\" among Nicholas's children (S669).",
    "sources": [
     "S198",
     "S199",
@@ -12597,7 +12597,8 @@
     "S345",
     "S346",
     "S347",
-    "S564"
+    "S564",
+    "S669"
    ],
    "marriage": {
     "spouseId": "marcella-lagrone",
@@ -14457,8 +14458,8 @@
     "date": "1890-07-14",
     "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "david-lagrone",
+   "motherId": "christina-lagrone",
    "generation": 7,
    "ahnentafel": 124,
    "relationToKids": "great-great-great-great-grandparent",
@@ -14466,19 +14467,105 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Robert Bruce LaGrone's father. He was a farmer in Scottsville, in western Bibb County, Alabama, where the 1880 census shows him with his wife, Elizabeth Frances, and six children, the youngest being baby Robert. Both he and Elizabeth are buried at Haysop Baptist Church Cemetery near Eoline. (S345, S337, S342)",
-   "notes": "His dates are from his gravestone (S342, S337). The transcription reads his middle name as Cristo; the census and Rebecca's family tree give Nicholas C. (S345, S334). The 1880 census says he was born in Alabama and that both his parents were born in South Carolina (S345). Two of his sons' death records name their parents as Nicholas LaGrone and Fannie Miller (S346).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Robert Bruce LaGrone's father. He was born in Alabama, and by 1850 he was living with his parents in Noxubee County, Mississippi. He married Elizabeth Frances Miller there on 14 May 1861. (S664, S666)\n\nIn the Civil War he was a private in Company F of the 1st Mississippi Cavalry. He was wounded at Denmark, Tennessee, on 1 September 1862, the day of the Battle of Britton's Lane. In 1885 he applied to the State of Alabama for the help it gave to wounded soldiers, and the form has his signature. (S667, S670)\n\nBy 1871 he had moved to Scottsville, in western Bibb County, Alabama. (S663) He was farming there in 1880 with Elizabeth and six children, the youngest being baby Robert. Both he and Elizabeth are buried at Haysop Baptist Church Cemetery near Eoline. (S345, S337, S342)",
+   "notes": "His dates are from his gravestone (S342, S337). His son Albert told the court in 1893 that he died on 17 July 1889, not 14 July 1890 (S669). The transcription reads his middle name as Cristo; the census and Rebecca's family tree give Nicholas C. (S345, S334). The 1880 census says he was born in Alabama and that both his parents were born in South Carolina (S345). Two of his sons' death records name their parents as Nicholas LaGrone and Fannie Miller (S346). The family of David and Christina LaGrone is known to be his because the notice about David's estate was sent to N. C. Lagrone at Scottsville (S663). Another Nicholas LaGrone, who married Fanny Harrison in Bibb County in 1830, was an older man.",
    "sources": [
     "S337",
     "S342",
     "S334",
     "S345",
-    "S346"
+    "S346",
+    "S663",
+    "S664",
+    "S666",
+    "S667",
+    "S669",
+    "S670"
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "marriage": {
+    "spouseId": "elizabeth-frances-miller",
+    "spouse": "Elizabeth Frances Miller",
+    "date": "1861-05-14",
+    "place": "Noxubee Co., Mississippi",
+    "confidence": "probable",
+    "sources": [
+     "S666"
+    ]
+   }
+  },
+  {
+   "id": "david-lagrone",
+   "name": "David LaGrone",
+   "sex": "M",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 8,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1793",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1862",
+    "place": "Noxubee Co., Mississippi",
+    "note": "Before 18 August 1862, when the list of his property was sworn."
+   },
+   "ahnentafel": 248,
+   "confidence": "confirmed",
+   "bio": "Nicholas's father. He was born in South Carolina about 1793. (S664) In 1833 he and Christina signed a deed together in Perry County, Alabama, and by 1850 the family was in Noxubee County, Mississippi, with land near the town of Shuqualak. (S668, S664, S663)\n\nHe died in 1862. When his sons William and Adam listed the money he left, there was $300 in gold. There was also a note for $415 on a Jesse Miller, which is the name of Nicholas's father-in-law. The court papers name nine children: Nancy, William, Jesse, Adam, Elizabeth Rhinehart, Mary Creech, Nicholas, David and Caroline Lindley. (S663)\n\nThe census counted sixteen people he enslaved in 1850 and twenty-five in 1860. What is known is in the story [Slavery](#/stories/slavery). (S665)",
+   "notes": "The records spell the name Lagrone. A public family tree gives 26 March 1862 for his death; no record of the day has been found. A David Lagrone of Newberry District bought 60 acres in Edgefield District, South Carolina, in 1813. It isn't known whether that was him or an older man of the same name. His parents are not known.",
+   "sources": [
+    "S663",
+    "S664",
+    "S665",
+    "S668"
+   ]
+  },
+  {
+   "id": "christina-lagrone",
+   "name": "Christina LaGrone",
+   "sex": "F",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 8,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1800",
+    "place": "South Carolina",
+    "note": "50 in the 1850 census, but 67 in the 1860 census, which would be about 1793."
+   },
+   "death": null,
+   "ahnentafel": 249,
+   "confidence": "confirmed",
+   "bio": "Nicholas's mother. She was born in South Carolina about 1800. (S664) In 1833 she and David signed a deed in Perry County, Alabama. The clerk later spoke with her alone, as the law asked, and she told him that giving up her claim to the land was her own choice. (S668)\n\nShe was living when David's heirs were named in September 1862. She had died by the time his estate was settled in 1871, and her heirs were the same children as his. (S663)",
+   "notes": "The records also call her Christiana, Christine and Christener. The 1850 census gives her age as 50, and the 1860 census gives it as 67, the same as David's. Her name before she married isn't known.",
+   "sources": [
+    "S663",
+    "S664",
+    "S668"
+   ]
   },
   {
    "id": "elizabeth-frances-miller",
@@ -14504,7 +14591,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Robert Bruce LaGrone's mother, the wife of Nicholas C. LaGrone. As a girl of eight she was living with Jesse and Edy Miller in Bibb County in 1850. Her stone at Haysop Baptist Church Cemetery reads \"wife of N. C.\" She was born on 11 February 1842 and died on her 51st birthday. (S351, S337, S342)",
+   "bio": "Robert Bruce LaGrone's mother, the wife of Nicholas C. LaGrone. As a girl of eight she was living with Jesse and Edy Miller in Bibb County in 1850. She was 19 when she married Nicholas in Noxubee County, Mississippi, on 14 May 1861. (S666) Her stone at Haysop Baptist Church Cemetery reads \"wife of N. C.\" She was born on 11 February 1842 and died on her 51st birthday. (S351, S337, S342)",
    "notes": "Names vary: her stone gives E. F., Find a Grave gives Elizabeth Francis, Rebecca's tree gives Frances E., and her children's records call her Fannie Miller (S342, S337, S334, S346). The 1880 census lists her as Elizabeth F., age 38, wife of Nicolas C. (S345). Her parents are Jesse Miller and Edith Kornegay according to Rebecca's tree and Find a Grave; the 1850 census supports it, listing Elizabeth, 8, in their household, though that census does not state relationships (S351).",
    "sources": [
     "S337",
@@ -14513,7 +14600,8 @@
     "S339",
     "S345",
     "S346",
-    "S351"
+    "S351",
+    "S666"
    ],
    "siblingOrder": null,
    "spouseIds": null,
