@@ -376,6 +376,84 @@
    ]
   },
   {
+   "id": "lizzies-boarding-house",
+   "title": "Lizzie Brown's boarding house",
+   "side": "miori",
+   "people": [
+    "mary-mcmahon",
+    "john-w-brown",
+    "john-edgar-brown",
+    "eva-brown",
+    "mack-brown",
+    "vera-brown",
+    "george-white-mcmahon",
+    "martha-wilmuth-epps",
+    "henderson-mcmahon",
+    "eliza-jane-blair",
+    "james-henderson-mcmahon"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "On 3 May 1910 [a census taker](#/records/census-1910-brown) came to a house in El Campo, Texas, and wrote down [Lizzie Brown](#/person/mary-mcmahon) as \"proprietress\" of a boarding house. She was 36 and a widow, and the house was hers, with a mortgage. She had four children at home: Eva, 16, Mack, 13, Vera, 9, and [John](#/person/john-edgar-brown), 8, who became Betty Miori's father. (S501)",
+    "Nine men boarded with her. Two were tailors, one sold men's clothes, and three were laying concrete sidewalks. The other three were young boilermakers from Swedish families in Minnesota and Iowa, and they were working on the town's standpipe, a tall water tank. Two years later a map gave its size: 100 feet high, with room for 60,000 gallons. Doshie Barnes, 16, washed the dishes. (S501, S598)",
+    "Lizzie had been on her own for seven years. Her husband, [John W. Brown](#/person/john-w-brown), died on 29 March 1903, at 35, when their youngest was seven months old. They had married in Hill County, Texas, in 1892 and moved to El Campo by the end of 1901. (S590, S494, S500, S502)",
+    "She was born Mary Elizabeth McMahon in Tennessee in 1874. In 1880 her father, [George](#/person/george-white-mcmahon), had three generations under one roof: his children, his wife, Martha, and his own father, [Henderson](#/person/henderson-mcmahon), 74. The McMahons had lived on both sides of the line between Maury and Williamson counties. A map of 1878 shows a \"J. McMahan\" there, who may be George's brother James, and Blair farms to the south. George's mother was a Blair. (S590, S592, S593, S597)",
+    "George McMahon died in 1899 and is buried at El Campo. His gravestone says he had been a private in the 21st Tennessee Cavalry, a Confederate regiment. Lizzie lived until 1956. She is buried in the same cemetery as her father and her husband. (S591, S590)"
+   ],
+   "sources": [
+    "S494",
+    "S500",
+    "S501",
+    "S502",
+    "S590",
+    "S591",
+    "S592",
+    "S593",
+    "S597",
+    "S598"
+   ],
+   "images": [
+    {
+     "id": "el-campo-map-1912",
+     "src": "media/history/el-campo-map-1912.jpg",
+     "width": 2000,
+     "height": 1242,
+     "caption": "El Campo, Texas, in March 1912, on a map made for fire insurance companies. The note at the top describes the waterworks and the standpipe, the tall water tank that Lizzie's boarders had been working on. This is one part of the page.",
+     "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_El_Campo,_Wharton_County,_Texas,_1912,_Plate_0001.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1912-03"
+    },
+    {
+     "id": "lizzie-brown-census-1910",
+     "src": "media/history/lizzie-brown-census-1910.jpg",
+     "width": 1600,
+     "height": 531,
+     "caption": "\"Brown, Lizzie, Head,\" a widow of 36, with her four children and the first five boarders on the lines below. This is one part of the page. Farther right it gives her work: \"Proprietress, Boardinghouse.\"",
+     "credit": "1910 census, Wharton County, Texas; National Archives, via the Internet Archive",
+     "source": "https://archive.org/details/13thcensus1910po1600unit/page/n333/mode/1up",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1910-05-03",
+     "after": 1
+    },
+    {
+     "id": "maury-county-map-1878-close",
+     "src": "media/history/maury-county-map-1878-close.jpg",
+     "width": 1270,
+     "height": 1048,
+     "caption": "A corner of Maury County, Tennessee, in 1878. \"J. McMahan\" is near the top, just below the county line, and \"Mrs. Blair\" is at the bottom. This is one part of the map.",
+     "credit": "D. G. Beers and Company; Library of Congress, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Map_of_Maury_Co.,_Tennessee_-_from_new_and_actual_surveys_LOC_2009579455.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1878",
+     "after": 4
+    }
+   ]
+  },
+  {
    "id": "coach-ej",
    "title": "Coach E.J. and \"Your Feet's Too Big\"",
    "side": "swindler",

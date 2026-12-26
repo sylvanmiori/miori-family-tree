@@ -5139,12 +5139,13 @@
    "id": "S501",
    "type": "census",
    "kind": "record",
-   "title": "1910 census, Wharton County, Texas: Lizzie Brown and her children",
-   "detail": "Justice Precinct 5. Lizzie Brown, 36, a widow born in Tennessee, was head of the house, with Eva, 16, Mack, 13, Vera, 9, and John, 8. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "title": "1910 census, El Campo, Texas: Lizzie Brown and her boarding house",
+   "detail": "Town of El Campo, Wharton County, enumeration district 168, sheets 16B and 17A, 3 May 1910. Lizzie Brown, 36, a widow born in Tennessee, was \"proprietress\" of a boarding house in a home she owned with a mortgage. With her were Eva, 16, Mack, 13, Vera, 9, and John, 8, nine boarders, and Doshie Barnes, 16, a dishwasher. The page says the children's father was born in Tennessee. Read from the page itself, 26 Dec 2026.",
    "urls": [
+    "https://archive.org/details/13thcensus1910po1600unit/page/n333/mode/1up",
     "https://www.familysearch.org/ark:/61903/1:1:M2Q9-BQF"
    ],
-   "confidence": "probable"
+   "confidence": "confirmed"
   },
   {
    "id": "S502",
@@ -6350,6 +6351,119 @@
     "https://en.wikipedia.org/wiki/Freiberg"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S590",
+   "type": "grave memorials",
+   "kind": "grave memorial",
+   "title": "Graves of John W. Brown and Elizabeth McMahon Brown, El Campo, Texas",
+   "detail": "Swedish Lutheran Cemetery. John W. Brown, born 19 January 1868, died 29 March 1903. Elizabeth McMahon Brown, born 21 March 1874, died 8 January 1956. Her memorial links John as her husband and Eva, Mack and John as her children.",
+   "urls": [
+    "https://www.findagrave.com/memorial/121577304",
+    "https://www.findagrave.com/memorial/121577303"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S591",
+   "type": "grave memorials",
+   "kind": "grave memorial",
+   "title": "Grave of George W. McMahon, El Campo, Texas",
+   "detail": "Swedish Lutheran Cemetery. The marker reads \"G W McMahon, Pvt Co K 21 Tenn Cav CSA, Dec 3 1845, Aug 1 1899\". A second memorial page names his parents, Henderson McMahon and Eliza Jane Blair, his marriage to Martha Wilmuth Epps on 20 July 1871, and his children, among them Mary Elizabeth, whom it calls \"Clifford Brown\".",
+   "urls": [
+    "https://www.findagrave.com/memorial/137082172",
+    "https://www.findagrave.com/memorial/111965225"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S592",
+   "type": "census",
+   "kind": "record",
+   "title": "The McMahon family in four Tennessee censuses, 1850 to 1880",
+   "detail": "1850, Maury County: Henderson, 45, born in North Carolina, Eliza Jane, 30, Elizabeth, 7, George W., 4, and James H., 2. 1860, Williamson County: Henderson, George, 15, and James, 12. 1870, Maury County, in the house of George D. Blair, 83, born in South Carolina: Henderson, 65, Madora, 24, George, 23, James, 22, and Laura, 19. 1880, District 11: George W., 34, Martha W., 38, Charles O., 7, Mary E., 6, Joshua A., 2, George M., seven months, and George's father, Henderson, 74. The index puts District 11 in Grainger County, which is probably a mistake for Williamson County. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MCD5-BX1",
+    "https://www.familysearch.org/ark:/61903/1:1:M8TB-W8Z",
+    "https://www.familysearch.org/ark:/61903/1:1:MDDJ-879",
+    "https://www.familysearch.org/ark:/61903/1:1:MDW2-6KQ"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S593",
+   "type": "marriage records",
+   "kind": "record",
+   "title": "Two McMahon marriages in Tennessee, 1843 and 1871",
+   "detail": "Henderson McMahon and Eliza J. Blair, Maury County, 13 April 1843. George W. McMahon and Mattie W. Epps, Williamson County, 20 July 1871. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QKHM-M5DS",
+    "https://www.familysearch.org/ark:/61903/1:1:QKHS-85NM",
+    "https://www.familysearch.org/ark:/61903/1:1:VNXT-1VX"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S594",
+   "type": "death and other records",
+   "kind": "record",
+   "title": "Lizzie Brown's brothers in Texas: Josh, George and Frank McMahon",
+   "detail": "Texas Deaths index: Josh Anderson McMahon, born 2 October 1877 in Tennessee, died 31 March 1972 in Houston, son of George McMahon and Matilda Epps. Frank Henderson McMahon, born 4 January 1882 in Tennessee, died 30 March 1971 in Angleton, son of George McMahon and Martha Wilmoth Epps. George Marshall McMahon, born 10 November 1879, was in El Campo in 1930 and 1940; he died on 11 January 1977 and is buried there. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:KSYR-VH2",
+    "https://www.familysearch.org/ark:/61903/1:1:K36J-2X1",
+    "https://www.familysearch.org/ark:/61903/1:1:KZFS-4B6",
+    "https://www.familysearch.org/ark:/61903/1:1:HLCZ-S6Z",
+    "https://www.familysearch.org/ark:/61903/1:1:K4QD-HBW",
+    "https://www.familysearch.org/ark:/61903/1:1:QVKN-Q2PC"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S595",
+   "type": "census",
+   "kind": "record",
+   "title": "The Epps family of Williamson County, Tennessee, 1850 and 1860",
+   "detail": "1850: F. B. Epps, 46, born in Virginia, Mary M., 36, James, 18, Joshua, 16, Andrew, 14, Frances, 12, Martha, 10, Tennessee, 8, Henry, 6, and Oscar, 4. 1860, First District: F. B. Epps, E. B. Epps, 42, James, Martha, 19, Oscar and two younger girls. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MC6Q-LRW",
+    "https://www.familysearch.org/ark:/61903/1:1:M8TB-3GW"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S596",
+   "type": "marriage records",
+   "kind": "record",
+   "title": "The other John W. Brown, of Brown County, Indiana",
+   "detail": "John W. Brown, son of Henry Brown and Cynthia Travis (indexed as \"Cyntha Fravis\"), took out a license there to marry Eva S. Rush on 11 July 1891. Their son Ralph was born in the same county on 10 January 1894. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:XX2V-KV5",
+    "https://www.familysearch.org/ark:/61903/1:1:XX2V-H5Q"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S597",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Maury County, Tennessee, 1878",
+   "detail": "Published by D. G. Beers and Company, Philadelphia, from new surveys, with the names of landowners. Library of Congress. In District 23 it shows J. McMahan close to the Williamson County line, and Mrs. Blair, J. H. and M. C. Blair and J. Blair to the south.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Map_of_Maury_Co.,_Tennessee_-_from_new_and_actual_surveys_LOC_2009579455.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S598",
+   "type": "map",
+   "kind": "reference",
+   "title": "Fire insurance map of El Campo, Texas, March 1912",
+   "detail": "Published by the Sanborn Map Company, New York. Library of Congress. Sheet 1 has a plan of the whole town. It gives the population as 2,500 and says the waterworks pumped into a standpipe 12 feet wide and 100 feet high that held 60,000 gallons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_El_Campo,_Wharton_County,_Texas,_1912,_Plate_0001.jpg"
+   ],
+   "confidence": null
   }
  ]
 }

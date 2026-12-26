@@ -162,6 +162,21 @@
    ]
   },
   {
+   "date": "1843-04-13",
+   "year": 1843,
+   "title": "Henderson McMahon marries Eliza Jane Blair",
+   "detail": "In Maury County, Tennessee. They were the grandparents of Lizzie Brown of El Campo.",
+   "side": "miori",
+   "people": [
+    "henderson-mcmahon",
+    "eliza-jane-blair"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S593"
+   ]
+  },
+  {
    "date": "1845-06-26",
    "year": 1845,
    "title": "Hosea Hubbard marries Minerva White",
@@ -1066,6 +1081,21 @@
     "S210",
     "S242",
     "S245"
+   ]
+  },
+  {
+   "date": "1910-05-03",
+   "year": 1910,
+   "title": "Lizzie Brown runs a boarding house in El Campo",
+   "detail": "The census taker found the widow, her four children and nine boarders. Three of the men were working on the town's water tank.",
+   "side": "miori",
+   "people": [
+    "mary-mcmahon",
+    "john-edgar-brown"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S501"
    ]
   },
   {

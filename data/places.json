@@ -644,6 +644,24 @@
    "group": "patterson",
    "coordSource": "https://en.wikipedia.org/wiki/Freiberg",
    "note": "Very likely Ida John Boesswetter's birthplace (S584)."
+  },
+  {
+   "id": "el-campo",
+   "name": "El Campo, Texas",
+   "lat": 29.1967,
+   "lon": -96.2733,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/El_Campo,_Texas",
+   "note": "Lizzie Brown ran a boarding house here in 1910 (S501). She, her husband and her father are buried here (S590, S591)."
+  },
+  {
+   "id": "maury-county",
+   "name": "Maury County, Tennessee",
+   "lat": 35.62,
+   "lon": -87.08,
+   "group": "miori",
+   "coordSource": "https://en.wikipedia.org/wiki/Maury_County,_Tennessee",
+   "note": "Home of Henderson McMahon and his family in 1850 and 1870 (S592)."
   }
  ]
 }

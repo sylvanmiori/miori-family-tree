@@ -6380,7 +6380,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Betty Brown's father. He was born in El Campo, Texas, on 26 August 1902. By 1910 his mother, Lizzie, was a widow raising four children in Wharton County, and John, at 8, was the youngest. (S494, S501)\n\nHe married Pauline Thornhill in Wharton County on 16 June 1925. He worked for Gulf Sulphur at Newgulf, the company town near Boling. In 1940 the census found John and Pauline there with Pat, 12, Betty, 10, and Pauline's mother, Tassie. (S495, S496, S279)\n\nWhen he retired, he and Pauline moved to Wharton. He died there soon after, on 8 September 1970, at 68. (S494, S279)",
+   "bio": "Betty Brown's father. He was born in El Campo, Texas, on 26 August 1902. His father died when he was seven months old. His mother, Lizzie, ran [a boarding house](#/stories/lizzies-boarding-house) in El Campo, and John, at 8 in 1910, was the youngest of her four children. (S494, S501)\n\nHe married Pauline Thornhill in Wharton County on 16 June 1925. He worked for Gulf Sulphur at Newgulf, the company town near Boling. In 1940 the census found John and Pauline there with Pat, 12, Betty, 10, and Pauline's mother, Tassie. (S495, S496, S279)\n\nWhen he retired, he and Pauline moved to Wharton. He died there soon after, on 8 September 1970, at 68. (S494, S279)",
    "notes": "His grandson Louis confirmed who he was (S279). His death record names his parents as John W. Brown and Elizabeth McMahon (S494). His sister Vera's records give her birthday as 24 December 1901, only eight months before his, so one of the two dates is probably wrong (S502).",
    "sources": [
     "FST",
@@ -6390,7 +6390,8 @@
     "S495",
     "S496",
     "S501",
-    "S502"
+    "S502",
+    "S590"
    ],
    "marriage": {
     "spouseId": "pauline-thornhill",
@@ -7752,15 +7753,15 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1869",
-    "place": null
+    "date": "1868-01-19",
+    "place": "Tennessee"
    },
    "death": {
-    "date": "1903",
+    "date": "1903-03-29",
     "place": null
    },
-   "fatherId": "henry-h-brown",
-   "motherId": "cynthia-travis",
+   "fatherId": null,
+   "motherId": null,
    "generation": 6,
    "ahnentafel": 36,
    "relationToKids": "great-great-great-grandparent",
@@ -7768,16 +7769,17 @@
    "line": "brown",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
-   "bio": "John Edgar Brown's father. John W. Brown married Lizzie McMahon in Hill County, Texas, on 28 September 1892. Their first child, Eva, was born at Itasca the next summer. By the end of 1901 they had moved south to El Campo. Lizzie was a widow by 1910. (S500, S502, S501)",
+   "parentLinkConfidence": null,
+   "bio": "John Edgar Brown's father. He was born in Tennessee on 19 January 1868 and married Lizzie McMahon in Hill County, Texas, on 28 September 1892. (S590, S501, S500) Their first child, Eva, was born at Itasca the next summer, and by the end of 1901 they had moved south to El Campo. (S502)\n\nHe died on 29 March 1903, at 35, when his youngest, John, was seven months old. He is buried in the Swedish Lutheran Cemetery at El Campo. (S590, S494)",
    "sources": [
-    "FST",
     "S494",
     "S500",
     "S502",
-    "S501"
+    "S501",
+    "S590",
+    "S596"
    ],
-   "notes": "The death records of his son John and daughter Eva name him as their father (S494, S502). His birth and death years, 1869 and 1903, and the names of his own parents come only from a family tree that anyone can edit (FST).",
+   "notes": "His own parents are not known yet. An online family tree names Henry H. Brown and Cynthia Travis of Brown County, Indiana. They did have a son called John W. Brown, but he married Eva Rush there in 1891 and had a child there in January 1894, when this John was already married in Texas. The 1910 census also says this John was born in Tennessee. (S596, S500, S501)",
    "marriage": {
     "spouseId": "mary-mcmahon",
     "spouse": "Lizzie McMahon",
@@ -7796,15 +7798,15 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1874",
+    "date": "1874-03-21",
     "place": "Tennessee"
    },
    "death": {
-    "date": "1956",
+    "date": "1956-01-08",
     "place": null
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "george-white-mcmahon",
+   "motherId": "martha-wilmuth-epps",
    "generation": 6,
    "ahnentafel": 37,
    "relationToKids": "great-great-great-grandparent",
@@ -7812,16 +7814,20 @@
    "line": "brown",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "John Edgar Brown's mother, called Lizzie. She was born in Tennessee and married John W. Brown in Hill County, Texas, in 1892. In 1910 she was 36, a widow and the head of her own house in Wharton County, with Eva, Mack, Vera and John. (S500, S501)",
+   "parentLinkConfidence": "confirmed",
+   "bio": "John Edgar Brown's mother, called Lizzie. She was born in Tennessee on 21 March 1874, and at 6 she was living there with her parents, three brothers and her grandfather Henderson. (S590, S592) The family moved to Texas, and she married John W. Brown in Hill County in 1892. (S500)\n\nHer husband died in 1903 and left her with four children. By 1910 she was running [a boarding house in El Campo](#/stories/lizzies-boarding-house), in a home of her own, with nine boarders. (S590, S501)\n\nShe died on 8 January 1956, at 81, and is buried at El Campo, in the same cemetery as her husband and her father. (S590, S591)",
    "sources": [
-    "FST",
     "S494",
     "S500",
     "S502",
-    "S501"
+    "S501",
+    "S590",
+    "S591",
+    "S592",
+    "S594"
    ],
-   "notes": "Her children's death records call her Elizabeth McMahon and Mary Elizabeth McMahon (S494, S502). Her birth year fits her age in 1910. Her death year, 1956, comes only from a family tree that anyone can edit (FST)."
+   "notes": "Her children's death records call her Elizabeth McMahon and Mary Elizabeth McMahon (S494, S502). Her father's memorial page gives her last names as \"Clifford Brown\", so she may have married more than once, but no other marriage has been found. (S591)",
+   "siblingOrder": 2
   },
   {
    "id": "william-george-thornhill",
@@ -9401,58 +9407,6 @@
    "confidence": "unproven",
    "parentLinkConfidence": null,
    "bio": "The FamilySearch family tree, which anyone can edit, lists Angelo Chiodini as the father of Pauline Mary (Chiodini) Magnia. We have not found the original records yet.",
-   "sources": [
-    "FST"
-   ]
-  },
-  {
-   "id": "henry-h-brown",
-   "name": "Henry H. Brown",
-   "knownAs": null,
-   "sex": "M",
-   "living": false,
-   "birth": {
-    "date": "1847",
-    "place": null
-   },
-   "death": {
-    "date": "1918",
-    "place": null
-   },
-   "fatherId": null,
-   "motherId": null,
-   "generation": 7,
-   "ahnentafel": 72,
-   "relationToKids": "great-great-great-great-grandparent",
-   "side": "miori",
-   "line": "brown",
-   "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Henry H. Brown as the father of John W. Brown. We have not found the original records yet.",
-   "sources": [
-    "FST"
-   ]
-  },
-  {
-   "id": "cynthia-travis",
-   "name": "Cynthia (Travis) Brown",
-   "knownAs": null,
-   "sex": "F",
-   "living": false,
-   "birth": null,
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
-   "generation": 7,
-   "ahnentafel": 73,
-   "relationToKids": "great-great-great-great-grandparent",
-   "side": "miori",
-   "line": "brown",
-   "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "The FamilySearch family tree, which anyone can edit, lists Cynthia (Travis) Brown as the mother of John W. Brown. We have not found the original records yet.",
    "sources": [
     "FST"
    ]
@@ -18915,6 +18869,478 @@
     "S587",
     "S585",
     "S584"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-white-mcmahon",
+   "name": "George White McMahon",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1845-12-03",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1899-08-01",
+    "place": null
+   },
+   "fatherId": "henderson-mcmahon",
+   "motherId": "eliza-jane-blair",
+   "generation": 7,
+   "ahnentafel": 74,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Lizzie Brown's father. He grew up in Maury and Williamson counties, Tennessee. (S592) His gravestone says he was a private in Company K of the 21st Tennessee Cavalry, on the Confederate side of the Civil War. (S591)\n\nHe married Martha Epps in Williamson County on 20 July 1871. In 1880 they had four children and his father, Henderson, in the house. (S593, S592) He came to Texas with his family, died on 1 August 1899, at 53, and is buried at El Campo. (S591)",
+   "notes": "His middle name comes from a memorial page. His army service record has not been seen.",
+   "sources": [
+    "S591",
+    "S592",
+    "S593",
+    "S594"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "martha-wilmuth-epps",
+    "spouse": "Martha Wilmuth Epps",
+    "date": "1871-07-20",
+    "place": "Williamson County, Tennessee",
+    "confidence": "confirmed",
+    "sources": [
+     "S593",
+     "S591"
+    ]
+   }
+  },
+  {
+   "id": "martha-wilmuth-epps",
+   "name": "Martha Wilmuth (Epps) McMahon",
+   "knownAs": "Mattie",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1840",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": "f-b-epps",
+   "motherId": "mary-m-epps",
+   "generation": 7,
+   "ahnentafel": 75,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Lizzie Brown's mother. Her marriage record calls her Mattie. She grew up in Williamson County, Tennessee, one of at least eight children, and married George McMahon there in 1871. (S595, S593) Three of her sons lived out their lives near the Texas coast, at Houston, El Campo and Angleton. (S594)",
+   "notes": "An online family tree gives her dates as 14 February 1839 and 30 September 1920, and says she died at Van Vleck, Texas. No record of either date has been found yet. The link to her parents rests on the 1850 and 1860 censuses, where a Martha Epps of the right age is in the house. (S595)",
+   "sources": [
+    "S593",
+    "S592",
+    "S595",
+    "S591",
+    "S594"
+   ],
+   "photos": null
+  },
+  {
+   "id": "henderson-mcmahon",
+   "name": "Henderson McMahon",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1805",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 148,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "George McMahon's father. He was born in North Carolina and was in Tennessee by the time he married Eliza Jane Blair in Maury County on 13 April 1843. (S593, S592) By 1860 he was raising his sons without her. In 1870 he and four grown children were living with George D. Blair, who was very likely his wife's father. In 1880, at 74, he was living with George and Martha, and Lizzie was 6. (S592)",
+   "notes": null,
+   "sources": [
+    "S592",
+    "S593",
+    "S591"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "eliza-jane-blair",
+    "spouse": "Eliza Jane Blair",
+    "date": "1843-04-13",
+    "place": "Maury County, Tennessee",
+    "confidence": "confirmed",
+    "sources": [
+     "S593"
+    ]
+   }
+  },
+  {
+   "id": "eliza-jane-blair",
+   "name": "Eliza Jane (Blair) McMahon",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1820",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": "george-d-blair",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 149,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "George McMahon's mother. She was 30 in 1850, with three small children in Maury County, Tennessee. (S592, S593) She is not with the family in 1860, so she had probably died by then. (S592)",
+   "notes": "Her father's name is worked out from the 1870 census, where her husband and children were living with George D. Blair. (S592)",
+   "sources": [
+    "S592",
+    "S593",
+    "S591"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-d-blair",
+   "name": "George D. Blair",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1787",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 298,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Very likely the father of Eliza Jane McMahon. In 1870 he was 83 and head of a house in Maury County, Tennessee, with his son-in-law Henderson McMahon and four grown grandchildren. (S592) An [1878 map of the county](#/records/map-1878-maury) shows several Blair farms close together. (S597)",
+   "notes": "The census does not say how the people in the house were related.",
+   "sources": [
+    "S592",
+    "S597"
+   ],
+   "photos": null
+  },
+  {
+   "id": "f-b-epps",
+   "name": "F. B. Epps",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1804",
+    "place": "Virginia"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 150,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Very likely Martha McMahon's father. He was born in Virginia and was raising a large family in Williamson County, Tennessee, in 1850. (S595)",
+   "notes": "An online family tree gives his first name as Francis.",
+   "sources": [
+    "S595"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-m-epps",
+   "name": "Mary M. Epps",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1814",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 151,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Very likely Martha McMahon's mother. She was 36 in 1850, with eight children in the house. (S595)",
+   "notes": "By 1860 the woman in the house was E. B. Epps, 42, probably a second wife. (S595)",
+   "sources": [
+    "S595"
+   ],
+   "photos": null
+  },
+  {
+   "id": "charles-otis-mcmahon",
+   "name": "Charles Otis McMahon",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1873",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": "george-white-mcmahon",
+   "motherId": "martha-wilmuth-epps",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Lizzie Brown's older brother. He was 7 in the 1880 census. (S592, S591)",
+   "notes": null,
+   "sources": [
+    "S592",
+    "S591"
+   ],
+   "photos": null
+  },
+  {
+   "id": "joshua-anderson-mcmahon",
+   "name": "Joshua Anderson \"Josh\" McMahon",
+   "knownAs": "Josh",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1877-10-02",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1972-03-31",
+    "place": "Houston, Texas"
+   },
+   "fatherId": "george-white-mcmahon",
+   "motherId": "martha-wilmuth-epps",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Lizzie Brown's younger brother. He came to Texas with the family and died in Houston at 94. (S594, S592)",
+   "notes": null,
+   "sources": [
+    "S594",
+    "S592",
+    "S591"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-marshall-mcmahon",
+   "name": "George Marshall McMahon",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1879-11-10",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1977-01-11",
+    "place": null
+   },
+   "fatherId": "george-white-mcmahon",
+   "motherId": "martha-wilmuth-epps",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Lizzie Brown's younger brother. He was a baby in the 1880 census. He raised his family in El Campo and is buried there. He lived to 97. (S594, S592)",
+   "notes": null,
+   "sources": [
+    "S594",
+    "S592",
+    "S591"
+   ],
+   "photos": null
+  },
+  {
+   "id": "frank-henderson-mcmahon",
+   "name": "Frank Henderson McMahon",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1882-01-04",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1971-03-30",
+    "place": "Angleton, Texas"
+   },
+   "fatherId": "george-white-mcmahon",
+   "motherId": "martha-wilmuth-epps",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Lizzie Brown's youngest brother. His middle name was his grandfather's first name. He died at Angleton at 89. (S594, S591)",
+   "notes": null,
+   "sources": [
+    "S594",
+    "S591"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-medora-mcmahon",
+   "name": "Elizabeth Medora McMahon",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1843",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": "henderson-mcmahon",
+   "motherId": "eliza-jane-blair",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "George McMahon's older sister. She is Elizabeth, 7, in the 1850 census and probably the Madora, 24, of 1870. (S592)",
+   "notes": null,
+   "sources": [
+    "S592"
+   ],
+   "photos": null
+  },
+  {
+   "id": "james-henderson-mcmahon",
+   "name": "James Henderson McMahon",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1848",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": "henderson-mcmahon",
+   "motherId": "eliza-jane-blair",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "George McMahon's younger brother. (S592) He may be the \"J. McMahan\" on the [1878 map of Maury County](#/records/map-1878-maury). (S597)",
+   "notes": null,
+   "sources": [
+    "S592",
+    "S597"
+   ],
+   "photos": null
+  },
+  {
+   "id": "laura-mcmahon",
+   "name": "Laura McMahon",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1851",
+    "place": "Tennessee"
+   },
+   "death": null,
+   "fatherId": "henderson-mcmahon",
+   "motherId": "eliza-jane-blair",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "miori",
+   "line": "brown",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "George McMahon's younger sister. She was 19 in 1870. (S592)",
+   "notes": null,
+   "sources": [
+    "S592"
    ],
    "photos": null
   }
