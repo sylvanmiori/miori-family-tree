@@ -43,6 +43,9 @@ const fdate=(v,withYear=true)=>{ const t=String(v??"").trim(); const m=t.match(/
 const life=p=>{ if(p.living) return "Living"; const by=p.birth.year, dy=p.death.year; if(by||dy) return `${by??"?"} to ${dy??(p.living?"present":"?")}`; const b=p.birth.date||"", d=p.death.date||""; return b||d?`${fdate(b)}${d?" to "+fdate(d):""}`:(p.living?"Living":""); };
 const plink=(p,label)=>p?`<a href="#/person/${encodeURIComponent(p.id)}">${esc(label||p.name)}</a>`:"";
 const SKIP_WORD=/^(rev|dr|mr|mrs|ms|miss|sgt|capt|col|lt|gen|hon|sir|st|jr|sr|ii|iii|iv)\.?$/i;
+/* the people someone had children with or married, with the right word for each: notMarriedTo in people.json lists
+   a parent of their child when the records show no marriage */
+const partners=p=>{ const no=p.spouses.filter(s=>p.unwed.includes(s.id)), yes=p.spouses.filter(s=>!no.includes(s)); return [[yes.length>1?"Spouses":"Spouse",yes],["Had a child with",no]].filter(g=>g[1].length); };
 const initials=n=>{
   const ws=String(n||"?").replace(/"[^"]*"|\([^)]*\)/g,"").split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)&&!SKIP_WORD.test(w));
   if(!ws.length) return "?";
@@ -56,7 +59,7 @@ async function getJSON(u){ try{ const r=await fetch(u,{cache:"no-cache"}); if(!r
 function listFrom(j,keys){ if(!j) return []; if(Array.isArray(j)) return j; for(const k of keys) if(Array.isArray(j[k])) return j[k];
   if(typeof j==="object"){ const vals=Object.entries(j).filter(([k,v])=>v&&typeof v==="object"&&!Array.isArray(v)); if(vals.length&&vals.length===Object.keys(j).length) return vals.map(([k,v])=>({id:k,...v})); } return []; }
 
-const KNOWN=new Set("id pid key name full_name fullName display_name given given_name givenName first first_name firstName surname last last_name lastName family_name maiden maiden_name nickname aka birth born birth_date birthDate born_date birth_place birthPlace death died death_date deathDate died_date death_place deathPlace burial buried burial_place burialPlace confidence status certainty parents father mother father_id mother_id fatherId motherId parent_ids parentIds spouse spouses spouse_id spouse_ids spouseIds married_to children child_ids childIds sex gender branch line side sources source source_ids sourceIds bio summary notes story description about fun_facts fun_fact facts highlights photo image portrait living generation gen occupation military marriage marriages knownAs known_as ahnentafel relationToKids side directAncestor parentLinkConfidence photos siblingOrder sibling_order birthOrder avatar".split(" "));
+const KNOWN=new Set("id pid key name full_name fullName display_name given given_name givenName first first_name firstName surname last last_name lastName family_name maiden maiden_name nickname aka birth born birth_date birthDate born_date birth_place birthPlace death died death_date deathDate died_date death_place deathPlace burial buried burial_place burialPlace confidence status certainty parents father mother father_id mother_id fatherId motherId parent_ids parentIds spouse spouses spouse_id spouse_ids spouseIds married_to children child_ids childIds sex gender branch line side sources source source_ids sourceIds bio summary notes story description about fun_facts fun_fact facts highlights photo image portrait living generation gen occupation military marriage marriages knownAs known_as ahnentafel relationToKids side directAncestor parentLinkConfidence photos siblingOrder sibling_order birthOrder avatar notMarriedTo".split(" "));
 
 function normPhotos(p){
   return asArr(p.photos).map((ph,i)=>{
@@ -115,7 +118,7 @@ function normPerson(p,i){
     _fatherRef:first(p,["father","father_id","fatherId"]),_motherRef:first(p,["mother","mother_id","motherId"]),
     _parentsRef:first(p,["parents","parent_ids","parentIds"]),_spouseRef:first(p,["spouses","spouse","spouse_ids","spouseIds","married_to"]),
     _childRef:first(p,["children","child_ids","childIds"]),
-    father:null,mother:null,parents:[],spouses:[],children:[],extra:[]};
+    father:null,mother:null,parents:[],spouses:[],children:[],extra:[],unwed:asArr(p.notMarriedTo)};
   for(const [k,v] of Object.entries(p)){ if(KNOWN.has(k)||v==null||v==="") continue; if(typeof v!=="object") o.extra.push([k,String(v)]); else if(Array.isArray(v)&&v.every(x=>typeof x!=="object")) o.extra.push([k,v.join(", ")]); }
   if(!o.funFacts.length&&Array.isArray(o.facts)&&o.facts.every(x=>typeof x==="string")){ o.funFacts=o.facts; o.facts=null; }
   return o;
@@ -245,10 +248,10 @@ function relate(a,b,depth){
   const A=ancestorsOf(a),B=ancestorsOf(b); let best=null;
   for(const [id,x] of A){ const y=B.get(id); if(y&&(!best||x.d+y.d<best.x.d+best.y.d)) best={x,y}; }
   if(best){ const path=[...best.x.path,...best.y.path.slice(0,-1).reverse()]; return {label:relName(best.x.d,best.y.d,a),path,da:best.x.d,db:best.y.d}; }
-  if(a.spouses.includes(b)) return {label:g3(a.sex,"husband","wife","spouse"),path:[a,b]};
+  if(a.spouses.includes(b)) return {label:a.unwed.includes(b.id)?g3(a.sex,"child's father","child's mother","child's other parent"):g3(a.sex,"husband","wife","spouse"),path:[a,b]};
   if(depth) return null;
-  for(const s of a.spouses){ const r=relate(s,b,1); if(r&&r.da!=null) return {label:`${g3(a.sex,"Husband","Wife","Spouse")} of ${b.given}'s ${r.label} ${inlawCallName(s)}`.trim(),path:[a,...r.path],inlaw:true,through:s}; }
-  for(const s of b.spouses){ const r=relate(a,s,1); if(r&&r.da!=null) return {label:`${r.label} of ${b.given}'s ${g3(s.sex,"husband","wife","spouse")}`,path:[...r.path,b],inlaw:true,through:s}; }
+  for(const s of a.spouses){ if(a.unwed.includes(s.id)) continue; const r=relate(s,b,1); if(r&&r.da!=null) return {label:`${g3(a.sex,"Husband","Wife","Spouse")} of ${b.given}'s ${r.label} ${inlawCallName(s)}`.trim(),path:[a,...r.path],inlaw:true,through:s}; }
+  for(const s of b.spouses){ if(b.unwed.includes(s.id)) continue; const r=relate(a,s,1); if(r&&r.da!=null) return {label:`${r.label} of ${b.given}'s ${g3(s.sex,"husband","wife","spouse")}`,path:[...r.path,b],inlaw:true,through:s}; }
   return null;
 }
 function kidsNames(){ return D.kids.length?D.kids.map(k=>k.given):["Gibson","Pearson","Jamesyn","Ellisyn"]; }
@@ -1008,8 +1011,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   for(const [k,v] of p.extra) if(!EXTLINK.test(k)&&!/^(_|slot|ahnen|ahnentafel|order|sort)/i.test(k)&&!/^https?:/.test(v)) facts.push([k.replace(/_/g," "),v]);
   const ext=p.extra.filter(([k,v])=>/^https?:/.test(v)||EXTLINK.test(k));
   const fam=(t,l)=>l.length?`<div class="fam-group"><h3>${t}</h3>${l.map(x=>`<div class="fam-row">${plink(x)} <span class="muted small">${esc(life(x))}</span></div>`).join("")}</div>`:"";
-  const spouseLabel=p.spouses.length>1?"Spouses":"Spouse";
-  const spouseFact=p.spouses.length?`<div class="vital-item spouse-line"><dt>${spouseLabel}</dt><dd>${p.spouses.map(s=>plink(s)).join(", ")}</dd></div>`:"";
+  const spouseFact=partners(p).map(([t,l])=>`<div class="vital-item spouse-line"><dt>${t}</dt><dd>${l.map(s=>plink(s)).join(", ")}</dd></div>`).join("");
 
   return `
   <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -1082,7 +1084,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
     <h2>Family</h2>
     <div class="family-links">
       ${p.parents.length?fam("Parents",p.parents):`<div class="fam-group"><h3>Parents</h3><p class="muted small">Not yet identified in surviving records.</p></div>`}
-      ${fam(spouseLabel,p.spouses)}
+      ${partners(p).map(([t,l])=>fam(t,l)).join("")}
       ${fam("Children",p.children)}
       ${fam("Brothers & Sisters",sibs)}
     </div>
@@ -1540,6 +1542,6 @@ window.addEventListener("hashchange",route); window.addEventListener("popstate",
 // The contact address is put together here so it is not written out in the page source for scrapers.
 $$(".contact-link").forEach(a=>{ const e=a.dataset.u+"@"+a.dataset.d; a.href="mailto:"+e; a.textContent=e; const l=a.closest(".contact-line"); if(l) l.hidden=false; });
 /* shared with assets/js/family.js, which adds the #/family view */
-window.MFT={Panel,avatarHTML,md,srcLinks,fdate,badge,plink,orderedPhotos,personPhotoItems,isContext,storyImageItem,openPhotoLb,bindPhotoLightbox,D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,smallAttrs,sortChildrenList,BR,BRCOL,setTitle,emptyState,$,$$};
+window.MFT={Panel,avatarHTML,md,srcLinks,fdate,badge,plink,orderedPhotos,personPhotoItems,isContext,storyImageItem,openPhotoLb,bindPhotoLightbox,D,V,store,esc,life,toKids,portraitOf,faceOf,thumbAttrs,smallAttrs,sortChildrenList,partners,BR,BRCOL,setTitle,emptyState,$,$$};
 load().then(route).catch(e=>{ console.error(e); $("#main").innerHTML=emptyState("Something went wrong loading the family tree."); });
 })();

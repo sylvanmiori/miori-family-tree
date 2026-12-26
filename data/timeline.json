@@ -195,6 +195,22 @@
    ]
   },
   {
+   "date": "1832-11-03",
+   "year": 1832,
+   "title": "Charles Reach signs his will in Bibb County, Alabama",
+   "detail": "He asked that his wife Milly stay on the farm, and left money to send his three youngest boys to school.",
+   "side": "thomas",
+   "people": [
+    "charles-reach",
+    "milly-bailey",
+    "jeremiah-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S660"
+   ]
+  },
+  {
    "date": "1835-10-01",
    "year": 1835,
    "title": "William Lenoir buys land near present-day Maplesville",
@@ -391,6 +407,22 @@
    "sources": [
     "S654",
     "S653"
+   ]
+  },
+  {
+   "date": "1853-10-10",
+   "year": 1853,
+   "title": "Jeremiah Reach claims his son in court",
+   "detail": "Jeremiah Allen, two years old, became Jeremiah Reach Junior. He was Osco Reach's father.",
+   "side": "thomas",
+   "people": [
+    "jeremiah-reach",
+    "eunice-allen",
+    "jerry-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S658"
    ]
   },
   {

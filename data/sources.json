@@ -1728,8 +1728,8 @@
    "id": "S142",
    "type": "family research",
    "kind": "compiled tree",
-   "title": "Bibb County AlGenWeb, Reach Family (Charles Reach, d. 1833 Bibb Co.). Context only; no proven link to Jerry or Osco Reach.",
-   "detail": null,
+   "title": "Bibb County ALGenWeb: Reach family",
+   "detail": "Notes by two family researchers on the descendants of Charles Reach, who died in Bibb County in 1833. They give his marriages to Temperance Embry in Wake County, North Carolina, on 25 May 1792 and to Milly Bailey in Oglethorpe County, Georgia, on 12 November 1806, and list twelve children. They name Eunice Allen beside Jeremiah. They think Charles was a son of Jeremiah Parker Reach, or Rich, of Wake County, but say it isn't proven.",
    "urls": [
     "https://algenweb.org/bibb/firstfamilies/reachfam.html"
    ]
@@ -7197,6 +7197,79 @@
     "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3Y-DWS",
     "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRLQ-HMJ",
     "https://www.familysearch.org/ark:/61903/3:1:33S7-9RLQ-H9H"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S658",
+   "type": "court record",
+   "kind": "record",
+   "title": "Jeremiah Reach declares that Jeremiah Allen is his son, Bibb County, Alabama, 10 October 1853",
+   "detail": "A signed page in the probate court's files, with the judge's certificate on the next page. Jeremiah Reach Senior says he is the father of Jeremiah Allen, the son of Eunice Allen, \"a Boy of the age of two years & Ten months (lacking a few days).\" He changes the boy's name to Jeremiah Reach Junior and makes him able to inherit \"the same as if born in lawful wedlock.\" The witnesses were G. Ambrose and F. Waldrop. Judge John W. Suttle certified that Jeremiah knew what the paper said and signed it freely. The clerk also copied it into the court's minute book. The pages were read on 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTP-KKL",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RTP-KV5",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-LB35-VXH"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S659",
+   "type": "probate",
+   "kind": "record",
+   "title": "Estate of Jeremiah Reach Sr., Bibb County, Alabama, 1857 to about 1864",
+   "detail": "James C. Reach was the administrator. A list of the property was handed in on 26 June 1857, and the sale was on 1 August. The buyers were Crawford, Bailey and Jesse Reach and a Smith. They bought a horse, a rifle, a saddle, plows, beds, a table and clothes. A Tuscaloosa store account from February 1857, sworn to that May, includes the making of a coffin. For the final settlement Felix Shropshire was appointed to look after the interests of Jeremiah Reach, a minor. The court found that Jerry Reach Jr. was the only heir to the estate of Jerry Reach Sr., and about $297 was paid in for him. The settlement was called for 22 June 1863, and it is in the minute book beside entries from April 1864.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-LB3P-NHR",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTP-KJT",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTP-KFB",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-LB3P-N9L",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9B3P-3B3",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3P-FTG"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S660",
+   "type": "probate",
+   "kind": "record",
+   "title": "Will and estate of Charles Reach, Bibb County, Alabama, 1832 to 1835",
+   "detail": "The will is dated 3 November 1832, and his wife Milly and Theophilus Miller gave bond as executors on 17 December 1833. A son-in-law, Archibald B. Smith, had contested it. It names Charles's daughters Patsey Campbell, Francis Spicer, Susannah and Sally, who both married Archibald Smith, and Charlotte Spicer, and his sons Enoch, Henry, Bailey, Jesse, Crawford, Charles and Jeremiah, with extra money to send the last three to school. It names four enslaved people: Liz, Sary and Edy, who were to stay with Milly, and Alexander, a boy he had already sold to Thomas Spicer. A list of 6 January 1834 names three more, Wiley, Tillman and Gilbert. At the sale on 8 February 1834 Wiley went to T. Miller for $700, Tilman to E. Miller for $842 and Gilbert to B. and J. Reach for $775. In May 1835 Theophilus Miller became guardian of Crawford, Charles and Jeremiah.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3P-3Z3",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3P-3ZG",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RTP-2FK",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-LB3P-34Z",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB3P-3JG",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3P-3WP",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-LB3P-3QS"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S661",
+   "type": "probate",
+   "kind": "record",
+   "title": "Settling the estate of Charles Reach after his widow died, Bibb County, Alabama, 1850 to 1854",
+   "detail": "On 19 August 1850 Jeremiah Reach told the court that Milly, Charles's widow, had died, and he was put in charge of what was left. He sold 138 acres in May 1851 for $451. His account of 3 July 1854 adds up to $773.59. Its last line is \"2 Old slaves (negro women),\" with 25 cents for the two. After costs there was $653.24 to divide into twelve shares. The heirs were Henry, Bailey, Jesse and Jeremiah in Bibb County; James C. in Lowndes County; the four children of Charles F., who had died; Enoch; Charlotte Spicer in Tennessee; Sally Smith; the two sons of Susan Smith; the children of Fanny Spicer in Kentucky; and the heirs of Patsey Campbell, who could not be found.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB35-KH1",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB35-KW2",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q1-FYKS",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9B3Y-8XJ",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3Y-DQJ",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB35-V2N"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S662",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, Bibb County, Alabama: Unis Allen",
+   "detail": "Unis Allen, 20, born in South Carolina, in the household of Thomas and Lurana Drawhorn. A Sylvester Ambrose, 24, lived there too. Index only.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-GXT"
    ],
    "confidence": null
   }

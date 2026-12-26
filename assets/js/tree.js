@@ -3,7 +3,7 @@
    two versions: a big one without years for when the chart is small, and the full one for up close. Uses the helpers app.js shares on window.MFT. */
 (function(){
 "use strict";
-const {D,V,Panel,store,esc,life,toKids,avatarHTML,smallAttrs,md,fdate,badge,plink,orderedPhotos,personPhotoItems,openPhotoLb,isContext,BR,setTitle,emptyState,$,$$}=window.MFT;
+const {D,V,Panel,store,esc,life,toKids,avatarHTML,smallAttrs,md,fdate,badge,plink,orderedPhotos,personPhotoItems,openPhotoLb,isContext,partners,BR,setTitle,emptyState,$,$$}=window.MFT;
 const NS="http://www.w3.org/2000/svg";
 const TINT={miori:["#c3dccb","#46705a"],swindler:["#efd2b8","#8d5527"],patterson:["#c4d6e6","#3f6486"],thomas:["#dccbe2","#74517f"]};
 const SURE={confirmed:"#bcd8c4",probable:"#f0dea6",unproven:"#ecc4bb"};
@@ -147,7 +147,7 @@ function personPanel(p,c){
   const kin=x=>`<a class="kin" href="#/tree/${encodeURIComponent(x.id)}">${avatarHTML(x)}<span>${esc(x.name)}<small>${esc([toKids(x),years(x)].filter(Boolean).join(" · "))}</small></span></a>`;
   const sec=(t,l)=>l.length?`<h2>${t}</h2><div class="kin-list">${l.map(kin).join("")}</div>`:"";
   const body=()=>{
-    if(tab==="family"){ const sibs=[...new Set(p.parents.flatMap(x=>x.children))].filter(x=>x!==p); return sec("Parents",p.parents)+sec(p.spouses.length>1?"Spouses":"Spouse",p.spouses)+sec("Children",p.children)+sec("Brothers and sisters",sibs)||`<p class="sub">We have not found the rest of this family yet.</p>`; }
+    if(tab==="family"){ const sibs=[...new Set(p.parents.flatMap(x=>x.children))].filter(x=>x!==p); return sec("Parents",p.parents)+partners(p).map(([t,l])=>sec(t,l)).join("")+sec("Children",p.children)+sec("Brothers and sisters",sibs)||`<p class="sub">We have not found the rest of this family yet.</p>`; }
     if(tab==="sources") return p.sourcesRaw.map(s=>D.srcById.get(String(typeof s==="object"?s.id:s))).filter(Boolean).map(s=>`<a class="panel-src" href="#/sources/${encodeURIComponent(s.id)}"><small>${esc(s.id)}</small>${esc(s.title)}</a>`).join("")||`<p class="sub">No sources listed yet.</p>`;
     let h=""; if(c&&c.n>=4){ const names=[]; for(let n=c.n;n>=2;n>>=1) names.push(first(D.slots.get(n))); h+=`<p class="descent" style="background:${tint[0]}66;color:${tint[1]}">${names.map(esc).join(" → ")} → the children</p>`; }
     const bio=md(p.notes||""), long=bio.replace(/<[^>]+>/g,"").length>900; h+=`<div class="panel-bio${long?" short":""}">${bio||"<p>We are still looking for this story.</p>"}</div>${long?'<button type="button" class="panel-more" data-more>Read the whole story</button>':""}`;

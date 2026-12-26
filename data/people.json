@@ -12658,11 +12658,11 @@
     "place": "Tuscaloosa, Alabama",
     "note": "The death index says Tuscaloosa. He is buried at Ada Chapel Cemetery in Bibb County."
    },
-   "notes": "His parents are not known. His death record names his father as Jerry Reach Sr. and his spouse as Sis Reach, which may be a nickname for Fereba (S203). Two leads don't agree, and neither is proven. A Jeremiah Reach, born in Tennessee about 1827, married Zelpha Kornegay in Bibb County in February 1845 (S492). She was a daughter of Barney Kornegay (S490), one of Emmalie's ancestors on another line. But in 1860 the boy of the right age, a Jeramiah of 10, was in the household of Jesse Reach, with Martha, Theophilus and Cyrena (S492). Two other boys named Jeramiah Reach in the county were 14 that year. Records differ on his birth year: his stone and Find a Grave give 16 January 1851 (S166, S206), and the 1900 census agrees on January 1851 (S233). The Alabama death index says 1850 (S203).",
+   "notes": "His stone and Find a Grave give 16 January 1851 as his birthday (S166, S206), and the 1900 census agrees (S233). The court paper of 1853 makes him a month older, born about the middle of December 1850 (S658), and the Alabama death index says 1850 too (S203). The same index names his father as Jerry Reach Sr. and his wife as Sis Reach, which may be a nickname for Fereba (S203). Two other boys named Jeramiah Reach, both 14 in 1860, lived with his uncles James and Bailey (S492).",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": null,
-   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama, and the census says they had married about 1871. Records name seven of their children: Otho, Clem, Osco, Florence, Nim, Pier and Pearl. (S529, S235) He died in 1923 and is buried with Fereba at Ada Chapel Cemetery in Bibb County.",
+   "parentLinkConfidence": "probable",
+   "bio": "Osco's father. He was born Jeremiah Allen, the son of Eunice Allen. In October 1853, when he was two, his father went to court in Bibb County, said the boy was his, and gave him the name Jeremiah Reach Junior. (S658) His father died when he was six, and in 1860 he was living with his uncle Jesse. (S659, S492)\n\nIn 1900 he and Fereba were in Scottsville, Bibb County, and the census says they had married about 1871. Records name seven of their children: Otho, Clem, Osco, Florence, Nim, Pier and Pearl. (S529, S235) He died in 1923 and is buried with Fereba at Ada Chapel Cemetery in Bibb County.",
    "id": "jerry-reach",
    "name": "Jerry M. Reach",
    "sex": "M",
@@ -12671,8 +12671,8 @@
     "place": "Bibb Co., Alabama",
     "note": "The stone and Find a Grave memorial give 16 Jan 1851; the death index says 1850 and names Bibb County as the birthplace."
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "jeremiah-reach",
+   "motherId": "eunice-allen",
    "generation": 7,
    "ahnentafel": 120,
    "relationToKids": "great-great-great-great-grandparent",
@@ -12687,9 +12687,10 @@
     "S233",
     "S234",
     "S235",
-    "S490",
     "S492",
-    "S529"
+    "S529",
+    "S658",
+    "S659"
    ]
   },
   {
@@ -20095,6 +20096,160 @@
    ],
    "spouseIds": [
     "ralph-erskin-howard"
+   ]
+  },
+  {
+   "id": "jeremiah-reach",
+   "name": "Jeremiah Reach",
+   "sex": "M",
+   "birth": {
+    "date": "about 1827",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1857",
+    "place": "Bibb Co., Alabama",
+    "note": "The estate papers begin in June 1857. A store account from that February includes a coffin."
+   },
+   "fatherId": "charles-reach",
+   "motherId": "milly-bailey",
+   "parentLinkConfidence": "confirmed",
+   "generation": 8,
+   "ahnentafel": 240,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "bio": "Jerry's father, and the youngest of Charles Reach's children. His father died when he was about six, and left extra money in his will to send him to school. (S660)\n\nHe married Zilpha Kornegay in February 1845, but in 1850 the census found him living alone. (S492) On 10 October 1853 he went to court and declared that Jeremiah Allen, Eunice Allen's little boy, was his son. The boy became Jeremiah Reach Junior. (S658)\n\nHe also settled his father's estate, from 1850 to 1854. (S661) He died early in 1857, when he was about 30. His son was his only heir. (S659)",
+   "notes": "Zilpha was a daughter of Barney Kornegay, one of Emmalie's ancestors on another line. She was still living in 1890, and papers from then call her both Zilpha Reach and Zilpha Kornegay (S490). We have not found a record that says how the marriage ended. In 1850 three enslaved women were counted under Jeremiah's name, that same year he took charge of his father's estate (S479, S661).",
+   "sources": [
+    "S658",
+    "S659",
+    "S660",
+    "S661",
+    "S492",
+    "S490",
+    "S479",
+    "S142"
+   ],
+   "spouseIds": [],
+   "notMarriedTo": [
+    "eunice-allen"
+   ]
+  },
+  {
+   "id": "eunice-allen",
+   "name": "Eunice Allen",
+   "sex": "F",
+   "birth": {
+    "date": "about 1830",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 8,
+   "ahnentafel": 241,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "bio": "Jerry's mother. The paper his father signed in October 1853 says that the boy was \"the son of Eunice Allen,\" of Bibb County, Alabama. (S658)\n\nShe was probably the Unis Allen, 20, who was living with the Drawhorn family in the county in 1850. That census says she was born in South Carolina. (S662)",
+   "notes": "Her parents are not known, and we have not found her after 1853. Her age and birthplace come from the 1850 census, so they depend on that being her (S662).",
+   "sources": [
+    "S658",
+    "S662",
+    "S142"
+   ],
+   "spouseIds": [],
+   "notMarriedTo": [
+    "jeremiah-reach"
+   ]
+  },
+  {
+   "id": "charles-reach",
+   "name": "Charles Reach",
+   "sex": "M",
+   "birth": null,
+   "death": {
+    "date": "1833",
+    "place": "Bibb Co., Alabama",
+    "note": "Between 3 November 1832, when he signed his will, and 17 December 1833, when it was in court."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "ahnentafel": 480,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "bio": "Jeremiah's father. He had a farm and a set of blacksmith's tools in Bibb County, Alabama, and he was the father of twelve children. (S660)\n\nHe signed his will on 3 November 1832, feeling it was time, he said, \"to set my house in order.\" He wanted Milly to stay on the farm and raise the younger children there. He left each of the three youngest boys, Crawford, Charles and Jeremiah, extra money for school. (S660)\n\nThe will and the papers after it also name seven people he enslaved: Liz, Sary, Edy, Alexander, Wiley, Tilman and Gilbert. (S660) The story called [Slavery](#/stories/slavery) has what is known of them.",
+   "notes": "Two family researchers say he was married twice, first to Temperance Embry in Wake County, North Carolina, in 1792. They think he was born about 1762, a son of Jeremiah Parker Reach, or Rich, of Wake County. They say themselves that this isn't proven (S142).",
+   "sources": [
+    "S660",
+    "S661",
+    "S142"
+   ],
+   "spouseIds": [
+    "milly-bailey"
+   ],
+   "marriage": {
+    "spouseId": "milly-bailey",
+    "spouse": "Milly Bailey",
+    "date": "1806-11-12",
+    "place": "Oglethorpe Co., Georgia",
+    "confidence": "probable",
+    "sources": [
+     "S142"
+    ]
+   }
+  },
+  {
+   "id": "milly-bailey",
+   "name": "Milly (Bailey) Reach",
+   "sex": "F",
+   "birth": {
+    "date": "about 1790",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1850",
+    "place": "Bibb Co., Alabama",
+    "note": "Before 19 August 1850."
+   },
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "ahnentafel": 481,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "bio": "Jeremiah's mother. She married Charles Reach in Georgia in 1806. (S142) When he died in 1833 she was one of the two people he had chosen to carry out his will, and she signed her papers with a mark. At the sale of his things in February 1834 she bought the clock. (S660)\n\nShe stayed on the farm and raised the younger children, and died in the summer of 1850 or before. (S661)",
+   "notes": "Her maiden name, birth and marriage come from two family researchers, who cite a list of Georgia marriages (S142). The will calls her only Milly. One of her sons was named Bailey, which fits.",
+   "sources": [
+    "S142",
+    "S660",
+    "S661"
+   ],
+   "spouseIds": [
+    "charles-reach"
    ]
   }
  ]

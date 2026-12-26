@@ -1665,6 +1665,97 @@
    "story": "lizzies-boarding-house"
   },
   {
+   "id": "reach-declaration-1853",
+   "title": "Jeremiah Reach names his son",
+   "date": "1853-10-10",
+   "place": "Bibb County, Alabama",
+   "intro": "A paper from the probate court. With it, a boy of two named Jeremiah Allen became Jeremiah Reach Junior. He was the great-grandfather of Pauline Reach Thomas.",
+   "pages": [
+    {
+     "src": "media/history/reach-declaration-1853.jpg",
+     "width": 1065,
+     "height": 1526
+    }
+   ],
+   "people": [
+    "jeremiah-reach",
+    "jerry-reach",
+    "eunice-allen"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.09,
+      0.243,
+      0.87,
+      0.078
+     ],
+     "title": "Eunice Allen, his mother",
+     "text": "\"Jeremiah Allen of the County and State aforesaid who is the son of Eunice Allen.\" Her first name is split over two lines.",
+     "person": "eunice-allen"
+    },
+    {
+     "box": [
+      0.09,
+      0.332,
+      0.87,
+      0.052
+     ],
+     "title": "Jeremiah Reach, his father",
+     "text": "\"The said Jeremiah Reach further declares that he is the Father of the said Jeremiah Allen.\"",
+     "person": "jeremiah-reach"
+    },
+    {
+     "box": [
+      0.09,
+      0.383,
+      0.87,
+      0.052
+     ],
+     "title": "Jeremiah Allen, two years and ten months",
+     "text": "\"Lacking a few days.\" That puts his birthday about the middle of December 1850. His gravestone says 16 January 1851.",
+     "person": "jerry-reach"
+    },
+    {
+     "box": [
+      0.09,
+      0.455,
+      0.87,
+      0.072
+     ],
+     "title": "A new name",
+     "text": "\"Changes the name of the said 'Jeremiah Allen' to that of Jeremiah Reach junior.\""
+    },
+    {
+     "box": [
+      0.09,
+      0.665,
+      0.87,
+      0.076
+     ],
+     "title": "The right to inherit",
+     "text": "\"The same as if born in lawful wedlock.\" In the end he was his father's only heir."
+    },
+    {
+     "box": [
+      0.09,
+      0.803,
+      0.87,
+      0.1
+     ],
+     "title": "Signed",
+     "text": "Jeremiah signed his own name. The witnesses were G. Ambrose and F. Waldrop."
+    }
+   ],
+   "credit": "Bibb County court records, via FamilySearch",
+   "license": "Public domain (written in 1853)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTP-KKL",
+   "sources": [
+    "S658"
+   ],
+   "story": "jeremiah-reach-junior"
+  },
+  {
    "id": "map-1878-maury",
    "kind": "map",
    "title": "Maury County, Tennessee, in 1878",
@@ -3751,7 +3842,11 @@
     "william-hosea-hubbard",
     "jesse-miller-1805",
     "edith-kornegay",
-    "sarah-lee-kornegay"
+    "sarah-lee-kornegay",
+    "charles-reach",
+    "milly-bailey",
+    "jeremiah-reach",
+    "jerry-reach"
    ],
    "lines": [
     {
