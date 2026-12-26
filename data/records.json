@@ -1752,6 +1752,82 @@
    ]
   },
   {
+   "id": "wood-patent-1850",
+   "title": "Charity Wood's forty acres",
+   "date": "1850-04-01",
+   "place": "Bibb County, Alabama",
+   "intro": "The government's copy of the paper that gave Charity Wood the title to her land. She lived with John and Martha Wood and was very likely John's mother.",
+   "pages": [
+    {
+     "src": "media/history/wood-patent-1850.jpg",
+     "width": 635,
+     "height": 983
+    }
+   ],
+   "people": [
+    "charity-wood"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.045,
+      0.112,
+      0.89,
+      0.04
+     ],
+     "title": "Charity Wood, of Bibb County, Alabama",
+     "text": "She had paid for the land in full.",
+     "person": "charity-wood"
+    },
+    {
+     "box": [
+      0.055,
+      0.277,
+      0.835,
+      0.137
+     ],
+     "title": "Almost forty acres",
+     "text": "39.95 acres of public land, sold through the land office at Tuscaloosa."
+    },
+    {
+     "box": [
+      0.68,
+      0.747,
+      0.29,
+      0.044
+     ],
+     "title": "The president's name",
+     "text": "Zachary Taylor was president. Grants like this went out in the president's name."
+    },
+    {
+     "box": [
+      0.12,
+      0.826,
+      0.785,
+      0.058
+     ],
+     "title": "The date",
+     "text": "1 April 1850, in the City of Washington."
+    },
+    {
+     "box": [
+      0.23,
+      0.892,
+      0.67,
+      0.056
+     ],
+     "title": "Signed for him",
+     "text": "A secretary wrote the president's name and then his own."
+    }
+   ],
+   "credit": "U.S. General Land Office, via FamilySearch",
+   "license": "Public domain (U.S. government record, 1850)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SL-N9SD-7",
+   "sources": [
+    "S677"
+   ]
+  },
+  {
    "id": "reach-declaration-1853",
    "title": "Jeremiah Reach names his son",
    "date": "1853-10-10",

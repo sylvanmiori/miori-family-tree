@@ -15971,7 +15971,7 @@
     "place": null
    },
    "fatherId": null,
-   "motherId": null,
+   "motherId": "charity-wood",
    "generation": 8,
    "ahnentafel": 246,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -15979,15 +15979,16 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "siblingOrder": null,
    "spouseIds": null,
-   "bio": "Sarah Amanda's father. He married Martha Mink in Bibb County, Alabama, in November 1849, and they lived near Scottsville. (S518, S525)",
-   "notes": "His birth and death years come from a family tree that anyone can edit (FST). The 1850 census gives his age as 21, which fits 1828 or 1829, and says he was born in Alabama. Charity Wood, 60, born in South Carolina, was living with him and Martha that year. She may have been his mother, but the census doesn't say (S672).",
+   "bio": "Sarah Amanda's father. He married Martha Mink in Bibb County, Alabama, in November 1849, and they lived near Scottsville. (S518, S525)\n\nIn 1860 he was 32, and he and Martha had five children at home: Andrew, James, Mary, Sarah and Charity. An older Charity Wood, very likely his mother, was living with them. (S676)",
+   "notes": "His birth and death years come from a family tree that anyone can edit (FST). The 1850 census gives his age as 21, which fits 1828 or 1829, and says he was born in Alabama (S672). Charity Wood is listed as his mother because she lived with him in both 1850 and 1860 and he named a daughter Charity. No paper that calls her his mother has been found, and his father is not known.",
    "sources": [
     "S518",
     "S525",
     "S672",
+    "S676",
     "FST"
    ],
    "photos": null,
@@ -16001,6 +16002,38 @@
      "S525"
     ]
    }
+  },
+  {
+   "id": "charity-wood",
+   "name": "Charity Wood",
+   "sex": "F",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1793",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "ahnentafel": 493,
+   "confidence": "unproven",
+   "bio": "Very likely John's mother, though no paper found so far says so. She was born in South Carolina about 1793. In 1850 and again in 1860 she was living with John and Martha in Bibb County, Alabama, and they named a daughter Charity. (S672, S676)\n\nOn 1 April 1850 the United States gave a Charity Wood of Bibb County the title to forty acres she had paid for. That was almost certainly her. (S677)",
+   "notes": "The census of 1850 gives her age as 60 and the census of 1860 gives it as 67, so she was born between about 1790 and 1793. Neither one says how she was related to John. Her husband's name and her own last name at birth are not known.",
+   "sources": [
+    "S672",
+    "S676",
+    "S677"
+   ]
   },
   {
    "id": "martha-jane-mink",

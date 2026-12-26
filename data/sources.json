@@ -7435,6 +7435,28 @@
     "https://www.familysearch.org/ark:/61903/1:1:MHPR-X87"
    ],
    "confidence": null
+  },
+  {
+   "id": "S676",
+   "type": "census",
+   "kind": "record",
+   "title": "1860 U.S. census, Bibb County, Alabama: J. A. Wood household",
+   "detail": "West side of the Cahaba River: J. A. Wood, 32, Martha, 28, Andrew J., 9, James M., 7, Mary J., 5, Sarah, 3, Charity, 1, Charity Wood, 67, born in South Carolina, and William McKee, 24. The census does not say how they were related. Index only.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-YLM"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S677",
+   "type": "land",
+   "kind": "record",
+   "title": "U.S. land patent to Charity Wood of Bibb County, Alabama, 1 April 1850",
+   "detail": "Certificate 25210, Tuscaloosa land office: 39.95 acres, paid for in full. Issued in the name of President Zachary Taylor.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SL-N9SD-7"
+   ],
+   "confidence": null
   }
  ]
 }
