@@ -7482,6 +7482,18 @@
     "https://www.familysearch.org/ark:/61903/1:1:QK16-2X5Q"
    ],
    "confidence": null
+  },
+  {
+   "id": "S680",
+   "type": "map",
+   "kind": "reference",
+   "title": "Mississippi, by J. H. Colton, New York, 1855",
+   "detail": "From Colton's Atlas of the World. Library of Congress, Geography and Map Division.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Mississippi._LOC_2012586806.jpg",
+    "https://www.loc.gov/item/2012586806/"
+   ],
+   "confidence": null
   }
  ]
 }

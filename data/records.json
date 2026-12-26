@@ -4284,6 +4284,109 @@
    ]
   },
   {
+   "id": "map-1855-mississippi",
+   "kind": "map",
+   "title": "Mississippi in 1855",
+   "date": "1855",
+   "place": "Mississippi",
+   "intro": "Families on both sides of this site lived in Mississippi. The map shows their four counties, with the towns, the roads and the railroads of the day.",
+   "pages": [
+    {
+     "src": "media/history/map-1855-mississippi.jpg",
+     "width": 3840,
+     "height": 4641
+    }
+   ],
+   "people": [
+    "fleming-littlefield",
+    "milly-littlefield",
+    "david-lagrone",
+    "christina-lagrone",
+    "nicholas-lagrone",
+    "elizabeth-frances-miller",
+    "reddick-massengill",
+    "frances-massengill",
+    "william-reddick-massengill",
+    "mary-fletcher-williams",
+    "william-n-garrett",
+    "sarah-garrett",
+    "martha-eliza-garrett",
+    "tabitha-moore",
+    "william-franklin-thomas",
+    "robert-houston-thomas"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.69,
+      0.2008,
+      0.096,
+      0.0676
+     ],
+     "title": "Itawamba County",
+     "text": "William Massengill was living here by 1850 and married Mary Fletcher Williams here in 1861. The Garretts and the Thomases lived here later. Robert Thomas was born in 1922 at Fulton, the town in the middle."
+    },
+    {
+     "box": [
+      0.69,
+      0.2684,
+      0.084,
+      0.0642
+     ],
+     "title": "Monroe County",
+     "text": "Martha Garrett Thomas, Robert's mother, was born in 1894 at Smithville, near the top of the county.",
+     "person": "martha-eliza-garrett"
+    },
+    {
+     "box": [
+      0.676,
+      0.3915,
+      0.085,
+      0.0577
+     ],
+     "title": "Noxubee County",
+     "text": "David and Christina LaGrone were here by 1850, with land a few miles south of Macon. Their son Nicholas married Elizabeth Miller in this county in 1861.",
+     "person": "david-lagrone"
+    },
+    {
+     "box": [
+      0.4546,
+      0.1944,
+      0.0758,
+      0.061
+     ],
+     "title": "Panola County",
+     "text": "Fleming Littlefield and his family lived here until about the end of 1850, when they moved to Texas. His daughter Milly was born here in 1844.",
+     "person": "milly-littlefield"
+    },
+    {
+     "box": [
+      0.145,
+      0.14,
+      0.225,
+      0.064
+     ],
+     "title": "The title",
+     "text": "J. H. Colton of New York printed the map in an atlas of the world. Someone wrote the name of the atlas in pencil at the bottom of the page."
+    }
+   ],
+   "credit": "J. H. Colton & Co.; Library of Congress, Geography and Map Division, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Mississippi._LOC_2012586806.jpg",
+   "sources": [
+    "S680",
+    "S71",
+    "S480",
+    "S663",
+    "S664",
+    "S666",
+    "S678",
+    "S437",
+    "S352",
+    "S566"
+   ]
+  },
+  {
    "id": "map-1610-norfolk",
    "kind": "map",
    "title": "Norfolk, England, about 1610",
