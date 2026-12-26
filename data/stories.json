@@ -919,7 +919,7 @@
    ],
    "confidence": "probable",
    "paragraphs": [
-    "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)",
+    "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida [married in New York City in 1883](#/stories/landed-saturday). They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)",
     "The family's papers say the Bauers came from \"Whittenburg\". That is Württemberg, the old kingdom in Germany's southwestern wine country. Church books there still have them, in the parish of Löwenstein. [The wine village the Bauers left](#/stories/bauers-hoesslinsuelz) tells how they were found. (S323, S357, S572, S578, S579)",
     "Dee Verle Bauer's book tells how the Bauers came. Frederick's father was a wine maker who grew and leased vineyards in Germany. Frederick left home at 16, about 1864, spent time in New York and about three years in Illinois, and was farming at Germantown before 1885. (S357)",
     "On a cold, rainy afternoon in December 1885, his father and three of his brothers and sisters, John, Karolinene and Louese, stepped off the train in Athens. None of them spoke enough English to explain where they were going. Someone fetched a German immigrant who ran a small restaurant a couple of blocks away. He translated, took them home for the night, and the next day found a wagon to carry them the 12 miles to Frederick's farm. One of the two animals pulling it was a mule, the first they had ever seen, and the book says they had a lot to say about its long ears. (S357)",
@@ -1134,6 +1134,106 @@
      "license": "CC BY 4.0",
      "scope": "actual-place",
      "date": "1933 to 1944",
+     "after": 5
+    }
+   ]
+  },
+  {
+   "id": "landed-saturday",
+   "title": "Landed Saturday, married Monday",
+   "side": "patterson",
+   "people": [
+    "adolph-boesswetter",
+    "ida-john",
+    "carl-bernhard-boesswetter",
+    "karl-august-boeswetter",
+    "augusta-hircheis",
+    "gottfried-johann-john",
+    "johanna-friederike-boehm",
+    "annie-boesswetter",
+    "emma-boesswetter"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "[Adolph Boesswetter](#/person/adolph-boesswetter) and [Ida John](#/person/ida-john), the parents of Emma Bauer, both came from Saxony, in eastern Germany. In 1930 a census taker in Alabama wrote it down as \"Sexton\". Their marriage record is more exact, though the spelling is rough. His birthplace, \"Tholen, Dresdan\", fits Döhlen, a village beside Dresden with coal mines and a glassworks. Hers, \"Friedburg in Jacksen\", reads like Freiberg in Sachsen, a silver-mining town about 20 miles from Dresden. (S434, S584, S589)",
+    "Adolph's older brother, [Bernhard](#/person/carl-bernhard-boesswetter), went to New York first, in May 1882. Adolph followed on the steamship Leipzig from Bremen and landed at Baltimore on 15 September. He was 24, and he was not traveling alone. Next to him on the list are Bernhard's wife, Minna, 25, and her two boys: Hans, one and a half, and Georg, half a year old. (S585, S587)",
+    "The next summer an Ida John, 24, a servant from Saxony, crossed from Bremen to New York in the steerage of the Habsburg. She landed on Saturday, 28 July 1883. On Monday, 30 July, Adolph and Ida were married in Manhattan. The list cannot prove that she was the bride, but the name, the age, the home and the date all fit. (S586, S584)",
+    "The marriage record also names all four parents, who had been missing or misspelled until now. Adolph's were [August Boesswetter](#/person/karl-august-boeswetter) and Auguste Philippine Kircheis. Ida's were [Gottfried Johann John](#/person/gottfried-johann-john) and [Johanna Friederike Böhm](#/person/johanna-friederike-boehm). (S584)",
+    "The couple did not stay in New York. Their first child, Annie, was born in Alabama in July 1884, and they raised six children in Limestone County, near the Bauers at Germantown. Bernhard stayed behind and became a citizen in 1888. His little Georg died in 1883, but Hans grew up in New York as Henry George Boesswetter. (S588, S587, S322)"
+   ],
+   "sources": [
+    "S322",
+    "S434",
+    "S584",
+    "S585",
+    "S586",
+    "S587",
+    "S588",
+    "S589"
+   ],
+   "images": [
+    {
+     "id": "doehlen-glassworks-1856",
+     "src": "media/history/doehlen-glassworks-1856.jpg",
+     "width": 1600,
+     "height": 1320,
+     "caption": "The Friedrichshütte, the big glassworks at Döhlen, in a print of 1856. Adolph Boesswetter was born two years later, very likely in this village.",
+     "credit": "Album der Sächsischen Industrie, volume 2, Louis Oeser, Neusalza; SLUB Dresden, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Album_der_S%C3%A4chsischen_Industrie_Band_2_0241.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1856"
+    },
+    {
+     "id": "freiberg-market-c1850",
+     "src": "media/history/freiberg-market-c1850.jpg",
+     "width": 1304,
+     "height": 812,
+     "caption": "The market square at Freiberg, about 1850, with the town hall on the left. Ida John was very likely born in this town ten years later.",
+     "credit": "Carl Friedrich August Teichgräber, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Ansicht_Freiberg_Sa_um_1850.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "about 1850",
+     "after": 1
+    },
+    {
+     "id": "leipzig-list-strip-1882",
+     "src": "media/history/leipzig-list-strip-1882.jpg",
+     "width": 1700,
+     "height": 269,
+     "caption": "Adolf Boßwetter, 24, from Saxony, with Hans, Georg and Minna on the lines below him, on the list of the Leipzig. The letter that looks like a B is a German double s. This is one part of the page.",
+     "credit": "National Archives, M255, reel 36; Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/passengerlis18200036unit/page/n179/mode/1up",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1882-09-15",
+     "after": 2
+    },
+    {
+     "id": "habsburg-list-strip-1883",
+     "src": "media/history/habsburg-list-strip-1883.jpg",
+     "width": 1700,
+     "height": 311,
+     "caption": "\"Ida John, 24, servant, Saxony\" is the third line from the bottom, on the list of the Habsburg. This is one part of the page.",
+     "credit": "National Archives, M237, reel 468; Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/passengerlistsof0468unit/page/n657/mode/1up",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1883-07-28",
+     "after": 3
+    },
+    {
+     "id": "boesswetter-family-1896",
+     "src": "media/people/boesswetter-family-1896-1600.jpg",
+     "width": 1112,
+     "height": 1600,
+     "caption": "The Boesswetter family in a studio portrait made in Athens, Alabama, in 1896. Adolph and Ida are at the back, with Ida holding baby Emma, Cora's mother. Standing are Annie, Dora and Mary, and seated in front are Otto and Hattie. Names are from the family.",
+     "credit": "Bauer family photograph, shared by Ray Ferguson",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "1896",
      "after": 5
     }
    ]

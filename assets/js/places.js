@@ -10,6 +10,8 @@ window.GAZETTEER = [
   ["Hößlinsülz, Germany", 49.1122, 9.3647, ["hößlinsülz","hoesslinsuelz"]],
   ["Abstatt, Germany", 49.0670, 9.3000, ["abstatt"]],
   ["Heilbronn, Germany", 49.1427, 9.2109, ["heilbronn"]],
+  ["Döhlen, Germany", 51.0072, 13.6467, ["döhlen","doehlen"]],
+  ["Freiberg, Germany", 50.9119, 13.3428, ["freiberg"]],
   ["Le Havre, France", 49.4944, 0.1079, ["le havre","havre"]],
   ["Ellis Island, New York", 40.6995, -74.0396, ["ellis island"]],
   ["New York City", 40.7128, -74.0060, ["new york city","new york, ny","manhattan","brooklyn","new york, new york"]],

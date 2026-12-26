@@ -626,6 +626,24 @@
    "group": "patterson",
    "coordSource": "https://de.wikipedia.org/wiki/Abstatt",
    "note": "Home of the Röhrich family. Friederike Röhrich married Johann Friedrich Bauer here in 1847 (S578)."
+  },
+  {
+   "id": "doehlen",
+   "name": "Döhlen, Saxony, Germany",
+   "lat": 51.0072,
+   "lon": 13.6467,
+   "group": "patterson",
+   "coordSource": "https://de.wikipedia.org/wiki/D%C3%B6hlen_(Freital)",
+   "note": "Very likely Adolph Boesswetter's birthplace (S584). The village is part of Freital now."
+  },
+  {
+   "id": "freiberg",
+   "name": "Freiberg, Saxony, Germany",
+   "lat": 50.9119,
+   "lon": 13.3428,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Freiberg",
+   "note": "Very likely Ida John Boesswetter's birthplace (S584)."
   }
  ]
 }

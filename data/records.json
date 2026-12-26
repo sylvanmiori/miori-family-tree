@@ -1265,6 +1265,122 @@
     "S403"
    ],
    "story": "betty-sylvan-wharton"
+  },
+  {
+   "id": "ship-list-1882-leipzig",
+   "title": "Adolph Boesswetter's ship list",
+   "date": "1882-09-15",
+   "place": "Baltimore",
+   "intro": "One page of the passenger list of the Leipzig, which came from Bremen and reached Baltimore on 15 September 1882. The family is near the top, on lines 539 to 542.",
+   "pages": [
+    {
+     "src": "media/history/ship-list-leipzig-1882-2000.jpg",
+     "width": 2000,
+     "height": 2444
+    }
+   ],
+   "people": [
+    "adolph-boesswetter"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0655,
+      0.1054,
+      0.3636,
+      0.0202
+     ],
+     "title": "Adolf Boßwetter, 24",
+     "text": "The long s and the s together are a German double s. His work is left blank.",
+     "person": "adolph-boesswetter"
+    },
+    {
+     "box": [
+      0.4909,
+      0.1054,
+      0.1382,
+      0.0202
+     ],
+     "title": "From Saxony",
+     "text": "The 1930 census in Alabama heard it as \"Sexton\"."
+    },
+    {
+     "box": [
+      0.0655,
+      0.1262,
+      0.3636,
+      0.0405
+     ],
+     "title": "Hans, one and a half, and Georg, half a year",
+     "text": "They were the sons of Adolph's brother Bernhard, who was already in New York."
+    },
+    {
+     "box": [
+      0.0655,
+      0.1667,
+      0.3636,
+      0.0202
+     ],
+     "title": "Minna, 25",
+     "text": "She was Bernhard's wife, on her way to join him."
+    }
+   ],
+   "credit": "National Archives, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/passengerlis18200036unit/page/n179/mode/1up",
+   "sources": [
+    "S585",
+    "S587"
+   ],
+   "story": "landed-saturday"
+  },
+  {
+   "id": "ship-list-1883-habsburg",
+   "title": "Ida John's ship list",
+   "date": "1883-07-28",
+   "place": "New York",
+   "intro": "The first page of steerage passengers on the Habsburg, which came from Bremen and reached New York on Saturday, 28 July 1883. An Ida John is on line 39. She was very likely the Ida John who married Adolph Boesswetter in New York that Monday.",
+   "pages": [
+    {
+     "src": "media/history/ship-list-habsburg-1883-2000.jpg",
+     "width": 2000,
+     "height": 2298
+    }
+   ],
+   "people": [
+    "ida-john"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.05,
+      0.6944,
+      0.2,
+      0.0165
+     ],
+     "title": "Ida John, 24",
+     "text": "Ida was 23. Ages on ship lists were often rough.",
+     "person": "ida-john"
+    },
+    {
+     "box": [
+      0.29,
+      0.6944,
+      0.18,
+      0.0165
+     ],
+     "title": "A servant, from Saxony",
+     "text": "Her marriage record gives a birthplace that reads like Freiberg in Saxony."
+    }
+   ],
+   "credit": "National Archives, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/passengerlistsof0468unit/page/n657/mode/1up",
+   "sources": [
+    "S586",
+    "S584"
+   ],
+   "story": "landed-saturday"
   }
  ]
 }

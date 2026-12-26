@@ -7279,8 +7279,14 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
-   "death": null,
+   "birth": {
+    "date": "1884-07",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1958",
+    "place": "Alabama"
+   },
    "fatherId": "adolph-boesswetter",
    "motherId": "ida-john",
    "generation": 5,
@@ -7289,11 +7295,12 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": false,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322) At 15, in 1900, she was working in a house in Athens. Her married name was Gey. (S588)",
    "sources": [
-    "S322"
+    "S322",
+    "S588"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -7321,7 +7328,10 @@
    "sex": "F",
    "living": false,
    "birth": null,
-   "death": null,
+   "death": {
+    "date": "1957",
+    "place": "Alabama"
+   },
    "fatherId": "adolph-boesswetter",
    "motherId": "ida-john",
    "generation": 5,
@@ -7330,11 +7340,12 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": false,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older sister of Emma Bauer. She is in the family's 1896 studio portrait, made in Athens, Alabama. (S322) She married W. N. Hardin in Cullman County on 1 December 1907. (S588)",
    "sources": [
-    "S322"
+    "S322",
+    "S588"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -7403,7 +7414,10 @@
    "sex": "M",
    "living": false,
    "birth": null,
-   "death": null,
+   "death": {
+    "date": "1974",
+    "place": "Alabama"
+   },
    "fatherId": "adolph-boesswetter",
    "motherId": "ida-john",
    "generation": 5,
@@ -7412,11 +7426,12 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": false,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Child of Adolph and Ida Boesswetter, and an older brother of Emma Bauer. He is in the family's 1896 studio portrait, made in Athens, Alabama. (S322)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Child of Adolph and Ida Boesswetter, and an older brother of Emma Bauer. He is in the family's 1896 studio portrait, made in Athens, Alabama. (S322) He stayed in Limestone County all his life, and his father lived with him in 1930. (S588)",
    "sources": [
-    "S322"
+    "S322",
+    "S588"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -9132,7 +9147,7 @@
    "living": false,
    "birth": {
     "date": "1858-05-09",
-    "place": "Germany"
+    "place": "Döhlen, near Dresden, Saxony, Germany"
    },
    "death": {
     "date": "1940-10-17",
@@ -9147,15 +9162,20 @@
    "line": "boesswetter",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
-   "bio": "Born in Germany. Married Ida John in Manhattan, New York, on 30 July 1883, then settled in Alabama.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Adolph was born in Saxony, very likely at Döhlen, a village beside Dresden with coal mines and a glassworks. (S584, S589) He was 24 when he sailed from Bremen on the Leipzig with his brother Bernhard's wife and her two small boys. They reached Baltimore on 15 September 1882. (S585, S587)\n\nHe married Ida John in New York City on 30 July 1883, and within a year they were in Alabama, where their first child, Annie, was born. They raised six children in Limestone County. He died at Athens in 1940, at 82. (S584, S588, S541, S92)",
    "sources": [
     "S92",
     "S94",
     "S322",
     "S354",
     "S434",
-    "S541"
+    "S541",
+    "S584",
+    "S585",
+    "S587",
+    "S588",
+    "S589"
    ],
    "photos": [
     {
@@ -9179,7 +9199,19 @@
     "y": 81,
     "size": 233
    },
-   "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet. The 1930 census says both of Emma's parents were born in \"Sexton Germany,\" probably meant for Saxony (S434). His death record names his parents as Karl August Boesswetter and Augusta Hircheis (S541)."
+   "notes": "His marriage record gives his birthplace as \"Tholen, Dresdan\" in the index, which fits Döhlen bei Dresden (S584, S589). A handwritten family note says he and Ida came from \"Weisbodden\" and \"Leitz\" (S354), and neither has been matched to a place. The 1930 census has \"Sexton Germany\" for both, which is Saxony (S434).",
+   "siblingOrder": 2,
+   "marriage": {
+    "spouseId": "ida-john",
+    "spouse": "Ida John",
+    "date": "1883-07-30",
+    "place": "Manhattan, New York",
+    "confidence": "confirmed",
+    "sources": [
+     "S584",
+     "S94"
+    ]
+   }
   },
   {
    "id": "ida-john",
@@ -9189,29 +9221,33 @@
    "living": false,
    "birth": {
     "date": "1860-01-21",
-    "place": "Germany"
+    "place": "Freiberg, Saxony, Germany"
    },
    "death": {
     "date": "1929-01-22",
     "place": "Athens, Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "gottfried-johann-john",
+   "motherId": "johanna-friederike-boehm",
    "generation": 6,
    "ahnentafel": 55,
    "relationToKids": "great-great-great-grandparent",
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Born in Germany; married Adolph in New York City.",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Ida was born in Saxony, very likely at Freiberg, a silver-mining town. (S584, S589) An Ida John of 24, a servant from Saxony who was very likely her, crossed from Bremen on the Habsburg and landed in New York on Saturday, 28 July 1883. (S586) On Monday, 30 July, she married Adolph Boesswetter there. (S584)\n\nThey settled in Limestone County, Alabama, and had six children. She died at Athens in January 1929. (S93, S322)",
    "sources": [
     "S93",
     "S94",
     "S322",
     "S354",
-    "S541"
+    "S541",
+    "S584",
+    "S586",
+    "S588",
+    "S589"
    ],
    "photos": [
     {
@@ -9235,7 +9271,7 @@
     "y": 145,
     "size": 200
    },
-   "notes": "A handwritten family note gives her name as Ida Selma Johns (S354). This note is the only source so far for the middle name Selma, and the records cited here spell her surname John. The note says she and Adolph came from places written as \"Weisbodden\" and \"Leitz\"; these have not been checked against records."
+   "notes": "Her marriage record gives her birthplace as \"Friedburg in Jacksen\" in the index, which reads like Freiberg in Sachsen, the German name for Saxony (S584). A handwritten family note calls her Ida Selma Johns (S354); it is the only source for the name Selma."
   },
   {
    "id": "giacomo-miori",
@@ -10423,7 +10459,7 @@
   },
   {
    "id": "karl-august-boeswetter",
-   "name": "Karl August Boeswetter",
+   "name": "Karl August Boesswetter",
    "knownAs": null,
    "sex": "M",
    "living": false,
@@ -10437,17 +10473,20 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Karl August was Adolph Boesswetter's father. Adolph's death record of 1940 names his parents, Karl August Boesswetter and Augusta Hircheis, and a family tree on WikiTree gives the same names. (S541, S94)",
+   "bio": "Adolph Boesswetter's father. The marriage records of two sons in New York name him, as August in 1883 and as Carl August in 1903, and so does Adolph's death record in Alabama. (S584, S587, S541) Adolph was very likely born at Döhlen, beside Dresden, so the family probably lived there in 1858. (S584, S589)",
    "sources": [
     "S94",
-    "S541"
+    "S541",
+    "S584",
+    "S587",
+    "S589"
    ]
   },
   {
    "id": "augusta-hircheis",
-   "name": "Augusta (Hircheis) Boeswetter",
+   "name": "Auguste Philippine (Kircheis) Boesswetter",
    "knownAs": null,
    "sex": "F",
    "living": false,
@@ -10461,13 +10500,16 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Augusta was Adolph Boesswetter's mother. Adolph's death record of 1940 names his parents, Karl August Boesswetter and Augusta Hircheis, and a family tree on WikiTree gives the same names. (S541, S94)",
+   "bio": "Adolph Boesswetter's mother. The marriage records of her sons Adolph and Bernhard in New York both name her. (S584, S587)",
    "sources": [
     "S94",
-    "S541"
-   ]
+    "S541",
+    "S584",
+    "S587"
+   ],
+   "notes": "Adolph's death record in Alabama spells her name Augusta Hircheis (S541). The two New York records, made from her sons' own words, have Kircheis and Kircheiss, a Saxon name, which is used here."
   },
   {
    "id": "antonio-miori",
@@ -18786,6 +18828,93 @@
    "notes": null,
    "sources": [
     "S582"
+   ],
+   "photos": null
+  },
+  {
+   "id": "gottfried-johann-john",
+   "name": "Gottfried Johann John",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 110,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Ida Boesswetter's father, named in the record of her marriage in New York in 1883. The family's home was very likely Freiberg, a silver-mining town in Saxony. (S584, S589)",
+   "notes": null,
+   "sources": [
+    "S584",
+    "S589"
+   ],
+   "photos": null
+  },
+  {
+   "id": "johanna-friederike-boehm",
+   "name": "Johanna Friederike (Böhm) John",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": 111,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Ida Boesswetter's mother, named in the record of her marriage in New York in 1883. (S584)",
+   "notes": "Only one of the two indexes of that record gives her last name.",
+   "sources": [
+    "S584"
+   ],
+   "photos": null
+  },
+  {
+   "id": "carl-bernhard-boesswetter",
+   "name": "Carl Bernhard Boesswetter",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1853",
+    "place": "Saxony, Germany"
+   },
+   "death": null,
+   "fatherId": "karl-august-boeswetter",
+   "motherId": "augusta-hircheis",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "boesswetter",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Adolph's older brother, called Bernhard, and the first of the family to come to America. He landed in New York on 30 May 1882. His wife, Minna Zimmermann, and their two small boys, Hans and Georg, came that September with Adolph. (S587, S585)\n\nBernhard stayed in New York and became an American citizen in 1888. Georg died in 1883. Hans grew up there as Henry George Boesswetter. In 1903 Bernhard married again, to Marie Wilhelmine Windhorst, in Brooklyn. (S587)",
+   "notes": "His second marriage record names the same parents as Adolph's: Carl August Boesswetter and Philippine Kircheis. (S587, S584) The man who landed in May 1882 is listed only as \"B. Bosswetter\".",
+   "sources": [
+    "S587",
+    "S585",
+    "S584"
    ],
    "photos": null
   }

@@ -614,17 +614,35 @@
    ]
   },
   {
+   "date": "1882-09-15",
+   "year": 1882,
+   "title": "Adolph Boesswetter lands in Baltimore",
+   "detail": "He came from Bremen on the Leipzig, at 24, with his brother's wife and her two small boys.",
+   "side": "patterson",
+   "people": [
+    "adolph-boesswetter",
+    "carl-bernhard-boesswetter"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S585",
+    "S587"
+   ]
+  },
+  {
    "date": "1883-07-30",
    "year": 1883,
    "title": "Adolph Boesswetter marries Ida John in New York",
-   "detail": "Both were born in Germany. They married in Manhattan and later settled in Limestone County, Alabama.",
+   "detail": "In Manhattan, on a Monday. An Ida John from Saxony, very likely the bride, had landed in New York two days before. They were in Alabama within a year.",
    "side": "patterson",
    "people": [
     "adolph-boesswetter",
     "ida-john"
    ],
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
+    "S584",
+    "S586",
     "S94"
    ]
   },

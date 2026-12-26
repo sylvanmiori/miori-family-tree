@@ -6269,6 +6269,87 @@
     "https://de.wikipedia.org/wiki/H%C3%B6%C3%9Flins%C3%BClz"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S584",
+   "type": "marriage record",
+   "kind": "record",
+   "title": "Marriage of Adolph Boesswetter and Ida John, New York City, 30 July 1883",
+   "detail": "The record was indexed twice. One index: Adolf Boeswetter, 25, born at \"Tholen, Dresdan\", son of August Boeswetter and Auguste Philippine Kircheis; Ida John, 23, born at \"Friedburg in Jacksen\", daughter of Gottfried Johann John and Johanna Friederike. The other gives the ages as 26 and 24 and Ida's mother as Johanna F. Böhm. The certificate itself has not been seen. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:24S7-VL7",
+    "https://www.familysearch.org/ark:/61903/1:1:Q2CJ-4869"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S585",
+   "type": "passenger list",
+   "kind": "record",
+   "title": "Passenger list of the steamship Leipzig, Bremen to Baltimore, 15 September 1882",
+   "detail": "Lines 539 to 542: Adolf Boßwetter, 24; Hans, one and a half; Georg, half a year; and Minna, 25. All four from Saxony and bound for Baltimore. National Archives microfilm M255, reel 36. Read from the page itself, 26 Dec 2026.",
+   "urls": [
+    "https://archive.org/details/passengerlis18200036unit/page/n179/mode/1up",
+    "https://www.familysearch.org/ark:/61903/1:1:QV9X-YRVN",
+    "https://www.familysearch.org/ark:/61903/1:1:QV9X-YTD1"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S586",
+   "type": "passenger list",
+   "kind": "record",
+   "title": "Passenger list of the steamship Habsburg, Bremen to New York, 28 July 1883",
+   "detail": "Line 39, in steerage: Ida John, 24, a servant, from Saxony, with one piece of luggage. National Archives microfilm M237, reel 468. Read from the page itself, 26 Dec 2026.",
+   "urls": [
+    "https://archive.org/details/passengerlistsof0468unit/page/n657/mode/1up",
+    "https://www.familysearch.org/ark:/61903/1:1:QVSJ-KJCH",
+    "https://www.familysearch.org/ark:/61903/1:1:KDQH-LQ7"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S587",
+   "type": "marriage and other records",
+   "kind": "record",
+   "title": "Carl Bernhard Boesswetter in New York, 1882 to 1906",
+   "detail": "B. Bosswetter, 30, a laborer from Germany, landed in New York from the Schiedam on 30 May 1882. George, 1, son of Carl B. Boeswetter and Minna, died in Manhattan on 5 June 1883. Carl B. Bosswetter became a citizen in New York in 1888. Carl Bernhard Boesswetter, 50, son of Carl August and Philippine Kircheiss, married Marie Wilhelmine Windhorst, born Beckmann, in Brooklyn on 8 April 1903. Henry George Boesswetter, 25, born in Dresden, son of Bernhard Boesswetter and his wife, born Zimmermann, married in Manhattan on 21 February 1906. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q2CV-KVVS",
+    "https://www.familysearch.org/ark:/61903/1:1:QVR3-9H96",
+    "https://www.familysearch.org/ark:/61903/1:1:2W88-WYB",
+    "https://www.familysearch.org/ark:/61903/1:1:QVT7-7ZXD",
+    "https://www.familysearch.org/ark:/61903/1:1:2497-39V"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S588",
+   "type": "census, marriage and death records",
+   "kind": "record",
+   "title": "Adolph and Ida Boesswetter's children, 1900 to 1974",
+   "detail": "The 1900 census has Adolph, Ida and some of their children in the Sand Springs precinct of Limestone County, Alabama, and Annie, born in Alabama in July 1884, working in a house in Athens. Dora married W. N. Hardin in Cullman County on 1 December 1907. The Alabama death records of Dora Harden (1957), Annie Gey (1958) and Otto (1974) name their parents, Adolph and Ida. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M9D7-GFK",
+    "https://www.familysearch.org/ark:/61903/1:1:M9DW-73Q",
+    "https://www.familysearch.org/ark:/61903/1:1:QKZ9-LL5S",
+    "https://www.familysearch.org/ark:/61903/1:1:J626-9DM",
+    "https://www.familysearch.org/ark:/61903/1:1:J6YZ-TYQ",
+    "https://www.familysearch.org/ark:/61903/1:1:JKSM-8MT"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S589",
+   "type": "encyclopedia",
+   "kind": "reference",
+   "title": "Döhlen and Freiberg, two towns in Saxony",
+   "detail": "Döhlen lies in a valley southwest of Dresden. It had coal mines nearby, a glassworks from 1818 and a steelworks from 1855. From 1875 it was officially called \"Döhlen b. Dresden\", to tell it from five other villages of the same name in Saxony, and since 1921 it has been part of the town of Freital. Freiberg, about 20 miles from Dresden, was founded around 1168 after silver was found, and silver was mined there until 1913.",
+   "urls": [
+    "https://de.wikipedia.org/wiki/D%C3%B6hlen_(Freital)",
+    "https://en.wikipedia.org/wiki/Freiberg"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }
