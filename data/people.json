@@ -6762,7 +6762,7 @@
    "living": false,
    "birth": {
     "date": "1896-10-05",
-    "place": null
+    "place": "Alabama"
    },
    "death": {
     "date": "1986-06-24",
@@ -6777,16 +6777,18 @@
    "side": "patterson",
    "line": "patterson",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Nick Patterson's father. He married Margaret Mitchell on 6 July 1919, the date the LeNoir family book gives. Buried at Alpine Baptist Church Cemetery. (S358)",
-   "notes": "His death is 23 Jun 1986 in Nick's obituary and 24 Jun 1986 on Find a Grave. The LeNoir family book calls him J. Earnest Patterson.",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Nick Patterson's father, one of the nine children of James and Lillie Patterson. He was three in 1900, when the family lived in Jefferson County, and by 1910 they had moved south to Chilton County. (S559, S561) He married Margaret Mitchell on 6 July 1919, the date the LeNoir family book gives. He is buried at Alpine Baptist Church Cemetery in Chilton County. (S358, S82)",
+   "notes": "His death is 23 Jun 1986 in Nick's obituary and 24 Jun 1986 on Find a Grave. The LeNoir family book calls him J. Earnest Patterson. The 1900 and 1910 censuses list him with his parents (S559), and a Dallas County marriage record of 1961 names the parents of both him and Margaret (S558).",
    "sources": [
     "S76",
     "S77",
     "S82",
     "S261",
-    "S358"
+    "S358",
+    "S558",
+    "S559"
    ],
    "marriage": {
     "spouseId": "margaret-mitchell",
@@ -6796,7 +6798,8 @@
     "sources": [
      "S358"
     ]
-   }
+   },
+   "siblingOrder": 3
   },
   {
    "id": "margaret-mitchell",
@@ -6820,16 +6823,18 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
    "bio": "Nick Patterson's mother, from Stanton in Chilton County. She was the seventh of the ten children of James and Lula Mitchell. (S358)",
-   "notes": "Nick's obituary spells her middle name Althea; Find a Grave has Altha. Her death date, 16 Jun 1985, agrees in both. The LeNoir family book calls her Maggie Altha Mitchell and gives her wedding date as 6 July 1919 (S358).",
+   "notes": "Nick's obituary spells her middle name Althea; Find a Grave has Altha. Her death date, 16 Jun 1985, agrees in both. The LeNoir family book calls her Maggie Altha Mitchell and gives her wedding date as 6 July 1919 (S358). In 1910 she was seven, at home with her parents (S562), and a Dallas County marriage record of 1961 names them as James Hardy Mitchell and Lula Rivers Lenoir (S558).",
    "sources": [
     "S76",
     "S77",
     "S83",
     "S261",
-    "S358"
+    "S358",
+    "S558",
+    "S562"
    ]
   },
   {
@@ -6866,12 +6871,12 @@
   },
   {
    "id": "william-t-mitchell",
-   "name": "William T. Mitchell",
+   "name": "William Thomas Mitchell",
    "knownAs": null,
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1886",
+    "date": "1886-10-29",
     "place": null
    },
    "death": null,
@@ -6883,12 +6888,14 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "A son of James H. Mitchell and Lula Lenoir. He married a woman named Mary. (S358)",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A son of James H. Mitchell and Lula Lenoir. He was still at home in 1910, at 23. He married a woman named Mary. (S358, S562, S563)",
    "notes": null,
    "sources": [
-    "S358"
+    "S358",
+    "S562",
+    "S563"
    ]
   },
   {
@@ -6901,7 +6908,10 @@
     "date": "1891-05-09",
     "place": null
    },
-   "death": null,
+   "death": {
+    "place": null,
+    "date": "1987-11-13"
+   },
    "fatherId": "james-h-mitchell",
    "motherId": "lula-lenoir",
    "generation": 5,
@@ -6910,12 +6920,13 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "A daughter of James H. Mitchell and Lula Lenoir. She married George Walker on 1 May 1910. (S358)",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A daughter of James H. Mitchell and Lula Lenoir. She married George Walker on 1 May 1910, and she lived to 96. (S358, S563)",
    "notes": null,
    "sources": [
-    "S358"
+    "S358",
+    "S563"
    ]
   },
   {
@@ -6940,12 +6951,13 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
    "bio": "A daughter of James H. Mitchell and Lula Lenoir. She married Will Sewell on 12 October 1919. (S358)",
    "notes": null,
    "sources": [
-    "S358"
+    "S358",
+    "S562"
    ]
   },
   {
@@ -6958,7 +6970,10 @@
     "date": "1898-01-08",
     "place": null
    },
-   "death": null,
+   "death": {
+    "place": "Selma, Alabama",
+    "date": "1972-08-27"
+   },
    "fatherId": "james-h-mitchell",
    "motherId": "lula-lenoir",
    "generation": 5,
@@ -6967,12 +6982,14 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "A son of James H. Mitchell and Lula Lenoir. He married Mattie Belle Tant on 13 August 1918. (S358)",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A son of James H. Mitchell and Lula Lenoir. He married Mattie Belle Tant on 13 August 1918. He died in Selma in 1972. (S358, S563)",
    "notes": null,
    "sources": [
-    "S358"
+    "S358",
+    "S562",
+    "S563"
    ]
   },
   {
@@ -7015,7 +7032,10 @@
     "date": "1906-06-13",
     "place": null
    },
-   "death": null,
+   "death": {
+    "place": "Birmingham, Alabama",
+    "date": "1969"
+   },
    "fatherId": "james-h-mitchell",
    "motherId": "lula-lenoir",
    "generation": 5,
@@ -7024,12 +7044,14 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "A child of James H. Mitchell and Lula Lenoir, born in 1906. (S358)",
-   "notes": null,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A child of James H. Mitchell and Lula Lenoir, born in 1906. (S358, S563)",
+   "notes": "The 1910 census, taken in the spring, already gives an age of 5, which points to 1904 or 1905 (S562).",
    "sources": [
-    "S358"
+    "S358",
+    "S562",
+    "S563"
    ]
   },
   {
@@ -7054,12 +7076,14 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
    "bio": "A son of James H. Mitchell and Lula Lenoir. He married Alive J. Turner (1902 to 1959). (S358)",
    "notes": "The book prints his wife's first name as \"Alive\" both times it appears; it may be a misprint for Alice. (S358)",
    "sources": [
-    "S358"
+    "S358",
+    "S562",
+    "S563"
    ]
   },
   {
@@ -7072,7 +7096,10 @@
     "date": "1912-09-21",
     "place": null
    },
-   "death": null,
+   "death": {
+    "place": null,
+    "date": "1995-01-10"
+   },
    "fatherId": "james-h-mitchell",
    "motherId": "lula-lenoir",
    "generation": 5,
@@ -7081,12 +7108,13 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
    "bio": "The youngest of the ten children of James H. Mitchell and Lula Lenoir, given her mother's maiden name as a middle name. (S358)",
    "notes": null,
    "sources": [
-    "S358"
+    "S358",
+    "S563"
    ]
   },
   {
@@ -7123,7 +7151,7 @@
     "S357",
     "S434"
    ],
-   "notes": "The family history lists his brothers and sisters: John Herman (1888 to 1932), Silas Andrew (1890 to 1974), William Alphus (1891 to 1985), Edna (1892 to 1918), Emma (1894 to 1982), Jessie Lee (1896 to 1981), Tera (1897 to 1990) and Paul Stephen (1899 to 1993). Its list gives his death as 28 February 1939; the Alabama death index and his Find a Grave memorial give 28 April 1939, the date shown here. (S357, S126, S88)",
+   "notes": "The family history's list gives his death as 28 February 1939; the Alabama death index and his Find a Grave memorial give 28 April 1939, the date shown here. (S357, S126, S88)",
    "photos": [
     {
      "id": "bauer-children-c1914",
@@ -7161,7 +7189,8 @@
     "x": 849,
     "y": 72,
     "size": 129
-   }
+   },
+   "siblingOrder": 1
   },
   {
    "id": "emma-boesswetter",
@@ -8255,15 +8284,19 @@
    "side": "patterson",
    "line": "patterson",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Married Lillie Alice Taylor on 5 August 1891 in Jefferson County, Alabama. Buried at Plantersville Christian Cemetery.",
+   "bio": "Nick Patterson's grandfather, who lived to 94. He married Lillie Alice Taylor on 5 August 1891 in Jefferson County, Alabama. (S134) They raised nine children, first in Jefferson County, then around Stanton in Chilton County, and by 1930 at Plantersville. (S559, S561) He is buried at Plantersville Christian Cemetery. (S84)",
    "sources": [
     "S84",
     "S124",
     "S128",
-    "S134"
-   ]
+    "S134",
+    "S559",
+    "S558",
+    "S560"
+   ],
+   "notes": "His grave memorial gives his birth as 22 April 1868 (S84). The 1900 census says April 1872, and his ages in 1910 and 1920 point to 1872 and 1870 (S559)."
   },
   {
    "id": "lillie-alice-taylor",
@@ -8288,14 +8321,17 @@
    "side": "patterson",
    "line": "patterson",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Daughter of a minister, Rev. W. M. Taylor.",
+   "bio": "Nick Patterson's grandmother, the daughter of a minister, Rev. W. M. Taylor. She and James had nine children, born from 1893 to 1916. (S559, S561)",
    "notes": "Records differ on her birth year: Find a Grave gives 27 July 1874 (S85), and the Alabama death index gives 1873 (S124).",
    "sources": [
     "S85",
     "S124",
-    "S134"
+    "S134",
+    "S559",
+    "S558",
+    "S560"
    ]
   },
   {
@@ -8320,14 +8356,16 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "probable",
    "bio": "A farmer at Stanton. Buried at Ebenezer Baptist Church Cemetery. The LeNoir family book gives his middle name as Hardy and says his first wife was named Mary. He married Lula Lenoir in Chilton County on 18 October 1885. (S358, S542)",
    "sources": [
     "S86",
     "S123",
     "S358",
-    "S542"
+    "S542",
+    "S562",
+    "S558"
    ],
    "marriage": {
     "spouseId": "lula-lenoir",
@@ -8381,7 +8419,7 @@
    "side": "patterson",
    "line": "mitchell",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "The daughter of Tom Lenoir and Rebecca Latham. She was about five when her father died, and in 1880 she was one of his children living with their mother in Chilton County. (S359) In October 1885 she married James H. Mitchell, ten years her senior, and they raised their family at Stanton: ten children born between about 1886 and 1912, Margaret among them. (S542) The LeNoir family book calls her Lula R. and Lou Rivers. (S358)",
    "notes": "Records differ on her birth year: Find a Grave gives 1865 (S87), and her age of 64 at her death in 1932 (S125) points to about 1867 or 1868. The LeNoir family book also gives 1865, with her age at death as 67 (S358). The family book dates the wedding 18 November 1882; the county index and the 1900 census point to 1885 (S358, S542).",
@@ -8390,7 +8428,9 @@
     "S125",
     "S359",
     "S358",
-    "S542"
+    "S542",
+    "S562",
+    "S558"
    ],
    "photos": [
     {
@@ -8854,18 +8894,22 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. A family history written by his grandson, Dee Verle Bauer, calls him Fredrick Aaron Bauer II and says his father was a wine maker, from whom he learned to graft and grow grapes.\n\nHe left Germany at 16, about 1864, the first of his family to go, and spent time in New York and about three years in Illinois before settling at Germantown, where he bought a 150-acre farm with a small house for $350 from a man named Gates. In December 1885 his father, his brother John and his sisters Karolinene and Louese joined him there, and his oldest sister, Rosine, followed with her children in 1887.\n\nHe married Elizabeth Gates, and they raised their nine children in the farm's log house. He died in 1903. (S357, S90)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. A family history written by his grandson, Dee Verle Bauer, calls him Fredrick Aaron Bauer II and says his father was a wine maker, from whom he learned to graft and grow grapes. The family's home was very likely Löwenstein, a wine town in Württemberg. (S573, S572)\n\nHe left Germany at 16, about 1864, the first of his family to go, and spent time in New York and about three years in Illinois before settling at Germantown, where he bought a 150-acre farm with a small house for $350 from a man named Gates. In December 1885 his father, his brother John and his sisters Karolinene and Louese joined him there, and his oldest sister, Rosine, followed with her children in 1887.\n\nHe married Elizabeth Gates, and they raised their nine children in the farm's log house. He died in 1903. (S357, S90)",
    "sources": [
     "S88",
     "S90",
     "S322",
     "S323",
     "S357",
-    "S434"
+    "S434",
+    "S573",
+    "S572",
+    "S574",
+    "S576"
    ],
-   "notes": "His German hometown is not settled. The 1930 census of his son's family says he was born in Heidelberg (S434), which is in the southwest, not far from Heilbronn. He had died 27 years before, so this is what the family remembered. The typed family tree and the family history say \"Whittenburg\", while one cousin, and the book itself in one place, say the family lived near Hamburg. The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
+   "notes": "The tie to Löwenstein rests on his sister Rosine, who married Jacob Rupp there in 1873 (S573, S574). His own baptism has not been found. His brother John told the 1930 census taker that the family came from Württemberg (S572), and the \"Whittenburg\" in the typed family tree and the family history is very likely the same word. (S323, S357) The 1930 census of his son's family says he was born in Heidelberg, in the same part of Germany (S434), while one cousin, and the book itself in one place, say the family lived near Hamburg (S322, S357). The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
    "photos": [
     {
      "id": "bauer-family-c1887",
@@ -8888,7 +8932,8 @@
     "x": 588,
     "y": 4,
     "size": 369
-   }
+   },
+   "siblingOrder": 2
   },
   {
    "id": "frederick-bauer-1817",
@@ -8901,8 +8946,8 @@
     "place": "Germany"
    },
    "death": {
-    "date": "1901-08-28",
-    "place": null
+    "date": "1901-08-23",
+    "place": "Limestone Co., Alabama"
    },
    "fatherId": null,
    "motherId": null,
@@ -8912,12 +8957,16 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Named as Frederick A. Bauer's father in a typed Bauer family tree kept by the family and in a family history written by his great-grandson, Dee Verle Bauer, which calls him Fredrick Aaron Bauer, the first of three men of that name. Both give his birth as 14 December 1817, though the book's text once says 1819. The book says he was a wine maker who kept and leased vineyards in Germany.\n\nAfter his wife Frederike died in 1882, he followed his son Frederick to America with three of his younger children, Karolinene, Louese and John, and they reached Athens, Alabama, in December 1885. The book's list gives his death as 28 August 1901. No record has been found yet. (S323, S357)",
+   "bio": "Frederick A. Bauer's father. A typed family tree and a family history by his great-grandson Dee Verle Bauer both give his birth as 14 December 1817. The book says he was a wine maker who kept and leased vineyards in Germany. (S323, S357) The family very likely came from Löwenstein, a wine town in Württemberg, where a church book of 1873 calls his daughter Rosina's father Johann Friedrich Bauer. (S573, S574)\n\nAfter his wife Frederike died in 1882, he followed his son Frederick to America with three of his younger children, Karolinene, Louese and John, and they reached Athens, Alabama, in December 1885. (S357) He is buried at Germantown Cemetery. (S575)",
    "sources": [
     "S323",
-    "S357"
+    "S357",
+    "S573",
+    "S574",
+    "S575",
+    "S572"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -8943,7 +8992,8 @@
     "x": 283,
     "y": 302,
     "size": 265
-   }
+   },
+   "notes": "His grave memorial says he died on 23 August 1901 (S575); the family history's list says 28 August 1901, and its text once gives 1819 for his birth (S357)."
   },
   {
    "id": "frederike-bauer",
@@ -8990,7 +9040,7 @@
    },
    "death": {
     "date": "1907-01-11",
-    "place": null
+    "place": "Limestone Co., Alabama"
    },
    "fatherId": "merrill-gates",
    "motherId": "rachel-hunt",
@@ -9000,18 +9050,22 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Born in Indiana. A family history by her grandson Dee Verle Bauer says she was living in Giles County, Tennessee, just over the state line from Ardmore, when she met and married Frederick Bauer. After Frederick died in 1903, she and her brother Ebenezer Gates, \"Uncle Eb\", with help from the older children, built a large two-story house on the Bauer farm. She died in 1907, at 49, and is buried at Germantown Cemetery. Frederick's brother John and his wife Terry then moved in and raised her younger children until all of them were grown. Uncle Eb was still living with her son Fredrick's family in 1930 (S434). (S91, S357)",
+   "bio": "Cora Patterson's grandmother. She was born in Indiana, and her mother, Rachel, died that same year. She was seven months old when her father married Polly Shut, who raised her. (S101, S567) By 1870 the family was in Limestone County, Alabama. (S569) Their story is told in [Polly Gates, who raised Elizabeth](#/stories/polly-gates).\n\nA family history by her grandson Dee Verle Bauer says she was living in Giles County, Tennessee, just over the state line from Ardmore, when she met and married Frederick Bauer. After Frederick died in 1903, she and her brother Ebenezer Gates, \"Uncle Eb\", with help from the older children, built a large two-story house on the Bauer farm. She died in 1907, at 49, and is buried at Germantown Cemetery. Frederick's brother John and his wife Terry then moved in and raised her younger children until all of them were grown. (S91, S357)",
    "sources": [
     "S91",
     "S101",
     "S126",
     "S323",
     "S357",
-    "S434"
+    "S434",
+    "S567",
+    "S568",
+    "S569",
+    "S576"
    ],
-   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. The records used here name her mother as Rachel (Hunt) Gates, who died in 1857, the year Elizabeth was born. The family history calls her mother Polly Gates, who lived with Elizabeth's brother Elijah, died about 1900 at Elizabeth's home, and was buried without a marker in Gatlin Cemetery near Ardmore. Polly may have been a stepmother who raised her; no record of a second marriage for Merrill Gates has been found yet. The 1930 census gives Uncle Eb's age as 66, so he was born about 1864, after Rachel died. He may have been Elizabeth's half brother (S434). (S91, S101, S126, S323, S357)",
+   "notes": "Records differ on the day she died: the records used here give 11 January 1907, a typed family tree kept by the family gives 14 January 1907, and the family history's list gives 30 April 1907. (S91, S323, S357) The family history calls her mother Polly Gates. The records show that Polly was her stepmother: Merrill Gates married Polly Shut on 20 December 1857, seven months after Elizabeth was born (S567). The 1860, 1870 and 1880 censuses list Elizabeth in their house (S568, S569), and her son John's death record names his mother as Sarah E. Gates, born in Indiana (S576).",
    "photos": [
     {
      "id": "bauer-family-c1887",
@@ -9034,7 +9088,7 @@
      "width": 1600,
      "height": 1151,
      "mime": "image/jpeg",
-     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, whom the family history calls Elizabeth Bauer's mother, and it says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, the stepmother who raised Elizabeth Bauer. The family history says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
      "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
      "source": "S357",
      "date": "1900",
@@ -9049,7 +9103,8 @@
     "x": 105,
     "y": 67,
     "size": 331
-   }
+   },
+   "siblingOrder": 5
   },
   {
    "id": "adolph-boesswetter",
@@ -10283,7 +10338,7 @@
    },
    "death": {
     "date": "1890-01-30",
-    "place": null
+    "place": "Limestone Co., Alabama"
    },
    "fatherId": "simon-gates-sr",
    "motherId": "catherine-moulton",
@@ -10293,13 +10348,28 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "Moved from Ohio to Indiana and later to Limestone County, Alabama. Buried at Ardmore.",
+   "bio": "Elizabeth Bauer's father, a farmer born in Ohio. He married Rachel Hunt in Kosciusko County, Indiana, on a license of 30 November 1843. (S567, S568) She died in 1857, and that December he married Polly Shut. (S101, S567) By July 1870 he had moved the family to Limestone County, Alabama, where he had land worth $400. (S569) He is buried at Gatlin Cemetery in Ardmore. (S570)",
    "sources": [
     "S101",
-    "S127"
-   ]
+    "S127",
+    "S567",
+    "S568",
+    "S569",
+    "S570"
+   ],
+   "notes": "The indexes spell his first name Mariel, Merrel and Merriel. In 1880 a girl named Quinteria, 6, born in Alabama, was also in his house; who her parents were is not clear (S568).",
+   "marriage": {
+    "spouseId": "rachel-hunt",
+    "spouse": "Rachel Hunt",
+    "date": "1843",
+    "place": "Kosciusko Co., Indiana",
+    "confidence": "confirmed",
+    "sources": [
+     "S567"
+    ]
+   }
   },
   {
    "id": "rachel-hunt",
@@ -10309,7 +10379,7 @@
    "living": false,
    "birth": {
     "date": "1829",
-    "place": null
+    "place": "Ohio"
    },
    "death": {
     "date": "1857",
@@ -10323,12 +10393,15 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Mother of Sarah Elizabeth Gates.",
+   "bio": "Elizabeth Bauer's mother. She was born in Ohio, and she married Merrill Gates in Indiana in the winter of 1843. (S567, S568) She died in 1857, the year Elizabeth was born. (S101) Merrill's second wife raised Elizabeth, as told in [Polly Gates, who raised Elizabeth](#/stories/polly-gates).",
    "sources": [
-    "S101"
-   ]
+    "S101",
+    "S567",
+    "S568"
+   ],
+   "notes": "The 1850 census gives her age as 21, which would make her about 14 when she married. The age may be a few years off (S568). Her death in 1857 is from a WikiTree family tree (S101); it fits Merrill's second marriage that December (S567)."
   },
   {
    "id": "karl-august-boeswetter",
@@ -11997,18 +12070,17 @@
     "date": "1990",
     "place": null
    },
-   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application) vs Garrette (1947 marriage index); middle initial C (1930 census) vs E (1940 census and Social Security). Rebecca's tree gives her birth year as 1890 (S334); the 1900 census gives February 1894 (S195), and her grave memorial and her 1943 marriage record agree with 1894 (S146, S352). Her 1943 marriage record names her parents as Wm. N. Garrett and Sara Jane Massengale (S352).",
+   "notes": "Conflicts: Garrett (grave) vs Garratt (Social Security application) vs Garrette (1947 marriage index); middle initial C (1930 census) vs E (1940 census and Social Security). Rebecca's tree gives her birth year as 1890 (S334); the 1900 census gives February 1894 (S195), and her grave memorial and her 1943 marriage record agree with 1894 (S146, S352). Her 1943 marriage record names her parents as Wm. N. Garrett and Sara Jane Massengale (S352). Her Social Security application gives the same parents, William N. Garrett and Sarah J. Massingale (S566).",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": "probable",
-   "bio": "Robert's mother. She was born in February 1894 in Mississippi and married William Thomas in 1909, when she was still a teenager. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E. After William died in 1933, she married William A. Langford in Marion County, Alabama, in 1943.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Robert's mother. She was born on 20 February 1894 at Smithville, Mississippi, (S566) and married William Thomas in 1909, when she was still a teenager. Records spell her last name Garrett or Garratt, and one census gives her middle initial as C instead of E. After William died in 1933, she married William A. Langford in Marion County, Alabama, in 1943.",
    "id": "martha-eliza-garrett",
    "name": "Martha Eliza (Garrett) Thomas",
    "sex": "F",
    "birth": {
-    "date": "1894-02",
-    "place": "Mississippi",
-    "note": "February 1894 from the 1900 census (index)."
+    "date": "1894-02-20",
+    "place": "Smithville, Mississippi"
    },
    "fatherId": "william-n-garrett",
    "motherId": "sarah-garrett",
@@ -12029,7 +12101,8 @@
     "S197",
     "S229",
     "S334",
-    "S352"
+    "S352",
+    "S566"
    ]
   },
   {
@@ -12063,7 +12136,8 @@
    "sources": [
     "S352",
     "S195",
-    "S334"
+    "S334",
+    "S566"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -12085,17 +12159,17 @@
     "date": "1982-04-11",
     "place": null
    },
-   "notes": "A FamilySearch tree gives the middle name Theodore and a 1907 birth year. Theodore is unproven. The year 1907 is wrong; records give 27 Oct 1901.",
+   "notes": "His middle name comes from his 1942 draft registration, which also gives his birth as 27 October 1901 (S565). A FamilySearch tree gives 1907, which does not fit the records.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "probable",
-   "bio": "Pauline's father. He lived in Vance, Alabama. In 1930 he was renting a home there and working odd jobs, next to his father's farm (S157). The 1950 census writes his middle initial as I, but other records say T.",
+   "bio": "Pauline's father. His full name was Earnest Theodore Reach. (S565) He was born in Bibb County and lived in Vance, Alabama. In 1930 he was renting a home there and working odd jobs, next to his father's farm (S157). The 1950 census writes his middle initial as I, but other records say T.",
    "id": "earnest-t-reach",
    "name": "Earnest T. Reach",
    "sex": "M",
    "birth": {
     "date": "1901-10-27",
-    "place": null
+    "place": "Bibb Co., Alabama"
    },
    "fatherId": "osco-reach",
    "motherId": "pearl-stewart",
@@ -12113,7 +12187,8 @@
     "S156",
     "S163",
     "S229",
-    "S543"
+    "S543",
+    "S565"
    ]
   },
   {
@@ -12125,14 +12200,14 @@
    },
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": "probable",
-   "bio": "Pauline's mother. She grew up in a LaGrone family in Bibb County, Alabama, and she and Earnest raised Pauline and her sister Cathleen in Vance. They also had a baby daughter who died in 1933. (S543)",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Pauline's mother. She grew up in Bibb County, Alabama, the oldest of the five children of Bruce and Marcella LaGrone, and she was 13 when her father died. (S198, S199, S335) She and Earnest raised Pauline and her sister Cathleen in Vance. They also had a baby daughter who died in 1933. (S543)",
    "id": "jessie-naomi-lagrone",
    "name": "Jessie Naomi (LaGrone) Reach",
    "sex": "F",
    "birth": {
     "date": "1906-12-27",
-    "place": "Alabama",
+    "place": "Bibb Co., Alabama",
     "note": "She was 3 in the 1910 census in Blocton, Bibb County."
    },
    "fatherId": "robert-bruce-lagrone",
@@ -12153,8 +12228,10 @@
     "S199",
     "S231",
     "S229",
-    "S543"
-   ]
+    "S543",
+    "S564"
+   ],
+   "siblingOrder": 1
   },
   {
    "id": "james-thomas",
@@ -12253,7 +12330,8 @@
     "S334",
     "S344",
     "S352",
-    "S435"
+    "S435",
+    "S566"
    ]
   },
   {
@@ -12460,10 +12538,10 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Jessie's father. He was born in April 1880 in Bibb County, Alabama, the son of Nicholas C. LaGrone and Elizabeth Frances Miller, and the 1880 census lists him there as a baby one month old. In January 1906 he married Marcella Hubbard in Centreville. The 1910 census calls him Robert B. Lagrone and the 1920 census calls him Bruce Legrone, almost certainly the same man. The family lived in Blocton and later Eoline, in Bibb County. He died in July 1920, at about 40, and is buried in an unmarked grave at Haysop Baptist Church Cemetery near Eoline, where his parents are buried too. (S345, S347, S335, S337)",
-   "notes": "No marriage or death record has yet named him as Jessie's father, so that link stays probable. His birth and death dates (27 April 1880 to 15 July 1920) are from Find a Grave, where the grave is unmarked and the source of the dates is not given (S335); Rebecca's tree agrees on 1880 to 1920 (S334). His parents are confirmed by the 1880 census, which lists him as Nicolas C. Lagrone's son (S345), and by his brothers' death records, which name their parents as Nicholas LaGrone and Fannie Miller (S346). The marriage index gives 28 January 1906, with one entry dated 26 January (S347).",
+   "bio": "Jessie's father. He was born in April 1880 in Bibb County, Alabama, the son of Nicholas C. LaGrone and Elizabeth Frances Miller, and the 1880 census lists him there as a baby one month old. In January 1906 he married Marcella Hubbard in Centreville. The 1910 census calls him Robert B. Lagrone and the 1920 census calls him Bruce Legrone, and his children's records show that they are the same man. (S564) The family lived in Blocton and later Eoline, in Bibb County. He died in July 1920, at about 40, and is buried in an unmarked grave at Haysop Baptist Church Cemetery near Eoline, where his parents are buried too. (S345, S347, S335, S337)",
+   "notes": "The 1910 and 1920 censuses list Jessie as his daughter (S198, S199). Records of two of her brothers and sisters name their parents as Bruce, or Robert Bruce, LaGrone and Marcella Hubbard (S564). His birth and death dates (27 April 1880 to 15 July 1920) are from Find a Grave, where the grave is unmarked and the source of the dates is not given (S335); Rebecca's tree agrees on 1880 to 1920 (S334). His parents are confirmed by the 1880 census, which lists him as Nicolas C. Lagrone's son (S345), and by his brothers' death records, which name their parents as Nicholas LaGrone and Fannie Miller (S346). The marriage index gives 28 January 1906, with one entry dated 26 January (S347).",
    "sources": [
     "S198",
     "S199",
@@ -12472,7 +12550,8 @@
     "S334",
     "S345",
     "S346",
-    "S347"
+    "S347",
+    "S564"
    ],
    "marriage": {
     "spouseId": "marcella-lagrone",
@@ -12509,10 +12588,10 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "Jessie's mother. She was born Marcella Hubbard in October 1879 in Bibb County, Alabama, the daughter of Simon Peter Hubbard and Sarah Caroline Stamps, and grew up on their farm near Scottsville. In January 1906 she married Robert Bruce LaGrone in Centreville. The 1910 census spells her name Marsefler, and the 1920 census spells it Marcella. Bruce died in 1920, and in 1923 she married Henry C. Horton. She died in 1966 and is buried at Haysop Baptist Church Cemetery near Eoline. (S348, S347, S198, S199, S336, S342)",
-   "notes": "Her dates (14 October 1879 to 7 October 1966) come from Find a Grave (S336) and agree with Rebecca's tree (S334). The 1880 census lists her as Marilla, 6 months old, in Simon Hubbard's household, and the 1900 census lists her as Marcellar, 21, his daughter (S348). Her sisters' death records name their parents as S. P. Hubbard and Sarah Stamps (S349). The link to Jessie is probable, from the 1910 and 1920 censuses (S198, S199).",
+   "notes": "Her dates (14 October 1879 to 7 October 1966) come from Find a Grave (S336) and agree with Rebecca's tree (S334). The 1880 census lists her as Marilla, 6 months old, in Simon Hubbard's household, and the 1900 census lists her as Marcellar, 21, his daughter (S348). Her sisters' death records name their parents as S. P. Hubbard and Sarah Stamps (S349). The 1910 and 1920 censuses list Jessie as her daughter (S198, S199), and records of two of Jessie's brothers and sisters give Marcella's maiden name as Hubbard (S564).",
    "sources": [
     "S198",
     "S199",
@@ -12522,7 +12601,8 @@
     "S342",
     "S348",
     "S347",
-    "S349"
+    "S349",
+    "S564"
    ]
   },
   {
@@ -16943,6 +17023,1383 @@
     "S66"
    ],
    "photos": null
+  },
+  {
+   "id": "thornie-tully-patterson",
+   "name": "Thornie Tully Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1893-02-23",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1948-09-08",
+    "place": "Selma, Alabama"
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Ernest's oldest brother. He married Willie Mae Minor in Autauga County in June 1913, and in 1930 they were raising six children at Plantersville. (S560)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S560",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "lillie-genilla-patterson",
+   "name": "Lillie Genilla Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1894",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1980",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Ernest's older sister, named for their mother. She was still at home in 1910, when she was 15. (S559, S561)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hobson-lee-patterson",
+   "name": "Hobson Lee Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1898-08-03",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1980-12-20",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Ernest's younger brother, born in the summer of the Spanish-American War. He stayed near Stanton and raised his family there with his wife, Birdie. (S559, S560)",
+   "notes": "His grave memorial gives 1893 for his birth. The censuses give 1898 or 1899 (S559, S560).",
+   "sources": [
+    "S559",
+    "S560",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hattie-mae-patterson",
+   "name": "Hattie Mae Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1903",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1978",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Ernest's younger sister. The 1920 census calls her Pattie. (S559, S561)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "paul-doughty-patterson",
+   "name": "Paul Doughty Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1905",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1997",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 6,
+   "spouseIds": null,
+   "bio": "Ernest's younger brother. He was 14 and at home in Stanton in 1920. (S559, S561)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "guy-stewart-patterson",
+   "name": "Guy Stewart Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1909-07-14",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1985-03-17",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 7,
+   "spouseIds": null,
+   "bio": "Ernest's younger brother. He is buried in Chilton County, in the same cemetery as his brother Hobson. (S559, S560)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S560",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "woodrow-wilson-patterson",
+   "name": "Woodrow Wilson Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1912",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1980",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 8,
+   "spouseIds": null,
+   "bio": "Ernest's youngest brother. He was born in 1912, the year Woodrow Wilson was elected president. (S559, S561)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "maudie-lucille-patterson",
+   "name": "Maudie Lucille Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1916",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "2005",
+    "place": null
+   },
+   "fatherId": "james-frank-patterson",
+   "motherId": "lillie-alice-taylor",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 9,
+   "spouseIds": null,
+   "bio": "The youngest of the nine. In 1930 she was at home with her parents in Plantersville. (S559, S561)",
+   "notes": null,
+   "sources": [
+    "S559",
+    "S561"
+   ],
+   "photos": null
+  },
+  {
+   "id": "r-c-lagrone",
+   "name": "R. C. LaGrone",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1908-12-28",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": null,
+   "fatherId": "robert-bruce-lagrone",
+   "motherId": "marcella-lagrone",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Jessie's younger brother. The censuses of 1910 and 1920 know him only by his initials. (S198, S199, S564)",
+   "notes": null,
+   "sources": [
+    "S198",
+    "S199",
+    "S564"
+   ],
+   "photos": null
+  },
+  {
+   "id": "bartie-lagrone",
+   "name": "Bartie LaGrone",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1911",
+    "place": "Alabama"
+   },
+   "death": null,
+   "fatherId": "robert-bruce-lagrone",
+   "motherId": "marcella-lagrone",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Jessie's younger brother. In 1930 he was 18 and living in Tuscaloosa County with his mother and stepfather, Henry Horton. (S199, S564)",
+   "notes": null,
+   "sources": [
+    "S199",
+    "S564"
+   ],
+   "photos": null
+  },
+  {
+   "id": "nellie-lagrone",
+   "name": "Nellie LaGrone",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1912",
+    "place": "Alabama"
+   },
+   "death": null,
+   "fatherId": "robert-bruce-lagrone",
+   "motherId": "marcella-lagrone",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Jessie's younger sister. In 1930 she was 17, at home with her mother and stepfather. (S199, S564)",
+   "notes": null,
+   "sources": [
+    "S199",
+    "S564"
+   ],
+   "photos": null
+  },
+  {
+   "id": "effie-sarah-lagrone",
+   "name": "Effie Sarah LaGrone",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1918-12-13",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": {
+    "date": "1989-06-08",
+    "place": null
+   },
+   "fatherId": "robert-bruce-lagrone",
+   "motherId": "marcella-lagrone",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Jessie's youngest sister. She was a baby of one month when the 1920 census was taken, and not two when her father died. (S199, S335, S564)",
+   "notes": "The 1920 census gives her age as one month, which would mean a birth in December 1919. The Social Security files index says December 1918 (S564).",
+   "sources": [
+    "S199",
+    "S564",
+    "S335"
+   ],
+   "photos": null
+  },
+  {
+   "id": "polly-gates",
+   "name": "Polly (Shut) Gates",
+   "knownAs": "Mary",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1831-10",
+    "place": "Pennsylvania"
+   },
+   "death": {
+    "date": "about 1900",
+    "place": "Limestone Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Elizabeth Bauer's stepmother. She married Merrill Gates in Kosciusko County, Indiana, on 20 December 1857 and took on his five children, the youngest a baby. (S567, S568) The family moved to Limestone County, Alabama, by 1870. (S569) Dee Verle Bauer's family history says she died about 1900 at Elizabeth's home and was buried without a marker in Gatlin Cemetery near Ardmore. (S357) Her story is told in [Polly Gates, who raised Elizabeth](#/stories/polly-gates).",
+   "notes": "The censuses of 1860 and 1880 call her Mary, and those of 1870 and 1900 call her Polly, a common nickname for Mary (S568, S569). The 1900 census says she had had one child, but Elijah and Stephen were both born after her marriage (S568).",
+   "sources": [
+    "S567",
+    "S568",
+    "S569",
+    "S357"
+   ],
+   "photos": [
+    {
+     "id": "gates-family-c1900",
+     "src": "media/people/gates-family-c1900-1600.jpg",
+     "width": 1600,
+     "height": 1151,
+     "mime": "image/jpeg",
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, the stepmother who raised Elizabeth Bauer. The family history says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1900",
+     "dateConfidence": "inference",
+     "dateNote": "Dated about 1900 by the family history.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "harriet-gates",
+   "name": "Harriet Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1844",
+    "place": "Indiana"
+   },
+   "death": null,
+   "fatherId": "merrill-gates",
+   "motherId": "rachel-hunt",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Elizabeth's oldest sister. She was 16 and at home in 1860. (S568)",
+   "notes": null,
+   "sources": [
+    "S568"
+   ],
+   "photos": null
+  },
+  {
+   "id": "miranda-gates",
+   "name": "Miranda Gates",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1846",
+    "place": "Indiana"
+   },
+   "death": null,
+   "fatherId": "merrill-gates",
+   "motherId": "rachel-hunt",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Elizabeth's older sister. She was 14 in 1860. (S568)",
+   "notes": null,
+   "sources": [
+    "S568"
+   ],
+   "photos": null
+  },
+  {
+   "id": "merrill-gates-jr",
+   "name": "Merrill Gates Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1849",
+    "place": "Indiana"
+   },
+   "death": null,
+   "fatherId": "merrill-gates",
+   "motherId": "rachel-hunt",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Elizabeth's oldest brother, named for their father. He was 12 in 1860. (S568)",
+   "notes": "He is probably the Merrill Gates who married Eve Ann Cress in Kosciusko County on 30 October 1869, which would explain why he is not with the family in Alabama in 1870. ([marriage index](https://www.familysearch.org/ark:/61903/1:1:VRQ7-MNG))",
+   "sources": [
+    "S568"
+   ],
+   "photos": null
+  },
+  {
+   "id": "horace-gates",
+   "name": "Horace Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1853",
+    "place": "Indiana"
+   },
+   "death": null,
+   "fatherId": "merrill-gates",
+   "motherId": "rachel-hunt",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Elizabeth's brother. He came south with the family and was working on the farm in Limestone County, Alabama, in 1870, at 17. (S568, S569)",
+   "notes": null,
+   "sources": [
+    "S568",
+    "S569"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elijah-gates",
+   "name": "Elijah J. Gates",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1860-11-03",
+    "place": "Indiana"
+   },
+   "death": {
+    "date": "1942-07-26",
+    "place": "Ardmore, Giles Co., Tennessee"
+   },
+   "fatherId": "merrill-gates",
+   "motherId": "polly-gates",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 6,
+   "spouseIds": null,
+   "bio": "Elizabeth's half brother, a farmer at Ardmore. He and his wife, Virginia Arthusila Tranquilla Hodges, are both in the Gates family photo of about 1900. The family history says Polly lived with him. (S570, S357)",
+   "notes": "His grave memorial gives 3 November 1860 to 26 July 1942; his death record gives 1861 for his birth and 27 July for his death (S570). The 1870 census makes him 12, which is about two years too old (S569). The family history spells his wife's name Tansquilla (S357).",
+   "sources": [
+    "S569",
+    "S568",
+    "S570",
+    "S357"
+   ],
+   "photos": [
+    {
+     "id": "gates-family-c1900",
+     "src": "media/people/gates-family-c1900-1600.jpg",
+     "width": 1600,
+     "height": 1151,
+     "mime": "image/jpeg",
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, the stepmother who raised Elizabeth Bauer. The family history says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1900",
+     "dateConfidence": "inference",
+     "dateNote": "Dated about 1900 by the family history.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "stephen-ebenezer-gates",
+   "name": "Stephen Ebenezer \"Eb\" Gates",
+   "knownAs": "Uncle Eb",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1864",
+    "place": "Indiana"
+   },
+   "death": null,
+   "fatherId": "merrill-gates",
+   "motherId": "polly-gates",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 7,
+   "spouseIds": null,
+   "bio": "Known in the Bauer family as Uncle Eb. He was Elizabeth's half brother. After Frederick Bauer died in 1903, he and Elizabeth, with help from the older children, built a large two-story house on the Bauer farm. In 1930, at 66, he was still living with her son Fredrick's family, and they are together on [the 1930 census page](#/records/census-1930-bauer). (S357, S434)",
+   "notes": "The family history calls him Ebenezer (S357). The censuses call him Stephen in 1870, Steven E. in 1880, Eb S. in 1930 and S. E. in 1920 and 1940, always born in Indiana (S569, S568, S571).",
+   "sources": [
+    "S569",
+    "S568",
+    "S571",
+    "S434",
+    "S357"
+   ],
+   "photos": [
+    {
+     "id": "gates-family-c1900",
+     "src": "media/people/gates-family-c1900-1600.jpg",
+     "width": 1600,
+     "height": 1151,
+     "mime": "image/jpeg",
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, the stepmother who raised Elizabeth Bauer. The family history says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1900",
+     "dateConfidence": "inference",
+     "dateNote": "Dated about 1900 by the family history.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "rosine-bauer-rupp",
+   "name": "Rosine Elisabeth (Bauer) Rupp",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1850-02-04",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1921-08-18",
+    "place": "Athens, Alabama"
+   },
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Frederick's sister, the oldest of the girls. In 1873 she married Jacob Friedrich Rupp in the church at Löwenstein, in Württemberg, and that record is how the family's home town was found. (S573) Dee Verle Bauer's family history says she was the last of the family to come, in 1887, with her children. (S357) She is buried at Germantown Cemetery. (S574)",
+   "notes": "The family history says Jacob died in Germany in 1875 (S357). Two of her sons were born in 1876 and 1877 by their death records, so he must have died later (S574).",
+   "sources": [
+    "S573",
+    "S574",
+    "S357"
+   ],
+   "photos": null
+  },
+  {
+   "id": "karolinene-bauer-sammet",
+   "name": "Karolinene (Bauer) Sammet",
+   "knownAs": "Caroline",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1857-10-25",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1911-03-09",
+    "place": null
+   },
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Frederick's sister. She came with her father in December 1885. She married Karl Sammet, and their farm was next to Frederick's. (S357, S575)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S575"
+   ],
+   "photos": null
+  },
+  {
+   "id": "louese-bauer-eckstein",
+   "name": "Louese (Bauer) Eckstein",
+   "knownAs": "Louise",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1858-12",
+    "place": "Germany"
+   },
+   "death": {
+    "date": "1911-12-28",
+    "place": null
+   },
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Frederick's sister. She came with her father in December 1885. She married Gottlieb Fredrick Eckstein, and they lived just south of Ardmore. She is buried at Germantown Cemetery. (S357, S575)",
+   "notes": "The family history gives her birth as 11 December 1858 (S357), and her grave memorial gives 31 December 1858 (S575).",
+   "sources": [
+    "S357",
+    "S575"
+   ],
+   "photos": null
+  },
+  {
+   "id": "wilhelm-bauer",
+   "name": "Wilhelm Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1862-10-08",
+    "place": "Germany"
+   },
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Frederick's brother, who trained as a locksmith. He died in Germany before any of the family left. (S357)",
+   "notes": "The family history calls him the oldest of the children, but it also calls Frederick the eldest son. (S357)",
+   "sources": [
+    "S357"
+   ],
+   "photos": null
+  },
+  {
+   "id": "pauline-bauer",
+   "name": "Pauline Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1871-08",
+    "place": "Germany"
+   },
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "siblingOrder": 6,
+   "spouseIds": null,
+   "bio": "Frederick's sister. She died in Germany in August 1871. (S357)",
+   "notes": null,
+   "sources": [
+    "S357"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-carl-bauer",
+   "name": "John Carl Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1870-08-26",
+    "place": "Württemberg, Germany"
+   },
+   "death": {
+    "date": "1954-08-02",
+    "place": "Limestone Co., Alabama"
+   },
+   "fatherId": "frederick-bauer-1817",
+   "motherId": "frederike-bauer",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 7,
+   "spouseIds": [
+    "terry-sexton-bauer"
+   ],
+   "bio": "Frederick's youngest brother. He was 15 when he stepped off the train in Athens with his father and sisters. He farmed, then ran a grist mill and a broom factory. (S357) After Frederick and Elizabeth died, he and his wife, Terry, moved in and raised the younger children, and the 1910 census lists seven of them in the house. (S575)\n\nIn 1930 he told the census taker that he and both his parents were born in Württemberg, which helped to show where in Germany the Bauers came from. (S572)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S575",
+    "S572"
+   ],
+   "photos": [
+    {
+     "id": "frederick-bauer-and-john-c1886",
+     "src": "media/people/frederick-bauer-and-john-c1886-1600.jpg",
+     "width": 1218,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "caption": "The elder Frederick Bauer, seated, with his son John standing beside him at about 16. The family history calls it the only known picture of Frederick, the father of Frederick A. Bauer.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1886",
+     "dateConfidence": "inference",
+     "dateNote": "The family history says John is about 16 here; he was born in August 1870.",
+     "role": "family",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "terry-sexton-bauer",
+   "name": "Terry (Sexton) Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1872-02-24",
+    "place": null
+   },
+   "death": {
+    "date": "1938-10-21",
+    "place": "Limestone Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": null,
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-carl-bauer"
+   ],
+   "bio": "John Bauer's wife. They had no children of their own. After Frederick and Elizabeth Bauer died, she and John moved into their house and raised the younger children until all of them were grown. (S357, S575) She is in the Gates family photo of about 1900, standing in the back row. (S357)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S575",
+    "S572"
+   ],
+   "photos": [
+    {
+     "id": "gates-family-c1900",
+     "src": "media/people/gates-family-c1900-1600.jpg",
+     "width": 1600,
+     "height": 1151,
+     "mime": "image/jpeg",
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, the stepmother who raised Elizabeth Bauer. The family history says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1900",
+     "dateConfidence": "inference",
+     "dateNote": "Dated about 1900 by the family history.",
+     "role": "family",
+     "added": "2026-12-12"
+    },
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "john-herman-bauer",
+   "name": "John Herman Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1888-09-12",
+    "place": "Limestone Co., Alabama"
+   },
+   "death": {
+    "date": "1932-11-14",
+    "place": "Athens, Alabama"
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Fredrick's brother. He married Lucy Motes on 12 December 1916. (S357, S576)",
+   "notes": "The family history gives his death as 15 November 1932 (S357).",
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "silas-andrew-bauer",
+   "name": "Silas Andrew Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1890-02-24",
+    "place": null
+   },
+   "death": {
+    "date": "1974-11-24",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Fredrick's brother. He married Lena Rentfrow on New Year's Day 1913. (S357)",
+   "notes": null,
+   "sources": [
+    "S357"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "william-alphus-bauer",
+   "name": "William Alphus Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1891-06-30",
+    "place": null
+   },
+   "death": {
+    "date": "1985-04-10",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Fredrick's brother. He married Rose Kerlin at Oglesby, Illinois, on 14 June 1917. (S357, S576)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "edna-bauer-bumpus",
+   "name": "Edna (Bauer) Bumpus",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1892-07-20",
+    "place": null
+   },
+   "death": {
+    "date": "1918-10-22",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Fredrick's sister. She married Artie Noble Bumpus on Christmas Day 1912, and their baby, Freddy, was the first grandchild in the family. She died at 26. (S357, S576)",
+   "notes": "The family history gives her birth as 20 June 1892. Her grave memorial gives 20 July (S576).",
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "emma-bauer-schaub",
+   "name": "Emma (Bauer) Schaub",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1894-10-04",
+    "place": null
+   },
+   "death": {
+    "date": "1982-04-16",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 6,
+   "spouseIds": null,
+   "bio": "Fredrick's sister. She married Henry Schaub on 29 December 1915. (S357, S576)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "jessie-lee-bauer",
+   "name": "Jessie Lee Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1896-01-30",
+    "place": null
+   },
+   "death": {
+    "date": "1981-02-04",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 7,
+   "spouseIds": null,
+   "bio": "Fredrick's brother. After his Aunt Terry died in 1938, he went to live with his Uncle John. (S357, S576)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "tera-bauer-bumpus",
+   "name": "Tera (Bauer) Bumpus",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1897-10",
+    "place": null
+   },
+   "death": {
+    "date": "1990-08-19",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 8,
+   "spouseIds": null,
+   "bio": "Fredrick's youngest sister. In 1923 she married Artie Noble Bumpus, the widower of her sister Edna. (S357, S576)",
+   "notes": "The family history gives her birth as 18 October 1897, and her grave memorial gives 8 October (S576).",
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "paul-stephen-bauer",
+   "name": "Paul Stephen Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1899-02-08",
+    "place": null
+   },
+   "death": {
+    "date": "1993-11-24",
+    "place": null
+   },
+   "fatherId": "frederick-a-bauer",
+   "motherId": "sarah-elizabeth-gates",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 9,
+   "spouseIds": null,
+   "bio": "The youngest of the nine. He was four when his father died and seven when his mother died, and his Uncle John and Aunt Terry raised him. In 1941 he bought his uncle's farm. His son Dee Verle wrote the family history that many of these pages rest on. (S357, S576)",
+   "notes": null,
+   "sources": [
+    "S357",
+    "S576"
+   ],
+   "photos": [
+    {
+     "id": "bauer-children-c1914",
+     "src": "media/people/bauer-children-c1914-1600.jpg",
+     "width": 1600,
+     "height": 954,
+     "mime": "image/jpeg",
+     "caption": "All nine children of Frederick and Elizabeth Bauer, with some of their husbands and wives and the first grandchild. Cora's father, Fredrick Aaron Bauer, is fifth from the left in the back row. Back row, left to right: Paul Stephen, Silas Andrew and John Herman Bauer, their uncle John Carl Bauer, Fredrick Aaron, Artie Noble Bumpus (Edna's husband), Jessie Lee and William Alphus Bauer. Front row: Emma Bauer Schaub, Lena Rentfrow Bauer (Silas's wife), Terry Sexton Bauer (Uncle John's wife), Edna Bauer Bumpus holding baby Freddy Bumpus, and Tera Bauer Bumpus. Names are from the family history.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": "S357",
+     "date": "1914",
+     "dateConfidence": "probable",
+     "dateNote": "The family history dates it to 1914; baby Freddy Bumpus, born in November 1913, looks under a year old.",
+     "role": "family",
+     "added": "2026-12-12"
+    }
+   ]
   }
  ]
 }

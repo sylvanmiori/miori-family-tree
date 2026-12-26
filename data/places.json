@@ -599,6 +599,15 @@
    "group": "miori",
    "coordSource": "https://en.wikipedia.org/wiki/Magenta%2C_Lombardy",
    "note": "Pauline (Chiodini) Magnia and her oldest daughter, Theresa, were born here (S504, S503)."
+  },
+  {
+   "id": "loewenstein",
+   "name": "Löwenstein, Württemberg, Germany",
+   "lat": 49.095,
+   "lon": 9.3801,
+   "group": "patterson",
+   "coordSource": "https://de.wikipedia.org/wiki/L%C3%B6wenstein",
+   "note": "Very likely the Bauer family's home town. Rosine Bauer married Jacob Rupp here in 1873 (S573)."
   }
  ]
 }

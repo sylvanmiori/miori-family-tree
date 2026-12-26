@@ -286,6 +286,22 @@
    ]
   },
   {
+   "date": "1857-12-20",
+   "year": 1857,
+   "title": "Merrill Gates marries Polly Shut",
+   "detail": "In Kosciusko County, Indiana. His daughter Elizabeth, whose mother had died that year, was seven months old.",
+   "side": "patterson",
+   "people": [
+    "merrill-gates",
+    "polly-gates",
+    "sarah-elizabeth-gates"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S567"
+   ]
+  },
+  {
    "date": "1858-07-09",
    "year": 1858,
    "title": "Theo Harral marries Milly Littlefield",
@@ -438,6 +454,25 @@
    ]
   },
   {
+   "date": "1870-07-27",
+   "year": 1870,
+   "title": "The Gates family is farming in Alabama",
+   "detail": "The census finds Merrill and Polly Gates and five children in the north of Limestone County. They had come from Indiana.",
+   "side": "patterson",
+   "people": [
+    "merrill-gates",
+    "polly-gates",
+    "sarah-elizabeth-gates",
+    "horace-gates",
+    "elijah-gates",
+    "stephen-ebenezer-gates"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S569"
+   ]
+  },
+  {
    "date": "1871",
    "year": 1871,
    "title": "Jerry Reach marries Fereba Hubbard",
@@ -465,6 +500,22 @@
    "confidence": "confirmed",
    "sources": [
     "S534"
+   ]
+  },
+  {
+   "date": "1873",
+   "year": 1873,
+   "title": "Rosine Bauer marries Jacob Rupp at Löwenstein",
+   "detail": "In the church of a wine town in Württemberg, Germany. The record gives the Bauer family a home town.",
+   "side": "patterson",
+   "people": [
+    "rosine-bauer-rupp",
+    "frederick-bauer-1817"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S573",
+    "S574"
    ]
   },
   {

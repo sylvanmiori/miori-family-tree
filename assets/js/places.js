@@ -6,6 +6,7 @@ window.GAZETTEER = [
   ["Trento", 46.0679, 11.1211, ["trento"]],
   ["Trentino", 46.05, 11.12, ["trentino","tyrol","tirol"]],
   ["Magenta, Italy", 45.4667, 8.8833, ["magenta"]],
+  ["Löwenstein, Germany", 49.0950, 9.3801, ["löwenstein","loewenstein"]],
   ["Le Havre, France", 49.4944, 0.1079, ["le havre","havre"]],
   ["Ellis Island, New York", 40.6995, -74.0396, ["ellis island"]],
   ["New York City", 40.7128, -74.0060, ["new york city","new york, ny","manhattan","brooklyn","new york, new york"]],

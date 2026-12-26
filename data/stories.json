@@ -913,17 +913,19 @@
     "ida-john",
     "cora-bauer",
     "emma-boesswetter",
-    "fredrick-aron-bauer"
+    "fredrick-aron-bauer",
+    "rosine-bauer-rupp",
+    "john-carl-bauer"
    ],
    "confidence": "probable",
    "paragraphs": [
     "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)",
-    "A family history written by Frederick's grandson, Dee Verle Bauer, tells how the Bauers came. Frederick's father was a wine maker who grew and leased vineyards in Germany. Frederick left home at 16, about 1864, spent time in New York and about three years in Illinois, and was farming at Germantown before 1885. (S357)",
+    "For a long time the family could not say just where in Germany the Bauers came from. The typed family tree and a family history by Frederick's grandson, Dee Verle Bauer, both say \"Whittenburg\". In 1930 Frederick's brother John told the census taker that he and both his parents were born in \"Wurttemburg\". That is Württemberg, the old kingdom in Germany's southwestern wine country. (S323, S357, S572)",
+    "A church book there names a town. In 1873 Rosina Elisabeth Bauer, the daughter of Johann Friedrich Bauer, married Jacob Friedrich Rupp at Löwenstein, a small wine town about 12 miles from Heilbronn. Frederick's sister was Rosine Elisabeth, her husband was Jacob Rupp, and her Alabama death record names her father as Fredrick. It is very likely the same couple. A baptism at Löwenstein for Frederick, or for one of the others, would settle it. (S573, S574, S577)",
+    "Dee Verle Bauer's book tells how the Bauers came. Frederick's father was a wine maker who grew and leased vineyards in Germany. Frederick left home at 16, about 1864, spent time in New York and about three years in Illinois, and was farming at Germantown before 1885. (S357)",
     "On a cold, rainy afternoon in December 1885, his father and three of his brothers and sisters, John, Karolinene and Louese, stepped off the train in Athens. None of them spoke enough English to explain where they were going. Someone fetched a German immigrant who ran a small restaurant a couple of blocks away. He translated, took them home for the night, and the next day found a wagon to carry them the 12 miles to Frederick's farm. One of the two animals pulling it was a mule, the first they had ever seen, and the book says they had a lot to say about its long ears. (S357)",
     "Frederick married Elizabeth Gates, and their first child, Fredrick Aron, Cora's father, was born in 1886. They had nine children in all and lived in a log house on the farm until Frederick died in 1903. After Elizabeth died in 1907, Frederick's brother John and his wife Terry moved in and raised the younger children until all of them were grown. (S357, S90, S91)",
-    "Emma Boesswetter, Cora's mother, was born in 1895. A year later the whole Boesswetter family sat for a portrait in Athens: Adolph and Ida with baby Emma, and her older sisters and brother, Annie, Dora, Mary, Hattie and Otto. (S322)",
-    "Emma married Fredrick Bauer in 1916, and they raised eight children: Nora, Artie, Annie Lee, Paul, Carl, Cora, Alma and Jeanette. The family still gathers every July for the Bauer Family Reunion, which began in the 1950s, and every December for the Emma Bauer Family Christmas, a supper once held at Emma's own house. (S322, S357)",
-    "Where in Germany the Bauers came from is still an open question. The typed family tree and Dee Verle Bauer's book both name \"Whittenburg\", where the book says the tickets to America were bought. That may be the town of Wittenberg, or a spelling of Württemberg, the old kingdom in Germany's southwestern wine country. The book points both ways: it says the family lived in the north near Hamburg, but also that they came from the heart of the wine country, and it mentions a letter written in 1877 while they were at Heilbronn, a wine town in Württemberg. The 1930 census adds a clue on the side of the wine country: it says Frederick was born in Heidelberg, which is not far from Heilbronn. He had died 27 years before, so that is what his family remembered. A German church or emigration record is still needed to settle it. (S323, S357, S322, S434)"
+    "Emma Boesswetter, Cora's mother, was born in 1895. A year later the whole Boesswetter family sat for a portrait in Athens: Adolph and Ida with baby Emma, and her older sisters and brother, Annie, Dora, Mary, Hattie and Otto. (S322) Emma married Fredrick Bauer in 1916, and they raised eight children: Nora, Artie, Annie Lee, Paul, Carl, Cora, Alma and Jeanette. The family still gathers every July for the Bauer Family Reunion, which began in the 1950s, and every December for the Emma Bauer Family Christmas, a supper once held at Emma's own house. (S322, S357)"
    ],
    "sources": [
     "S90",
@@ -937,7 +939,11 @@
     "S325",
     "S357",
     "S91",
-    "S434"
+    "S434",
+    "S572",
+    "S573",
+    "S574",
+    "S577"
    ],
    "images": [
     {
@@ -953,6 +959,32 @@
      "date": "about 1886"
     },
     {
+     "id": "loewenstein-1820",
+     "src": "media/history/loewenstein-1820-1600.jpg",
+     "width": 1600,
+     "height": 887,
+     "caption": "Löwenstein from the north, about 1820, when Frederick's father was a small boy. The town sits on its hill below the ruined castle, with the church tower in the middle and rows of vines on the slopes.",
+     "credit": "Hand-colored etching published by G. Ebner, about 1820, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Loewenstein-beiEbner-1820B.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "about 1820",
+     "after": 3
+    },
+    {
+     "id": "loewenstein-street-1930s",
+     "src": "media/history/loewenstein-street-1930s.jpg",
+     "width": 1200,
+     "height": 1288,
+     "caption": "A lane in Löwenstein leading up to the church, photographed between 1933 and 1944, about 50 years after the Bauers left.",
+     "credit": "Edmund Müller; Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart J 319 Nr. 111, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:L%C3%B6wenstein_-_LABW_-_Hauptstaatsarchiv_Stuttgart_J_319_Nr._111_-1.jpeg",
+     "license": "CC BY 4.0",
+     "scope": "actual-place",
+     "date": "1933 to 1944",
+     "after": 4
+    },
+    {
      "id": "bauer-family-c1887",
      "src": "media/people/bauer-family-c1887-1600.jpg",
      "width": 1201,
@@ -962,7 +994,8 @@
      "source": null,
      "license": "Family photo",
      "scope": "family",
-     "date": "probably 1887"
+     "date": "probably 1887",
+     "after": 6
     },
     {
      "id": "boesswetter-family-1896",
@@ -974,7 +1007,8 @@
      "source": null,
      "license": "Family photo",
      "scope": "family",
-     "date": "1896"
+     "date": "1896",
+     "after": 7
     },
     {
      "id": "bauer-children-c1914",
@@ -986,7 +1020,8 @@
      "source": null,
      "license": "Family photo",
      "scope": "family",
-     "date": "probably 1914"
+     "date": "probably 1914",
+     "after": 6
     },
     {
      "id": "bauer-family-c1951",
@@ -1023,6 +1058,67 @@
      "license": "Family photo",
      "scope": "family",
      "date": "about 2004 to 2006"
+    }
+   ]
+  },
+  {
+   "id": "polly-gates",
+   "title": "Polly Gates, who raised Elizabeth",
+   "side": "patterson",
+   "people": [
+    "polly-gates",
+    "sarah-elizabeth-gates",
+    "merrill-gates",
+    "rachel-hunt",
+    "elijah-gates",
+    "stephen-ebenezer-gates"
+   ],
+   "confidence": "probable",
+   "summary": "The Bauer family remembered her as Elizabeth's mother. The records tell a little more.",
+   "paragraphs": [
+    "Elizabeth Gates Bauer, Cora Patterson's grandmother, was born in Kosciusko County, Indiana, in May 1857. Her mother, Rachel Hunt Gates, died that same year. Rachel and Merrill Gates had been married about 14 years, and Elizabeth was the youngest of their children. (S91, S101, S567, S568)",
+    "On 20 December 1857 Merrill married again. The county marriage book gives the bride's name as Polly Shut. She was 26, she was born in Pennsylvania, and she was taking on a house full of children, from Harriet, about 13, down to a baby of seven months. (S567, S568)",
+    "Two boys followed, Elijah and Stephen. By the summer of 1870 the family had moved south to Limestone County, Alabama, where the census taker found them on 27 July. Merrill was farming land worth $400. Elizabeth was 13. (S568, S569)",
+    "Merrill died in 1890, and he is buried at Gatlin Cemetery in Ardmore. (S570) In 1900 Polly was living just over the state line in Giles County, Tennessee, with her son Steve. (S568) Dee Verle Bauer's family history says she died about that time at the home of Elizabeth and Frederick Bauer, and that she lies in Gatlin Cemetery without a marker. (S357)",
+    "The same book calls her Elizabeth's mother. By birth she was her stepmother, but she was the only mother Elizabeth could have remembered. (S357, S567)",
+    "The records also explain Uncle Eb. The family knew Ebenezer Gates as Elizabeth's brother, the one who helped her build a big new house on the Bauer farm after Frederick died in 1903. He was almost certainly Polly's son Stephen E. Gates, Elizabeth's half brother. In 1930, at 66, he was still living with her son's family. (S357, S434, S571)"
+   ],
+   "sources": [
+    "S91",
+    "S101",
+    "S357",
+    "S434",
+    "S567",
+    "S568",
+    "S569",
+    "S570",
+    "S571"
+   ],
+   "images": [
+    {
+     "id": "gates-family-c1900",
+     "src": "media/people/gates-family-c1900-1600.jpg",
+     "width": 1600,
+     "height": 1151,
+     "caption": "The Gates family, about 1900. The older woman seated at the front right is Polly Gates, the stepmother who raised Elizabeth Bauer. The family history says this is the only known photo of her. The others it names are, in the front row from the left, Beathy Gates Wales, Joe Gates, Elijah Gates, his wife Tansquilla and Bethy Gates Bowers, and in the back row Newt Gates, Charlie Gates, Terry Sexton Bauer (John Bauer's wife), Ebenezer Gates, Bethie Gates Miller and Evie Gates Scoggins. Elizabeth herself is not named in it.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1900"
+    },
+    {
+     "id": "gates-census-1870",
+     "src": "media/history/gates-census-1870.jpg",
+     "width": 1600,
+     "height": 369,
+     "caption": "The Gates family in the 1870 census: Merrel, Polly, Horace, Jane and Elizabeth, 13. Elijah's line below hers, and Stephen's under that, are lost in a dark patch on the film. This is one part of page 5.",
+     "credit": "Ninth Census of the United States, 1870, Limestone County, Alabama, Township 1, Range 3, page 5; Allen County Public Library, via the Internet Archive",
+     "source": "https://archive.org/details/populationschedu0024unit/page/n4/mode/1up",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1870-07-27",
+     "after": 3
     }
    ]
   },
