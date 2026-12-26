@@ -17,7 +17,7 @@ V.records=id=>{
   const year=r=>+(/\d{4}/.exec(r.date||"")||[0])[0], maps=D.records.filter(r=>r.kind==="map").sort((a,b)=>year(a)-year(b)), papers=D.records.filter(r=>r.kind!=="map");
   return `<header class="page-header"><h1>Records</h1><p class="lede">Ship lists, census pages and other papers with our family's names on them, and old maps of the places they lived. Open one, then tap a line to find it on the page.</p></header>
   ${papers.length?wall(papers):emptyState()}
-  ${maps.length?`<section class="section"><h2>Old maps</h2><p class="muted">Towns and counties where our families lived, on maps made before 1920.</p>${wall(maps)}</section>`:""}
+  ${maps.length?`<section class="section"><h2>Old maps</h2><p class="muted">Towns and counties where our families lived. The oldest map is from 1575 and the newest is from 1938.</p>${wall(maps)}</section>`:""}
   <section class="section"><h2>Places and history</h2><p class="muted">The towns, buildings, ships and events around our stories. Each caption says whether it shows the real place or is only background.</p>
   <div class="wall wall-small" id="hist">${h.map((x,i)=>{ const r=(x.width||4)/(x.height||3); return `<button type="button" class="photo-open wall-ph" data-photo-index="${i}" style="flex:${r.toFixed(3)} 1 ${(r*150).toFixed(0)}px;max-width:${(r*240).toFixed(0)}px" aria-label="Open picture: ${esc(x.caption)}"><img ${smallAttrs(x.src)} alt="" loading="lazy" decoding="async" style="aspect-ratio:${r.toFixed(3)}"></button>`; }).join("")}</div></section>`; };
 

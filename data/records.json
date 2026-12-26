@@ -2588,6 +2588,521 @@
     "S502",
     "S274"
    ]
+  },
+  {
+   "id": "map-1575-suffolk",
+   "kind": "map",
+   "title": "Coney Weston, Suffolk, in 1575",
+   "date": "1575",
+   "place": "Suffolk, England",
+   "intro": "This is the oldest map here. The whole county of Suffolk is on the left, and the part around Coney Weston is on the right. Stephen Gates, who is believed to be Cora Bauer's ancestor, was baptized in this village in 1597, and he later sailed for New England.",
+   "pages": [
+    {
+     "src": "media/history/map-1575-suffolk.jpg",
+     "width": 3000,
+     "height": 2238
+    },
+    {
+     "src": "media/history/map-1575-suffolk-close.jpg",
+     "width": 1425,
+     "height": 1020
+    }
+   ],
+   "people": [
+    "stephen-gates-sr",
+    "eustace-gates",
+    "cora-bauer"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.6687,
+      0.4647,
+      0.0774,
+      0.049
+     ],
+     "title": "Coney Weston",
+     "text": "It is spelled \"Conywesto\". The little red church stands for the village.",
+     "person": "stephen-gates-sr"
+    },
+    {
+     "box": [
+      0.5978,
+      0.2647,
+      0.0602,
+      0.0902
+     ],
+     "title": "Thetford",
+     "text": "A larger town close by."
+    },
+    {
+     "box": [
+      0.7601,
+      0.3686,
+      0.0501,
+      0.0471
+     ],
+     "title": "The river",
+     "text": "The Little Ouse, written \"Owse\". It divides Suffolk from Norfolk, the next county."
+    },
+    {
+     "box": [
+      0.1425,
+      0.1401,
+      0.1643,
+      0.161
+     ],
+     "title": "The title",
+     "text": "The Latin says Suffolk has 25 market towns and 464 villages."
+    },
+    {
+     "box": [
+      0.4374,
+      0.4203,
+      0.0316,
+      0.0447
+     ],
+     "title": "A sea monster",
+     "text": "It is swimming off the coast."
+    }
+   ],
+   "credit": "Christopher Saxton; via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Saxton%27s_Map_of_Suffolk_1575.jpg",
+   "sources": [
+    "S618",
+    "S101"
+   ],
+   "story": "gates-diligent"
+  },
+  {
+   "id": "map-1677-new-england",
+   "kind": "map",
+   "title": "New England in 1677",
+   "date": "1677",
+   "place": "New England",
+   "intro": "The first map ever cut and printed in New England. West is at the top and north is on the right. The numbers mark towns that were attacked in the war of 1675 to 1677 between the colonists and the Native peoples of New England. The part around Boston is enlarged beside it. The family tree puts three generations of Gateses in these towns, and links them to Cora Bauer.",
+   "pages": [
+    {
+     "src": "media/history/map-1677-new-england.jpg",
+     "width": 2000,
+     "height": 1574
+    },
+    {
+     "src": "media/history/map-1677-new-england-close.jpg",
+     "width": 1170,
+     "height": 1230
+    }
+   ],
+   "people": [
+    "stephen-gates-sr",
+    "stephen-gates-jr",
+    "nathaniel-gates-1675",
+    "cora-bauer"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.6699,
+      0.0732,
+      0.0754,
+      0.0829
+     ],
+     "title": "Marlborough",
+     "text": "Nathaniel Gates was born here in 1675. The number 31 means the town was attacked.",
+     "person": "nathaniel-gates-1675"
+    },
+    {
+     "box": [
+      0.7256,
+      0.3967,
+      0.0622,
+      0.1187
+     ],
+     "title": "Cambridge",
+     "text": "Stephen Gates died here in 1662.",
+     "person": "stephen-gates-sr"
+    },
+    {
+     "box": [
+      0.7128,
+      0.5577,
+      0.0428,
+      0.0732
+     ],
+     "title": "Boston",
+     "text": "The Diligent landed here on 10 August 1638.",
+     "person": "stephen-gates-sr"
+    },
+    {
+     "box": [
+      0.6462,
+      0.7528,
+      0.049,
+      0.0732
+     ],
+     "title": "Hingham",
+     "text": "It was named for Hingham in England, the town the Diligent's passengers left."
+    },
+    {
+     "box": [
+      0.4813,
+      0.3539,
+      0.066,
+      0.0587
+     ],
+     "title": "The Wine Hills",
+     "text": "A mistake. These are the White Hills, now called the White Mountains. The London printer got the name wrong."
+    },
+    {
+     "box": [
+      0.4487,
+      0.0899,
+      0.1021,
+      0.1173
+     ],
+     "title": "The mapmaker's note",
+     "text": "It admits that the map is \"in some places defective\"."
+    }
+   ],
+   "credit": "John Foster; Norman B. Leventhal Map Center, Boston Public Library, via Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:A_map_of_New_England,_being_the_first_that_ever_was_here_cut_..._places_(2675732378).jpg",
+   "sources": [
+    "S619",
+    "S101"
+   ],
+   "story": "gates-diligent"
+  },
+  {
+   "id": "map-1887-tuscaloosa",
+   "kind": "map",
+   "title": "Tuscaloosa in 1887",
+   "date": "1887",
+   "place": "Tuscaloosa, Alabama",
+   "intro": "Drawn by hand, as if from the air across the Black Warrior River. The name is spelled Tuskaloosa. Emmalie's grandfather Robert Thomas made his home at Vance, near here, after the Second World War, and he is buried in Tuscaloosa. Nick and Cora Patterson both died in this city.",
+   "pages": [
+    {
+     "src": "media/history/map-1887-tuscaloosa.jpg",
+     "width": 3400,
+     "height": 2520
+    }
+   ],
+   "people": [
+    "robert-houston-thomas",
+    "nick-patterson",
+    "cora-bauer"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.4507,
+      0.7518,
+      0.1827,
+      0.0504
+     ],
+     "title": "The Black Warrior River",
+     "text": "The arrow shows which way it flows."
+    },
+    {
+     "box": [
+      0.3573,
+      0.6853,
+      0.136,
+      0.1259
+     ],
+     "title": "The bridge",
+     "text": "The road into town crosses here and climbs the bluff."
+    },
+    {
+     "box": [
+      0.7,
+      0.7446,
+      0.228,
+      0.054
+     ],
+     "title": "Steamboats",
+     "text": "Two of them are passing the town."
+    },
+    {
+     "box": [
+      0.036,
+      0.7608,
+      0.2253,
+      0.1727
+     ],
+     "title": "The university",
+     "text": "The label says Alabama State University. It is the University of Alabama."
+    },
+    {
+     "box": [
+      0.3813,
+      0.4694,
+      0.1267,
+      0.0396
+     ],
+     "title": "Broad Street",
+     "text": "The main business street."
+    }
+   ],
+   "credit": "Henry Wellge; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Perspective_map_of_Tuskaloosa,_Ala._county_seat_of_Tuskaloosa,_Co._1887._LOC_75693080.jpg",
+   "sources": [
+    "S620",
+    "S143",
+    "S78"
+   ]
+  },
+  {
+   "id": "map-1887-selma",
+   "kind": "map",
+   "title": "Selma in 1887",
+   "date": "1887",
+   "place": "Selma, Alabama",
+   "intro": "The same artist drew Selma the same year. Cora Bauer moved here in 1949 to work as a telephone operator, and she and Nick Patterson married here in 1953.",
+   "pages": [
+    {
+     "src": "media/history/map-1887-selma.jpg",
+     "width": 3400,
+     "height": 2126
+    }
+   ],
+   "people": [
+    "cora-bauer",
+    "nick-patterson"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.52,
+      0.581,
+      0.1133,
+      0.1482
+     ],
+     "title": "The old bridge",
+     "text": "The Edmund Pettus Bridge, where Cora had her picture taken, did not open until 1940.",
+     "person": "cora-bauer"
+    },
+    {
+     "box": [
+      0.612,
+      0.5789,
+      0.108,
+      0.0629
+     ],
+     "title": "The Alabama River",
+     "text": "The arrow shows which way it flows."
+    },
+    {
+     "box": [
+      0.3773,
+      0.6951,
+      0.0613,
+      0.0746
+     ],
+     "title": "A steamboat",
+     "text": "Three more are on the river."
+    },
+    {
+     "box": [
+      0.3827,
+      0.6269,
+      0.06,
+      0.0277
+     ],
+     "title": "Water Street",
+     "text": "Shops and warehouses along the top of the bluff."
+    },
+    {
+     "box": [
+      0.7753,
+      0.6333,
+      0.0733,
+      0.1578
+     ],
+     "title": "The railroads",
+     "text": "A small map of the train lines that met at Selma."
+    }
+   ],
+   "credit": "Henry Wellge; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Perspective_map_of_Selma,_Ala._county_seat_of_Dallas_County_1887._LOC_75693079.jpg",
+   "sources": [
+    "S621",
+    "S78",
+    "S322",
+    "S425"
+   ],
+   "story": "cora-selma"
+  },
+  {
+   "id": "map-1895-rusk",
+   "kind": "map",
+   "title": "Rusk County, Texas, in 1895",
+   "date": "1895",
+   "place": "Rusk County, Texas",
+   "intro": "A blueprint from the state land office that names the first owner of each piece of land. The Dulins, the Evanses and the Wellses all lived in this county. Robert Dulin and Jessie Evans married here in 1886, and their son Costa was born at Minden in 1890.",
+   "pages": [
+    {
+     "src": "media/history/map-1895-rusk.jpg",
+     "width": 2600,
+     "height": 3574
+    }
+   ],
+   "people": [
+    "jessie-evans",
+    "robert-duff-dulin",
+    "robert-dacosta-dulin",
+    "jesse-edward-evans",
+    "catherine-elizabeth-wells",
+    "william-wimbrick-wells",
+    "daniel-dulin",
+    "dorcas-mccall"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.3666,
+      0.4973,
+      0.0532,
+      0.02
+     ],
+     "title": "Henderson",
+     "text": "The county seat, marked with a star. Jessie was living here with her uncle in 1880.",
+     "person": "jessie-evans"
+    },
+    {
+     "box": [
+      0.1742,
+      0.36,
+      0.2401,
+      0.1387
+     ],
+     "title": "The railroad",
+     "text": "The line that ran down to Henderson."
+    },
+    {
+     "box": [
+      0.7287,
+      0.1413,
+      0.2044,
+      0.0373
+     ],
+     "title": "The Sabine River",
+     "text": "Part of the county's northern edge."
+    },
+    {
+     "box": [
+      0.539,
+      0.0613,
+      0.3703,
+      0.0707
+     ],
+     "title": "The title",
+     "text": "It is dated October 1895 and drawn by C. W. Pressler."
+    }
+   ],
+   "credit": "Texas General Land Office; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Rusk_Co.,_Texas_LOC_2012590081.jpg",
+   "sources": [
+    "S617",
+    "S553",
+    "S614",
+    "S104"
+   ],
+   "story": "jessie-evans-uncles"
+  },
+  {
+   "id": "map-1938-west-blocton",
+   "kind": "map",
+   "title": "West Blocton in 1938",
+   "date": "March 1938",
+   "place": "West Blocton, Alabama",
+   "intro": "A map made for fire insurance, with every building drawn in. Pink ones are brick or tile and yellow ones are wood. Emmalie's ancestor Nathaniel Stewart died in this town in January 1940, less than two years after it was made.",
+   "pages": [
+    {
+     "src": "media/history/map-1938-west-blocton.jpg",
+     "width": 2560,
+     "height": 3036
+    }
+   ],
+   "people": [
+    "nathaniel-stewart",
+    "robert-bruce-lagrone",
+    "jessie-naomi-lagrone"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.2591,
+      0.6677,
+      0.3869,
+      0.1015
+     ],
+     "title": "First Avenue",
+     "text": "The main street, with a bank, a post office, a telephone exchange and a row of shops."
+    },
+    {
+     "box": [
+      0.5511,
+      0.6662,
+      0.0328,
+      0.04
+     ],
+     "title": "The movie theater",
+     "text": "It had a balcony."
+    },
+    {
+     "box": [
+      0.4635,
+      0.8,
+      0.0547,
+      0.0246
+     ],
+     "title": "The Coca-Cola plant",
+     "text": "Bottles were filled here."
+    },
+    {
+     "box": [
+      0.2172,
+      0.6662,
+      0.0383,
+      0.0415
+     ],
+     "title": "The dance hall",
+     "text": "A wooden building across from the shops."
+    },
+    {
+     "box": [
+      0.6533,
+      0.6046,
+      0.0511,
+      0.0292
+     ],
+     "title": "The Methodist church",
+     "text": "The Baptist church is at the right edge of the sheet."
+    },
+    {
+     "box": [
+      0.792,
+      0.0354,
+      0.1661,
+      0.12
+     ],
+     "title": "The title",
+     "text": "West Blocton had 1,150 people. The fire department was one chief, one assistant and 12 men, all volunteers."
+    }
+   ],
+   "credit": "Sanborn Map Company; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_West_Blocton,_Bibb_County,_Alabama,_1938,_Plate_0001.jpg",
+   "sources": [
+    "S622",
+    "S564"
+   ],
+   "story": "nathaniel-stewart-legislator"
   }
  ]
 }

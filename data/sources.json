@@ -6622,6 +6622,176 @@
     "https://en.wikipedia.org/wiki/Matagorda,_Texas"
    ],
    "confidence": null
+  },
+  {
+   "id": "S613",
+   "type": "marriage",
+   "kind": "record",
+   "title": "Marriage of Jesse E. Evans and Caty E. Wells, Rusk County, Texas, 16 May 1861",
+   "detail": "Texas county marriage index. A second entry spells his first name Jepe. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QK8B-FJFX",
+    "https://www.familysearch.org/ark:/61903/1:1:F61Z-SP2"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S614",
+   "type": "census",
+   "kind": "record",
+   "title": "The Evans and Wells families in the censuses of 1850 to 1880",
+   "detail": "1850, Marion County, Georgia: William and Sarah Wells, 56 and 42, both born in North Carolina, with ten children, among them Catherine, 15, \"Wembush\", 8, and Michael, 3. The index spells the parents' last name Mills. 1860, Beat 10, Rusk County, Texas: William Wells, 65, with seven grown and younger children, among them Catharine, 23. 1870, Precinct 5, Rusk County: Catherine Evans, 36, with Sarah E., 16, David P., 12, and James W., 8. Mattie Evans, 6, is two households away with Francis Morrow. 1880, Rusk County: Mattie J. Evans, 16, niece, with Wimbric Wells at Henderson, and Wells Evans, 18, nephew, with Michael Wells. Both are listed with parents born in Georgia. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MZY4-JHB",
+    "https://www.familysearch.org/ark:/61903/1:1:MXFV-FYM",
+    "https://www.familysearch.org/ark:/61903/1:1:MXGC-ZYP",
+    "https://www.familysearch.org/ark:/61903/1:1:MXGC-ZB3",
+    "https://www.familysearch.org/ark:/61903/1:1:MFJC-448",
+    "https://www.familysearch.org/ark:/61903/1:1:MFJC-FGT"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S615",
+   "type": "tree",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree: Jesse Edward Evans, his wives and his parents",
+   "detail": "Person 2WDV-HZN. It cites the J. Edward Evans family Bible for his birth in Butts County, Georgia, on 25 November 1829 and his death in Rusk County, Texas, on 29 December 1865. It gives Catherine Elizabeth Wells (LVGG-4S5), David T. Evans (LCM8-33B), Sarah Weaver, William Wimbrick Wells and Sarah James. An account added there in 2021 tells where Catherine's two children lived after she died. The Bible itself has not been seen. Read 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/en/tree/person/details/2WDV-HZN",
+    "https://www.familysearch.org/en/tree/person/details/LVGG-4S5",
+    "https://www.familysearch.org/en/tree/person/details/LCM8-33B"
+   ],
+   "confidence": "unproven"
+  },
+  {
+   "id": "S616",
+   "type": "military",
+   "kind": "record",
+   "title": "Service record of Jesse E. Evans, 11th Texas Infantry",
+   "detail": "Confederate service records, 1862: Jesse E. Evans, 32, a private in Company B of the 11th Texas Infantry, called Roberts' Regiment. The name and age fit, but the record does not name his family. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FZ4F-THN",
+    "https://www.familysearch.org/ark:/61903/1:1:FSR3-N3T"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S617",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Rusk County, Texas, 1895",
+   "detail": "A blueprint from the Texas General Land Office, drawn by C. W. Pressler and dated October 1895. Library of Congress. It names the first owner of each piece of land.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Rusk_Co.,_Texas_LOC_2012590081.jpg",
+    "https://www.loc.gov/item/2012590081/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S618",
+   "type": "map",
+   "kind": "reference",
+   "title": "Christopher Saxton's map of Suffolk, England, 1575",
+   "detail": "A later printed copy of a sheet in the British Museum. The Latin title says the county has 25 market towns and 464 villages. Coney Weston is spelled \"Conywesto\", with a mark over the last letter that stands for a missing n.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Saxton%27s_Map_of_Suffolk_1575.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S619",
+   "type": "map",
+   "kind": "reference",
+   "title": "A map of New England, 1677",
+   "detail": "Made for William Hubbard's history of the war of 1675 to 1677 and credited to John Foster. It was the first map cut and printed in New England. This copy says \"Wine Hills\", which marks it as the one from the London edition. The Boston edition says \"White Hills\". The copy belongs to the Norman B. Leventhal Map Center at the Boston Public Library.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:A_map_of_New_England,_being_the_first_that_ever_was_here_cut_..._places_(2675732378).jpg",
+    "https://en.wikipedia.org/wiki/A_Map_of_New_England",
+    "https://www.flickr.com/photos/normanbleventhalmapcenter/2675732378"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S620",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of Tuscaloosa, Alabama, 1887",
+   "detail": "\"Perspective map of Tuskaloosa, Ala.\", drawn and published by Henry Wellge. Library of Congress.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Perspective_map_of_Tuskaloosa,_Ala._county_seat_of_Tuskaloosa,_Co._1887._LOC_75693080.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S621",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of Selma, Alabama, 1887",
+   "detail": "\"Perspective map of Selma, Ala.\", drawn and published by Henry Wellge. Library of Congress.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Perspective_map_of_Selma,_Ala._county_seat_of_Dallas_County_1887._LOC_75693079.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S622",
+   "type": "map",
+   "kind": "reference",
+   "title": "Fire insurance map of West Blocton, Alabama, March 1938",
+   "detail": "Sanborn Map Company, sheet 1 of 2. Library of Congress. It gives the population as 1,150. Pink buildings are brick or tile, and yellow ones are wood.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_West_Blocton,_Bibb_County,_Alabama,_1938,_Plate_0001.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S623",
+   "type": "book",
+   "kind": "reference",
+   "title": "Rock Hill Institute, Minden, Texas",
+   "detail": "Wikipedia says G. I. Watkins opened the school in 1880 and that it was chartered in 1888. The library of Stephen F. Austin State University keeps a folder about it, with papers from 1890 and 1961.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Minden,_Texas",
+    "https://archives.sfasu.edu/repositories/2/archival_objects/10524"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S624",
+   "type": "census",
+   "kind": "record",
+   "title": "1860 census pages for enslaved people: Wells and Evans",
+   "detail": "Rusk County, Texas: 18 people under Wm Wells and three under Jesse Evans. Butts County, Georgia: ten under David Evans. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:WKT1-JQT2",
+    "https://www.familysearch.org/ark:/61903/1:1:WKT1-6F2M",
+    "https://www.familysearch.org/ark:/61903/1:1:WKV7-GDN2"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S625",
+   "type": "marriage",
+   "kind": "record",
+   "title": "Marriage of David Evans and Sarah Weaver, Wilkes County, Georgia, 29 June 1824",
+   "detail": "Georgia county marriages. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q289-C63G"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S626",
+   "type": "deed",
+   "kind": "record",
+   "title": "Deeds of John Glenn, Butts County, Georgia, July 1854",
+   "detail": "Deed book pages recorded in July 1854. Jesse E. Evans and David Evans, a judge of the county's Inferior Court, signed together as witnesses. The deeds give eleven enslaved people to Glenn's daughter and grandson. The names come from FamilySearch's computer transcript, so some spellings may be off. Read 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-W3S6-M",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-W3S4-T"
+   ],
+   "confidence": "probable"
   }
  ]
 }

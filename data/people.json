@@ -8194,8 +8194,8 @@
     "date": "1946",
     "place": null
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "jesse-edward-evans",
+   "motherId": "catherine-elizabeth-wells",
    "generation": 6,
    "ahnentafel": 45,
    "relationToKids": "great-great-great-grandparent",
@@ -8203,16 +8203,21 @@
    "line": "dulin",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Costa's mother. She was born in Texas to parents from Georgia, and she married Robert Dulin in Rusk County in 1886. (S551, S553) He died in 1904, and by 1910 she was in Hansford County, in the Panhandle, with their two grown sons. (S60, S554) She is buried there, at Gruver Cemetery. (S61)",
+   "parentLinkConfidence": "probable",
+   "bio": "Costa's mother. She was born in Texas to Jesse Evans and Catherine Wells, who had both come from Georgia. (S551, S613, S614) Her father died when she was two and her mother when she was thirteen or fourteen, and [her uncle Wimbrick Wells took her in](#/stories/jessie-evans-uncles). (S614, S615)\n\nShe married Robert Dulin in Rusk County in 1886. (S553) He died in 1904, and by 1910 she was in Hansford County, in the Panhandle, with their two grown sons. (S60, S554) She is buried there, at Gruver Cemetery. (S61)",
    "sources": [
     "S57",
     "S61",
     "S104",
     "S551",
     "S553",
-    "S554"
-   ]
+    "S554",
+    "S613",
+    "S614",
+    "S615"
+   ],
+   "siblingOrder": 2,
+   "notes": "The 1900 census says she was born in February 1863 (S551). The 1870 and 1880 censuses and the family tree point to 1864 (S614, S615). As a girl she was called Mattie."
   },
   {
    "id": "seth-emmett-cole",
@@ -19343,6 +19348,262 @@
     "S592"
    ],
    "photos": null
+  },
+  {
+   "id": "jesse-edward-evans",
+   "name": "Jesse Edward Evans",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1829-11-25",
+    "place": "Butts Co., Georgia"
+   },
+   "death": {
+    "date": "1865-12-29",
+    "place": "Rusk Co., Texas"
+   },
+   "fatherId": "david-t-evans",
+   "motherId": "sarah-weaver",
+   "generation": 7,
+   "ahnentafel": 90,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Jessie's father. He came to Rusk County, Texas, from Georgia, where he had been married twice and widowed. On 16 May 1861 he married Catherine Wells. (S613, S615) In 1862 a Jesse E. Evans of 32, very likely him, was a private in the 11th Texas Infantry. (S616)\n\nA family Bible is said to give the dates of his birth and his death. He died four days after Christmas in 1865, when Jessie was two. (S615)",
+   "notes": "His first wife was Eliza Jane Kell and his second was her sister Synthia. Their children Sarah Elizabeth and David Finnie are probably the two older Evans children in Catherine's home in 1870 (S614, S615). The link to David and Sarah Evans rests on the family tree. In July 1854 he and David Evans signed as witnesses on the same deeds in Butts County (S626).",
+   "sources": [
+    "S613",
+    "S614",
+    "S615",
+    "S616",
+    "S624",
+    "S626"
+   ],
+   "marriage": {
+    "spouseId": "catherine-elizabeth-wells",
+    "spouse": "Catherine Wells",
+    "date": "1861-05-16",
+    "place": "Rusk Co., Texas",
+    "confidence": "probable",
+    "sources": [
+     "S613"
+    ]
+   }
+  },
+  {
+   "id": "catherine-elizabeth-wells",
+   "name": "Catherine Elizabeth (Wells) Evans",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1834-04-21",
+    "place": "Marion Co., Georgia"
+   },
+   "death": {
+    "date": "1877-11-16",
+    "place": "Rusk Co., Texas"
+   },
+   "fatherId": "william-wimbrick-wells",
+   "motherId": "sarah-james",
+   "generation": 7,
+   "ahnentafel": 91,
+   "relationToKids": "great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Jessie's mother, called Caty in her marriage record. She was 15 in 1850, with her parents and nine brothers and sisters in Marion County, Georgia. By 1860 the family had moved to Rusk County, Texas. (S613, S614)\n\nHer husband Jesse died in 1865. In 1870 she was the head of her own household, with her son James and two older Evans children. After she died in 1877, two of her brothers took in James and Jessie. (S614, S615)",
+   "notes": "Her exact dates come from the family tree (S615). The 1860 census makes her 23, which would put her birth about 1837 (S614).",
+   "sources": [
+    "S613",
+    "S614",
+    "S615"
+   ]
+  },
+  {
+   "id": "david-t-evans",
+   "name": "David T. Evans",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1805-07-13",
+    "place": "Wilkes Co., Georgia"
+   },
+   "death": {
+    "date": "1873-09-20",
+    "place": "Butts Co., Georgia"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 180,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He married Sarah Weaver in Wilkes County, Georgia, in 1824, and they were early settlers of Butts County. (S625, S615) In 1854 he was a judge of the county's Inferior Court. (S626) The family tree gives them thirteen children and says he is buried at Towaliga Baptist Church Cemetery near Jackson. (S615)",
+   "notes": "The tree warns that two couples named David and Sarah Evans lived in Georgia at the same time and are easy to mix up (S615).",
+   "sources": [
+    "S615",
+    "S624",
+    "S625",
+    "S626"
+   ],
+   "marriage": {
+    "spouseId": "sarah-weaver",
+    "spouse": "Sarah Weaver",
+    "date": "1824-06-29",
+    "place": "Wilkes Co., Georgia",
+    "confidence": "probable",
+    "sources": [
+     "S625"
+    ]
+   }
+  },
+  {
+   "id": "sarah-weaver",
+   "name": "Sarah (Weaver) Evans",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1806",
+    "place": null
+   },
+   "death": {
+    "date": "1884",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 181,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She married David Evans in Wilkes County, Georgia, on 29 June 1824. (S625) The family tree gives them thirteen children, born between 1824 and 1849. (S615)",
+   "notes": null,
+   "sources": [
+    "S615",
+    "S625"
+   ]
+  },
+  {
+   "id": "william-wimbrick-wells",
+   "name": "William Wimbrick Wells",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1794",
+    "place": "North Carolina"
+   },
+   "death": {
+    "date": "1866",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 182,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He was born in North Carolina, and by 1850 he and Sarah were raising ten children in Marion County, Georgia. Before 1860 he moved to Rusk County, Texas, with seven of them. (S614) The name Wimbrick puzzled the people who took the census. They wrote his son down as Wembush, Weinbrick and Wimbric. (S614)",
+   "notes": "The family tree says he and Sarah James married in Duplin County, North Carolina, on 12 January 1826 (S615).",
+   "sources": [
+    "S614",
+    "S615",
+    "S624"
+   ],
+   "marriage": {
+    "spouseId": "sarah-james",
+    "spouse": "Sarah James",
+    "date": "1826-01-12",
+    "place": "Duplin Co., North Carolina",
+    "confidence": "unproven",
+    "sources": [
+     "S615"
+    ]
+   }
+  },
+  {
+   "id": "sarah-james",
+   "name": "Sarah (James) Wells",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1803",
+    "place": "North Carolina"
+   },
+   "death": {
+    "date": "1855",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 183,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She was born in North Carolina and is listed with William and ten of their children in Marion County, Georgia, in 1850. (S614) Her maiden name and the year she died come from the family tree. (S615) She is not with the family in the 1860 census. (S614)",
+   "notes": "The 1850 census gives her age as 42, which would put her birth about 1808 (S614). The tree says 1803 (S615).",
+   "sources": [
+    "S614",
+    "S615"
+   ]
+  },
+  {
+   "id": "james-wells-evans",
+   "name": "James Wells Evans",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1862",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1929",
+    "place": null
+   },
+   "fatherId": "jesse-edward-evans",
+   "motherId": "catherine-elizabeth-wells",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Jessie's older brother. After their mother died he lived with their uncle Michael Wells. He was 18 and at school in the 1880 census. (S614) The family account says he lived there until he married, and that Jessie later came to live with him and his family at Minden. (S615)",
+   "notes": null,
+   "sources": [
+    "S614",
+    "S615"
+   ],
+   "siblingOrder": 1
   }
  ]
 }

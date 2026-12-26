@@ -396,6 +396,21 @@
    ]
   },
   {
+   "date": "1861-05-16",
+   "year": 1861,
+   "title": "Jesse Evans marries Catherine Wells",
+   "detail": "In Rusk County, Texas. Both had come from Georgia.",
+   "side": "swindler",
+   "people": [
+    "jesse-edward-evans",
+    "catherine-elizabeth-wells"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S613"
+   ]
+  },
+  {
    "date": "1862-12-09",
    "year": 1862,
    "title": "Michele Miori is born in Mori",
@@ -626,6 +641,21 @@
    "sources": [
     "S483",
     "S359"
+   ]
+  },
+  {
+   "date": "1880",
+   "year": 1880,
+   "title": "Two uncles raise Jessie Evans and her brother",
+   "detail": "The census finds Jessie, 16, with Wimbrick Wells and James, 18, with Michael Wells in Rusk County, Texas. Both of their parents had died.",
+   "side": "swindler",
+   "people": [
+    "jessie-evans",
+    "james-wells-evans"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S614"
    ]
   },
   {

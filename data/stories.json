@@ -1428,14 +1428,19 @@
    "title": "Stephen Gates and the ship Diligent",
    "side": "patterson",
    "people": [
-    "stephen-gates-sr"
+    "stephen-gates-sr",
+    "stephen-gates-jr",
+    "nathaniel-gates-1675"
    ],
    "confidence": "unproven",
    "paragraphs": [
-    "Stephen Gates sailed from England on the Diligent and reached Boston on 10 August 1638. Old records say he once lost his job as town constable after quarreling with his neighbors. We still need records to prove every step from him down to Sarah Gates Bauer. (S101)"
+    "Stephen Gates sailed from England on the Diligent and reached Boston on 10 August 1638. Old records say he once lost his job as town constable after quarreling with his neighbors. We still need records to prove every step from him down to Sarah Gates Bauer. (S101)",
+    "His family lived in some of the oldest towns in Massachusetts. The tree says his grandson Nathaniel was born at Marlborough in 1675, the year a war began between the colonists and the Native peoples of New England. [A map cut in 1677](#/records/map-1677-new-england) gives a number to every town that was attacked, and Marlborough is number 31. An even older map, [Suffolk in 1575](#/records/map-1575-suffolk), marks Coney Weston, the village in England where Stephen was baptized. (S101, S618, S619)"
    ],
    "sources": [
-    "S101"
+    "S101",
+    "S618",
+    "S619"
    ],
    "images": [
     {
@@ -1473,6 +1478,19 @@
      "license": "CC BY-SA 2.0",
      "scope": "background",
      "date": "2008-02-25"
+    },
+    {
+     "id": "map-1677-new-england-close",
+     "src": "media/history/map-1677-new-england-close.jpg",
+     "width": 1170,
+     "height": 1230,
+     "after": 2,
+     "caption": "The towns around Boston on a map of New England from 1677. Marlborough is near the top left, with the number 31. This is one part of the map.",
+     "credit": "John Foster; Norman B. Leventhal Map Center, Boston Public Library, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:A_map_of_New_England,_being_the_first_that_ever_was_here_cut_..._places_(2675732378).jpg",
+     "license": "CC BY 2.0",
+     "scope": "actual-place",
+     "date": "1677"
     }
    ]
   },
@@ -2061,13 +2079,16 @@
     "milly-littlefield",
     "george-w-littlefield",
     "theophilus-harral",
-    "whitfield-harral"
+    "whitfield-harral",
+    "william-wimbrick-wells",
+    "jesse-edward-evans",
+    "david-t-evans"
    ],
    "confidence": "probable",
    "summary": "Before 1865, families on every side of this tree enslaved people. Here is what the records say, with the names found so far.",
    "paragraphs": [
-    "Looking back through a family's history turns up things to be proud of and things that are not. This is one of the things that are not, and it is part of the story too.\n\nBefore slavery ended in 1865, several families on this tree enslaved people. The records found so far show it on all four sides: the Kornegays, the Millers and the Lenoirs in Emmalie's family, and the Swindlers, the Littlefields, the Harrals, the Sewards, the Clays and the Thornhills in Steven's.",
-    "This page sets down what those records say. Most were written by the people who claimed to own others, so they give prices and ages and leave out nearly everything else. Every name we have found so far for these families is here, so that descendants who are looking have a better chance of finding them. Where a family link is not proven, the page says so.\n\nIn 1850 and 1860 the census counted enslaved people on pages of their own. The owner's name is written out. Each enslaved person gets one line, with an age, a sex and a color, and almost never a name. In 1860 those pages list 159 people under nine names from the households this tree comes from, though not every match is certain. Brothers, uncles and grown sons held more. Most of the names below come from court papers instead, because the courts listed people when an owner died. (S476, S477, S478)",
+    "Looking back through a family's history turns up things to be proud of and things that are not. This is one of the things that are not, and it is part of the story too.\n\nBefore slavery ended in 1865, several families on this tree enslaved people. The records found so far show it on all four sides: the Kornegays, the Millers and the Lenoirs in Emmalie's family, and the Swindlers, the Littlefields, the Harrals, the Sewards, the Clays, the Thornhills, the Wellses and the Evanses in Steven's.",
+    "This page sets down what those records say. Most were written by the people who claimed to own others, so they give prices and ages and leave out nearly everything else. Every name we have found so far for these families is here, so that descendants who are looking have a better chance of finding them. Where a family link is not proven, the page says so.\n\nIn 1850 and 1860 the census counted enslaved people on pages of their own. The owner's name is written out. Each enslaved person gets one line, with an age, a sex and a color, and almost never a name. In 1860 those pages list 190 people under twelve names from the households this tree comes from, though not every match is certain. Brothers, uncles and grown sons held more. Most of the names below come from court papers instead, because the courts listed people when an owner died. (S476, S477, S478, S624)",
     "## Easter, Jack and fourteen others\n\n**The Kornegays: North Carolina, Tennessee and Alabama.** On 31 January 1808 George Kornegay of Duplin County, North Carolina, signed his will. He left his daughter Civil and her husband John Kornegay the use of a woman named Easter, all of her children, and a boy named Jack. Civil's brother Daniel was to be in charge of them, and the profits of their work were to support Civil. When she died they were to be divided among her children. (S439)",
     "Civil and John are believed to be Emmalie's sixth great-grandparents. About 1810 they moved to Smith County, Tennessee. Daniel would not let Easter and the others be taken there until John's brother-in-law, John Ward, agreed to be responsible for them. Then, about 1818 to 1820, John sold them, and Ward himself bought several. John and Civil moved on to Bibb County, Alabama, where John died in 1823. (S439)",
     "In October 1828 Civil went to court. She was 63, and she said she could no longer earn a living and that John had never had the right to sell. She was not asking for anyone's freedom. She said she needed the property, by which she meant the people. She asked for her son Barney to take Daniel's place as trustee, and a year later the court agreed. The papers name sixteen enslaved people: Easter, Jack, Bob, Cato, Charles, Guff, Harriet, Jenny, Jim, Matthews, Mingo, Silvy, Tom, Tony, Violet and Will. The summary we have read does not say which of them were Easter's children, or what became of any of them. (S439)",
@@ -2099,6 +2120,7 @@
     "After slavery ended Nathan stayed with the Littlefields, and George, who became a rich cattleman and banker, provided for him in his will. Nathan died in Austin on 1 February 1936, at the age of 105 by the family's count. He is buried in the Littlefield plot at Oakwood Cemetery. The obituary tells his life through theirs, so we do not know how he would have told it himself. (S445)",
     "Ellen Polk, who was enslaved as a child on another plantation in Gonzales County, did tell hers. Her owner had bought her mother and others in Mississippi, and they walked from there to Texas. The young women worked in the fields and the older women spun and wove. It was Ellen's job to feed the small children while their mothers were in the fields. She said her owner was good to the people there but his foremen were not, and that she had liked those days best. She was a child when slavery ended, and she was looking back about 70 years. (S447)",
     "## Two men and three women and girls\n\n**The Harrals: Gonzales County, Texas.** Milly Littlefield married Theo Harral in 1858. Two years later the census counted five people under his name: two men, 45 and 23, and three women and girls, 38, 19 and 13. Milly's share in 1854 had also been two men and three women and girls. So these may well be Mack, Sam, Ann, Eliza and Rachel, but the census gives no names to prove it. A W. Harral in the town of Gonzales had sixteen people counted under his name that summer. He is probably Whitfield Harral, who may be Theo's father. Three of them were about a year old. (S69, S477, S485, S489)",
+    "## Thirty-one people in Texas and Georgia\n\n**The Wellses and the Evanses: Rusk County, Texas, and Butts County, Georgia.** Jesse Evans and Catherine Wells, who married in 1861, were probably Steven's great-great-great-grandparents. In 1860 the census counted eighteen people under Catherine's father, William Wells. The oldest was a woman of 60, and eleven were 10 or younger. It counted three under Jesse: a man of 43, a boy of 11 and a girl of 4. In Georgia it counted ten under David Evans, who was probably Jesse's father. We have not found a name for any of the thirty-one. (S624, S613, S614)\n\nIn July 1854 a Jesse E. Evans and a David Evans, probably the same two men, were witnesses in Butts County when John Glenn gave enslaved people to his daughter and his grandson. The deeds name eleven: a man called Jeny or Jany, about 23; Thomas, about 18; Charles, about 24; Mahala, about 26, with her children Alexander, 9, Amanda, 4, Buck, 3, and Andrew, 1; and Patsy, about 27, with two children whose names are hard to read. They may be Cundin, 12, and Rodsan, 2. The deeds also gave away \"all their future increase,\" which meant children not yet born. (S626)",
     "## After freedom\n\nOn 19 June 1865 a Union general at Galveston ordered that Texas be told \"all slaves are free.\" The army's own copy of the order is shown here. Two contracts from John Seward's plantation show what came next. In 1867 Frank Seward, Elick Black, Ann Lewis, Henry Homes and Tom Seward agreed to work 25 acres of corn and cotton, and John was to keep two-thirds of the crop. Frank Seward may be the same Frank who was sold at twelve, but no record we have seen says so. (S442, S451, S448)",
     "In 1869 Anderson Elliot signed on with his children Roxana, Caroline, Benjamin, Anderson, Sam and Absalom, together with Monroe Moore, Dorlas Greer, Tilda Thompson and Ruth Elliot. They were to be paid $3 to $12 a month, with meat and cornmeal. Almost none of the papers from before freedom give a last name or say who a child's father was. These do both. (S442)",
     "In the same county, the 1870 census lists two Black children in the household of Samuel Fisher Thornhill. They are R. S., a girl of 7, and James, 13, and both are given the name Thornhill. The census does not say who their parents were or how they came to be there. (S441)",
@@ -2136,7 +2158,11 @@
     "S481",
     "S451",
     "S448",
-    "S493"
+    "S493",
+    "S613",
+    "S614",
+    "S624",
+    "S626"
    ],
    "images": [
     {
@@ -2352,7 +2378,7 @@
      "license": "Public domain",
      "scope": "background",
      "date": "1865-06-19",
-     "after": 34
+     "after": 35
     },
     {
      "id": "emancipation-day-texas-1900",
@@ -2365,7 +2391,53 @@
      "license": "Public domain",
      "scope": "background",
      "date": "1900-06-19",
-     "after": 35
+     "after": 36
+    }
+   ]
+  },
+  {
+   "id": "jessie-evans-uncles",
+   "title": "Jessie Evans and her uncles",
+   "side": "swindler",
+   "people": [
+    "jessie-evans",
+    "catherine-elizabeth-wells",
+    "jesse-edward-evans",
+    "james-wells-evans",
+    "robert-duff-dulin",
+    "robert-dacosta-dulin"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "Jessie Evans was two when her father died, and thirteen or fourteen when she lost her mother. She was Steven's great-great-grandmother, and in those years the family called her Mattie. (S614, S615)",
+    "Her parents, Jesse Evans and Catherine Wells, had both come to Rusk County, Texas, from Georgia. They married there on 16 May 1861, a month after the Civil War began. In 1862 a Jesse E. Evans of 32, very likely him, was a private in the 11th Texas Infantry. A family Bible is said to give the day he died, 29 December 1865. (S613, S614, S615, S616)",
+    "In 1870 Catherine was the head of her own household. Her son James, who was 8, was with her. Mattie, 6, was counted two homes away with a family named Morrow. The census does not say why. (S614)",
+    "Catherine died in November 1877, and two of her brothers each took a child. The 1880 census shows it. Mattie, 16, is with Wimbrick Wells and his wife Susan at Henderson, and she is called his niece. James, 18, is with Michael Wells and his wife Elizabeth, and he is called his nephew. (S614, S615)",
+    "A family account says Mattie stayed with Wimbrick for about six years. Then she moved in with James and his family at Minden, about ten miles to the south, and went to school at Rock Hill Institute, which had opened there in 1880. (S615, S623)",
+    "On 5 December 1886 she married Robert Dulin. Their son [Costa](#/person/robert-dacosta-dulin) was born at Minden in 1890. The blueprint shown here is [Rusk County in 1895](#/records/map-1895-rusk), about the time the Dulins were raising their boys. (S553, S104, S617)"
+   ],
+   "sources": [
+    "S613",
+    "S614",
+    "S615",
+    "S616",
+    "S623",
+    "S553",
+    "S104",
+    "S617"
+   ],
+   "images": [
+    {
+     "id": "map-1895-rusk",
+     "src": "media/history/map-1895-rusk.jpg",
+     "width": 2600,
+     "height": 3574,
+     "caption": "A blueprint map of Rusk County, Texas, dated October 1895. It names the first owner of each piece of land. Henderson, the county seat, is marked with a star near the middle.",
+     "credit": "Texas General Land Office; Library of Congress, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Rusk_Co.,_Texas_LOC_2012590081.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1895"
     }
    ]
   }
