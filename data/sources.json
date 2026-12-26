@@ -6586,6 +6586,42 @@
     "https://atlas.thc.texas.gov/Details/5057003855"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S610",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of the territory of Trento, in an Amsterdam atlas of 1659",
+   "detail": "\"Territorio di Trento\", published by Willem Blaeu, who died in 1638, and printed again in his son Joan Blaeu's atlas of 1659. It marks Mori, spelled \"Mor\", beside a small lake near the north end of Lake Garda. The copy is in the library of the University of Seville.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:%22Territorio_di_Trento%22_(22241774152).jpg",
+    "https://en.wikipedia.org/wiki/Willem_Blaeu"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S611",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of Galveston, Texas, 1871",
+   "detail": "Drawn by Camille N. Drie and printed by the Chicago Lithographing Company. The copy is at the University of Texas at Austin.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Old_map-Galveston-1871.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S612",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Matagorda County, Texas, 1879",
+   "detail": "Published by the Texas General Land Office under W. C. Walsh. Library of Congress. It names the first owner of each piece of land. Beside the town of Matagorda it shows S. F. Austin and E. R. Wightman. Wikipedia says Stephen F. Austin got permission for the town in 1827, and that Elias Wightman, one of his early surveyors, came in 1829 with 60 settlers.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Map_of_Matagorda_County,_Texas_LOC_2010585340.jpg",
+    "https://www.loc.gov/item/2010585340/",
+    "https://en.wikipedia.org/wiki/Matagorda,_Texas"
+   ],
+   "confidence": null
   }
  ]
 }

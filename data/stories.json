@@ -15,7 +15,7 @@
    ],
    "confidence": "confirmed",
    "paragraphs": [
-    "James Louis Miori was born in 1899 in Mori, a small town in the mountains of Trentino. Back then it belonged to Austria, and today it is part of Italy. He was baptized Giacomo Giovanni, and Giacomo is Italian for James. (S25)",
+    "James Louis Miori was born in 1899 in Mori, a small town in the mountains of Trentino. Back then it belonged to Austria, and today it is part of Italy. The town was already on [a map in an atlas of 1659](#/records/map-1659-mori) (S610). He was baptized Giacomo Giovanni, and Giacomo is Italian for James. (S25)",
     "His dad, Michele, went ahead to Texas. A passenger list shows him landing at Ellis Island on 10 February 1903, on the French steamship La Bretagne from Le Havre, bound for Victoria. The list from his return trip says he had already been in Texas from 1902 to 1906, so we keep both dates in view. Joe, then 17, followed that November. (S136, S242, S243)",
     "In 1906 Michele went back to Mori and brought the family over himself. He, Angela, their daughter Maria, and their 7-year-old son sailed from Genoa on the Konigin Luise and landed at Ellis Island on 30 November, bound for Victoria. The boy's name on that list looks like Quirino. Years later, when James became a citizen, the government matched that arrival record to him and the court legally changed his name from Quirino Miori to James Louis Miori. A Zandonatti family from Mori, including Beniamino, was on the same page, also headed to Victoria. By 1910 the Mioris were farming in Victoria County, and James was listed as 10. (S242, S245, S26)",
     "On 14 May 1928, in the federal court at Victoria, James became a United States citizen. He signed the oath with both names, Quirino Miori and James Louis Miori. Two years later the census found him on his own farm, with Victorina, five children and a radio. Sylvan, the youngest, was 2. (S245, S27)",
@@ -42,7 +42,8 @@
     "S504",
     "S509",
     "S510",
-    "S511"
+    "S511",
+    "S610"
    ],
    "link": "michele-1903/",
    "images": [
@@ -57,6 +58,19 @@
      "license": "Public domain",
      "scope": "background",
      "date": "about 1890 to 1900"
+    },
+    {
+     "id": "map-1659-mori-close",
+     "src": "media/history/map-1659-mori-close.jpg",
+     "width": 1290,
+     "height": 867,
+     "caption": "Mori, spelled \"Mor\", beside a small lake on a map in an Amsterdam atlas of 1659. This is one part of the map.",
+     "credit": "Willem Blaeu; Library of the University of Seville, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:%22Territorio_di_Trento%22_(22241774152).jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1659",
+     "after": 1
     },
     {
      "id": "la-bretagne-1900-1915-1200",

@@ -2314,6 +2314,280 @@
     "S551",
     "S60"
    ]
+  },
+  {
+   "id": "map-1659-mori",
+   "kind": "map",
+   "title": "Mori in an atlas of 1659",
+   "date": "1659",
+   "place": "Mori, Trentino",
+   "intro": "The Mioris' home town was already on the map more than 360 years ago. The whole map is on the left, and the part around Mori is on the right. Michele Miori was baptized in Mori in 1862, about 200 years after this atlas was printed.",
+   "pages": [
+    {
+     "src": "media/history/map-1659-mori.jpg",
+     "width": 3000,
+     "height": 2352
+    },
+    {
+     "src": "media/history/map-1659-mori-close.jpg",
+     "width": 1290,
+     "height": 867
+    }
+   ],
+   "people": [
+    "michele",
+    "giacomo-miori",
+    "vittoria-manzana",
+    "james-louis",
+    "joe-miori",
+    "mary-rossi"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.685,
+      0.346,
+      0.048,
+      0.0461
+     ],
+     "title": "Mori",
+     "text": "It is spelled \"Mor\", with a small circle to mark the town."
+    },
+    {
+     "box": [
+      0.6404,
+      0.3057,
+      0.0384,
+      0.1119
+     ],
+     "title": "The small lake",
+     "text": "This is probably Lake Loppio, just west of Mori."
+    },
+    {
+     "box": [
+      0.4678,
+      0.2018,
+      0.0639,
+      0.0807
+     ],
+     "title": "Riva",
+     "text": "The town at the north end of Lake Garda."
+    },
+    {
+     "box": [
+      0.8158,
+      0.1615,
+      0.071,
+      0.0865
+     ],
+     "title": "Roveredo",
+     "text": "Today it is Rovereto, the city just east of Mori."
+    },
+    {
+     "box": [
+      0.1539,
+      0.0478,
+      0.1123,
+      0.1626
+     ],
+     "title": "Territorio di Trento",
+     "text": "The title means the territory of Trento. The two men beside it are bishops."
+    },
+    {
+     "box": [
+      0.0238,
+      0.8236,
+      0.0492,
+      0.1243
+     ],
+     "title": "The mapmaker",
+     "text": "The Latin says Willem Blaeu published it. He died in 1638, so the map is older than this atlas."
+    }
+   ],
+   "credit": "Willem Blaeu; Library of the University of Seville, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:%22Territorio_di_Trento%22_(22241774152).jpg",
+   "sources": [
+    "S610",
+    "S32"
+   ],
+   "story": "miori-mountain-town-to-texas"
+  },
+  {
+   "id": "map-1871-galveston",
+   "kind": "map",
+   "title": "Galveston in 1871",
+   "date": "1871",
+   "place": "Galveston, Texas",
+   "intro": "Drawn by hand, as if from the air over the bay, with the Gulf of Mexico at the top. Juanita Rudwick's grandparents, William and Anna Outterside, were married in Galveston in 1847, and he worked there as a tinsmith. He died in November 1870, the year before this was drawn.",
+   "pages": [
+    {
+     "src": "media/history/map-1871-galveston.jpg",
+     "width": 3400,
+     "height": 2259
+    }
+   ],
+   "people": [
+    "william-t-outterside",
+    "anna-vabel",
+    "edward-outterside",
+    "juanita-outterside",
+    "arthur-rudwick"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.4204,
+      0.6482,
+      0.144,
+      0.0651
+     ],
+     "title": "The Strand",
+     "text": "The busiest blocks, facing the wharves."
+    },
+    {
+     "box": [
+      0.3084,
+      0.7952,
+      0.0528,
+      0.053
+     ],
+     "title": "A steamboat",
+     "text": "It has a paddle wheel on its side, and masts for sails too."
+    },
+    {
+     "box": [
+      0.7424,
+      0.735,
+      0.2408,
+      0.1435
+     ],
+     "title": "Tracks over the water",
+     "text": "Two long tracks run out to the ships at the wharf."
+    },
+    {
+     "box": [
+      0.8908,
+      0.6506,
+      0.0924,
+      0.0549
+     ],
+     "title": "The rail yard",
+     "text": "Trains are pulling in and out."
+    },
+    {
+     "box": [
+      0.495,
+      0.225,
+      0.09,
+      0.028
+     ],
+     "title": "The Gulf of Mexico",
+     "text": "The great hurricane struck the city on 8 September 1900. Arthur and Juanita had been living here three months before."
+    }
+   ],
+   "credit": "Camille N. Drie; University of Texas at Austin, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Old_map-Galveston-1871.jpg",
+   "sources": [
+    "S611",
+    "S55",
+    "S54",
+    "S406"
+   ],
+   "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "map-1879-matagorda",
+   "kind": "map",
+   "title": "Matagorda County, Texas, in 1879",
+   "date": "1879",
+   "place": "Matagorda County, Texas",
+   "intro": "A map from the state land office that names the first owner of each piece of land. The whole county is on the left, and the part around the town of Matagorda is on the right. Betty Miori's mother, Pauline Thornhill, was living in this county by 1910, and Betty's brother Pat was born here in 1927.",
+   "pages": [
+    {
+     "src": "media/history/map-1879-matagorda.jpg",
+     "width": 2400,
+     "height": 2688
+    },
+    {
+     "src": "media/history/map-1879-matagorda-close.jpg",
+     "width": 1352,
+     "height": 1720
+    }
+   ],
+   "people": [
+    "betty-brown",
+    "pauline-thornhill",
+    "william-george-thornhill",
+    "tassie-clay",
+    "pat-brown",
+    "mack-brown"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.7357,
+      0.6196,
+      0.0877,
+      0.0964
+     ],
+     "title": "Matagorda",
+     "text": "The town on the bay. John Edgar Brown's brother Mack is buried at Matagorda.",
+     "person": "mack-brown"
+    },
+    {
+     "box": [
+      0.6847,
+      0.682,
+      0.0511,
+      0.0736
+     ],
+     "title": "S. F. Austin",
+     "text": "Stephen F. Austin, known as the Father of Texas. In 1827 he got permission from Mexico to build this town."
+    },
+    {
+     "box": [
+      0.7557,
+      0.4556,
+      0.074,
+      0.164
+     ],
+     "title": "E. R. Wightman",
+     "text": "One of Austin's early surveyors. In 1829 he came to Matagorda with 60 settlers."
+    },
+    {
+     "box": [
+      0.1064,
+      0.5724,
+      0.0287,
+      0.0636
+     ],
+     "title": "Trespalacios Bay",
+     "text": "The name is Spanish for \"three palaces\"."
+    },
+    {
+     "box": [
+      0.0261,
+      0.6,
+      0.3543,
+      0.35
+     ],
+     "title": "Matagorda Peninsula",
+     "text": "A long, narrow strip of sand between the bay and the Gulf of Mexico. Betty loved Matagorda Beach and looking for shells there.",
+     "person": "betty-brown"
+    }
+   ],
+   "credit": "Texas General Land Office; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Map_of_Matagorda_County,_Texas_LOC_2010585340.jpg",
+   "sources": [
+    "S612",
+    "S497",
+    "S499",
+    "S502",
+    "S274"
+   ]
   }
  ]
 }
