@@ -3494,6 +3494,114 @@
     "S484"
    ],
    "story": "slavery"
+  },
+  {
+   "id": "map-1808-north-carolina",
+   "kind": "map",
+   "title": "North Carolina in 1808",
+   "date": "1808",
+   "place": "North Carolina",
+   "intro": "Two branches of Emmalie's family start in the eastern half of this map: the Kornegays in Duplin County and, very likely, the Hollises in Craven County. Both later moved west to Alabama.",
+   "pages": [
+    {
+     "src": "media/history/map-1808-north-carolina.jpg",
+     "width": 3840,
+     "height": 1879
+    }
+   ],
+   "people": [
+    "isaac-hollis",
+    "brinson-hollis",
+    "jennet-anderson",
+    "george-kornegay",
+    "civil-kornegay",
+    "john-kornegay"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.8,
+      0.568,
+      0.02,
+      0.025
+     ],
+     "title": "Dawsons Creek",
+     "text": "The small print by the shore reads \"Dawsons C.\" Isaac Hollis had land on this creek and left it to two of his sons in 1814. It was named for Richard Dawson, who bought land there in 1706.",
+     "person": "isaac-hollis"
+    },
+    {
+     "box": [
+      0.7251,
+      0.4665,
+      0.1318,
+      0.1656
+     ],
+     "title": "Craven County",
+     "text": "Isaac Hollis made his will in this county in 1814. His son Brinson married Jennet Anderson here the next January.",
+     "person": "brinson-hollis"
+    },
+    {
+     "box": [
+      0.769,
+      0.541,
+      0.017,
+      0.013
+     ],
+     "title": "New Bern",
+     "text": "Spelled Newberne on the map."
+    },
+    {
+     "box": [
+      0.8163,
+      0.5597,
+      0.0266,
+      0.0388
+     ],
+     "title": "The Neuse River",
+     "text": "Dawsons Creek runs into it."
+    },
+    {
+     "box": [
+      0.6573,
+      0.511,
+      0.0572,
+      0.137
+     ],
+     "title": "Duplin County",
+     "text": "George Kornegay of this county made his will in January 1808, the year of this map. His daughter Civil had married John Kornegay here in the early 1780s.",
+     "person": "george-kornegay"
+    },
+    {
+     "box": [
+      0.9189,
+      0.7874,
+      0.0507,
+      0.0958
+     ],
+     "title": "The key",
+     "text": "Dots are country houses and small circles are mills. The short lines are swamp or marsh."
+    },
+    {
+     "box": [
+      0.04,
+      0.65,
+      0.2,
+      0.28
+     ],
+     "title": "The title",
+     "text": "Jonathan Price and John Strother made the map. Price had begun surveying for it in 1789."
+    }
+   ],
+   "credit": "Jonathan Price and John Strother; Library of Congress, Geography and Map Division, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:To_David_Stone_and_Peter_Brown,_Esq._-_this_first_actual_survey_of_the_state_of_North_Carolina_taken_by_the_subscribers_is_respectfully_dedicated_LOC_2011593508.jpg",
+   "sources": [
+    "S649",
+    "S644",
+    "S643",
+    "S439"
+   ],
+   "story": "slavery"
   }
  ]
 }

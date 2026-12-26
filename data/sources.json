@@ -7064,6 +7064,31 @@
     "https://www.familysearch.org/ark:/61903/1:1:M4N1-JY8"
    ],
    "confidence": null
+  },
+  {
+   "id": "S648",
+   "type": "probate",
+   "kind": "record",
+   "title": "Estate of George W. Howard, Bibb County, Alabama, September 1868",
+   "detail": "Court minutes, 17 September 1868. The petition to sell his land says his only heirs were three children: Mary E., wife of Thomas J. Smitherman; Rhoda G., wife of Jesse D. Cooper, in Tennessee; and Wiley C. Howard. Mary Caroline (Howard) Hubbard, who was living in the county then, is not among them. Read from the computer transcript on FamilySearch, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3R-S8B"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S649",
+   "type": "map",
+   "kind": "reference",
+   "title": "\"This First Actual Survey of the State of North Carolina,\" 1808",
+   "detail": "By Jonathan Price and John Strother, engraved by W. Harrison. Library of Congress, Geography and Map Division. The North Carolina Gazetteer says Dawson Creek, now in Pamlico County, runs into the Neuse River and was named for Richard Dawson, who bought land there in 1706. The dates of Price's work are from his biography on NCpedia. All read 26 Dec 2026.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:To_David_Stone_and_Peter_Brown,_Esq._-_this_first_actual_survey_of_the_state_of_North_Carolina_taken_by_the_subscribers_is_respectfully_dedicated_LOC_2011593508.jpg",
+    "https://www.loc.gov/item/2011593508/",
+    "https://ncgazetteer.org/48kzjs644vvhqwrfsctns.html",
+    "https://www.ncpedia.org/biography/price-jonathan"
+   ],
+   "confidence": null
   }
  ]
 }

@@ -16104,13 +16104,14 @@
    "siblingOrder": null,
    "spouseIds": null,
    "bio": "Simon Peter's mother. After Minor died in 1884 she was the guardian of their four youngest children, and her accounts to the court list their shoes, coats, school bills and singing school. Her story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S538)\n\nShe made her will in April 1891 and died that November. Ten children were her heirs, and Simon Peter was one of them. (S538)",
-   "notes": "The year of birth on her stone has been read as 1822 and as 1833 (S342, S535). The 1860 census, where she is 26, fits 1833 (S537).",
+   "notes": "The year of birth on her stone has been read as 1822 and as 1833 (S342, S535). The 1860 census, where she is 26, fits 1833 (S537). Her parents are not known. A George W. Howard lived in the same county, but a court list of his heirs in 1868 does not include her (S648).",
    "sources": [
     "S538",
     "S537",
     "S539",
     "S342",
-    "S535"
+    "S535",
+    "S648"
    ],
    "photos": null
   },
@@ -19912,11 +19913,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Brinson's father. He made his will in September 1814 and died that December. He owned land in Craven County, North Carolina, some of it on Dawsons Creek. Brinson got his blacksmith's tools, James his watch and Zachariah his musket. (S644)\n\nThe will also hands three enslaved people, Bill, Light and Rose, to his family. They are part of the story called [Slavery](#/stories/slavery). (S644)",
+   "bio": "Brinson's father. He made his will in September 1814 and died that December. He owned land in Craven County, North Carolina, some of it on Dawsons Creek, which runs into the Neuse River. Brinson got his blacksmith's tools, James his watch and Zachariah his musket. (S644, S649)\n\nThe will also hands three enslaved people, Bill, Light and Rose, to his family. They are part of the story called [Slavery](#/stories/slavery). (S644)",
    "notes": "His tie to Emmalie's family depends on Brinson being Henry Hollis's father, which is likely but not proven. It rests on a letter of 1968 (S645). His wife at the time of the will was Martha. The papers do not say whether she was Brinson's mother (S644).",
    "sources": [
     "S644",
-    "S645"
+    "S645",
+    "S649"
    ]
   },
   {
