@@ -405,6 +405,170 @@
    "story": "miori-mountain-town-to-texas"
   },
   {
+   "id": "census-1940-miori",
+   "title": "Two Miori households, and who was a citizen",
+   "date": "1940-04-27",
+   "place": "Victoria County, Texas",
+   "intro": "The census taker listed James Louis's family and then his parents, one after the other. One narrow column tells who had become an American citizen.",
+   "pages": [
+    {
+     "src": "media/history/census-1940-victoria-miori-3000.jpg",
+     "width": 3000,
+     "height": 2289
+    }
+   ],
+   "people": [
+    "james-louis",
+    "victorina",
+    "sylvan",
+    "michele",
+    "angela-dallabona"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.1776,
+      0.2507,
+      0.2716,
+      0.0138
+     ],
+     "title": "J. L. Miori, 40",
+     "text": "James Louis. He was a farmer, and he had worked 60 hours in one week that March. Mori, his birthplace, was in Austria when he was born and in Italy by 1940.",
+     "person": "james-louis"
+    },
+    {
+     "box": [
+      0.4505,
+      0.2531,
+      0.0119,
+      0.0138
+     ],
+     "title": "NA",
+     "text": "For naturalized. James had become a citizen in 1928.",
+     "person": "james-louis"
+    },
+    {
+     "box": [
+      0.1776,
+      0.265,
+      0.2716,
+      0.0138
+     ],
+     "title": "\"Victorenia,\" 41",
+     "text": "Victorina, his wife.",
+     "person": "victorina"
+    },
+    {
+     "box": [
+      0.1776,
+      0.2788,
+      0.2716,
+      0.0138
+     ],
+     "title": "James, 21",
+     "text": "The oldest son, James Mike. He was a plumber and worked for himself.",
+     "person": "james-michael-miori"
+    },
+    {
+     "box": [
+      0.1776,
+      0.2925,
+      0.2716,
+      0.0138
+     ],
+     "title": "Reynold, 19",
+     "text": "He drove a truck for a bakery. The C-1 means he had finished one year of college.",
+     "person": "reynold-miori"
+    },
+    {
+     "box": [
+      0.1776,
+      0.3062,
+      0.2716,
+      0.0138
+     ],
+     "title": "Genevieve, 16",
+     "text": "Aunt Lee.",
+     "person": "genevieve-miori-hall"
+    },
+    {
+     "box": [
+      0.1776,
+      0.3199,
+      0.2716,
+      0.0138
+     ],
+     "title": "Clara, 14",
+     "text": "She was still in school.",
+     "person": "clara-miori-berkman"
+    },
+    {
+     "box": [
+      0.1776,
+      0.3331,
+      0.2716,
+      0.0138
+     ],
+     "title": "Sylvan, 12",
+     "text": "The circled X means he was the one who answered the census taker's questions for his family.",
+     "person": "sylvan"
+    },
+    {
+     "box": [
+      0.1776,
+      0.3599,
+      0.2716,
+      0.0138
+     ],
+     "title": "Mike Miori, 77",
+     "text": "Michele, in the next household. His house was valued at $600. He died that December.",
+     "person": "michele"
+    },
+    {
+     "box": [
+      0.1776,
+      0.3742,
+      0.2716,
+      0.0138
+     ],
+     "title": "Angelina, 79",
+     "text": "Angela. The X by her name means she answered the questions here.",
+     "person": "angela-dallabona"
+    },
+    {
+     "box": [
+      0.4496,
+      0.3641,
+      0.0128,
+      0.0276
+     ],
+     "title": "AL and AL",
+     "text": "For alien. It meant that Michele and Angela had not become citizens or filed their first papers.",
+     "person": "michele"
+    },
+    {
+     "box": [
+      0.088,
+      0.8792,
+      0.292,
+      0.0125
+     ],
+     "title": "Extra questions for James",
+     "text": "Two people on each page were asked more. The answer here says English was spoken in the Miori home when James was small.",
+     "person": "james-michael-miori"
+    }
+   ],
+   "credit": "Sixteenth Census of the United States, 1940, Victoria County, Texas, enumeration district 235-6, sheet 8A; National Archives",
+   "license": "Public domain",
+   "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/tx/victoria-county/ed/235-6/m-t0627-04156-00330.jpg",
+   "sources": [
+    "S244",
+    "S631",
+    "S245"
+   ],
+   "story": "miori-mountain-town-to-texas"
+  },
+  {
    "id": "census-1930-bauer",
    "title": "The Bauer farm, and Uncle Eb",
    "date": "1930-04-08",

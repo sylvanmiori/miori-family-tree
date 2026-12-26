@@ -15,10 +15,11 @@
    ],
    "confidence": "confirmed",
    "paragraphs": [
-    "James Louis Miori was born in 1899 in Mori, a small town in the mountains of Trentino. Back then it belonged to Austria, and today it is part of Italy. The town was already on [a map in an atlas of 1659](#/records/map-1659-mori) (S610). He was baptized Giacomo Giovanni, and Giacomo is Italian for James. (S25)",
+    "James Louis Miori was born in 1899 in Mori, a small town in the mountains of Trentino. Back then it belonged to Austria, and today it is part of Italy. The town was already on [a map in an atlas of 1659](#/records/map-1659-mori) (S610). He was baptized Giacomo Giovanni in [the church of Santo Stefano](#/stories/santo-stefano-mori), and Giacomo is Italian for James. (S25)",
     "His dad, Michele, went ahead to Texas. A passenger list shows him landing at Ellis Island on 10 February 1903, on the French steamship La Bretagne from Le Havre, bound for Victoria. The list from his return trip says he had already been in Texas from 1902 to 1906, so we keep both dates in view. Joe, then 17, followed that November. (S136, S242, S243)",
     "In 1906 Michele went back to Mori and brought the family over himself. He, Angela, their daughter Maria, and their 7-year-old son sailed from Genoa on the Konigin Luise and landed at Ellis Island on 30 November, bound for Victoria. The boy's name on that list looks like Quirino. Years later, when James became a citizen, the government matched that arrival record to him and the court legally changed his name from Quirino Miori to James Louis Miori. A Zandonatti family from Mori, including Beniamino, was on the same page, also headed to Victoria. By 1910 the Mioris were farming in Victoria County, and James was listed as 10. (S242, S245, S26)",
     "On 14 May 1928, in the federal court at Victoria, James became a United States citizen. He signed the oath with both names, Quirino Miori and James Louis Miori. Two years later the census found him on his own farm, with Victorina, five children and a radio. Sylvan, the youngest, was 2. (S245, S27)",
+    "[The 1940 census](#/records/census-1940-miori) put two Miori households one after the other. James was marked as naturalized. His parents, listed as Mike, 77, and Angelina, 79, were marked as aliens. That was the government's word for people who had not become citizens or filed their first papers. Michele died that December, so he probably never became an American citizen. (S244, S631, S207)",
     "Two Miori brothers, James and Joe, married two Magnia sisters, Victorina and Rosie. Around the start of June 1910, James was 10 and Victorina was 11, on two farms in the same part of the county. James and Victorina married in 1917. Mary, James's sister, died in Victoria in 1920, at 33. (S19, S26, S433, S28, S209) The Magnias had come from Magenta, a town near Milan, where the oldest sister, Theresa, was born in 1885. (S503, S504)",
     "Michele was not the first Miori in Texas. A Giacomo Miori married Louisa Andreis in San Antonio in August 1886, and five of their children were baptized there. Manuel Miori, who landed in New York in 1891, was living in San Antonio by 1900. They were probably the two sons of another Mori family, baptized there in 1857 and 1863. How they were related to Michele is not known yet. (S509, S510, S511)"
    ],
@@ -43,7 +44,10 @@
     "S509",
     "S510",
     "S511",
-    "S610"
+    "S610",
+    "S244",
+    "S631",
+    "S207"
    ],
    "link": "michele-1903/",
    "images": [
@@ -221,6 +225,109 @@
    ]
   },
   {
+   "id": "santo-stefano-mori",
+   "title": "The church where the Mioris were baptized",
+   "side": "miori",
+   "people": [
+    "michele",
+    "vittoria-manzana",
+    "james-louis",
+    "joe-miori",
+    "mary-rossi"
+   ],
+   "confidence": "probable",
+   "paragraphs": [
+    "Santo Stefano is the parish church of Mori, the mountain town the Mioris came from. Vittoria Manzana was baptized here in 1826 and her son Michele Miori in 1862. Then came Michele's own children, among them Joe, Mary and James Louis. A church here is first mentioned in 1180. The feast day of its saint, Stephen, is 26 December. (S25, S32, S627, S628)",
+    "Two stone plaques hang beside the front door. The one on the left is for Carlo Emanuele Sardagna, the priest in charge from 1799 to 1814, who later became bishop of Cremona. The one on the right is for Antonio Moar, who came after him and died in 1847. Moar was the priest here when Vittoria was baptized. His plaque says the town had him for 40 years, but the parish's own list makes it 33. (S627, S629, S630)",
+    "When Michele was a boy, the church was full of builders. Work to make it larger began in 1872, when he was nine. In 1873 the priest of Tierno, a village close by, complained that Mass was being said while masons and carpenters hammered and chatted as if they were in the town square, and that dust lay on the benches as thick as on a road. The work was not finished until 1892. By then Joe and Mary had been baptized here too. (S25, S627, S628)",
+    "James Louis was baptized here in 1899, and in 1906 he left for Texas with his parents and Mary. Nine years later the First World War reached Mori. On 26 May 1915 everyone in the district was ordered to leave. Soldiers carried off the church bells. Shelling destroyed the priest's house, and in May 1917 the top of the bell tower fell onto the church. It was rebuilt in 1921 and 1922 and painted again in 1923. (S25, S242, S627)",
+    "Most of the parish papers were lost in the war, but the books of baptisms were saved. In May 1925 the priest found the oldest ones in the space under the church roof. The names and birth dates of the Mioris in Mori come from those parish books. (S25, S627)",
+    "The parish archive also keeps a diary written by a priest named Giuseppe Miori. It begins on 1 January 1825 and ends on 18 October 1850, so it covers the years when Vittoria was growing up. Several Miori families lived in Mori, and how he was related to Michele's is not known. (S627)"
+   ],
+   "sources": [
+    "S25",
+    "S32",
+    "S242",
+    "S627",
+    "S628",
+    "S629",
+    "S630"
+   ],
+   "images": [
+    {
+     "id": "santo-stefano-mori",
+     "src": "media/history/santo-stefano-mori-1920.jpg",
+     "width": 1920,
+     "height": 1440,
+     "caption": "The church of Santo Stefano in Mori. The top of the bell tower was built again after it fell in May 1917. Modern photograph.",
+     "credit": "Photo by Syrio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_02.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "actual-place"
+    },
+    {
+     "id": "santo-stefano-mori-front",
+     "src": "media/history/santo-stefano-mori-front-2000.jpg",
+     "width": 2000,
+     "height": 1500,
+     "caption": "The front door of Santo Stefano, with a plaque on each side. The one on the left honors Carlo Emanuele Sardagna and the one on the right Antonio Moar. Modern photograph.",
+     "credit": "Photo by Syrio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_03.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "actual-place",
+     "after": 1
+    },
+    {
+     "id": "santo-stefano-plaque-sardagna",
+     "src": "media/history/santo-stefano-plaque-sardagna.jpg",
+     "width": 800,
+     "height": 1240,
+     "caption": "The plaque on the left, in English: \"To Carlo Emanuele dei Sardagna, model of every priestly virtue, archpriest of Mori, most zealous bishop of Cremona, titular archbishop of Caesarea, who died a holy death in Rovereto on 12 January 1840. The people and clergy, mindful and grateful.\" This is one part of the photograph.",
+     "credit": "Photo by Syrio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_03.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "actual-place",
+     "after": 2
+    },
+    {
+     "id": "santo-stefano-plaque-moar",
+     "src": "media/history/santo-stefano-plaque-moar.jpg",
+     "width": 800,
+     "height": 1240,
+     "caption": "The plaque on the right, in English: \"To Antonio Moar, parish priest and dean, of old-fashioned faith and great learning, calm and dignified in his ways. The people and clergy of Mori, who for 40 years had in him a pastor and a father, grieving that they have lost him, pray for his peace and rest. 1847.\" This is one part of the photograph.",
+     "credit": "Photo by Syrio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_03.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "actual-place",
+     "after": 2
+    },
+    {
+     "id": "santo-stefano-plaque-rossi",
+     "src": "media/history/santo-stefano-plaque-rossi-1200.jpg",
+     "width": 1200,
+     "height": 1601,
+     "caption": "A plaque at the church from 1914, for Germano Rossi's 25 years as dean. He was the priest here when James Louis was baptized in 1899. Modern photograph.",
+     "credit": "Photo by Syrio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_-_Targa_intitolazione.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "actual-place",
+     "after": 4
+    },
+    {
+     "id": "santo-stefano-mori-inside",
+     "src": "media/history/santo-stefano-mori-inside-1600.jpg",
+     "width": 1600,
+     "height": 2133,
+     "caption": "Inside Santo Stefano. The ceiling was repaired and painted again after the First World War. Modern photograph.",
+     "credit": "Photo by Syrio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_-_Interno_01.jpg",
+     "license": "CC BY-SA 4.0",
+     "scope": "actual-place",
+     "after": 4
+    }
+   ]
+  },
+  {
    "id": "sylvan-vampire",
    "title": "Sylvan Miori, the blood-drive vampire",
    "side": "miori",
@@ -233,7 +340,8 @@
     "After the Navy he went to Texas A&I on a football scholarship, finished a degree in Vocational Agriculture in 1949, and moved to Wharton in 1951 to coach. He met Betty Brown there and they married in 1953. In 1959 he bought the auto parts and sporting goods store where he had worked and renamed it S.L. Miori Company. (S2, S275) The 1948 A&I yearbook shows him at right guard, wearing number 62, for a team that won 7 games, tied 1 and lost 1. (S367) The next year's yearbook shows him in the boxing ring at the \"T\" Fights, trading punches with Hoyt Reese. (S368)",
     "In 1995 he started TAPS, Teens are People Savers, a student blood drive that collected more than 26,000 pints. To make it fun, he dressed up as a vampire and told people, \"I vant your blood!\" (S2)",
     "A news story from 1999 found him at Boling High School in a tuxedo, a cape and plastic fangs, asking students whether they were old enough to give blood. By then the program had spread across 10 Texas counties. (S277) On 16 November 1999, Dan Rather anchored the CBS Evening News broadcast that featured Sylvan’s blood drives. (S431) Maureen Maher’s report, published online by CBS on 17 November, said his blood drives had already brought in 23,000 pints, and it quoted what he told the students: whatever their color, \"our blood is all red.\" His funeral program remembers it as a CBS Evening News story with Dan Rather. (S405, S275)",
-    "The Plaza Theatre in Wharton, honoring Sylvan and Betty in 2004, wrote that he had received a Jefferson Award from the American Institute for Public Service, a national prize for public and community service; his funeral program calls it a nomination. (S401, S275)"
+    "The Plaza Theatre in Wharton, honoring Sylvan and Betty in 2004, wrote that he had received a Jefferson Award from the American Institute for Public Service, a national prize for public and community service; his funeral program calls it a nomination. (S401, S275)",
+    "Sylvan's old college remembered him too. When he died in 2014, its sports newsletter said that one of the athletic department's scholarship endowments was named for him. He had gone there on a football scholarship himself. When the fund began, and whether it is still helping students, is not known yet. (S2, S632)"
    ],
    "quote": {
     "text": "I vant your blood!",
@@ -248,7 +356,8 @@
     "S401",
     "S405",
     "S431",
-    "S432"
+    "S432",
+    "S632"
    ],
    "images": [
     {
@@ -340,7 +449,7 @@
     "They were steady friends of the Plaza Theatre, Wharton's old movie house, which the town's theater group was working to restore. They helped pay for productions of Evita, The King and I, Nine, Beauty and the Beast, To Kill a Mockingbird, Grease and Steel Magnolias. For 2004 to 2005 the theater named them its Lamplighters of the Year, at its third Lamplighter Gala, held at the Wharton County Historical Museum. (S401)",
     "In 2001 Sylvan stood up for his hometown bank. The company that owned First Victoria National Bank, then 134 years old, voted to go private rather than be bought by a bigger bank, and anyone who wanted to stay in needed at least 2,000 shares. Sylvan raised his holdings from 132 shares to 4,000. His father had left bank shares to him and his brothers and sisters. \"For sentimental reasons, I didn't want to sell out my stock,\" he told the Houston Chronicle. (S404)",
     "On 18 June 2003 Betty and Sylvan marked 50 years of marriage. A month later, on 18 July, the Texas House of Representatives adopted House Resolution 48, filed by Representative Hegar, congratulating them on their golden anniversary. It remembers their wedding at Holy Family Catholic Church in Wharton, names their children, Marsha and Louis, counts five grandchildren, and orders an official copy made for the couple. (S402, S403)",
-    "The couple also gave their time to education. They attended the Wharton County Junior College foundation gala in July 2006, and in April 2007 they presented two $500 scholarships to students in Speak Out!, the college’s annual public-speaking competition. They had supported the contest for years. Photographs of both occasions survive in the college’s annual reports. (S452, S453)"
+    "The couple also gave their time to education. They attended the Wharton County Junior College foundation gala in July 2006, and in April 2007 they presented two $500 scholarships to students in Speak Out!, the college’s annual public-speaking competition. They had supported the contest for years. Photographs of both occasions survive in the college’s annual reports. (S452, S453) A different scholarship fund, at his old college in Kingsville, was named for Sylvan. (S632)"
    ],
    "sources": [
     "S401",
@@ -348,7 +457,8 @@
     "S403",
     "S404",
     "S452",
-    "S453"
+    "S453",
+    "S632"
    ],
    "images": [
     {

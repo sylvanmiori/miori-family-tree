@@ -1200,6 +1200,18 @@
    ]
   },
   {
+   "date": "1915-05-26",
+   "year": 1915,
+   "title": "The war empties Mori",
+   "detail": "Everyone in the district was ordered to leave. In May 1917 the top of the bell tower fell onto Santo Stefano, the church where the Mioris had been baptized.",
+   "side": "miori",
+   "people": [],
+   "confidence": "probable",
+   "sources": [
+    "S627"
+   ]
+  },
+  {
    "date": "1916-03-05",
    "year": 1916,
    "title": "Fredrick Bauer marries Emma Boesswetter",
@@ -1609,6 +1621,24 @@
    "confidence": "confirmed",
    "sources": [
     "S2"
+   ]
+  },
+  {
+   "date": "1940-04-27",
+   "year": 1940,
+   "title": "The census finds two Miori households side by side",
+   "detail": "James Louis was marked as a citizen. His parents, Michele and Angela, were not citizens. Sylvan, 12, answered the questions for his family.",
+   "side": "miori",
+   "people": [
+    "james-louis",
+    "michele",
+    "angela-dallabona",
+    "sylvan"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S244",
+    "S631"
    ]
   },
   {
@@ -2271,6 +2301,20 @@
    "confidence": "confirmed",
    "sources": [
     "S278"
+   ]
+  },
+  {
+   "date": "2014-08-13",
+   "year": 2014,
+   "title": "Sylvan's old college tells of a scholarship in his name",
+   "detail": "Its sports newsletter said one of the athletic department's scholarship endowments was named for him. When it began is not known.",
+   "side": "miori",
+   "people": [
+    "sylvan"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S632"
    ]
   },
   {

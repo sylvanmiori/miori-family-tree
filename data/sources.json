@@ -2731,13 +2731,17 @@
   },
   {
    "id": "S244",
-   "type": "census index",
+   "type": "census",
    "kind": "record",
-   "title": "United States Census, 1940, Justice Precinct 1, Victoria Co., TX: Mike Miori 77, Angelina 79. Index only for the age lines; immigration columns were not indexed.",
-   "detail": "Related earlier arks include K4QW-ZC4 (Mike) and K4QW-ZC9 (James in the J L Miori household), cited in S13 and S14. The 1920 census for this family was not found under Miori, Mori, Miore, Maiori or Muori when we searched on 3 Dec 2026.",
+   "title": "United States Census, 1940, Victoria County, Texas: the two Miori households",
+   "detail": "Justice Precinct 1, enumeration district 235-6, sheet 8A, taken on 27 April 1940 by Alphonse Murphy. Read from the original page, 26 Dec 2026. Household 129, line 3: J. L. Miori, 40, born in Italy, marked NA for naturalized. Household 130, lines 11 and 12: Mike Miori, 77, and Angelina, 79, both born in Italy and both marked AL for alien (S631). A circled X marks the person who answered the questions: Sylvan, 12, in the first house and Angelina in the second. The 1920 census for this family was not found under Miori, Mori, Miore, Maiori or Muori.",
    "urls": [
-    "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZCH"
-   ]
+    "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/tx/victoria-county/ed/235-6/m-t0627-04156-00330.jpg",
+    "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZCH",
+    "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZC4",
+    "https://www.familysearch.org/ark:/61903/1:1:K4QW-ZC9"
+   ],
+   "confidence": "confirmed"
   },
   {
    "id": "S245",
@@ -6790,6 +6794,78 @@
    "urls": [
     "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-W3S6-M",
     "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-W3S4-T"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S627",
+   "type": "archive inventory",
+   "kind": "reference",
+   "title": "Archive of the parish of Santo Stefano in Mori: the printed inventory",
+   "detail": "Autonomous Province of Trento, 2007, 214 pages, in Italian. It lists the priests in charge of Mori, among them Carlo Emanuele Sardagna (1799 to 1814), Antonio Moar (1814 to 1847), Eustasio Cappello (1852 to 1888) and Germano Rossi (1889 to 1924). It tells what happened to the church and its papers in the First World War, and it lists the diary of Don Giuseppe Miori, 1 January 1825 to 18 October 1850. Read 26 Dec 2026.",
+   "urls": [
+    "https://www.cultura.trentino.it/archivistorici/inventari/esporta/1325981"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S628",
+   "type": "reference",
+   "kind": "reference",
+   "title": "History of the church of Santo Stefano, Mori",
+   "detail": "The Italian Wikipedia and the parish website. Both give 1180 as the first mention. The parish says it was rebuilt in 1617, enlarged in 1733 and consecrated on 13 May 1750. Wikipedia dates the present church to the work done from 1872 to 1892. Read 26 Dec 2026.",
+   "urls": [
+    "https://it.wikipedia.org/wiki/Chiesa_di_Santo_Stefano_(Mori,_Italia)",
+    "https://parrocchiamori.it/index.php?Itemid=68&id=59&option=com_content&view=article"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S629",
+   "type": "image set",
+   "kind": "images",
+   "title": "Photographs of the church of Santo Stefano, Mori, by Syrio",
+   "detail": "Wikimedia Commons, CC BY-SA 4.0. They show the church and its bell tower, the front with its two plaques, the inside, and the plaque of 1914 about Germano Rossi. The words on the two outside plaques were read from the photograph and from closer pictures.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_02.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_03.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_-_Interno_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mori,_chiesa_di_Santo_Stefano_-_Targa_intitolazione.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S630",
+   "type": "reference",
+   "kind": "reference",
+   "title": "Carlo Emanuele Sardagna, bishop of Cremona",
+   "detail": "Catholic-Hierarchy and GCatholic. Born in Trento in 1772, bishop of Cremona until 1837, named archbishop of Caesarea in 1839, died 12 January 1840. The date matches the plaque in Mori.",
+   "urls": [
+    "https://www.catholic-hierarchy.org/bishop/bsardh.html",
+    "https://gcatholic.org/dioceses/diocese/crem1.htm"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S631",
+   "type": "reference",
+   "kind": "reference",
+   "title": "Instructions to the census takers of 1940",
+   "detail": "Bureau of the Census. Paragraph 52 explains the citizenship column. \"Na\" is for a person who had become an American citizen, \"Pa\" for one who had taken out first papers, and \"Al\", for alien, for one who had done neither.",
+   "urls": [
+    "https://www.archives.gov/research/census/1940/instructions-to-enumerators.pdf#page=10"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S632",
+   "type": "newsletter",
+   "kind": "primary",
+   "title": "Javelina Highlights, 13 August 2014, page 3: services for Sylvan Miori",
+   "detail": "The sports newsletter of Texas A&M University-Kingsville, volume XV, number 2, by Fred Nuesch. It says: \"One of the Javelina athletic department's scholarship endowment programs is named for Miori.\" It does not give the fund's full name, when it began or who started it. The university foundation's reports for 2021 and 2022 list many endowments but none under his name, so it is not known whether the fund is still active. Read 26 Dec 2026.",
+   "urls": [
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tamuk.sidearmsports.com/documents/2014/8/14/0814highlights418_pmd.pdf#page=3",
+    "https://javelinagiving.org/impact/annual-report/"
    ],
    "confidence": "probable"
   }
