@@ -177,6 +177,21 @@
    ]
   },
   {
+   "date": "1845-07-01",
+   "year": 1845,
+   "title": "Henry Stamps marries Nancy Walker",
+   "detail": "In Bibb County, Alabama. They were the parents of Sarah Hubbard.",
+   "side": "thomas",
+   "people": [
+    "henry-stamps",
+    "nancy-jane-walker"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S546"
+   ]
+  },
+  {
    "date": "1848-01-19",
    "year": 1848,
    "title": "Barney Kornegay's estate is appraised",
@@ -347,6 +362,23 @@
    "sources": [
     "S25",
     "S32"
+   ]
+  },
+  {
+   "date": "1862-08-16",
+   "year": 1862,
+   "title": "Henry Stamps dies in the Civil War",
+   "detail": "He was a private in the 30th Alabama Infantry. He left Nancy with a house full of children, and she never remarried.",
+   "side": "thomas",
+   "people": [
+    "henry-stamps",
+    "nancy-jane-walker",
+    "sarah-caroline-stamps"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S548",
+    "S549"
    ]
   },
   {
@@ -591,6 +623,21 @@
    ]
   },
   {
+   "date": "1886-12-05",
+   "year": 1886,
+   "title": "Robert Dulin marries Jessie Evans",
+   "detail": "In Rusk County, Texas.",
+   "side": "swindler",
+   "people": [
+    "robert-duff-dulin",
+    "jessie-evans"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S553"
+   ]
+  },
+  {
    "date": "1887-09-12",
    "year": 1887,
    "title": "Maria Vittoria Anna Miori is born in Mori",
@@ -650,6 +697,20 @@
    "confidence": "confirmed",
    "sources": [
     "S390"
+   ]
+  },
+  {
+   "date": "1896-03-18",
+   "year": 1896,
+   "title": "Nancy Stamps lists her eight acres",
+   "detail": "She was applying again to the state of Alabama for a widow's pension, and she signed with a mark.",
+   "side": "thomas",
+   "people": [
+    "nancy-jane-walker"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S548"
    ]
   },
   {
@@ -754,6 +815,27 @@
     "S395",
     "S396",
     "S406"
+   ]
+  },
+  {
+   "date": "1900-06-30",
+   "year": 1900,
+   "title": "The census finds Costa Dulin and Mildred Cole next door to each other",
+   "detail": "In Calhoun County, Texas. He was nine and she was three. They married in 1915.",
+   "side": "swindler",
+   "people": [
+    "robert-dacosta-dulin",
+    "mildred-cole",
+    "robert-duff-dulin",
+    "jessie-evans",
+    "seth-emmett-cole",
+    "georgia-harral",
+    "seth-singleton-cole",
+    "hulda-simmons"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S551"
    ]
   },
   {
@@ -955,6 +1037,22 @@
    "sources": [
     "S113",
     "S114"
+   ]
+  },
+  {
+   "date": "1915-09-01",
+   "year": 1915,
+   "title": "Costa Dulin marries Mildred Cole",
+   "detail": "In Calhoun County, Texas, where they had been neighbors as children. They were the parents of Marilyn Swindler.",
+   "side": "swindler",
+   "people": [
+    "robert-dacosta-dulin",
+    "mildred-cole"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S58",
+    "S551"
    ]
   },
   {

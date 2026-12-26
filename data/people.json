@@ -5184,7 +5184,8 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1916-09-03"
+    "date": "1916-09-03",
+    "place": "Hansford Co., Texas"
    },
    "death": {
     "date": "1997-08-17"
@@ -5200,17 +5201,18 @@
    "side": "swindler",
    "line": "dulin",
    "directAncestor": false,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
    "siblingOrder": 1,
-   "bio": "Marilyn's oldest brother, so he is Steven's great-uncle. He carried the name of his grandfather Seth Emmett Cole, and the family called him Gus. His mother's Find a Grave memorial lists him first of her three children (S58). He married Cletis Clinton; their son James Emmitt was born in Goliad in 1951, and about 1955 the family moved to Refugio (S386). Gus and Cletis are buried at Oakwood Cemetery in Refugio. (S384, S385)",
-   "notes": "His own memorial links only his mother (S384). The link to Robert DaCosta Dulin as his father is graded probable: Robert and Mildred married on 1 September 1915 (S58), and Gus was born a year later with the Dulin name. A birth or death record naming his father would settle it. The 1957 Refugio High School yearbook carries an ad for Dulin's Variety, \"Your Headquarters for School Supplies,\" in Refugio, where his family then lived (S389). The ad does not name the owner, so whether the store was his is not known.",
+   "bio": "Marilyn's oldest brother, so he is Steven's great-uncle. He carried the name of his grandfather Seth Emmett Cole, and the family called him Gus. He was born at New Hansford, in the Texas Panhandle, and his birth certificate names both his parents. (S555) He married Cletis Clinton; their son James Emmitt was born in Goliad in 1951, and about 1955 the family moved to Refugio (S386). Gus and Cletis are buried at Oakwood Cemetery in Refugio. (S384, S385)",
+   "notes": "The 1957 Refugio High School yearbook carries an ad for Dulin's Variety, \"Your Headquarters for School Supplies,\" in Refugio, where his family then lived (S389). The ad does not name the owner, so whether the store was his is not known.",
    "sources": [
     "S58",
     "S384",
     "S385",
     "S386",
-    "S389"
+    "S389",
+    "S555"
    ]
   },
   {
@@ -6690,16 +6692,31 @@
    "line": "dulin",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
-   "bio": "Marilyn's father, named on her 1933 birth certificate. Married Mildred Cole in Calhoun County in 1915. Their children were Seth Emmett \"Gus\" (born 1916), James Robert (1920) and Marilyn (1933) (S58). His Find a Grave memorial says the family was living in Hansford County, in the Texas Panhandle, at the 1930 census, and that he is buried there, at Gruver Cemetery. (S57)\n\nBy April 1942 he was in San Antonio, working for the Prassel Sash and Door Company. His draft card for the Old Man's Draft gives his birth as 21 July 1890 in Minden, Texas, and describes him as five feet nine, with blue eyes and brown hair. (S475, S487)",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Marilyn's father, named on her 1933 birth certificate. (S106) In June 1900 he was nine, and the family next door had a three-year-old named Mildred Cole. All of them are on [a census page](#/records/census-1900-calhoun). (S551) His father died in 1904, and by 1910 he was at the top of the Texas Panhandle, in Hansford County, with his mother and brother. (S60, S554)\n\nHe married Mildred in Calhoun County on 1 September 1915. Their children were Seth Emmett \"Gus\" (born 1916), James Robert (1920) and Marilyn (1933). They were in San Antonio by 1920. (S58, S555, S554)\n\nIn April 1942 he was working for the Prassel Sash and Door Company. His draft card for the Old Man's Draft gives his birth as 21 July 1890 in Minden, Texas, and describes him as five feet nine, with blue eyes and brown hair. (S475, S487) He is buried at Gruver Cemetery in Hansford County, where his mother is buried too. (S57, S61)",
    "sources": [
     "S57",
     "S104",
     "S106",
     "S58",
     "S475",
-    "S487"
-   ]
+    "S487",
+    "S551",
+    "S554",
+    "S555"
+   ],
+   "siblingOrder": 2,
+   "notes": "His Find a Grave memorial says the family was in Hansford County at the 1930 census (S57). That census lists him in San Antonio, with Mildred and their two sons (S554).",
+   "marriage": {
+    "spouseId": "mildred-cole",
+    "spouse": "Mildred Elizabeth Cole",
+    "date": "1915-09-01",
+    "place": "Calhoun Co., Texas",
+    "confidence": "probable",
+    "sources": [
+     "S58"
+    ]
+   }
   },
   {
    "id": "mildred-cole",
@@ -6723,15 +6740,19 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Her brother George Littlefield Cole was named for the family's famous Littlefield relatives. Buried at Glendale Cemetery, Goliad. Mother of Gus, James and Marilyn Dulin (S58).",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mother of Gus, James and Marilyn Dulin. (S58) In June 1900 she was three, living in Calhoun County, Texas, next door to her grandparents on one side and nine-year-old Costa Dulin on the other. All of them are on [a census page](#/records/census-1900-calhoun). (S551) By 1910 the Coles were in Uvalde County. (S554) She married Costa in 1915. (S58)\n\nHer brother George Littlefield Cole was named for the family's famous Littlefield relatives. She is buried at Glendale Cemetery in Goliad, where her parents are. (S58, S66)",
    "sources": [
     "S58",
     "S66",
     "S106",
-    "S514"
-   ]
+    "S514",
+    "S551",
+    "S554",
+    "S555"
+   ],
+   "siblingOrder": 4
   },
   {
    "id": "william-ernest-patterson",
@@ -8084,17 +8105,30 @@
    "side": "swindler",
    "line": "dulin",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "A country doctor. Buried at Olivia Cemetery. The 1860 Rusk County census shows a one-year-old Robert in the Dulin household of Daniel and Dorcas, which fits his birth in late 1859.",
+   "bio": "Costa's father. His grave memorial calls him a doctor, and the 1900 census calls him a farmer. (S60, S551) He married Jessie Evans in Rusk County in December 1886. (S553) By 1900 they had moved to Calhoun County, near the new Swedish settlement of Olivia, where they owned their farm. The Coles lived next door, and in 1915 his son Costa married their daughter Mildred. (S551, S557, S58)\n\nHe died in 1904 and is buried at Olivia Cemetery. (S60) The 1860 Rusk County census shows a one-year-old Robert in the household of Daniel and Dorcas Dulin, which fits his birth in late 1859. (S175)",
    "sources": [
     "S57",
     "S60",
     "S64",
     "S104",
     "S175",
-    "S513"
-   ]
+    "S513",
+    "S551",
+    "S553"
+   ],
+   "notes": "The 1900 census gives his birth as October 1860 and says he had been married 12 years (S551). His memorial says 1859 (S60), and the marriage index says 1886 (S553).",
+   "marriage": {
+    "spouseId": "jessie-evans",
+    "spouse": "Jessie Evans",
+    "date": "1886-12-05",
+    "place": "Rusk Co., Texas",
+    "confidence": "probable",
+    "sources": [
+     "S553"
+    ]
+   }
   },
   {
    "id": "jessie-evans",
@@ -8103,8 +8137,8 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1863",
-    "place": null
+    "date": "1863-02",
+    "place": "Texas"
    },
    "death": {
     "date": "1946",
@@ -8118,13 +8152,16 @@
    "side": "swindler",
    "line": "dulin",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Buried at Gruver Cemetery, Hansford County, Texas.",
+   "bio": "Costa's mother. She was born in Texas to parents from Georgia, and she married Robert Dulin in Rusk County in 1886. (S551, S553) He died in 1904, and by 1910 she was in Hansford County, in the Panhandle, with their two grown sons. (S60, S554) She is buried there, at Gruver Cemetery. (S61)",
    "sources": [
     "S57",
     "S61",
-    "S104"
+    "S104",
+    "S551",
+    "S553",
+    "S554"
    ]
   },
   {
@@ -8149,14 +8186,17 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Father of six, including Mildred and George Littlefield Cole. Buried at Glendale Cemetery, Goliad.",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mildred's father. In 1880 he was 16, at home with his parents in Gonzales. In 1900 he was farming his own land in Calhoun County, between his parents on one side and the Dulins on the other. (S552, S551) By 1910 he was in Uvalde County. (S554) He and Georgia had six children, and the first, Whitfield, died as a small child. He is buried at Glendale Cemetery in Goliad. (S66)",
    "sources": [
     "S66",
-    "S514"
+    "S514",
+    "S551",
+    "S552",
+    "S554"
    ],
-   "notes": "His death record says 15 April 1944; the date shown here, 14 April, is from his memorial (S66). The record names his parents as S. H. Cole and Hulda Simmons (S514)."
+   "notes": "His death record says 15 April 1944; the date shown here, 14 April, is from his memorial (S66). The record names his parents as S. H. Cole and Hulda Simmons (S514). The 1900 census gives his birth as November 1863 (S551)."
   },
   {
    "id": "georgia-harral",
@@ -8180,14 +8220,17 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Niece of the cattleman George W. Littlefield.",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mildred's mother, and a niece of the cattleman George W. Littlefield. (S71) In 1880 she was at home in Gonzales with her parents, Theophilus and Milly Harral, and when Milly died in 1919 the Houston Chronicle listed Mrs. S. E. Cole among her children. (S552)",
    "sources": [
     "S67",
     "S69",
     "S71",
-    "S515"
+    "S515",
+    "S552",
+    "S551",
+    "S554"
    ]
   },
   {
@@ -9796,12 +9839,14 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "His grave is marked as a veteran's.",
+   "bio": "In 1880 he and Hulda were living in Gonzales with eight children. In 1900, at 67, he was a grocer in Calhoun County, Texas, next door to his son Seth Emmett. They had been married 44 years. (S552, S551) He died at Olivia in 1908, and his grave is marked as a veteran's. (S68)",
    "sources": [
     "S68",
-    "S72"
+    "S72",
+    "S552",
+    "S551"
    ]
   },
   {
@@ -9812,7 +9857,7 @@
    "living": false,
    "birth": {
     "date": "1835-08",
-    "place": null
+    "place": "Louisiana"
    },
    "death": {
     "date": "1917-10-20",
@@ -9826,14 +9871,16 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": null,
-   "bio": "Married Seth Singleton Cole in 1856. (S68) The death record of her son Seth Emmett names her as Hulda Simmons. She is buried at Red Bluff Cemetery, Vanderbilt, in Jackson County, Texas. (S514)",
+   "bio": "She married Seth Singleton Cole in 1856. (S68) By 1900 she had had 11 children, and seven were living. (S551) The death record of her son Seth Emmett names her as Hulda Simmons. She is buried at Red Bluff Cemetery, Vanderbilt, in Jackson County, Texas. (S514)",
    "sources": [
     "S68",
-    "S514"
+    "S514",
+    "S552",
+    "S551"
    ],
-   "notes": "The death record of John Richey Cole, probably another son, gives her maiden name as Karnes (S514)."
+   "notes": "The death record of her son John Richey Cole gives her maiden name as Karnes (S514)."
   },
   {
    "id": "theophilus-harral",
@@ -9857,16 +9904,17 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
    "bio": "Married Milly Littlefield on 9 July 1858 in Gonzales County. His grave is marked as a veteran's. (S69)\n\nIn July 1860 he was 23 and the census counted five enslaved people under his name. They may well have been the five from Milly's share of her father's estate. More is in the story [Slavery](#/stories/slavery). (S477, S485, S489)",
    "sources": [
     "S69",
     "S477",
     "S485",
-    "S489"
+    "S489",
+    "S552"
    ],
-   "notes": "The 1860 census says he was born in Mississippi (S485); his grave memorial says Tennessee (S69)."
+   "notes": "The 1860 census says he was born in Mississippi (S485); his grave memorial and the 1880 census say Tennessee (S69, S552)."
   },
   {
    "id": "milly-littlefield",
@@ -9899,7 +9947,8 @@
     "S71",
     "S489",
     "S477",
-    "S515"
+    "S515",
+    "S552"
    ]
   },
   {
@@ -14396,10 +14445,10 @@
    },
    "death": {
     "date": "1924-04-11",
-    "place": "Bibb Co., Alabama"
+    "place": "Centreville, Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "henry-stamps",
+   "motherId": "nancy-jane-walker",
    "generation": 7,
    "ahnentafel": 127,
    "relationToKids": "great-great-great-great-grandparent",
@@ -14407,17 +14456,20 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Marcella's mother, the wife of Simon Peter Hubbard. Her stone at Haysop Baptist Church Cemetery reads \"wife of S. P., age 73 years.\" (S338, S342)",
-   "notes": "Her stone gives 7 October 1850 (S342, S338). The 1880 census gives her age as 26, which would mean about 1854, and the 1900 census gives 51, which fits 1849 or 1850 (S348). Three of her children's death records give her maiden name as Stamps (S349). Rebecca's tree agrees (S334).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Marcella's mother, the daughter of Henry Stamps and Nancy Walker. She was about twelve when her father died in the Civil War. She married Simon Peter Hubbard in December 1876, and six years later her brother William married Simon Peter's sister Julia Ann. (S546, S547, S338, S550)\n\nHer stone at Haysop Baptist Church Cemetery reads \"wife of S. P., age 73 years.\" (S338, S342)",
+   "notes": "Her stone gives 7 October 1850 (S342, S338), but the 1850 census already lists her as a one-year-old (S546). The 1880 census gives her age as 26, which would mean about 1854, and the 1900 census gives 51, which fits 1849 or 1850 (S348). Three of her children's death records give her maiden name as Stamps (S349). Rebecca's tree agrees (S334).",
    "sources": [
     "S338",
     "S342",
     "S334",
     "S348",
-    "S349"
+    "S349",
+    "S546",
+    "S547",
+    "S550"
    ],
-   "siblingOrder": null,
+   "siblingOrder": 3,
    "spouseIds": null,
    "photos": null
   },
@@ -16477,6 +16529,418 @@
    "sources": [
     "S531",
     "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "henry-stamps",
+   "name": "Henry Stamps",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1820",
+    "place": "Georgia"
+   },
+   "death": {
+    "date": "1862-08-16",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 254,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Sarah's father. He married Nancy Walker in Bibb County, Alabama, in July 1845, and in 1860 they were on the west side of the Cahaba River with seven children. (S546)\n\nHe served in the Civil War as a private in Company H of the 30th Alabama Infantry, and he died on 16 August 1862. He has a military stone at Union Cemetery in Mertz. (S548, S549)",
+   "notes": "Two of his children's death records call him Henley (S547). The censuses of 1850 and 1860 say he was born in Georgia (S546); William's death record says South Carolina (S547). Find a Grave and Nancy's 1899 pension form give his regiment as the 36th, but her three earlier forms say the 30th (S549, S548). Find a Grave names William Thomas Stamps and Mary Elizabeth Creel as his parents, with no record cited (S549).",
+   "sources": [
+    "S546",
+    "S547",
+    "S548",
+    "S549"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "nancy-jane-walker",
+    "spouse": "Nancy Jane Walker",
+    "date": "1845-07-01",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S546"
+    ]
+   }
+  },
+  {
+   "id": "nancy-jane-walker",
+   "name": "Nancy Jane (Walker) Stamps",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1820",
+    "place": "North Carolina"
+   },
+   "death": {
+    "date": "1902-04-26",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 255,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Sarah's mother. The war left her a widow in 1862 with a house full of children, and she never remarried. From 1889 she applied to the state of Alabama for a widow's pension, and one form lists all her taxable property as eight acres of land. Her story is told in [Nancy Stamps and her eight acres](#/stories/nancy-stamps-eight-acres). (S546, S548)\n\nShe is buried in the Hubbard Family Cemetery at Harmon. (S549)",
+   "notes": "Her stone says she was about 85, which would mean a birth about 1817 (S549). The censuses of 1850 and 1860 point to 1820 or 1821 (S546). Find a Grave names her parents as John D. Walker and Clarissa, with no record cited (S549).",
+   "sources": [
+    "S546",
+    "S547",
+    "S548",
+    "S549"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-stamps-morgan",
+   "name": "Elizabeth (Stamps) Morgan",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1849-10-10",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1952-10-21",
+    "place": null
+   },
+   "fatherId": "henry-stamps",
+   "motherId": "nancy-jane-walker",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Sarah's older sister. She was still at home with her mother in 1880, and she married J. W. Morgan in January 1882. (S546, S550)\n\nHer grave memorial gives her dates as 10 October 1849 and 21 October 1952. If both are right, she was twelve when her father died in the Civil War, and she lived to 103. (S549)",
+   "notes": "No death record has been found. The 1850 census lists her as two years old, and the 1930 census gives her age as 85, so she may have been a few years older than her memorial says (S546, S550).",
+   "sources": [
+    "S546",
+    "S550",
+    "S549"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-henry-stamps",
+   "name": "William Henry Stamps",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1855",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1940",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": "henry-stamps",
+   "motherId": "nancy-jane-walker",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 6,
+   "spouseIds": [
+    "julia-ann-hubbard"
+   ],
+   "bio": "Sarah's younger brother, a farmer. In September 1882 he married Julia Ann Hubbard, the sister of Sarah's husband. (S547, S550)",
+   "notes": null,
+   "sources": [
+    "S546",
+    "S547",
+    "S550"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "julia-ann-hubbard",
+    "spouse": "Julia Ann Hubbard",
+    "date": "1882-09-10",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S550"
+    ]
+   }
+  },
+  {
+   "id": "mary-francis-stamps",
+   "name": "Mary Francis (Stamps) Reed",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1862",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1936",
+    "place": "Jasper, Alabama"
+   },
+   "fatherId": "henry-stamps",
+   "motherId": "nancy-jane-walker",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 8,
+   "spouseIds": null,
+   "bio": "Sarah's youngest sister, born about the time their father died. (S547, S549)",
+   "notes": "Her death record gives her age as 72, which would mean a birth about 1864; Find a Grave says 1862 (S547, S549).",
+   "sources": [
+    "S546",
+    "S547",
+    "S549"
+   ],
+   "photos": null
+  },
+  {
+   "id": "julia-ann-hubbard",
+   "name": "Julia Ann (Hubbard) Stamps",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1861",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1949",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": "minor-carter-hubbard",
+   "motherId": "mary-caroline-howard",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-henry-stamps"
+   ],
+   "bio": "Simon Peter's younger sister. She married William Henry Stamps, the brother of Simon Peter's wife, in September 1882. She lived to 88. (S539, S550)",
+   "notes": null,
+   "sources": [
+    "S539",
+    "S550"
+   ],
+   "photos": null
+  },
+  {
+   "id": "oma-dulin",
+   "name": "Blondell Oma Dulin",
+   "knownAs": "Oma",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1888-01",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1958-06-16",
+    "place": "Victoria Co., Texas"
+   },
+   "fatherId": "robert-duff-dulin",
+   "motherId": "jessie-evans",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "swindler",
+   "line": "dulin",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Costa's older brother. He was twelve and at school in 1900, and in 1910 he was in Hansford County with Costa and their mother. (S551, S554, S556)",
+   "notes": null,
+   "sources": [
+    "S551",
+    "S554",
+    "S556",
+    "S60"
+   ],
+   "photos": null
+  },
+  {
+   "id": "seth-edgar-cole",
+   "name": "Seth Edgar Cole",
+   "knownAs": "Edgar",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1892-07-15",
+    "place": "Gonzales, Texas"
+   },
+   "death": {
+    "date": "1967-10-17",
+    "place": "Temple, Texas"
+   },
+   "fatherId": "seth-emmett-cole",
+   "motherId": "georgia-harral",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Mildred's older brother, called Edgar as a boy. (S551, S556)",
+   "notes": null,
+   "sources": [
+    "S551",
+    "S556",
+    "S554",
+    "S66"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-curtis-cole",
+   "name": "John Curtis Cole",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1894-05-05",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1969-05-16",
+    "place": "San Antonio, Texas"
+   },
+   "fatherId": "seth-emmett-cole",
+   "motherId": "georgia-harral",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Mildred's older brother. (S551, S556)",
+   "notes": null,
+   "sources": [
+    "S551",
+    "S556",
+    "S554",
+    "S66"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-littlefield-cole",
+   "name": "George Littlefield Cole",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1902",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1980",
+    "place": null
+   },
+   "fatherId": "seth-emmett-cole",
+   "motherId": "georgia-harral",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Mildred's younger brother. He was named for the family's Littlefield relatives. (S554, S66)",
+   "notes": "His dates are from Find a Grave (S66). The 1910 census lists him with his parents, aged 8 (S554).",
+   "sources": [
+    "S554",
+    "S66"
+   ],
+   "photos": null
+  },
+  {
+   "id": "teryel-cole-griffin",
+   "name": "Teryel (Cole) Griffin",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1909-02-07",
+    "place": "Texas"
+   },
+   "death": {
+    "date": "1973-01-06",
+    "place": "El Paso, Texas"
+   },
+   "fatherId": "seth-emmett-cole",
+   "motherId": "georgia-harral",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 6,
+   "spouseIds": null,
+   "bio": "Mildred's only sister, twelve years younger. (S556, S554)",
+   "notes": null,
+   "sources": [
+    "S556",
+    "S554",
+    "S66"
    ],
    "photos": null
   }

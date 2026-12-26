@@ -854,6 +854,198 @@
    "story": "rudwicks-galveston-storm"
   },
   {
+   "id": "census-1900-calhoun",
+   "title": "A boy of nine, a girl of three, and a wedding 15 years later",
+   "date": "1900-06-30",
+   "place": "Calhoun County, Texas",
+   "intro": "The census taker listed three families in a row on 30 June 1900: the Dulins, Seth and Georgia Cole, and Seth's parents. Costa Dulin was nine and Mildred Cole was three. They married in 1915. Two men the Handbook of Texas names among the first settlers of Olivia, Nels Larson and Olaf Martinson, are on the same sheet.",
+   "pages": [
+    {
+     "src": "media/history/census-1900-calhoun-left-1600.jpg",
+     "width": 1600,
+     "height": 867
+    },
+    {
+     "src": "media/history/census-1900-calhoun-right-1600.jpg",
+     "width": 1600,
+     "height": 705
+    }
+   ],
+   "people": [
+    "robert-duff-dulin",
+    "jessie-evans",
+    "oma-dulin",
+    "robert-dacosta-dulin",
+    "seth-emmett-cole",
+    "georgia-harral",
+    "seth-edgar-cole",
+    "john-curtis-cole",
+    "mildred-cole",
+    "seth-singleton-cole",
+    "hulda-simmons"
+   ],
+   "lines": [
+    {
+     "box": [
+      0,
+      0.0,
+      1,
+      0.0714
+     ],
+     "title": "Robert D. Dulin",
+     "text": "39, born in Texas to parents from South Carolina. A farmer who owned his farm.",
+     "person": "robert-duff-dulin"
+    },
+    {
+     "box": [
+      0,
+      0.0714,
+      1,
+      0.0714
+     ],
+     "title": "Jessie M. Dulin",
+     "text": "His wife, 37. Her parents were born in Georgia.",
+     "person": "jessie-evans"
+    },
+    {
+     "box": [
+      0,
+      0.1429,
+      1,
+      0.0714
+     ],
+     "title": "Blondell O. Dulin",
+     "text": "Their son, 12, at school.",
+     "person": "oma-dulin"
+    },
+    {
+     "box": [
+      0,
+      0.2143,
+      1,
+      0.0714
+     ],
+     "title": "DaCosta Dulin",
+     "text": "Their son, 9, at school. Fifteen years later he married the girl next door.",
+     "person": "robert-dacosta-dulin"
+    },
+    {
+     "box": [
+      0,
+      0.2857,
+      1,
+      0.0714
+     ],
+     "title": "Seth E. Cole",
+     "text": "36, a farmer who owned his farm.",
+     "person": "seth-emmett-cole"
+    },
+    {
+     "box": [
+      0,
+      0.3571,
+      1,
+      0.0714
+     ],
+     "title": "Georgia Cole",
+     "text": "His wife, 27. Three of her four children were living.",
+     "person": "georgia-harral"
+    },
+    {
+     "box": [
+      0,
+      0.4286,
+      1,
+      0.0714
+     ],
+     "title": "Edgar E. Cole",
+     "text": "Their son, 7.",
+     "person": "seth-edgar-cole"
+    },
+    {
+     "box": [
+      0,
+      0.5,
+      1,
+      0.0714
+     ],
+     "title": "John C. Cole",
+     "text": "Their son, 6.",
+     "person": "john-curtis-cole"
+    },
+    {
+     "box": [
+      0,
+      0.5714,
+      1,
+      0.0714
+     ],
+     "title": "Mildred H. Cole",
+     "text": "Their daughter, 3. She married DaCosta Dulin in 1915.",
+     "person": "mildred-cole"
+    },
+    {
+     "box": [
+      0,
+      0.6429,
+      1,
+      0.0714
+     ],
+     "title": "Seth S. Cole",
+     "text": "Seth E.'s father, 67, a grocer. Born in Louisiana.",
+     "person": "seth-singleton-cole"
+    },
+    {
+     "box": [
+      0,
+      0.7143,
+      1,
+      0.0714
+     ],
+     "title": "Huldah E. Cole",
+     "text": "His wife, 64. They had been married 44 years. Seven of her 11 children were living.",
+     "person": "hulda-simmons"
+    },
+    {
+     "box": [
+      0,
+      0.7857,
+      1,
+      0.0714
+     ],
+     "title": "John R. Cole",
+     "text": "Their son, 25, a farmer."
+    },
+    {
+     "box": [
+      0,
+      0.8571,
+      1,
+      0.0714
+     ],
+     "title": "Lora L. Cole",
+     "text": "Their daughter, 23."
+    },
+    {
+     "box": [
+      0,
+      0.9286,
+      1,
+      0.0714
+     ],
+     "title": "Ira M. Cole",
+     "text": "Their son, 18, a day laborer."
+    }
+   ],
+   "credit": "Twelfth Census of the United States, 1900, Calhoun County, Texas, enumeration district 12, sheet 15A; Allen County Public Library, via the Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/12thcensusofpopu1616unit/page/n26/mode/1up",
+   "sources": [
+    "S551",
+    "S557"
+   ]
+  },
+  {
    "id": "census-1920-bexar",
    "title": "Juanita's house and store",
    "date": "1920-01-22",

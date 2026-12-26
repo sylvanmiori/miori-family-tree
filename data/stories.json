@@ -1389,6 +1389,66 @@
    ]
   },
   {
+   "id": "nancy-stamps-eight-acres",
+   "title": "Nancy Stamps and her eight acres",
+   "side": "thomas",
+   "people": [
+    "nancy-jane-walker",
+    "henry-stamps",
+    "sarah-caroline-stamps",
+    "simon-peter-hubbard",
+    "elizabeth-stamps-morgan",
+    "william-henry-stamps",
+    "julia-ann-hubbard"
+   ],
+   "confidence": "confirmed",
+   "summary": "A Civil War widow in Alabama, and the forms she signed with a mark.",
+   "paragraphs": [
+    "In March 1896 Nancy Jane Stamps went before the probate judge of Bibb County, Alabama, to ask the state for a widow's pension. The form had a blank for her taxable property. The answer written in it is \"Eight acres of land.\" She signed with a mark. (S548)",
+    "She was born in North Carolina about 1820. As Nancy Walker she married Henry Stamps in Bibb County on 1 July 1845. In 1860 they were living west of the Cahaba River with seven children, from John, 14, to a new baby. Sarah was 10. (S546)",
+    "Henry went to the war as a private in Company H of the 30th Alabama Infantry, and he died on 16 August 1862. Nancy did not marry again. In 1870 she was the head of a house at Scottsville with five daughters and a son, William, who was 14. (S548, S546)",
+    "In February 1889 Alabama passed a law for the relief of Confederate widows, and Nancy applied that May. She applied again in 1894, in 1896 and in 1899, when she was about 80. The last form had her swear that she had no children she could depend on for support. (S548)",
+    "She died on 26 April 1902, and her stone says she was about 85. (S549) By then two of her children had married into the Hubbard family. Sarah married Simon Peter Hubbard in 1876, and William married Simon Peter's sister Julia Ann in 1882. Sarah and Simon Peter were the parents of Marcella LaGrone, which makes Nancy and Henry two of Emmalie's ancestors. (S338, S550, S349)",
+    "Another daughter, Elizabeth, may have outlived them all. Her grave memorial says she was born in October 1849 and died in October 1952. If that is right, a girl who was twelve when her father died in the Civil War lived to be 103. (S549)"
+   ],
+   "sources": [
+    "S548",
+    "S546",
+    "S549",
+    "S547",
+    "S550",
+    "S338",
+    "S349"
+   ],
+   "images": [
+    {
+     "id": "stamps-pension-1896",
+     "src": "media/history/stamps-pension-1896.jpg",
+     "width": 676,
+     "height": 940,
+     "caption": "Nancy's application of 18 March 1896. The blank for her taxable property is filled in with \"Eight acres of land.\"",
+     "credit": "Alabama Pension Commission, via FamilySearch",
+     "source": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-3FRR",
+     "license": "Public domain (a public record of 1896)",
+     "scope": "actual-record",
+     "date": "1896-03-18"
+    },
+    {
+     "id": "stamps-pension-1889",
+     "src": "media/history/stamps-pension-1889.jpg",
+     "width": 655,
+     "height": 960,
+     "caption": "Her first application, 2 May 1889. The clerk wrote \"his mark\" beside her name.",
+     "credit": "Alabama Pension Commission, via FamilySearch",
+     "source": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SH-36BL",
+     "license": "Public domain (a public record of 1889)",
+     "scope": "actual-record",
+     "date": "1889-05-02",
+     "after": 4
+    }
+   ]
+  },
+  {
    "id": "nathaniel-stewart-legislator",
    "title": "Nathaniel Stewart goes to Montgomery",
    "side": "thomas",
