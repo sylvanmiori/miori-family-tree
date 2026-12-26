@@ -4465,7 +4465,7 @@
    "type": "web",
    "kind": "secondary",
    "title": "Wikipedia, \"George W. Littlefield\", and Find a Grave memorial 35530649, Mildred Terrell (Satterwhite) Littlefield (1812 to 1880); and The Great Indoorsman, \"Major George Washington Littlefield\", 29 Apr 2012; read 22 Dec 2026.",
-   "detail": "Wikipedia says the 1860 census listed George, 18, as manager of his mother's plantation, and that her personal estate included thirty enslaved people. The memorial says Fleming was a plantation overseer who married Mildred on 16 September 1841, and that she ran the plantation after he died in 1853. The Great Indoorsman says George was helping his mother manage the plantation and 200 enslaved people by the age of 16. The 1860 census page has not been read. https://en.wikipedia.org/wiki/George_W._Littlefield , https://www.findagrave.com/memorial/35530649 , https://thegreatindoorsman.wordpress.com/2012/04/29/major-george-washington-littlefield-cattleman-confederate-philanthropist-3-2/",
+   "detail": "Wikipedia says the 1860 census listed George, 18, as manager of his mother's plantation, and that her personal estate included thirty enslaved people. The memorial says Fleming was a plantation overseer who married Mildred on 16 September 1841, and that she ran the plantation after he died in 1853. The Great Indoorsman says George was helping his mother manage the plantation and 200 enslaved people by the age of 16. We have since read the 1860 census page (S477), which lists thirty under her name and sixteen for the heirs, not 200. https://en.wikipedia.org/wiki/George_W._Littlefield , https://www.findagrave.com/memorial/35530649 , https://thegreatindoorsman.wordpress.com/2012/04/29/major-george-washington-littlefield-cattleman-confederate-philanthropist-3-2/",
    "urls": [
     "https://en.wikipedia.org/wiki/George_W._Littlefield",
     "https://www.findagrave.com/memorial/35530649",
@@ -4746,6 +4746,303 @@
     "https://www.uscis.gov/records/genealogy/historical-record-series/alien-registration-forms-on-microfilm-1940-1944"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S473",
+   "type": "draft registration",
+   "kind": "record",
+   "title": "World War II draft registration card, 27 April 1942: Joe Miori, Inez, Victoria County, Texas",
+   "detail": "The fourth registration, for men too old to serve (S487). Joe gave his age as 56 and his birth as 15 March 1886 in Austria. He was working for himself at Inez, and named Mrs. Rosie Miori as the person who would always know where he was. The back of the card says five feet four, 155 pounds, blue eyes and gray hair. Card images read on FamilySearch, 25 Dec 2026. His address is left out.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-67S3-CH3",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-67S3-Z4D",
+    "https://www.familysearch.org/ark:/61903/1:1:XPGG-MZ3"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S474",
+   "type": "draft registration",
+   "kind": "record",
+   "title": "World War II draft registration card, 27 April 1942: Edward Percy Outterside, San Antonio, Texas",
+   "detail": "He gave his age as 64 and his birth as 27 August 1877 in Galveston, Texas. He worked for the Auge Packing Company and named Mrs. Lottie Outterside as his contact. The back says five feet nine and a half, 165 pounds, brown eyes and gray hair. Card images read on FamilySearch, 25 Dec 2026. His address is left out.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-63Y7-W1T",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-63YQ-2CS",
+    "https://www.familysearch.org/ark:/61903/1:1:XPKF-5MV"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S475",
+   "type": "draft registration",
+   "kind": "record",
+   "title": "World War II draft registration card, 27 April 1942: Robert DaCosta Dulin, San Antonio, Texas",
+   "detail": "He gave his age as 51 and his birth as 21 July 1890 in Minden, Texas. He worked for the Prassel Sash and Door Company in San Antonio and named Mrs. Mildred Dulin as his contact. The back says five feet nine, 142 pounds, blue eyes and brown hair. Card images read on FamilySearch, 25 Dec 2026. Addresses are left out.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-D149-SVJ",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-D149-D5Q",
+    "https://www.familysearch.org/ark:/61903/1:1:XPJY-3PV"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S476",
+   "type": "census",
+   "kind": "record",
+   "title": "1860 U.S. census, slave schedules, Washington County, Texas",
+   "detail": "The pages list the owner by name and each enslaved person only by age, sex and color. Samuel Thornhill, pages 67 and 68: eighteen people in five houses, males of 50, 35, 14, 9, 7, 5, 2 and 2 and females of 45, 35, 35, 29, 13, 11, 10, 9, 8 and 4. \"Tastus Clay Jr\" at Independence, page 16, read as Tacitus Thomas Clay: four people, males of 38, 25 and three months and a girl of 14. \"Tastus Clay Sr\", page 18, read as his uncle Tacitus M. Clay: thirty people. Samuel Seward, pages 39 and 40, 28 June 1860: fourteen people in two houses; one boy's age can be read as 9 or 3. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSZ-97Y5",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9BSZ-9QHC",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9BSZ-9QZ3",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSZ-97BY",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSZ-9WW8",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSZ-9WFH"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S477",
+   "type": "census",
+   "kind": "record",
+   "title": "1860 U.S. census, slave schedules, Gonzales County, Texas",
+   "detail": "M. T. Littlefield, page 30, July 1860: thirty people in seven houses. Sixteen more, in six houses, are headed \"M T Littlefield, Guardian of heirs of P Littlefield\", deceased. The P seems to be a slip for F: Mildred was the guardian of Fleming's children. Eleven of the thirty and seven of the sixteen were 11 or younger. Charles White, pages 30 and 31: twenty-seven people in five houses; he is probably Charles E. White, Mildred's son from her first marriage (S491). Theo E. Harral, 2 July 1860: five people in one house, males of 45 and 23 and females of 38, 19 and 13. W. Harral, in the town of Gonzales, 10 July 1860: sixteen people, three of them 1 year old. No names are given for any of them. Page images read on FamilySearch, 25 Dec 2026. David B. Gracy's 1971 dissertation on George W. Littlefield (Texas Tech) also adds the two Littlefield lists together and gets forty-six; we have seen only an extract of it.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSD-WFB",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSD-WRF",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSD-WN6",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9BSD-WCH",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9BSD-WCL"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S478",
+   "type": "census",
+   "kind": "record",
+   "title": "1860 U.S. census, slave schedules, Bibb County, Alabama",
+   "detail": "Sarah Kornegay, 5 June 1860: six people, females of 70, 20, 14 and 12 and males of 44 and 14. Pratt Kornegay, on the next line: one man of 22. E. Parnell, page 27, 9 June 1860: nine people in two houses, males of 45, 42, 24 and 21 and females of 50, 18, 16, 14 and 12. Jesse Miller, pages 45 and 46, 12 July 1860: forty-one people in ten houses. A second Jesse Miller, page 48, has four. No names are given for the people counted. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBV-RMZ",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBV-5PL",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBV-5KT",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBV-5NF",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBV-5MK"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S479",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, slave schedules, Bibb County, Alabama",
+   "detail": "Sarah Kornegay (written Cornegay), 17 October 1850: eight people, aged 35, 32, 16, 9, 5, 4, 2 and 2. Jesse Miller: fifteen people, eight of them 12 or younger. Jeremiah Reach: three women, aged 60, 50 and 21. Ann Lenoir, 22 November 1850: four men, aged 54, 44, 22 and 17. No names are given for the people counted. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-6Q8Q-NPV",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-6Q8Q-FNZ",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-6Q8Q-FRJ"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S480",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, slave schedules, Panola County, Mississippi: Fleming Littlefield",
+   "detail": "Taken on 16 and 17 October 1850. Forty-six people are listed under his name, from under a year old to 55, with no names given. That is more than the twenty-two in his 1853 inventory (S489). Some may have belonged to other people in the household; the page does not say. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-XXXZ-H8",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-XXX6-LK"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S481",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, slave schedules, Washington County, Texas: T. T. Clay",
+   "detail": "Ten people are listed under T. T. Clay, probably Tacitus Thomas Clay. Most of the ages are hard to read and no names are given. Page image read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:S3HY-6P9S-M91"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S482",
+   "type": "census",
+   "kind": "record",
+   "title": "1866 Alabama state census, Bibb County, \"Colored Population\"",
+   "detail": "Taken the year after slavery ended. It names each head of household and counts everyone else by age and sex. Wiley Lenoir, page 40: seven people, with one man between 30 and 40. Jack Lenoir, page 41: a man between 60 and 70, alone. Perry Lenoir, page 42: a man between 20 and 30, a girl or woman between 10 and 20, and a woman between 50 and 60. Susan Lenoir, page 42: a woman between 20 and 30 and a girl under 10. Toney Kornegay, page 46: a man between 20 and 30, alone. Page images read on FamilySearch, 25 Dec 2026. An index is at trackingyourroots.com.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYH-V7X",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYH-VQC",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYH-VWT",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9GYH-V8G",
+    "https://trackingyourroots.com/data/1866Bibb.htm"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S483",
+   "type": "census",
+   "kind": "record",
+   "title": "Perry and Wiley Lenoir of Maplesville, Alabama: marriage index 1868, and U.S. census 1880 and 1900",
+   "detail": "Marriage index: Perry Lenoir and \"Rene\" Dubose, Bibb County, 26 October 1868. 1880 census, Chilton County, page 11 (page image read): Perry, 40, a farmer, with his wife Rena, 40, born in South Carolina, and daughters Siller and Mary; next door Wiley (written Wily), 53, a farmer born in Georgia, with his wife Vina, 45, son Willie, 11, Eugene, 11, and stepdaughter Emma, 11. Willie and Eugene are marked as having been to school that year. The daughters' ages are hard to read: Siller is 14 or 16 and Mary 10 or 12. 1900 census (index): Perry, born January 1840, and \"Reana\", 60, married 35 years, with a granddaughter, Lena, 7. Read 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYYT-BH5",
+    "https://www.familysearch.org/ark:/61903/1:1:M4JW-5R8",
+    "https://www.familysearch.org/ark:/61903/1:1:M4JW-5RF",
+    "https://www.familysearch.org/ark:/61903/1:1:M98S-9D7",
+    "https://www.familysearch.org/ark:/61903/1:1:XT45-SPJ"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S484",
+   "type": "probate record",
+   "kind": "record",
+   "title": "Inventory of the property of Nestor Clay, 10 October 1837, Washington County, Republic of Texas",
+   "detail": "Early Texas Documents Collection, University of Houston Libraries Special Collections. Two handwritten pages, read as scans on 25 Dec 2026. The first lines list Jason, 30, $800; Joe, 15, $700; Ned, 18, $800; a girl, Jinny, 17, $650; and a woman of 35, $400. The library leaves the woman's name blank; it looks like Leshey or Lishey, but that is only our reading. \"Jason\" is written over another word. \"Partnership\" is written beside these lines, and a second column gives half of each value. The appraisers were Horatio Chriesman and a second man whose surname is hard to read, and John P. Coles, the probate judge, approved it. The library's typed copy also carries a page of names from what seems to be another man's estate; it does not match these pages, so those names are not used here.",
+   "urls": [
+    "https://id.lib.uh.edu/ark:/84475/do9658pg320",
+    "https://digitalcollections.lib.uh.edu/concern/texts/j6731563k"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S485",
+   "type": "census index",
+   "kind": "record",
+   "title": "1860 U.S. census households: Harral in Gonzales County, Texas; Kornegay, Miller and Parnell in Bibb County, Alabama",
+   "detail": "Theo E. Harral, 23, born in Mississippi, with Mildred, 16, and W. W. Harral, 25, born in Alabama. W. Harral, 42, born in Georgia, in the town of Gonzales, with Malinda, 32, Jerard, 18, and Alice, 15. Jesse Miller, 49, born in Georgia, with Edith, 36. Sarah Kornegay, 59, born in Tennessee. Elisha Parnell, 62, born in Georgia. The 1860 census does not state relationships. Read 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MXFX-P6D",
+    "https://www.familysearch.org/ark:/61903/1:1:MXFF-9W6",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-KQQ",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-ZN5"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S486",
+   "type": "alien registration index",
+   "kind": "record",
+   "title": "Alien registration index, 1940 to 1955: Pauline M. Magnia and Theresa Magnia of Victoria",
+   "detail": "National Archives, Flexoline Index Data File, 1940 to 1955 (Record Group 566), a government index of people registered as non-citizens. Pauline M. Magnia, born in 1865 in Italy, and Theresa Magnia, born in 1885 in Italy, were both registered at Victoria, Texas. Pauline's name, town and birth are close to those of Pauline Mary (Chiodini) Magnia, whose other records give 1866. Who Theresa was is not known. Read 25 Dec 2026. File numbers are left out.",
+   "urls": [
+    "https://aad.archives.gov/aad/"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S487",
+   "type": "context",
+   "kind": "context",
+   "title": "The fourth draft registration of 27 April 1942, nicknamed the Old Man's Draft",
+   "detail": "In April 1942 the government registered men from about 45 to 64. They were not going to be called up as soldiers; the aim was to learn what work they could do for the war at home. The cards for some states were later destroyed, Alabama's among them, so there are none to find for Emmalie's side there. Background only; it does not mention our family.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/The_Old_Man%27s_Draft",
+    "https://webarchive.library.unt.edu/web/20121010073951/http://www.archives.gov/research/military/ww2/draft-cards-fourth-registration.pdf"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S488",
+   "type": "court record",
+   "kind": "record",
+   "title": "Heirs of Nestor Clay v. Tacitus Clay, No. 821, District Court, Washington County, Texas, January 1853 to April 1854",
+   "detail": "Record of Suits Determined, pages 68 to 77. The suit was brought by Tacitus T. Clay, by Lucy A. Heiskell and her husband John A. Heiskell, and by Mary J. Burton and her husband James A. Burton, who say they are the \"proper and only heirs at law of Nestor Clay now deceased\", against their uncle Tacitus Clay. It was over notes from Kentucky, where James W. Johnson was Nestor's administrator. The uncle described a written partnership of 15 May 1831 to work Nestor's land, and his account includes a \"negro girl\" at $250, not named. On 11 April 1854 a jury found $7,836.91 for the heirs. A new trial was granted on 20 April, and how it ended has not been read. Page images read on FamilySearch, 25 Dec 2026. The Briscoe Center for American History in Austin holds a collection of Nestor and Tacitus Clay papers that we have not seen.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89QS-2SGW",
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9QS-23QQ",
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9QS-234S",
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9QS-23WM",
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9QS-23MT"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S489",
+   "type": "probate record",
+   "kind": "record",
+   "title": "Estate of Fleming Littlefield, Gonzales County, Texas, 1853 to 1854",
+   "detail": "Probate case file. His will is dated 3 January 1853. He added to it on 4 January, signing with a mark, and it was filed on 11 January, so he died in between. It leaves everything in equal shares to his wife, Mildred T., and their children George Washington, Martha Mildred and William Phillip. The January 1853 inventory names twenty-two enslaved people, with no ages. Mildred's 1854 petition says that Betty and Tom had died and that Louisa had a child named Becca. The commissioners' report of August 1854 sets out four lots of $5,783.87½ each and says who drew which. It also lists a Rebecca, at $200, who may be the same child as Becca. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q3-969F",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9695",
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q3-9DBP",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99Q3-9DHQ",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99Q3-9D8Q",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99Q3-9DHF",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89Q3-964F",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9D14",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9DBG",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9DBQ",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9D1D",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9DTX"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S490",
+   "type": "probate record",
+   "kind": "record",
+   "title": "Estate of Barney Kornegay, Bibb County, Alabama, 1848 to 1891",
+   "detail": "Probate estate file. The appraisal of 19 January 1848 lists nine enslaved people by name with a price for each. His will was proved on 17 February 1848; the executors were his widow, Sarah, and Jesse Miller Sr. Guardians' returns from 1851 to 1854 follow Jack, Hannah, Toney and Sam, who went to four of his younger children (Sarah was guardian to three of the four), and record Toney's yearly hire: $45 for 1850, $50 for 1851 and $60 for 1853. Sarah settled her last guardianship in June 1882. Papers from 1890 name his children as Eady Miller (widow of Jesse Miller, of Blocton), Margaret Murphy, Zilpha Reach (also called Zilpha Kornegay), Daniel, S. P., John W., Martha Hubbard, Mary Hubbard, Edna Ward and Sarah Moore. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-Y3M",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRGR-YN4",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9B35-KZH",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-TNF",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-TVG",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-T6G",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-TFV",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB3Y-6ZS",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB3Y-686",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRGR-BQ8",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-YH9",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RGR-TBC"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S491",
+   "type": "court record",
+   "kind": "record",
+   "title": "Mildred and Fleming Littlefield in court: Panola County, Mississippi, 1849, and Gonzales County, Texas, 1856",
+   "detail": "On 20 March 1849 the Panola County court minutes have a case brought by Fleming Littlefield and his wife against James S. Satterwhite, administrator of James Satterwhite. In October 1856, in Gonzales County, Mildred reported to the court as guardian of Charles E. White, son of John H. White, late of Mississippi. That estate included seven enslaved people, who are not named. Page images read on FamilySearch, 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89Q8-J62V",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDZ-KWQT-2"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S492",
+   "type": "marriage index",
+   "kind": "record",
+   "title": "Jeremiah Reach and Zelpha Kornegay, Bibb County, Alabama, 3 February 1845; and Reach households in the 1850 and 1860 census",
+   "detail": "Alabama County Marriages index: Jeremiah Reach and Zelpha Kornegay, 3 February 1845 (some copies say 6 February). 1850 census index: Jeremiah Reach, 23, born in Tennessee. 1860 census index, west side of the Cahaba River: Jeramiah Reach, 10, in the household of Jesse Reach, 47, with Martha, 18, Theophilus, 16, and Cyrena, 14; and two boys named Jeramiah Reach, both 14, with James C. Reach and with Bailey Reach. The census does not state relationships. Index only, read 25 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-X8N",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-B4Q",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-LJC",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-LB2"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S493",
+   "type": "census index",
+   "kind": "record",
+   "title": "Index to the 1850 and 1860 slave schedules: searches for other branches of the family",
+   "detail": "FamilySearch index, searched on 24 and 25 December 2026. In 1860: Dulin in Texas, Wear in Jefferson County, Alabama, Massengill in Mississippi, Michau in any state, and Wornell in Hill County, Texas; none matched a household on this tree. Cole in Calcasieu Parish, Louisiana: several men are listed, none tied to this tree so far. An index can miss or misspell a name, so an empty search proves nothing by itself.",
+   "urls": [
+    "https://www.familysearch.org/en/search/collection/3161105",
+    "https://www.familysearch.org/en/search/collection/1420440"
+   ],
+   "confidence": "probable"
   }
  ]
 }

@@ -148,6 +148,35 @@
    ]
   },
   {
+   "date": "1837-10-10",
+   "year": 1837,
+   "title": "Nestor Clay's property is listed",
+   "detail": "In Washington County, in the new Republic of Texas, the list names four enslaved people, Jason, Joe, Ned and Jinny, and a woman whose name is hard to read.",
+   "side": "miori",
+   "people": [
+    "nestor-clay"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S484"
+   ]
+  },
+  {
+   "date": "1848-01-19",
+   "year": 1848,
+   "title": "Barney Kornegay's estate is appraised",
+   "detail": "In Bibb County, Alabama, nine enslaved people are listed by name with a price for each: Adam, Henry, Silva, Charles, Tony, Hannah, Phebe, Sam and Jack.",
+   "side": "thomas",
+   "people": [
+    "felix-barney-kornegay",
+    "sarah-lee-kornegay"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S490"
+   ]
+  },
+  {
    "date": "1849-02-03",
    "year": 1849,
    "title": "William Lenoir's estate is appraised",
@@ -166,7 +195,7 @@
    "date": "1850",
    "year": 1850,
    "title": "The Littlefields move to Texas",
-   "detail": "Fleming and Mildred Littlefield moved from Mississippi to a plantation near Belmont, Gonzales County.",
+   "detail": "About the end of 1850 or soon after, Fleming and Mildred Littlefield moved from Mississippi to a plantation near Belmont, Gonzales County. The census still found them in Mississippi in October.",
    "side": "swindler",
    "people": [
     "fleming-littlefield",
@@ -174,7 +203,8 @@
    ],
    "confidence": "probable",
    "sources": [
-    "S71"
+    "S71",
+    "S480"
    ]
   },
   {
@@ -207,6 +237,22 @@
     "S42",
     "S115",
     "S216"
+   ]
+  },
+  {
+   "date": "1854-08",
+   "year": 1854,
+   "title": "The Littlefield estate is divided",
+   "detail": "In Gonzales County, Texas, the enslaved people on Fleming Littlefield's estate were divided with the livestock into four equal shares, one for his widow and one for each child.",
+   "side": "swindler",
+   "people": [
+    "mildred-satterwhite",
+    "milly-littlefield",
+    "george-w-littlefield"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S489"
    ]
   },
   {
@@ -391,6 +437,21 @@
    "sources": [
     "S359",
     "S358"
+   ]
+  },
+  {
+   "date": "1880-06",
+   "year": 1880,
+   "title": "Perry and Wiley Lenoir are neighbors at Maplesville",
+   "detail": "Two Black farmers with the names of men William Lenoir had enslaved are living next door to each other with their families. They are very likely the same two men.",
+   "side": "patterson",
+   "people": [
+    "william-lenoir-sr"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S483",
+    "S359"
    ]
   },
   {
@@ -1214,6 +1275,38 @@
     "S269",
     "S153",
     "S152"
+   ]
+  },
+  {
+   "date": "1942-04-27",
+   "year": 1942,
+   "title": "Joe Miori registers in the Old Man's Draft",
+   "detail": "At 56 he was working for himself at Inez, in Victoria County. The government wanted to know what men too old to fight could do at home.",
+   "side": "miori",
+   "people": [
+    "joe-miori"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S473",
+    "S487"
+   ]
+  },
+  {
+   "date": "1942-04-27",
+   "year": 1942,
+   "title": "Percy Outterside and Costa Dulin register in the Old Man's Draft",
+   "detail": "Both were living in San Antonio. Percy, 64, worked for a packing company, and Costa, 51, for a company that made window frames and doors.",
+   "side": "swindler",
+   "people": [
+    "edward-percival-outterside",
+    "robert-dacosta-dulin"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S474",
+    "S475",
+    "S487"
    ]
   },
   {

@@ -258,7 +258,7 @@ function relNeutralFallback(s){
   s=String(s||"").trim();
   if(!s) return "";
   if(/\b(the kids|to the kids|your|you|dad|mom)\b/i.test(s)) return "";
-  if(/^(steven|emmalie)\b/i.test(s)) return s;
+  if(/\b(steven|emmalie)'s /i.test(s)) return s; /* no parent link to work it out from, so the data says it in full */
   return "";
 }
 function throughSlot(p){

@@ -99,7 +99,7 @@ const initials=p=>(p.name.replace(/\([^)]*\)|"[^"]*"/g," ").trim().split(/\s+/).
 function cardHTML(p){ const th=portraitOf(p), face=!th&&faceOf(p); const rel=toKids(p), yrs=p.living?"Living":life(p);
   const ini=hide=>`<span class="ft-ini" aria-hidden="true"${hide?" hidden":""}>${esc(initials(p))}</span>`;
   return `${th?`<img class="ft-th" ${thumbAttrs(th)} alt="" loading="lazy" decoding="async">`:face?`<img class="ft-th" src="${esc(face)}" alt="" loading="lazy" decoding="async" onerror="this.nextElementSibling.hidden=false;this.remove()">${ini(true)}`:ini(false)}<span class="ft-txt"><span class="ft-name${p.name.length>40?" long":""}">${esc(nameOf(p))}</span>${yrs?`<span class="ft-yrs">${esc(yrs)}</span>`:""}${rel?`<span class="ft-rel">${esc(rel)}</span>`:""}</span>`; }
-function makeCard(p){ const b=document.createElement("button"); b.type="button"; b.className="ft-card"+(p.confidence==="probable"||p.confidence==="unproven"?" unc":""); b.dataset.id=p.id; b.style.setProperty("--bc",colorOf(p)); b.innerHTML=cardHTML(p); b.title=[p.name,life(p),toKids(p)].filter(Boolean).join(" · "); return b; }
+function makeCard(p){ const b=document.createElement("button"); b.type="button"; b.className="ft-card"+(p.confidence==="probable"||p.confidence==="unproven"?" unc":""); b.dataset.id=p.id; b.style.setProperty("--bc",colorOf(p)); b.innerHTML=cardHTML(p); b.dataset.who=p.id; return b; }
 
 function draw(focus,animate){
   const F=layout(focus); const shown=new Set(F.items.map(i=>i.p.id));

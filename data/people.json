@@ -1979,7 +1979,7 @@
    "id": "ryan-swindler",
    "name": "Ryan Swindler",
    "sex": "M",
-   "relationToKids": "first cousin once removed",
+   "relationToKids": "Steven's 1st cousin",
    "bio": "Ryan is a grandson of E.J. and Marilyn Swindler.",
    "sources": [
     "S254"
@@ -2024,7 +2024,7 @@
    "id": "lindsey-swindler",
    "name": "Lindsey Swindler",
    "sex": "F",
-   "relationToKids": "first cousin once removed",
+   "relationToKids": "Steven's 1st cousin",
    "bio": "Lindsey is a granddaughter of E.J. and Marilyn Swindler.",
    "sources": [
     "S254"
@@ -6669,12 +6669,14 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Marilyn's father, named on her 1933 birth certificate. Married Mildred Cole in Calhoun County in 1915. Their children were Seth Emmett \"Gus\" (born 1916), James Robert (1920) and Marilyn (1933) (S58). His Find a Grave memorial says the family was living in Hansford County, in the Texas Panhandle, at the 1930 census, and that he is buried there, at Gruver Cemetery. (S57)",
+   "bio": "Marilyn's father, named on her 1933 birth certificate. Married Mildred Cole in Calhoun County in 1915. Their children were Seth Emmett \"Gus\" (born 1916), James Robert (1920) and Marilyn (1933) (S58). His Find a Grave memorial says the family was living in Hansford County, in the Texas Panhandle, at the 1930 census, and that he is buried there, at Gruver Cemetery. (S57)\n\nBy April 1942 he was in San Antonio, working for the Prassel Sash and Door Company. His draft card for the Old Man's Draft gives his birth as 21 July 1890 in Minden, Texas, and describes him as five feet nine, with blue eyes and brown hair. (S475, S487)",
    "sources": [
     "S57",
     "S104",
     "S106",
-    "S58"
+    "S58",
+    "S475",
+    "S487"
    ]
   },
   {
@@ -7519,7 +7521,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "James Louis's older brother, so he is Steven's great-great-uncle. Baptized in Mori in 1886. At 17 he sailed from Le Havre on La Touraine and landed at Ellis Island on 28 November 1903. The list names his father, Michele, already in Victoria, Texas, and says Joe was going to a cousin, Ortolan Germano, in Lodi, New Jersey, so he may have gone there first. By 1906 he was probably in Victoria, because the passenger list for his parents says they were joining Giuseppe Miori (S242, S468). He later married Rosie Magnia, Victorina's sister. In June 1910 they were renting a farm in Victoria County, with a baby son, Frank (S433). Social Security records name two more of their children, Dora Claire, born in 1917, and Paul Edward, born in 1924 (S469).\n\nBetween 1940 and 1944 Joe and Rosie were both registered in Victoria as non-citizens, though Rosie was born in Texas (S19, S467). From 1907 to 1922, an American woman who married a foreigner lost her citizenship (S471), and that is probably what happened to her. Joe died in 1963 and is buried in Victoria.",
+   "bio": "James Louis's older brother, so he is Steven's great-great-uncle. Baptized in Mori in 1886. At 17 he sailed from Le Havre on La Touraine and landed at Ellis Island on 28 November 1903. The list names his father, Michele, already in Victoria, Texas, and says Joe was going to a cousin, Ortolan Germano, in Lodi, New Jersey, so he may have gone there first. By 1906 he was probably in Victoria, because the passenger list for his parents says they were joining Giuseppe Miori (S242, S468). He later married Rosie Magnia, Victorina's sister. In June 1910 they were renting a farm in Victoria County, with a baby son, Frank (S433). Social Security records name two more of their children, Dora Claire, born in 1917, and Paul Edward, born in 1924 (S469).\n\nBetween 1940 and 1944 Joe and Rosie were both registered in Victoria as non-citizens, though Rosie was born in Texas (S19, S467). From 1907 to 1922, an American woman who married a foreigner lost her citizenship (S471), and that is probably what happened to her. Joe died in 1963 and is buried in Victoria.\n\nOn 27 April 1942, at 56, he registered in what people called the Old Man's Draft, a count of men too old to fight but able to help at home. He was working for himself at Inez. The card gives his birthday as 15 March 1886, the same as his baptism record, and says he stood five feet four, with blue eyes and gray hair. (S473, S487)",
    "notes": "Identification as Michele's son is confirmed from the original 1903 manifest image (S243). His own Social Security application also names his parents, Mike Miori and Angelina Dalabona (S469). A separate 1910 Ellis Island index for Giuseppe Miori (S16) is still unresolved and may be a later trip or another man.",
    "sources": [
     "S16",
@@ -7535,7 +7537,9 @@
     "S468",
     "S469",
     "S471",
-    "S472"
+    "S472",
+    "S473",
+    "S487"
    ]
   },
   {
@@ -7631,12 +7635,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Victorina's mother, born in Italy. In June 1910 she was 44, on the family farm in Victoria County with her husband, Santino, and their daughters Mary and Victorina. The census says she had four children, all living (S433).",
+   "bio": "Victorina's mother, born in Italy. In June 1910 she was 44, on the family farm in Victoria County with her husband, Santino, and their daughters Mary and Victorina. The census says she had four children, all living (S433).\n\nBetween 1940 and 1944 she was very likely the Pauline M. Magnia who was registered in Victoria as a non-citizen, born in Italy in 1865. (S486)",
    "sources": [
     "S12",
     "S18",
     "S19",
-    "S433"
+    "S433",
+    "S486"
    ]
   },
   {
@@ -7982,15 +7987,17 @@
    "side": "swindler",
    "line": "rudwick",
    "directAncestor": false,
-   "confidence": "probable",
+   "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Juanita's older brother, born in Dickinson, in Galveston County, on 27 August 1877 (S407). The 1899 to 1900 Galveston directory lists him as E. Percy Outterside, assistant undertaker and also manager of Wolston's livery stable, at the same home address as Arthur Rudwick and Wallen Deats (S409). He married Lottie Haley in Galveston on 30 May 1900 (S407), and three days later the census found the newlyweds in the house the whole family shared, with Percy listed as an undertaker (S406). He is not in the 1901 to 1902 Galveston directory (S410). He died in San Antonio on 9 December 1958 and is buried at San Jose Burial Park there. (S407)",
-   "notes": "The parent link rests on his grave memorial's family links (S407), with support from the 1900 census, which puts him in the same house as his mother, Carrie, who then had two living children (S406). The memorial's short bio calls his father \"Sam\"; its family links name Edward S. Outterside. The memorial links his wife as Charlotte \"Lotta or Lottie\" Haley Outterside, 1875 to 1959; the census gives her birth as October 1877. It also links three children, Clarence Edward (1899 to 1945), Edward Percy (1910 to 1932) and Beverly Young (1914 to 1961). No child is listed with Percy and Lottie in June 1900, so Clarence's 1899 birth year needs checking. The census writes the surname \"Otterside.\"",
+   "bio": "Juanita's older brother, born in Dickinson, in Galveston County, on 27 August 1877 (S407). The 1899 to 1900 Galveston directory lists him as E. Percy Outterside, assistant undertaker and also manager of Wolston's livery stable, at the same home address as Arthur Rudwick and Wallen Deats (S409). He married Lottie Haley in Galveston on 30 May 1900 (S407), and three days later the census found the newlyweds in the house the whole family shared, with Percy listed as an undertaker (S406). He is not in the 1901 to 1902 Galveston directory (S410). On 27 April 1942, at 64, he registered in the Old Man's Draft. He was living in San Antonio and working for the Auge Packing Company, and he named Lottie as his contact. (S474, S487) He died in San Antonio on 9 December 1958 and is buried at San Jose Burial Park there. (S407)",
+   "notes": "The parent link rests on his grave memorial's family links (S407), with support from the 1900 census, which puts him in the same house as his mother, Carrie, who then had two living children (S406). The memorial's short bio calls his father \"Sam\"; its family links name Edward S. Outterside. The memorial links his wife as Charlotte \"Lotta or Lottie\" Haley Outterside, 1875 to 1959; the census gives her birth as October 1877. It also links three children, Clarence Edward (1899 to 1945), Edward Percy (1910 to 1932) and Beverly Young (1914 to 1961). No child is listed with Percy and Lottie in June 1900, so Clarence's 1899 birth year needs checking. The census writes the surname \"Otterside.\" His 1942 draft card gives the same birthday as his grave memorial, 27 August 1877, but says Galveston, where the memorial says Dickinson (S474, S407). Dickinson is in Galveston County, so both may be true.",
    "sources": [
     "S407",
     "S406",
     "S409",
-    "S410"
+    "S410",
+    "S474",
+    "S487"
    ]
   },
   {
@@ -9248,13 +9255,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "William George Thornhill's father, a farmer in Washington County, Texas. The 1860 and 1870 censuses both say he was born in Virginia, and his son's memorial says he was from Warrenton. He is buried in the Thornhill Family Cemetery at Chappell Hill. (S449, S441)\n\nIn 1870, five years after slavery ended, the census lists two Black children in his household under the name Thornhill: R. S., a girl of 7 born in Texas, and James, 13, born in Georgia. It does not say who their parents were or why they were living there. (S441)",
+   "bio": "William George Thornhill's father, a farmer in Washington County, Texas. The 1860 and 1870 censuses both say he was born in Virginia, and his son's memorial says he was from Warrenton. He is buried in the Thornhill Family Cemetery at Chappell Hill. (S449, S441)\n\nHe was a slaveholder. The 1860 census counts eighteen enslaved people under his name, twelve of them 14 or younger. It gives ages but no names. More is in the story [Slavery](#/stories/slavery). (S476)\n\nIn 1870, five years after slavery ended, the census lists two Black children in his household under the name Thornhill: R. S., a girl of 7 born in Texas, and James, 13, born in Georgia. It does not say who their parents were or why they were living there. (S441)",
    "sources": [
     "S449",
     "S441",
-    "FST"
+    "FST",
+    "S476"
    ],
-   "notes": "His dates are from a Find a Grave memorial (S449). The place of his death is taken from where he is buried. Whether he enslaved anyone before 1865 is not known."
+   "notes": "His dates are from a Find a Grave memorial (S449). The place of his death is taken from where he is buried."
   },
   {
    "id": "eliza-lydia-felder",
@@ -9311,13 +9319,16 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "unproven",
-   "bio": "Tassie Thornhill's father, called Tas. He was a merchant at Independence, Texas, in 1860. In the Civil War he was captain of Company I, 5th Texas Infantry, in the Confederate army. He died in 1868, the year Tassie was born, and is buried at Old Independence Cemetery. (S441)",
+   "parentLinkConfidence": "probable",
+   "bio": "Tassie Thornhill's father, called Tas. He was a merchant at Independence, Texas, in 1860. In the Civil War he was captain of Company I, 5th Texas Infantry, in the Confederate army. In 1853 he and his sisters, Lucy Heiskell and Mary Burton, sued their uncle Tacitus Clay as the heirs of Nestor Clay. (S488)\n\nHe was a slaveholder. The 1860 census counts four enslaved people under his name, and ten under a T. T. Clay in 1850, who is probably him. More is in the story [Slavery](#/stories/slavery). (S476, S481)\n\nHe died in 1868, the year Tassie was born, and is buried at Old Independence Cemetery. (S441)",
    "sources": [
     "S441",
-    "FST"
+    "FST",
+    "S476",
+    "S481",
+    "S488"
    ],
-   "notes": "His years and his service are from his stones (S441). The memorial and the Texas State Cemetery memorials link him to Nestor and Nancy Clay; no record naming them as his parents has been read yet."
+   "notes": "His years and his service are from his stones (S441). His link to Nestor Clay rests on the 1853 lawsuit, in which Tacitus T. Clay is one of Nestor's three heirs (S488), and on the family's grave memorials (S441). The 1860 page writes his name \"Tastus Clay Jr\" (S476)."
   },
   {
    "id": "elizabeth-seward",
@@ -9763,10 +9774,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Married Milly Littlefield on 9 July 1858 in Gonzales County. His grave is marked as a veteran's.",
+   "bio": "Married Milly Littlefield on 9 July 1858 in Gonzales County. His grave is marked as a veteran's. (S69)\n\nIn July 1860 he was 23 and the census counted five enslaved people under his name. They may well have been the five from Milly's share of her father's estate. More is in the story [Slavery](#/stories/slavery). (S477, S485, S489)",
    "sources": [
-    "S69"
-   ]
+    "S69",
+    "S477",
+    "S485",
+    "S489"
+   ],
+   "notes": "The 1860 census says he was born in Mississippi (S485); his grave memorial says Tennessee (S69)."
   },
   {
    "id": "milly-littlefield",
@@ -9791,12 +9806,14 @@
    "line": "cole",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Mother of 11 and sister of the cattleman George W. Littlefield.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mother of 11 and sister of the cattleman George W. Littlefield. Her father's 1853 will calls her Martha Mildred. (S69, S71, S489)\n\nIn August 1854, when she was ten, the court divided his estate, and five enslaved people were written into her share: Mack, Sam, Ann, Eliza and Rachel. More is in the story [Slavery](#/stories/slavery). (S489)",
    "sources": [
     "S69",
     "S70",
-    "S71"
+    "S71",
+    "S489",
+    "S477"
    ]
   },
   {
@@ -10025,11 +10042,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known.\n\nHe was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22.\n\nHe had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nWilliam Lenoir was a slaveholder.\n\nThe appraisal of his estate in February 1849 lists four enslaved people by name: Jack, Wiley and Perry, each listed as a boy, and a woman named Cillar. The estate's accounts also show that an enslaved person named Will was hired out to Alex Smith in 1851 and to A. Findley in 1852, with the money going to the estate. Their names are written here so that their own families, searching for them, can find them. More is in the story [Slavery](#/stories/slavery). (S359)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
+   "bio": "Tom Lenoir's father, and one of the early settlers of the Maplesville area in Bibb County, Alabama. Family histories call him William Thomas Lenoir Sr.; in his will he is William Lenoir, Senior. The 1830 and 1840 censuses put his birth between 1790 and 1800; where he was born is not known.\n\nHe was a justice of the peace in Bibb County by August 1824, and he and his wife Ann were living there by 1825. In 1835 and 1837 he bought three forty-acre tracts from the government land office, on ground that today lies around the crossing of U.S. 82 and Alabama 22.\n\nHe had died by 3 February 1849, when his estate was appraised; among his things were a library of books and two surveying compasses. His widow Ann, his son-in-law John H. Hicks and his son Willis were his executors. (S359, S358)\n\nWilliam Lenoir was a slaveholder.\n\nThe appraisal of his estate in February 1849 lists four enslaved people by name: Jack, Wiley and Perry, each listed as a boy, and a woman named Cillar. The estate's accounts also show that an enslaved person named Will was hired out to Alex Smith in 1851 and to A. Findley in 1852, with the money going to the estate. Their names are written here so that their own families, searching for them, can find them. Jack, Wiley and Perry very likely lived to be free: men with those names and the last name Lenoir are in the county's 1866 census, and Perry and Wiley were neighbors and farmers at Maplesville in 1880. More is in the story [Slavery](#/stories/slavery). (S359, S482, S483)\n\nHis ten children, as the Bibb County history lists them: Robert Calvin (1820 to 1891), Willis, Lewis F. (died 1856), Martha Ann (1824 to 1882, who married John H. Hicks), Eveline (who married Henry H. Gandy), Eliza Jane (1828 to 1899, who married John Parnell), Margaret Silvy (1830 to 1908, who married Basil Wooley and later David A. White), William Thomas (Tom), Mary Francis (who married James A. Bill or Hill) and Rebecca Julian Brown (who married D. C. Alexander). (S359)",
    "notes": "His parents are not known. Margie Nell Smitherman's Bibb County history says so plainly, and warns that a second William Lenoir, William R. Lenoir (1791 to 1856) of neighboring Dallas County, lived nearby at the same time. The LeNoir family book's charts name Isaac Lenoir Sr. (1743 to 1808) and Martha English as his parents, and carry the line back to a Huguenot preacher of Nantes, France, whose family is said to have fled to America after 1685. No records are given for those links, so they are left off the tree for now. (S359, S358)",
    "sources": [
     "S359",
-    "S358"
+    "S358",
+    "S482",
+    "S483"
    ]
   },
   {
@@ -10058,11 +10077,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Tom Lenoir's mother. Her maiden name is not known. The 1850 census gives her age as 52 and her birthplace as North Carolina. After her husband William died she kept the farm going, with the cotton crop sold and an enslaved person named Will hired out in 1851 and 1852, and in 1853 she paid to build a new house. She married Elijah Parnell on 10 January 1856 and Y. G. Goodwin on 26 June 1866, both in Bibb County.\n\nIn 1870 she was keeping house in Baker County (now Chilton County) with her granddaughter Evaline. In October 1880 her children and grandchildren, Tom's children among them, were named as the heirs of William's land, so she probably died about then. (S359, S358)",
+   "bio": "Tom Lenoir's mother. Her maiden name is not known. The 1850 census gives her age as 52 and her birthplace as North Carolina. After her husband William died she kept the farm going, with the cotton crop sold and an enslaved person named Will hired out in 1851 and 1852, and in 1853 she paid to build a new house. In November 1850 the census counted four enslaved men under her name, and in 1860 nine people under an E. Parnell, probably her second husband. (S479, S478) She married Elijah Parnell on 10 January 1856 and Y. G. Goodwin on 26 June 1866, both in Bibb County.\n\nIn 1870 she was keeping house in Baker County (now Chilton County) with her granddaughter Evaline. In October 1880 her children and grandchildren, Tom's children among them, were named as the heirs of William's land, so she probably died about then. (S359, S358)",
    "notes": "The 1830 and 1840 censuses put her birth between 1790 and 1800, the 1850 census at about 1798, and her age of 66 in 1870 at about 1804. (S359)",
    "sources": [
     "S359",
-    "S358"
+    "S358",
+    "S478",
+    "S479"
    ]
   },
   {
@@ -10713,11 +10734,14 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Find a Grave and WikiTree list Whitfield Harral as the father of Theophilus Eugene \"Theo\" Harral Sr. We have not found the original records yet.",
+   "bio": "Find a Grave and WikiTree list Whitfield Harral as the father of Theophilus Eugene \"Theo\" Harral Sr. (S69, S72)\n\nIn 1860 a W. Harral, 42 and born in Georgia, was living in the town of Gonzales. He is probably Whitfield, since the age and birthplace fit. The census counted sixteen enslaved people under his name. More is in the story [Slavery](#/stories/slavery). (S485, S477)",
    "sources": [
     "S69",
-    "S72"
-   ]
+    "S72",
+    "S477",
+    "S485"
+   ],
+   "notes": "No record that names him as Theo's father has been found. In 1860 Theo had a household of his own in the same county, with a W. W. Harral, 25, born in Alabama (S485)."
   },
   {
    "id": "louisa-hotchkiss",
@@ -10760,8 +10784,8 @@
     "place": null
    },
    "death": {
-    "date": "1853",
-    "place": null
+    "date": "1853-01",
+    "place": "Gonzales Co., Texas"
    },
    "fatherId": null,
    "motherId": null,
@@ -10773,12 +10797,16 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "He was a plantation overseer in Mississippi who married the owner, Mildred, a widow whose family objected. In 1850 they moved to a plantation near Belmont, Gonzales County, Texas, worked by enslaved people. He died there in 1853. Father of Milly and of George W. Littlefield. More is in the story [Slavery](#/stories/slavery). (S71, S446)",
+   "bio": "He was a plantation overseer in Mississippi who married the owner, Mildred, a widow whose family objected. About the end of 1850 or soon after, they moved to a plantation near Belmont, Gonzales County, Texas, worked by enslaved people. He made his will on 3 January 1853, added to it the next day, signing with a mark, and had died by 11 January. He left everything in equal shares to Mildred and their children, George Washington, Martha Mildred (Milly) and William Phillip. (S71, S446, S480, S489)\n\nHis estate papers name twenty-two enslaved people. Their names are in the story [Slavery](#/stories/slavery). (S489)",
    "sources": [
     "S70",
     "S71",
-    "S446"
-   ]
+    "S446",
+    "S480",
+    "S489",
+    "S491"
+   ],
+   "notes": "The Handbook of Texas gives 1850 for the move (S71). The census still has him in Panola County, Mississippi, in October, with forty-six enslaved people under his name (S480), so the family can have moved to Texas only at the very end of 1850 or after."
   },
   {
    "id": "mildred-satterwhite",
@@ -10804,13 +10832,17 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Mother of Milly and of George W. Littlefield. She was widowed twice, and after Fleming died in 1853 she ran the family's plantation near Belmont, Gonzales County, Texas. One account of the 1860 census says thirty enslaved people were counted as her property. The one whose name we know is Nathan Stokes. More about him is in the story [Slavery](#/stories/slavery). (S446, S445)",
+   "bio": "Mother of Milly and of George W. Littlefield. She was widowed twice, and after Fleming died in 1853 she ran the family's plantation near Belmont, Gonzales County, Texas. (S446) In 1860 the census counted thirty enslaved people under her name and sixteen more that she held as guardian for her children. Her husband's estate papers name twenty-two of the people the family enslaved, and one of them was probably Nathan Stokes. Their names are in the story [Slavery](#/stories/slavery). (S477, S489, S445)",
    "sources": [
     "S70",
     "S71",
     "S446",
-    "S445"
-   ]
+    "S445",
+    "S477",
+    "S489",
+    "S491"
+   ],
+   "notes": "Her first husband was John H. White of Mississippi, and in 1856 she was guardian of their son, Charles E. White. In 1860 twenty-seven enslaved people were counted under a Charles White close by, probably the same son (S477). In 1849 she and Fleming had a case against James S. Satterwhite, the administrator of James Satterwhite, which fits her maiden name. (S491)"
   },
   {
    "id": "pleasant-wear",
@@ -11543,7 +11575,7 @@
    "motherId": null,
    "generation": null,
    "ahnentafel": null,
-   "relationToKids": null,
+   "relationToKids": "Stepfather of Steven's great-great-grandmother Ella",
    "side": "swindler",
    "line": "swindler",
    "directAncestor": false,
@@ -12352,7 +12384,7 @@
     "place": "Tuscaloosa, Alabama",
     "note": "The death index says Tuscaloosa. He is buried at Ada Chapel Cemetery in Bibb County."
    },
-   "notes": "His parents are not known. A death record names his father as Jerry Reach Sr. and his spouse as Sis Reach, which may be a nickname for Fereba. An 1860 census household of Bailey Reach with a Jeramiah, age 14, is a conflicting and unproven lead and is not attached. Records differ on his birth year: his stone and Find a Grave give 16 January 1851 (S166, S206), and the 1900 census agrees on January 1851 (S233). The Alabama death index says 1850 (S203).",
+   "notes": "His parents are not known. His death record names his father as Jerry Reach Sr. and his spouse as Sis Reach, which may be a nickname for Fereba (S203). Two leads don't agree, and neither is proven. A Jeremiah Reach, born in Tennessee about 1827, married Zelpha Kornegay in Bibb County in February 1845 (S492). She was a daughter of Barney Kornegay (S490), one of Emmalie's ancestors on another line. But in 1860 the boy of the right age, a Jeramiah of 10, was in the household of Jesse Reach, with Martha, Theophilus and Cyrena (S492). Two other boys named Jeramiah Reach in the county were 14 that year. Records differ on his birth year: his stone and Find a Grave give 16 January 1851 (S166, S206), and the 1900 census agrees on January 1851 (S233). The Alabama death index says 1850 (S203).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
@@ -12380,7 +12412,9 @@
     "S206",
     "S233",
     "S234",
-    "S235"
+    "S235",
+    "S490",
+    "S492"
    ]
   },
   {
@@ -14302,12 +14336,16 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Elizabeth Frances's father. He was born in Georgia about 1805 and married Edith \"Eady\" Kornegay in Bibb County, Alabama, on 28 October 1840. In 1850 he was farming in Bibb County with Edy and their children. His grave has not been found. (S351, S339)",
-   "notes": "His birth (about 1805, Georgia) is from the 1850 census (S351) and agrees with a Find a Grave contributor's note (S339). The marriage is in the Alabama marriage index (S351). His death year, 1878, comes from Rebecca's tree only (S334). Joab, 13, in his 1850 household was born before the 1840 marriage, so Jesse was probably married before. A different, younger Jesse Miller (1829 to 1894) is buried at Haysop and is not him.",
+   "bio": "Elizabeth Frances's father. He was born in Georgia about 1805 and married Edith \"Eady\" Kornegay in Bibb County, Alabama, on 28 October 1840. In 1850 he was farming in Bibb County with Edy and their children. His grave has not been found. (S351, S339)\n\nHe was very likely the Jesse Miller Sr. who was an executor of his father-in-law Barney Kornegay's will in 1848. (S490)\n\nThe census counts fifteen enslaved people under a Jesse Miller in 1850 and forty-one in 1860. Two men with that name lived near each other, so the match is probable. More is in the story [Slavery](#/stories/slavery). (S478, S479)",
+   "notes": "His birth (about 1805, Georgia) is from the 1850 census (S351) and agrees with a Find a Grave contributor's note (S339). The marriage is in the Alabama marriage index (S351). His death year, 1878, comes from Rebecca's tree only (S334). Joab, 13, in his 1850 household was born before the 1840 marriage, so Jesse was probably married before. The 1860 census gives his age as 49, which would make him about six years younger than the 1850 census does (S485). He had died by 1890, when Edith is called his widow (S490). A different, younger Jesse Miller (1829 to 1894) is buried at Haysop and is not him.",
    "sources": [
     "S334",
     "S339",
-    "S351"
+    "S351",
+    "S478",
+    "S479",
+    "S485",
+    "S490"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14346,14 +14384,16 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
-   "bio": "Elizabeth Frances's mother. She was a daughter of the Kornegay family that settled near Haysop Creek in Bibb County, Alabama, and her stone there reads \"Eady Miller.\" (S339, S342)",
-   "notes": "Dates from her stone (S342, S339). Her marriage to Jesse Miller on 28 October 1840 is in the Alabama marriage index, and the 1850 census lists her as Edy, 26 (S351). Her place as Felix Barney Kornegay's daughter rests on Rebecca's tree and Find a Grave links only (S334, S339).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Elizabeth Frances's mother. She was a daughter of the Kornegay family that settled near Haysop Creek in Bibb County, Alabama, and her stone there reads \"Eady Miller.\" (S339, S342)\n\nShe is named as one of Barney Kornegay's children in court papers from 1890, when she was a widow living at Blocton. (S490)",
+   "notes": "Dates from her stone (S342, S339). Her marriage to Jesse Miller on 28 October 1840 is in the Alabama marriage index, and the 1850 census lists her as Edy, 26 (S351). Her place as Barney Kornegay's daughter is in the 1890 papers of his estate (S490), and Rebecca's tree and Find a Grave agree (S334, S339).",
    "sources": [
     "S339",
     "S342",
     "S334",
-    "S351"
+    "S351",
+    "S490",
+    "S485"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14429,7 +14469,7 @@
     "place": "North Carolina"
    },
    "death": {
-    "date": "1848-02-03",
+    "date": "before 1848-01-19",
     "place": "Bibb Co., Alabama"
    },
    "fatherId": "john-kornegay",
@@ -14442,13 +14482,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Edith's father, known as Barney. He came to Alabama as a young man with his parents and married Sarah Lee in Bibb County on 3 March 1821. He is buried at Haysop Baptist Church Cemetery, where his stone reads Barney Kornegay. (S340, S334)",
-   "notes": "Dates and marriage from a Find a Grave memorial (S340); Rebecca's tree agrees on 1798 to 1848 (S334). The memorial's mention of Confederate service belongs to his son Barney S. Kornegay, who died in 1862. His parents are named in his mother's 1828 court case, which made him her trustee (S439).",
+   "bio": "Edith's father, known as Barney. He came to Alabama as a young man with his parents and married Sarah Lee in Bibb County on 3 March 1821. He is buried at Haysop Baptist Church Cemetery, where his stone reads Barney Kornegay. (S340, S334)\n\nHis estate papers, from January 1848, list nine enslaved people: Adam, Henry, Silva, Charles, Tony, Hannah, Phebe, Sam and Jack. More is in the story [Slavery](#/stories/slavery). (S490)",
+   "notes": "His birth and marriage dates are from a Find a Grave memorial (S340); Rebecca's tree agrees on 1798 to 1848 (S334). The memorial says he died on 3 February 1848, but his property was appraised on 19 January, so he had died by then (S490). The memorial's mention of Confederate service belongs to his son Barney S. Kornegay, who died in 1862. His parents are named in his mother's 1828 court case, which made him her trustee (S439).",
    "sources": [
     "S340",
     "S334",
     "S342",
-    "S439"
+    "S439",
+    "S490"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14476,13 +14517,17 @@
    "side": "thomas",
    "line": "reach",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Edith's mother, the wife of Felix Barney Kornegay. Her broken stone lies beside his at Haysop Baptist Church Cemetery. (S340)",
-   "notes": "Find a Grave gives 24 May 1800 to 29 April 1889 (S340). Rebecca's tree gives 1800 to 1829 (S334). The later date fits better, since Find a Grave links children born after 1829, but neither date is from a record we have seen.",
+   "bio": "Edith's mother, the wife of Felix Barney Kornegay. She was widowed in 1848 with children still at home, was an executor of his will, and was guardian to three of them. Her broken stone lies beside his at Haysop Baptist Church Cemetery. (S340, S490)\n\nThe census counts eight enslaved people under her name in 1850 and six in 1860. More is in the story [Slavery](#/stories/slavery). (S478, S479)",
+   "notes": "Find a Grave gives 24 May 1800 to 29 April 1889 (S340). Rebecca's tree gives 1800 to 1829 (S334), but that death date is too early: she signed estate papers after 1848, was 59 in the 1860 census, and settled her last guardianship in June 1882 (S490, S485).",
    "sources": [
     "S340",
-    "S334"
+    "S334",
+    "S478",
+    "S479",
+    "S485",
+    "S490"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14726,13 +14771,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Bettie Clay's father. He was born in Pennsylvania, served with the Ohio militia in the War of 1812, and settled near Independence, Texas, by the middle of the 1830s. He farmed, bought and sold land, and had an interest in a store in the town. (S444, S441, S442)\n\nHe was a slaveholder. By 1850 he held thirteen people, seven of them 18 or younger, and in April 1851 he sold two boys, Ben, 14, and Frank, 12, to his son John. More about them is in the story [Slavery](#/stories/slavery). (S442, S443)",
+   "bio": "Bettie Clay's father. He was born in Pennsylvania, served with the Ohio militia in the War of 1812, and settled near Independence, Texas, by the middle of the 1830s. He farmed, bought and sold land, and had an interest in a store in the town. (S444, S441, S442)\n\nHe was a slaveholder. By 1850 he held thirteen people, seven of them 18 or younger, and in April 1851 he sold two boys, Ben, 14, and Frank, 12, to his son John. In 1860 the census counted fourteen under his name. More about them is in the story [Slavery](#/stories/slavery). (S442, S443, S476)",
    "notes": "Accounts of when he came to Texas differ: 1828 or 1835 in the Handbook of Texas (S444), and 1833 in the history of the Seward Plantation (S442).",
    "sources": [
     "S444",
     "S441",
     "S442",
-    "S443"
+    "S443",
+    "S476"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14797,11 +14843,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Believed to be Tacitus Thomas Clay's father. He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441)",
-   "notes": "The Handbook of Texas says he and Nancy had three children but does not name them (S444). That Tacitus Thomas was one of them comes from grave memorials (S441).",
+   "bio": "Tacitus Thomas Clay's father. He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441)\n\nHe was a slaveholder. The list of his property made in October 1837 names Jason, 30, written over another word; Joe, 15; Ned, 18; Jinny, 17; and a woman of 35 whose name is hard to read. More is in the story [Slavery](#/stories/slavery). (S484)",
+   "notes": "The Handbook of Texas says he and Nancy had three children but does not name them (S444). An 1853 lawsuit does: Tacitus T. Clay, Lucy A. Heiskell and Mary J. Burton, who call themselves his only heirs (S488).",
    "sources": [
     "S444",
-    "S441"
+    "S441",
+    "S484",
+    "S488"
    ],
    "siblingOrder": null,
    "spouseIds": null,

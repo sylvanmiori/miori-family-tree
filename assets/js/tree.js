@@ -104,7 +104,7 @@ function see(c){ const am=(c.a0+c.a1)/2, rm=(c.r0+c.r1)/2, k=Math.min(4.2,Math.m
 
 function bind(){
   const st=F.stage, pts=new Map(), tip=$("#tip"), me=F; let last=null;
-  const hint=(c,e)=>{ tip.hidden=!c; if(c){ tip.textContent=c.p.name; tip.style.left=Math.min(innerWidth-90,Math.max(90,e.clientX))+"px"; tip.style.top=e.clientY+"px"; } };
+  const hint=(c,e)=>{ tip.hidden=!c; if(c){ const r=MFT.relOf(c.p); tip.classList.toggle("two",!!r); tip.innerHTML=`<b>${esc(c.p.name)}</b>${r?`<small>${esc(r)}</small>`:""}`; tip.style.left=Math.min(innerWidth-90,Math.max(90,e.clientX))+"px"; tip.style.top=e.clientY+"px"; } };
   st.addEventListener("pointerdown",e=>{ if(e.button) return; cancelAnimationFrame(F.anim); pts.set(e.pointerId,e); if(pts.size===1) F.moved=false; last=null; keyBox(false); });
   const move=e=>{ if(F!==me||!document.contains(st)){ window.removeEventListener("pointermove",move); window.removeEventListener("pointerup",up); window.removeEventListener("pointercancel",up); return; }
     if(!pts.has(e.pointerId)){ if(e.pointerType==="mouse") hint(e.target._c,e); return; }
