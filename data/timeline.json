@@ -89,6 +89,21 @@
    ]
   },
   {
+   "date": "1815-01-19",
+   "year": 1815,
+   "title": "Brinson Hollis marries Jennet Anderson in Craven County, North Carolina",
+   "detail": "They later moved to Dale County, Alabama. They may have been Henry Hollis's parents.",
+   "side": "patterson",
+   "people": [
+    "brinson-hollis",
+    "jennet-anderson"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S643"
+   ]
+  },
+  {
    "date": "1816-04-04",
    "year": 1816,
    "title": "Dorsey Swindler buys Prince",
@@ -159,6 +174,21 @@
    "confidence": "probable",
    "sources": [
     "S484"
+   ]
+  },
+  {
+   "date": "1837",
+   "year": 1837,
+   "title": "Thomas Stamps's goods are sold in Bibb County, Alabama",
+   "detail": "A life of Washington is on the list. He may have been Henry Stamps's father.",
+   "side": "thomas",
+   "people": [
+    "thomas-stamps",
+    "henry-stamps"
+   ],
+   "confidence": "unproven",
+   "sources": [
+    "S642"
    ]
   },
   {

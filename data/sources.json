@@ -6982,6 +6982,35 @@
     "https://www.familysearch.org/en/tree/person/details/MBCH-P2H"
    ],
    "confidence": "unproven"
+  },
+  {
+   "id": "S642",
+   "type": "probate",
+   "kind": "record",
+   "title": "Estate of Thomas Stamps, Bibb County, Alabama, 1837 to 1838",
+   "detail": "Joshua Creel and Thomas Creel were the administrators. The list of his property was sworn on 14 February 1837 and includes 120 acres of land at $5 an acre, a tool chest and a rifle. The sale list has \"one life of Washington\" and what looks like \"one History of the Marters\"; Thomas Creel bought most of the goods. The final account, June 1838, shows money received from Georgia, a payment to a man for going there, and about $262 left to share out. The pages read do not name the heirs. Read on FamilySearch, 26 Dec 2026, partly from the page image and partly from the computer transcript.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:VNTV-NTQ",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRY4-SMWH",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB3P-WHD",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RY4-91ZZ"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S643",
+   "type": "census",
+   "kind": "record",
+   "title": "Brinson Hollis and Jennet Anderson: marriage in North Carolina, 1815, and Dale County, Alabama, 1850 to 1852",
+   "detail": "Marriage index: Brinson Hollis and Jennet Anderson, Craven County, North Carolina, 19 January 1815. 1820 census: Brinson Hollis in Craven County. 1850 census, Dale County, Alabama: Brinson, born about 1795, and Jennet, born about 1800, both in North Carolina, listed near John A., Thomas and Mary A. Hollis. Deed, 17 January 1852: Brinson Hollis of Dale County bought about 54 acres there from Burton Waller for $65. The FamilySearch family tree gives this couple as the parents of Henry Hollis; none of these records names Henry. Read from the FamilySearch index and computer transcript, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q2ZQ-47KM",
+    "https://www.familysearch.org/ark:/61903/1:1:XHGH-47C",
+    "https://www.familysearch.org/ark:/61903/1:1:MHPB-N6X",
+    "https://www.familysearch.org/ark:/61903/1:1:MHPB-N6F",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSYZ-QQPT-H"
+   ],
+   "confidence": null
   }
  ]
 }

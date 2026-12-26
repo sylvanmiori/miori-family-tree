@@ -16674,7 +16674,7 @@
     "date": "1862-08-16",
     "place": null
    },
-   "fatherId": null,
+   "fatherId": "thomas-stamps",
    "motherId": null,
    "generation": 8,
    "ahnentafel": 254,
@@ -16683,16 +16683,17 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "siblingOrder": null,
    "spouseIds": null,
    "bio": "Sarah's father. He married Nancy Walker in Bibb County, Alabama, in July 1845, and in 1860 they were on the west side of the Cahaba River with seven children. (S546)\n\nHe served in the Civil War as a private in Company H of the 30th Alabama Infantry, and he died on 16 August 1862. He has a military stone at Union Cemetery in Mertz. (S548, S549)",
-   "notes": "Two of his children's death records call him Henley (S547). The censuses of 1850 and 1860 say he was born in Georgia (S546); William's death record says South Carolina (S547). Find a Grave and Nancy's 1899 pension form give his regiment as the 36th, but her three earlier forms say the 30th (S549, S548). Find a Grave names William Thomas Stamps and Mary Elizabeth Creel as his parents, with no record cited (S549).",
+   "notes": "Two of his children's death records call him Henley (S547). The censuses of 1850 and 1860 say he was born in Georgia (S546); William's death record says South Carolina (S547). Find a Grave and Nancy's 1899 pension form give his regiment as the 36th, but her three earlier forms say the 30th (S549, S548). Find a Grave names William Thomas Stamps and Mary Elizabeth Creel as his parents, with no record cited (S549). A Thomas Stamps did die in Bibb County by February 1837, and two men named Creel settled his estate, but the papers do not name his children (S642).",
    "sources": [
     "S546",
     "S547",
     "S548",
-    "S549"
+    "S549",
+    "S642"
    ],
    "photos": null,
    "marriage": {
@@ -19673,12 +19674,12 @@
   {
    "knownAs": null,
    "living": false,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "brinson-hollis",
+   "motherId": "jennet-anderson",
    "ahnentafel": 194,
    "side": "patterson",
    "line": "patterson",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "id": "henry-hollis",
    "name": "Henry Hollis",
    "sex": "M",
@@ -19692,10 +19693,11 @@
    "directAncestor": true,
    "confidence": "probable",
    "bio": "Stacy's father. He was born in North Carolina and had a family in Troup County, Georgia, by 1850. In the early 1850s they moved to Dale County, Alabama. In 1900 he was 83 and living at Center, Texas, with Martha, and the census says they had been married since 1840. (S640)",
-   "notes": "The 1900 census says he was born in August 1816. His ages in 1850, 1860 and 1880 point to 1818, 1815 and 1818 (S640). A shared family tree calls him William Henry and gives Craven County, North Carolina, for his birth (S641).",
+   "notes": "The 1900 census says he was born in August 1816. His ages in 1850, 1860 and 1880 point to 1818, 1815 and 1818 (S640). A shared family tree calls him William Henry and gives Craven County, North Carolina, for his birth (S641). The FamilySearch tree gives his parents as Brinson Hollis and Jennet Anderson. The dates and places fit, but no record seen so far names him as their son (S641, S643).",
    "sources": [
     "S640",
-    "S641"
+    "S641",
+    "S643"
    ]
   },
   {
@@ -19791,6 +19793,96 @@
     "S638",
     "S560",
     "S641"
+   ]
+  },
+  {
+   "id": "thomas-stamps",
+   "name": "Thomas Stamps",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "about 1837",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 508,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Possibly Henry's father. He died in Bibb County, Alabama, by February 1837, when Henry was about 16. He left 120 acres of land, a tool chest and a rifle, and two of his books were sold with the rest: a life of George Washington and what looks like a history of the martyrs. (S642)",
+   "notes": "The link to Henry is not proven. Henry was born in Georgia, and some of the money in this estate came from there. The two men who settled it were named Creel, and Find a Grave gives Creel as the family name of Henry's mother (S549, S642). No paper seen so far names Thomas's children.",
+   "sources": [
+    "S642",
+    "S549"
+   ]
+  },
+  {
+   "id": "brinson-hollis",
+   "name": "Brinson Hollis",
+   "sex": "M",
+   "birth": {
+    "date": "about 1795",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "ahnentafel": 388,
+   "knownAs": null,
+   "living": false,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Possibly Henry's father. He married Jennet Anderson in Craven County, North Carolina, in January 1815. By 1850 they were in Dale County, Alabama, and two years later he bought about 54 acres there for $65. (S643)",
+   "notes": "The link to Henry comes from the FamilySearch tree and is not proven (S641). It fits: Henry was born in North Carolina in 1816 and was in Dale County by 1860 (S640).",
+   "sources": [
+    "S643",
+    "S641"
+   ],
+   "spouseIds": [
+    "jennet-anderson"
+   ]
+  },
+  {
+   "id": "jennet-anderson",
+   "name": "Jennet (Anderson) Hollis",
+   "sex": "F",
+   "birth": {
+    "date": "about 1800",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "ahnentafel": 389,
+   "knownAs": null,
+   "living": false,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Possibly Henry's mother. She married Brinson Hollis in Craven County, North Carolina, on 19 January 1815, and was with him in Dale County, Alabama, in 1850. (S643)",
+   "notes": "The link to Henry comes from the FamilySearch tree and is not proven (S641). Her age in the 1850 census would make her about 15 when she married (S643).",
+   "sources": [
+    "S643",
+    "S641"
+   ],
+   "spouseIds": [
+    "brinson-hollis"
    ]
   }
  ]
