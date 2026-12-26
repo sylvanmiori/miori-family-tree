@@ -6898,6 +6898,90 @@
     "https://en.wikipedia.org/wiki/Brenham,_Texas"
    ],
    "confidence": null
+  },
+  {
+   "id": "S635",
+   "type": "marriage record",
+   "kind": "record",
+   "title": "Marriage of James Franklin Patterson and Mary C. O'Brien, Selma, Alabama, 13 December 1944",
+   "detail": "He was 74. It names his parents as William Patterson and \"Stacy A Hollie\", and hers as R. H. Woodward and Mary Ann Waters. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q21X-RMNT"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S636",
+   "type": "Social Security application",
+   "kind": "record",
+   "title": "Social Security application of James Franklin Patterson, September 1944 (index)",
+   "detail": "Born 22 April 1870 at Newton, Dale County, Alabama, to William Patterson and Stacey A. Hollis. Read on FamilySearch, 26 Dec 2026. These files can show Social Security numbers, so the page is not linked here.",
+   "urls": [],
+   "confidence": null
+  },
+  {
+   "id": "S637",
+   "type": "census",
+   "kind": "record",
+   "title": "The family of William P. Patterson in the censuses of 1880 and 1900",
+   "detail": "1880, Newton, Dale County, Alabama: William P., 25, and Adaline, 26, born in Georgia, with Lizzie S., 9, James F., 7, Mary D., 4, Estella, 3, and Nancy, 7 months. 1900, Henry County, Alabama: William, born December 1853, and Anna, married two years, with Marlin, 17, Amanda, 14, Tully, 11, Sultanna, 9, and a girl of 2. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:M4JD-XQR",
+    "https://www.familysearch.org/ark:/61903/1:1:M98P-2FG"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S638",
+   "type": "marriage and death records",
+   "kind": "record",
+   "title": "Records of two Patterson brothers: Marlin Leonard and Tully",
+   "detail": "Both named their parents as William Patterson and Stacy Hollis. Marlin married at Clanton, Chilton County, Alabama, on 14 April 1948. Tully married at Dothan on 25 March 1953; a second entry gives Ozark, 13 February 1954. The Alabama death index gives Marlin as born 15 December 1883 and died 1 December 1972 at Opelika. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:Q2D3-RD94",
+    "https://www.familysearch.org/ark:/61903/1:1:Q2DW-ZPX2",
+    "https://www.familysearch.org/ark:/61903/1:1:Q216-GRM4",
+    "https://www.familysearch.org/ark:/61903/1:1:7DBD-92W2"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S639",
+   "type": "cemetery record",
+   "kind": "record",
+   "title": "Grave memorial of William P. Patterson, Panther Creek Baptist Church Cemetery, Slocomb, Alabama",
+   "detail": "Born 3 October 1842, died 25 February 1936. The memorial does not name his family; the shared family tree ties it to this William (S641). Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QVKT-K8P3"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S640",
+   "type": "census",
+   "kind": "record",
+   "title": "The family of Henry and Martha Hollis in the censuses of 1850 to 1900",
+   "detail": "1850, Troup County, Georgia: Henry, 32, born in North Carolina, and Martha, 30, born in Georgia, with four children, one of them a girl of 6 whose name is indexed as Slatia. 1860, Dale County, Alabama: Henry, 45, and Martha, 42, with seven children, among them Stacy A., 14, born in Georgia. 1880, Daleville, Dale County: Henry, 62, and Martha E., 61. 1900, Center, Shelby County, Texas: Henry, born August 1816, and Martha, born July 1817, married in 1840, with a son, B. L. Read from the FamilySearch index, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MZY8-4RY",
+    "https://www.familysearch.org/ark:/61903/1:1:MHD8-43J",
+    "https://www.familysearch.org/ark:/61903/1:1:M4JD-NN8",
+    "https://www.familysearch.org/ark:/61903/1:1:M35H-XM5"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S641",
+   "type": "family tree",
+   "kind": "record",
+   "title": "FamilySearch Family Tree: William Perry Patterson, Stacie Adeline Hollis and her parents",
+   "detail": "A shared tree that anyone can edit. It gives the middle names Perry and Adeline, his second marriage to Anna J. Garland in Henry County, Alabama, on 1 September 1897, Stacy's death in 1893, and Martha's maiden name, Reynaugh, with a wedding in Troup County, Georgia, on 3 May 1840. It lists ten children of William and Stacy. The tree has two entries for James, one with these parents and one at Plantersville, and does not connect them. Read 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/en/tree/person/details/GB74-22X",
+    "https://www.familysearch.org/en/tree/person/details/GQFW-VHV",
+    "https://www.familysearch.org/en/tree/person/details/MBCH-P2H"
+   ],
+   "confidence": "unproven"
   }
  ]
 }

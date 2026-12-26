@@ -363,6 +363,22 @@
    ]
   },
   {
+   "date": "1860",
+   "year": 1860,
+   "title": "Stacy Hollis, 14, is living in Dale County, Alabama",
+   "detail": "She is with Henry and Martha Hollis, who came from Georgia in the early 1850s. She became James Frank Patterson's mother.",
+   "side": "patterson",
+   "people": [
+    "stacy-hollis",
+    "henry-hollis",
+    "martha-reynaugh"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S640"
+   ]
+  },
+  {
    "date": "1861-03-28",
    "year": 1861,
    "title": "William Massengill marries Mary Fletcher Williams",
@@ -488,14 +504,17 @@
    "date": "1868-04-22",
    "year": 1868,
    "title": "James Frank Patterson is born in Alabama",
-   "detail": "In Jefferson County. He is as far back as the Patterson surname goes with records so far.",
+   "detail": "His grave memorial gives this date. He said himself that it was 1870, at Newton in Dale County.",
    "side": "patterson",
    "people": [
-    "james-frank-patterson"
+    "james-frank-patterson",
+    "w-patterson",
+    "stacy-hollis"
    ],
    "confidence": "probable",
    "sources": [
-    "S84"
+    "S84",
+    "S636"
    ]
   },
   {
@@ -656,6 +675,22 @@
    "confidence": "probable",
    "sources": [
     "S614"
+   ]
+  },
+  {
+   "date": "1880",
+   "year": 1880,
+   "title": "The Pattersons are at Newton, Alabama, with five children",
+   "detail": "James, 7 in the census, is the only boy.",
+   "side": "patterson",
+   "people": [
+    "w-patterson",
+    "stacy-hollis",
+    "james-frank-patterson"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S637"
    ]
   },
   {

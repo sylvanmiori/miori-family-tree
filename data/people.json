@@ -8303,14 +8303,14 @@
    "living": false,
    "birth": {
     "date": "1868-04-22",
-    "place": "Jefferson Co., Alabama"
+    "place": "Newton, Dale Co., Alabama"
    },
    "death": {
     "date": "1962-09-06",
     "place": "Denham Springs, Louisiana"
    },
    "fatherId": "w-patterson",
-   "motherId": null,
+   "motherId": "stacy-hollis",
    "generation": 6,
    "ahnentafel": 48,
    "relationToKids": "great-great-great-grandparent",
@@ -8319,7 +8319,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "Nick Patterson's grandfather, who lived to 94. He married Lillie Alice Taylor on 5 August 1891 in Jefferson County, Alabama. (S134) They raised nine children, first in Jefferson County, then around Stanton in Chilton County, and by 1930 at Plantersville. (S559, S561) He is buried at Plantersville Christian Cemetery. (S84)",
+   "bio": "Nick Patterson's grandfather, who lived into his nineties. In 1944 he told the Social Security office that he was born at Newton, in Dale County, Alabama, to William Patterson and Stacy A. Hollis. (S636) The 1880 census finds him there, the only boy among five children. (S637)\n\nHe married Lillie Alice Taylor on 5 August 1891 in Jefferson County, Alabama. (S134) They raised nine children, first in Jefferson County, then around Stanton in Chilton County, and by 1930 at Plantersville. (S559, S561) Their first son was Thornie Tully, and one of James's younger brothers was called Tully too. (S560, S637)\n\nLillie died in 1943. In December 1944, at 74, he married Mary C. O'Brien at Selma. (S635) He is buried at Plantersville Christian Cemetery. (S84)",
    "sources": [
     "S84",
     "S124",
@@ -8327,9 +8327,14 @@
     "S134",
     "S559",
     "S558",
-    "S560"
+    "S560",
+    "S635",
+    "S636",
+    "S637",
+    "S638",
+    "S641"
    ],
-   "notes": "His grave memorial gives his birth as 22 April 1868 (S84). The 1900 census says April 1872, and his ages in 1910 and 1920 point to 1872 and 1870 (S559)."
+   "notes": "His grave memorial says he was born on 22 April 1868 in Jefferson County (S84). He gave the same day himself in 1944, but in 1870 and at Newton (S636). The 1900 census says April 1872, and his ages in 1880, 1910 and 1920 point to 1873, 1872 and 1870 (S637, S559). The two records of 1944 are taken to be his because the birthday, the county and his age all fit, and because the index to his 1891 marriage gives his father's first initial as W. (S134)."
   },
   {
    "id": "lillie-alice-taylor",
@@ -10029,12 +10034,19 @@
   },
   {
    "id": "w-patterson",
-   "name": "W. Patterson",
+   "name": "William Perry Patterson",
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
-   "death": null,
+   "birth": {
+    "date": "1842-10-03",
+    "place": "Alabama",
+    "note": "Per his grave memorial. The censuses say about 1855 and December 1853."
+   },
+   "death": {
+    "date": "1936-02-25",
+    "place": "Alabama"
+   },
    "fatherId": null,
    "motherId": null,
    "generation": 7,
@@ -10045,11 +10057,18 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "James Frank Patterson's father, known only by initials. Two index entries give \"W J\" and \"W. F.\"",
+   "bio": "James Frank's father. In 1880 he and Stacy were raising five children at Newton, in Dale County, Alabama. (S637) After she died he married Anna Garland, and in 1900 they were in Henry County with a small daughter and four of the older children: Marlin, Amanda, Tully and Sultanna. (S637, S641) He is buried at Slocomb, Alabama. (S639)",
    "sources": [
-    "S128",
-    "S134"
-   ]
+    "S635",
+    "S636",
+    "S637",
+    "S638",
+    "S639",
+    "S641",
+    "S134",
+    "S128"
+   ],
+   "notes": "Records do not agree on his age. His grave memorial says he was born in October 1842 (S639). The 1880 census makes him 25, and the 1900 census says December 1853 (S637). The index to James's 1891 marriage gives the father as \"W J\" and \"W. F.\" Patterson (S134). The middle name Perry comes from a shared family tree (S641)."
   },
   {
    "id": "w-m-taylor",
@@ -19614,6 +19633,165 @@
     "S615"
    ],
    "siblingOrder": 1
+  },
+  {
+   "knownAs": null,
+   "living": false,
+   "fatherId": "henry-hollis",
+   "motherId": "martha-reynaugh",
+   "ahnentafel": 97,
+   "side": "patterson",
+   "line": "patterson",
+   "parentLinkConfidence": "probable",
+   "id": "stacy-hollis",
+   "name": "Stacy Adeline (Hollis) Patterson",
+   "sex": "F",
+   "birth": {
+    "date": "about 1846",
+    "place": "Georgia"
+   },
+   "death": {
+    "date": "1893",
+    "place": "Alabama",
+    "note": "Per the shared family tree only."
+   },
+   "generation": 7,
+   "relationToKids": "great-great-great-great-grandparent",
+   "directAncestor": true,
+   "confidence": "probable",
+   "bio": "James Frank's mother. Three of her sons gave her name as Stacy Hollis when they married late in life. (S635, S638) At 14 she was living in Dale County, Alabama, with Henry and Martha Hollis and six brothers and sisters. (S640)",
+   "notes": "The 1880 census calls her Adaline and makes her 26 (S637). In 1860 Stacy A. Hollis was 14, which would make her about 34 (S640). They are taken to be the same person because the name, the county and her birth in Georgia all fit. A shared family tree gives her death as 1893 (S641).",
+   "sources": [
+    "S635",
+    "S636",
+    "S637",
+    "S638",
+    "S640",
+    "S641"
+   ]
+  },
+  {
+   "knownAs": null,
+   "living": false,
+   "fatherId": null,
+   "motherId": null,
+   "ahnentafel": 194,
+   "side": "patterson",
+   "line": "patterson",
+   "parentLinkConfidence": null,
+   "id": "henry-hollis",
+   "name": "Henry Hollis",
+   "sex": "M",
+   "birth": {
+    "date": "1816-08",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "generation": 8,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "directAncestor": true,
+   "confidence": "probable",
+   "bio": "Stacy's father. He was born in North Carolina and had a family in Troup County, Georgia, by 1850. In the early 1850s they moved to Dale County, Alabama. In 1900 he was 83 and living at Center, Texas, with Martha, and the census says they had been married since 1840. (S640)",
+   "notes": "The 1900 census says he was born in August 1816. His ages in 1850, 1860 and 1880 point to 1818, 1815 and 1818 (S640). A shared family tree calls him William Henry and gives Craven County, North Carolina, for his birth (S641).",
+   "sources": [
+    "S640",
+    "S641"
+   ]
+  },
+  {
+   "knownAs": null,
+   "living": false,
+   "fatherId": null,
+   "motherId": null,
+   "ahnentafel": 195,
+   "side": "patterson",
+   "line": "patterson",
+   "parentLinkConfidence": null,
+   "id": "martha-reynaugh",
+   "name": "Martha (Reynaugh) Hollis",
+   "sex": "F",
+   "birth": {
+    "date": "1817-07",
+    "place": "Georgia"
+   },
+   "death": null,
+   "generation": 8,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "directAncestor": true,
+   "confidence": "probable",
+   "bio": "Stacy's mother, born in Georgia. She and Henry moved from Georgia to Alabama and then, late in life, to Center, Texas. In 1900 they had been married for sixty years. (S640)",
+   "notes": "Her maiden name comes from a shared family tree, and we have not seen a record of it (S641). The censuses put her birth between 1817 and 1820 (S640).",
+   "sources": [
+    "S640",
+    "S641"
+   ]
+  },
+  {
+   "knownAs": null,
+   "living": false,
+   "fatherId": "w-patterson",
+   "motherId": "stacy-hollis",
+   "ahnentafel": null,
+   "side": "patterson",
+   "line": "patterson",
+   "parentLinkConfidence": "confirmed",
+   "id": "marlin-leonard-patterson",
+   "name": "Marlin Leonard Patterson",
+   "sex": "M",
+   "birth": {
+    "date": "1883-12-15",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1972-12-01",
+    "place": "Opelika, Alabama"
+   },
+   "generation": 6,
+   "relationToKids": "great-great-great-granduncle",
+   "directAncestor": false,
+   "confidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "bio": "James Frank's younger brother. He was 17 in 1900 and living with his father in Henry County, Alabama. In 1948 he married at Clanton, in the county where James had raised his family. (S637, S638)",
+   "sources": [
+    "S637",
+    "S638",
+    "S641"
+   ]
+  },
+  {
+   "knownAs": null,
+   "living": false,
+   "fatherId": "w-patterson",
+   "motherId": "stacy-hollis",
+   "ahnentafel": null,
+   "side": "patterson",
+   "line": "patterson",
+   "parentLinkConfidence": "confirmed",
+   "id": "tully-patterson",
+   "name": "Tully Patterson",
+   "sex": "M",
+   "birth": {
+    "date": "about 1889",
+    "place": "Alabama"
+   },
+   "death": null,
+   "generation": 6,
+   "relationToKids": "great-great-great-granduncle",
+   "directAncestor": false,
+   "confidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "bio": "James Frank's younger brother, 11 years old in 1900. James's first son, Thornie Tully, was a few years younger than this uncle. (S637, S638, S560)",
+   "notes": "His later marriage records point to 1891 (S638).",
+   "sources": [
+    "S637",
+    "S638",
+    "S560",
+    "S641"
+   ]
   }
  ]
 }

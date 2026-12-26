@@ -35,6 +35,7 @@ window.GAZETTEER = [
   ["Littlefield, Texas", 33.9173, -102.3249, ["littlefield, tx","littlefield, texas"]],
   ["Limestone County, Alabama", 34.81, -86.98, ["limestone co","limestone county"]],
   ["Chilton County, Alabama", 32.85, -86.72, ["chilton co","chilton county"]],
+  ["Newton, Alabama", 31.3619, -85.5814, ["newton, dale","dale co","dale county"]],
   ["Bibb County, Alabama", 32.99, -87.13, ["bibb co","bibb county"]],
   ["Jefferson County, Alabama", 33.55, -86.90, ["jefferson co., alabama","jefferson county, alabama"]],
   ["Kosciusko County, Indiana", 41.24, -85.86, ["kosciusko"]],

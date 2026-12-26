@@ -337,6 +337,14 @@
    "coordSource": "https://en.wikipedia.org/wiki/Selma%2C_Alabama"
   },
   {
+   "id": "newton-al",
+   "name": "Newton, Dale County, Alabama",
+   "lat": 31.3619,
+   "lon": -85.5814,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Newton%2C_Alabama"
+  },
+  {
    "id": "stanton-al",
    "name": "Stanton, Chilton County, Alabama",
    "lat": 32.7356,
