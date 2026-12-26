@@ -561,7 +561,7 @@ V.home=()=>{
   const heroIdx=heroPh?album.indexOf(heroPh):-1;
 
   const kidsMarkup=D.kids.length
-    ? D.kids.map(k=>plink(k,k.given)).join('<span class="home-kids-sep" aria-hidden="true">·</span>')
+    ? D.kids.map(k=>plink(k,k.given)).join('<span class="home-kids-sep" aria-hidden="true">·</span><wbr>')
     : kidsNames().map(esc).join('<span class="home-kids-sep" aria-hidden="true">·</span>');
 
   const directory=[

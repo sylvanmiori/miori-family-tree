@@ -14624,7 +14624,7 @@
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
    "bio": "Elizabeth Frances's father. He was born in Georgia about 1805 and married Edith \"Eady\" Kornegay in Bibb County, Alabama, on 28 October 1840. In 1850 he was farming in Bibb County with Edy and their children. His grave has not been found. (S351, S339)\n\nHe was very likely the Jesse Miller Sr. who was an executor of his father-in-law Barney Kornegay's will in 1848. (S490)\n\nThe census counts fifteen enslaved people under a Jesse Miller in 1850 and forty-one in 1860. Two men with that name lived near each other, so the match is probable. More is in the story [Slavery](#/stories/slavery). (S478, S479)",
-   "notes": "His birth (about 1805, Georgia) is from the 1850 census (S351) and agrees with a Find a Grave contributor's note (S339). The marriage is in the Alabama marriage index (S351). His death year, 1878, comes from Rebecca's tree only (S334). Joab, 13, in his 1850 household was born before the 1840 marriage, so Jesse was probably married before. The 1860 census gives his age as 49, which would make him about six years younger than the 1850 census does (S485). He had died by 1890, when Edith is called his widow (S490). A different, younger Jesse Miller (1829 to 1894) is buried at Haysop and is not him.",
+   "notes": "His birth (about 1805, Georgia) is from the 1850 census (S351) and agrees with a Find a Grave contributor's note (S339). The marriage is in the Alabama marriage index (S351). His death year, 1878, comes from Rebecca's tree only (S334). Joab, 13, in his 1850 household was born before the 1840 marriage, so Jesse was probably married before. The 1860 census gives his age as 49, which would make him about six years younger than the 1850 census does (S485). He had died by 1890, when Edith is called his widow (S490). A different, younger Jesse Miller (1829 to 1894) is buried at Haysop and is not him. His parents come from Rebecca's tree and a Find a Grave note. Court papers and a deed put a Jesse Miller together with Ezekiel and Mary Miller, but none calls him their son (S657).",
    "sources": [
     "S334",
     "S339",
@@ -14632,7 +14632,8 @@
     "S478",
     "S479",
     "S485",
-    "S490"
+    "S490",
+    "S657"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14707,11 +14708,12 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Jesse Miller's father, from Rebecca's family tree and a Find a Grave contributor's note. No record has been found yet. (S334, S339)",
-   "notes": null,
+   "bio": "Jesse Miller's father, from Rebecca's family tree and a Find a Grave contributor's note. (S334, S339)\n\nSeveral records fit that, though none says it outright. In 1835 Ezekiel, Jesse M. Miller and Job Medders sold land together in Greene County, Alabama, for $9,600. Ezekiel was later in Arkansas, settling Job's estate. When Ezekiel died, Jesse Miller of Bibb County passed on a share of what he left to a little girl named Elizabeth Hubbard, very likely his granddaughter. (S657)",
+   "notes": "Rebecca's tree gives 1845 as the year he died (S334). A court account says he paid out money in January 1847, so he probably died after that and before September 1855 (S657).",
    "sources": [
     "S334",
-    "S339"
+    "S339",
+    "S657"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14735,11 +14737,12 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Jesse Miller's mother. Only her first name is known, from Rebecca's family tree and a Find a Grave contributor's note. (S334, S339)",
+   "bio": "Jesse Miller's mother. Only her first name is known, from Rebecca's family tree and a Find a Grave contributor's note. (S334, S339) In September 1855 a Mary Miller, very likely the same woman, gave money to little Elizabeth Hubbard along with a share of Ezekiel's estate. (S657)",
    "notes": null,
    "sources": [
     "S334",
-    "S339"
+    "S339",
+    "S657"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -16056,23 +16059,26 @@
    "parentLinkConfidence": "unproven",
    "siblingOrder": null,
    "spouseIds": null,
-   "bio": "Simon Peter's father. He married Elizabeth Medders in December 1849, and in 1850 they were living with three Medders children. By 1860 he was with Mary Caroline Howard on the west side of the Cahaba River, and Simon Peter was the six-year-old Peter in their house. (S537)\n\nHis stone at Haysop says he served in Company B of the 44th Alabama Infantry. He died in June 1884, and Simon Peter signed the bond for his estate. (S342, S538)",
-   "notes": "Find a Grave gives 1852 for his marriage to Mary Caroline. A descendant who has the family Bible records says his middle name was Carter, not Casten as it was once printed (S535). His parents are named only in family trees (S535).",
+   "bio": "Simon Peter's father. He married Elizabeth Medders in December 1849, and in 1850 they were living with three Medders children. (S537) Elizabeth died soon after and left him a small daughter. (S657) On 12 November 1852 he married Mary Caroline Howard in Tuscaloosa County. By 1860 they were on the west side of the Cahaba River, and Simon Peter was the six-year-old Peter in their house. (S654, S537)\n\nHis stone at Haysop says he served in Company B of the 44th Alabama Infantry. He died in June 1884, and Simon Peter signed the bond for his estate. (S342, S538)",
+   "notes": "Elizabeth was very likely the widow of Job Medders and a daughter of Ezekiel and Mary Miller, because her little girl had a share of Ezekiel's estate (S657). A descendant who has the family Bible records says his middle name was Carter, not Casten as it was once printed (S535). His parents are named only in family trees (S535).",
    "sources": [
     "S537",
     "S538",
     "S539",
     "S342",
-    "S535"
+    "S535",
+    "S654",
+    "S657"
    ],
    "photos": null,
    "marriage": {
     "spouseId": "mary-caroline-howard",
     "spouse": "Mary Caroline Howard",
-    "date": "1852",
-    "place": null,
-    "confidence": "unproven",
+    "date": "1852-11-12",
+    "place": "Tuscaloosa Co., Alabama",
+    "confidence": "probable",
     "sources": [
+     "S654",
      "S535"
     ]
    }
@@ -16091,8 +16097,8 @@
     "date": "1891-11-25",
     "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "ralph-erskin-howard",
+   "motherId": "susan-ross",
    "generation": 8,
    "ahnentafel": 253,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -16100,18 +16106,21 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "probable",
    "siblingOrder": null,
    "spouseIds": null,
-   "bio": "Simon Peter's mother. After Minor died in 1884 she was the guardian of their four youngest children, and her accounts to the court list their shoes, coats, school bills and singing school. Her story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S538)\n\nShe made her will in April 1891 and died that November. Ten children were her heirs, and Simon Peter was one of them. (S538)",
-   "notes": "The year of birth on her stone has been read as 1822 and as 1833 (S342, S535). The 1860 census, where she is 26, fits 1833 (S537). Her parents are not known. A George W. Howard lived in the same county, but a court list of his heirs in 1868 does not include her (S648).",
+   "bio": "Simon Peter's mother. She was a daughter of Ralph Howard and Susan Ross. Her father died when she was 18, and that November, in 1852, she married Minor Hubbard in Tuscaloosa County. (S653, S654)\n\nAfter Minor died in 1884 she was the guardian of their four youngest children, and her accounts to the court list their shoes, coats, school bills and singing school. Her story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S538)\n\nShe made her will in April 1891 and died that November. Ten children were her heirs, and Simon Peter was one of them. (S538)",
+   "notes": "The year of birth on her stone has been read as 1822 and as 1833 (S342, S535). The 1860 census, where she is 26, fits 1833 (S537). In the spring of 1852 she was still under 21, which fits 1833 too (S653).\n\nHer parents are worked out from several records. Mary C. Howard was one of Ralph E. Howard's heirs, and Washington M. Howard settled his estate (S653). Six months later Minor married Mary C. Howard in the same county, and in 1854 Washington M. Howard witnessed a deed for them (S654). A George W. Howard lived in Bibb County too, but a court list of his heirs in 1868 does not include her (S648).",
    "sources": [
     "S538",
     "S537",
     "S539",
     "S342",
     "S535",
-    "S648"
+    "S648",
+    "S653",
+    "S654",
+    "S656"
    ],
    "photos": null
   },
@@ -20008,6 +20017,84 @@
    "notes": "White was her married name. Her birth family is not known. Her year and place of birth come from the 1850 census line and depend on this being the same Nancy (S647).",
    "sources": [
     "S647"
+   ]
+  },
+  {
+   "id": "ralph-erskin-howard",
+   "name": "Ralph Erskin Howard",
+   "sex": "M",
+   "birth": {
+    "date": "1793-07-03",
+    "place": "Georgia"
+   },
+   "death": {
+    "date": "1852-04-18",
+    "place": "Alabama"
+   },
+   "ahnentafel": 506,
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "bio": "Mary Caroline's father. He married Susan Ross in Bibb County, Alabama, on 25 September 1831. By 1836 he was buying land in Tuscaloosa County, next to Bibb. (S655)\n\nFamily trees say he was married before, to Nancy Woolbanks in Kentucky in 1817. In January 1849 he married again, to Sarah Barnes. (S656, S655)\n\nWhen he died in 1852 the court listed eleven heirs. They were Sarah, four grown children nearby, a daughter in Mississippi, another in Arkansas, and four children under 21. Mary Caroline was one of those four. Washington Howard settled the estate, and two years later he signed as a witness when Mary Caroline and Minor sold some land. (S653, S654)",
+   "notes": "His middle name and his dates come from a shared family tree (S656). The page with his estate is headed 10 May 1852, which fits a death that April (S653).",
+   "sources": [
+    "S653",
+    "S654",
+    "S655",
+    "S656"
+   ],
+   "spouseIds": [
+    "susan-ross"
+   ],
+   "marriage": {
+    "spouseId": "susan-ross",
+    "spouse": "Susan Ross",
+    "date": "1831-09-25",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S655"
+    ]
+   }
+  },
+  {
+   "id": "susan-ross",
+   "name": "Susan (Ross) Howard",
+   "sex": "F",
+   "birth": {
+    "date": "1809-09-13",
+    "place": "Logan Co., Kentucky"
+   },
+   "death": null,
+   "ahnentafel": 507,
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "bio": "Mary Caroline's mother. She married Ralph Howard in Bibb County, Alabama, in September 1831, and Mary Caroline was born two years later. Ralph married again in January 1849, so Susan had very likely died by then. (S655, S535)",
+   "notes": "Her birth date and place come from a shared family tree, which says they are from a family Bible. The same tree names her parents as Benjamin Ross and Mary, called Polly. We have not found a record that names them (S656). No record names her as Mary Caroline's mother. That rests on the dates of her marriage and Mary Caroline's birth, and on the tree (S655, S656).",
+   "sources": [
+    "S655",
+    "S656",
+    "S535"
+   ],
+   "spouseIds": [
+    "ralph-erskin-howard"
    ]
   }
  ]

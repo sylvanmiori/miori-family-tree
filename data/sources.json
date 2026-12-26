@@ -7131,6 +7131,74 @@
     "https://commons.wikimedia.org/wiki/File:Norfolk_-_A_countie_florishing_%26_populous_described_and_devided_with_the_armes_of_such_noble_familes_as_have_borne_thr_titles_therof_-_Discribed_by_Christopher_Saxton_;_Augmented_by_I._Speede_-_btv1b53056280w_(1_of_2).jpg"
    ],
    "confidence": null
+  },
+  {
+   "id": "S653",
+   "type": "probate",
+   "kind": "record",
+   "title": "Estate of Ralph E. Howard, Tuscaloosa County, Alabama, 1852",
+   "detail": "A typed summary by Kathleen Paul Jones of page 457 of the county's probate minutes. Washington M. Howard asked to settle the estate after the widow gave up her right to. The heirs were Sarah Howard, the widow; Washington M. Howard; Mahala, wife of John D. Colbert; John J. Howard; Tilman C. Howard; Lois A., wife of William Hannah, in Mississippi; Susannah, wife of William Wager or Wages, in Arkansas; and Mary C., Sarah J., Martha S. and Amanda B. Howard, who were under 21 and lived in Tuscaloosa County. The page is headed 10 May 1852. The court's own page has not been seen.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C957-C5MP"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S654",
+   "type": "marriage",
+   "kind": "record",
+   "title": "Minor C. Hubbard and Mary C. Howard: marriage, Tuscaloosa County, Alabama, 1852, and a deed, 1854",
+   "detail": "Marriage index: 12 November 1852, Tuscaloosa County. Deed: on 5 January 1854 Minor C. Hubbard and Mary C. Hubbard, his wife, sold 40 acres in Bibb County to Samuel Pierson for $175. William Medders and Washington M. Howard signed as witnesses. The page with their names was read on 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:F315-GYP",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q1-FRNN",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q1-F937-F"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S655",
+   "type": "marriage",
+   "kind": "record",
+   "title": "Ralph E. Howard: marriages and land in Alabama, 1831 to 1849",
+   "detail": "Marriage index, Bibb County: Ralph Howard and Susan Ross, 25 September 1831; Ralph E. Howard and Sarah Barnes, 7 January 1849. An index for Kentucky has Ralph Howard and Nancy Woolbanks, 5 April 1817. Land: he bought land in Tuscaloosa County in 1836 and 1837 and about 40 acres there from the government in 1839. On 28 December 1849 he and Sarah, of Tuscaloosa County, sold two pieces of land in Bibb County to Allen Cox for $300.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FQDC-VQR",
+    "https://www.familysearch.org/ark:/61903/1:1:FQDC-WRM",
+    "https://www.familysearch.org/ark:/61903/1:1:FWY3-6XQ",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C953-75MT",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3SL-NP6M",
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q1-F9SQ-V"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S656",
+   "type": "family tree",
+   "kind": "compiled tree",
+   "title": "FamilySearch Family Tree: Ralph Erskin Howard, Susan Ross and Mary Caroline",
+   "detail": "A shared tree that anyone can edit. It gives Ralph's middle name, his birth in Georgia on 3 July 1793 and his death on 18 April 1852. It says Susan was born in Logan County, Kentucky, on 13 September 1809, from a family Bible, and names her parents as Benjamin Ross and Mary, called Polly. It lists Mary Caroline, 1833 to 1891, as one of their children.",
+   "urls": [
+    "https://www.familysearch.org/en/tree/person/details/97RR-5XN",
+    "https://www.familysearch.org/en/tree/person/details/LC57-NNK",
+    "https://www.familysearch.org/en/tree/person/details/KNYX-HPT"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S657",
+   "type": "probate",
+   "kind": "record",
+   "title": "The Millers and the Medders children in Alabama records, 1835 to 1857",
+   "detail": "Greene County deed, 1 October 1835: Ezekiel Miller, Job Medders and Jesse M. Miller sold land to Richard Inge for $9,600. Bibb County, 24 May 1851: Jesse Miller, guardian of Theophilus, Martha and Edith, the young heirs of Job Medders, reported what he held for them. It included money received in January 1847 from Ezekiel Miller, who was settling Job's estate in Arkansas, and three enslaved people: a boy named Esau, a girl named Lucy and a boy named Jacob. He had paid Elizabeth Medders for the children's board. Bibb County, 30 June 1854 to 1857: Minor C. Hubbard was guardian of his daughter, called Minerva E. in one paper and Elizabeth M. in others, an heir of Elizabeth Hubbard, whose estate was settled in May 1853. In September 1855 the girl got $133 through Jesse Miller, from Ezekiel Miller's estate and as a gift from Mary Miller. Minor had paid for a power of attorney \"to get Estate from Arkansas.\"",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-S9T8-J",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3Y-6DK",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-8B3Y-DWS",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRLQ-HMJ",
+    "https://www.familysearch.org/ark:/61903/3:1:33S7-9RLQ-H9H"
+   ],
+   "confidence": null
   }
  ]
 }

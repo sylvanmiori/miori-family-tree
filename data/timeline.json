@@ -180,6 +180,21 @@
    ]
   },
   {
+   "date": "1831-09-25",
+   "year": 1831,
+   "title": "Ralph Howard marries Susan Ross in Bibb County, Alabama",
+   "detail": "Their daughter Mary Caroline was born two years later.",
+   "side": "thomas",
+   "people": [
+    "ralph-erskin-howard",
+    "susan-ross"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S655"
+   ]
+  },
+  {
    "date": "1835-10-01",
    "year": 1835,
    "title": "William Lenoir buys land near present-day Maplesville",
@@ -359,6 +374,23 @@
     "S42",
     "S115",
     "S216"
+   ]
+  },
+  {
+   "date": "1852-11-12",
+   "year": 1852,
+   "title": "Minor Hubbard marries Mary Caroline Howard in Tuscaloosa County, Alabama",
+   "detail": "Her father, Ralph, had died that spring. She was 19.",
+   "side": "thomas",
+   "people": [
+    "minor-carter-hubbard",
+    "mary-caroline-howard",
+    "ralph-erskin-howard"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S654",
+    "S653"
    ]
   },
   {
