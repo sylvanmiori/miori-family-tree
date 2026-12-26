@@ -560,7 +560,12 @@
      "license": "Public domain",
      "scope": "actual-record",
      "date": "1910-05-03",
-     "after": 1
+     "after": 1,
+     "large": {
+      "src": "media/history/lizzie-brown-census-1910-2314.jpg",
+      "width": 2314,
+      "height": 768
+     }
     },
     {
      "id": "maury-county-map-1878-close",
@@ -876,7 +881,12 @@
      "source": "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up",
      "license": "Public domain (U.S. federal census record)",
      "scope": "actual-record",
-     "date": "1900-06-02"
+     "date": "1900-06-02",
+     "large": {
+      "src": "media/history/census-1900-galveston-rudwick-left-2864.jpg",
+      "width": 2864,
+      "height": 904
+     }
     },
     {
      "id": "census-1900-galveston-rudwick-right",
@@ -888,7 +898,12 @@
      "source": "https://archive.org/details/12thcensusofpopu1637unit/page/n416/mode/1up",
      "license": "Public domain (U.S. federal census record)",
      "scope": "actual-record",
-     "date": "1900-06-02"
+     "date": "1900-06-02",
+     "large": {
+      "src": "media/history/census-1900-galveston-rudwick-right-3317.jpg",
+      "width": 3317,
+      "height": 904
+     }
     },
     {
      "id": "galveston-bagging-factory-1967",
@@ -912,7 +927,12 @@
      "source": "https://www.loc.gov/item/tx0005/",
      "license": "Public domain",
      "scope": "actual-place",
-     "date": "1967"
+     "date": "1967",
+     "large": {
+      "src": "media/history/galveston-bagging-factory-habs-sheet-3840.jpg",
+      "width": 3840,
+      "height": 3033
+     }
     },
     {
      "id": "galveston-album-1900-storm-page45",
@@ -936,7 +956,12 @@
      "source": "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up",
      "license": "Public domain (U.S. federal census record)",
      "scope": "actual-record",
-     "date": "1920-01-22"
+     "date": "1920-01-22",
+     "large": {
+      "src": "media/history/census-1920-bexar-rudwick-left-3003.jpg",
+      "width": 3003,
+      "height": 610
+     }
     },
     {
      "id": "census-1920-bexar-rudwick-right",
@@ -948,7 +973,12 @@
      "source": "https://archive.org/details/14thcensusofpopu1780unit/page/n889/mode/1up",
      "license": "Public domain (U.S. federal census record)",
      "scope": "actual-record",
-     "date": "1920-01-22"
+     "date": "1920-01-22",
+     "large": {
+      "src": "media/history/census-1920-bexar-rudwick-right-3330.jpg",
+      "width": 3330,
+      "height": 616
+     }
     }
    ]
   },
@@ -1424,7 +1454,12 @@
      "license": "Public domain",
      "scope": "actual-record",
      "date": "1882-09-15",
-     "after": 2
+     "after": 2,
+     "large": {
+      "src": "media/history/leipzig-list-strip-1882-3840.jpg",
+      "width": 3840,
+      "height": 608
+     }
     },
     {
      "id": "habsburg-list-strip-1883",
@@ -1437,7 +1472,12 @@
      "license": "Public domain",
      "scope": "actual-record",
      "date": "1883-07-28",
-     "after": 3
+     "after": 3,
+     "large": {
+      "src": "media/history/habsburg-list-strip-1883-3066.jpg",
+      "width": 3066,
+      "height": 561
+     }
     },
     {
      "id": "boesswetter-family-1896",
@@ -1511,7 +1551,12 @@
      "license": "Public domain",
      "scope": "actual-record",
      "date": "1870-07-27",
-     "after": 3
+     "after": 3,
+     "large": {
+      "src": "media/history/gates-census-1870-2472.jpg",
+      "width": 2472,
+      "height": 570
+     }
     }
    ]
   },
@@ -2015,7 +2060,12 @@
      "license": "Public domain",
      "scope": "actual-record",
      "date": "1923",
-     "after": 1
+     "after": 1,
+     "large": {
+      "src": "media/history/stewart-alabama-register-1923-2699.jpg",
+      "width": 2699,
+      "height": 1098
+     }
     },
     {
      "id": "stewart-act-129-1931-1600",
@@ -2028,7 +2078,12 @@
      "license": "Public domain",
      "scope": "actual-record",
      "date": "1931-03-09",
-     "after": 3
+     "after": 3,
+     "large": {
+      "src": "media/history/stewart-act-129-1931-2868.jpg",
+      "width": 2868,
+      "height": 1414
+     }
     },
     {
      "id": "stewart-house-journal-1931-1584",
@@ -2322,7 +2377,12 @@
      "source": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRGR-YN4",
      "license": "Public domain (written in 1848)",
      "scope": "actual-record",
-     "after": 6
+     "after": 6,
+     "large": {
+      "src": "media/history/kornegay-appraisal-1848-2822.jpg",
+      "width": 1779,
+      "height": 2822
+     }
     },
     {
      "id": "west-baton-rouge-river-chart-1858",
@@ -2464,7 +2524,12 @@
      "source": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q3-9DBG",
      "license": "Public domain (written in 1854)",
      "scope": "actual-record",
-     "after": 28
+     "after": 28,
+     "large": {
+      "src": "media/history/littlefield-division-1854-2431.jpg",
+      "width": 1639,
+      "height": 2431
+     }
     },
     {
      "id": "gonzales-slave-schedule-1860",
