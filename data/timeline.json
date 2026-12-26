@@ -1139,6 +1139,23 @@
    ]
   },
   {
+   "date": "1940s",
+   "year": 1940,
+   "title": "Angela, Joe and Rosie Miori are registered as non-citizens",
+   "detail": "A government index lists all three in Victoria, Texas, between 1940 and 1944. Angela was about 80. Rosie was born in Texas, and probably lost her citizenship by marrying Joe.",
+   "side": "miori",
+   "people": [
+    "angela-dallabona",
+    "joe-miori"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S467",
+    "S471",
+    "S472"
+   ]
+  },
+  {
    "date": "1940-12-06",
    "year": 1940,
    "title": "Michele Miori dies in Victoria",

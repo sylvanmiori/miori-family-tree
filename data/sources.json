@@ -2710,7 +2710,7 @@
    "type": "record",
    "kind": "primary",
    "title": "Original image, S.S. Konigin Luise from Genoa, arrived New York 30 Nov 1906, NARA T715 roll 803, image 380 of 726, lines 22-25: Michele, Angela, Maria, and a 7-year-old son, last residence Mori, destination Victoria, Texas.",
-   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. The records disagree: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old was later confirmed as James Louis (Giacomo Giovanni, b. 14 Jul 1899) by his Certificate of Arrival and petition (S245). No Quirino was baptized to this couple (S25). Viewed 3 Dec 2026. Credit: NARA, via FamilySearch. Public domain.",
+   "detail": "Family group, Austrian, race Italian North. Michele 44, married, farm laborer, reads and writes, paid his own passage, previously in the United States Texas 1902-06. Angela 46, wife, passage paid by husband. Maria 19, single, daughter, servant. Son, 7: the image reads Quirino (moderate confidence; indexed as Onirino). About $400 against the group. Joining: Giovan(?) Giuseppe ... Victoria Texas (partly illegible). The National Archives passenger database reads the relative's name as Giuseppe Miori (S468). Zandonatti group on the same sheet, lines 19-21, including Beniamino and Angelo, also going to Victoria, joining his father Giacomo. The records disagree: the 1906 list says Texas 1902-06, but the 10 Feb 1903 La Bretagne image (S136) recorded that Michele had not been in the United States before. The 1902 start year is unproven. The 7-year-old was later confirmed as James Louis (Giacomo Giovanni, b. 14 Jul 1899) by his Certificate of Arrival and petition (S245). No Quirino was baptized to this couple (S25). Viewed 3 Dec 2026. Credit: NARA, via FamilySearch. Public domain.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:JF6Q-5X9"
    ],
@@ -4680,6 +4680,72 @@
    "urls": [
     "https://www.openstreetmap.org/"
    ]
+  },
+  {
+   "id": "S467",
+   "type": "alien registration index",
+   "kind": "record",
+   "title": "Alien registration index, 1940 to 1955: Angelina, Joe and Rosie Miori of Victoria",
+   "detail": "National Archives, Flexoline Index Data File, 1940 to 1955 (Record Group 566), a government index of people registered as non-citizens. Three entries were registered in Victoria, Victoria County, Texas: Angelina Miori, born 1861 in Austria; Joe Miori, born 1886 in Austria; and Rosie Miori, born 1888 in the United States. The birth years, names and town fit Angela, her son Joe and Joe's wife Rosie Magnia. The index does not give the date each one registered. Their file numbers are in the range used from 1940 to 1944 (S472). Read 25 Dec 2026. Each entry also has a file number, which we have left out.",
+   "urls": [
+    "https://aad.archives.gov/aad/"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S468",
+   "type": "passenger database",
+   "kind": "record",
+   "title": "National Archives passenger database: the Mioris on the 1906 Konigin Luise",
+   "detail": "National Archives, Italian Passenger Records, about 1820 to 1912, manifest 86247. Michele, Angela, Maria and Quirino Miori are each listed as joining a relative named Giuseppe Miori. On the original page that name is hard to read (S242). It fits their son Joe, baptized Giuseppe, who had come over in 1903. Read 25 Dec 2026.",
+   "urls": [
+    "https://aad.archives.gov/aad/"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S469",
+   "type": "social security index",
+   "kind": "record",
+   "title": "Social Security application index: Joe Miori and two of his children",
+   "detail": "National Archives, Numerical Identification Files (NUMIDENT), Application (SS-5) Files, 1936 to 2007. Joe Miori, born 15 March 1886 in Italy, named his parents as Mike Miori and Angelina Dalabona. Dora Claire Miori, born 11 April 1917 in Victoria, and Paul Edward Miori, born 25 December 1924 in Victoria, both named Joe or Joseph Miori as their father and Rosie or Rosa Magnia as their mother. A later application by Dora gives her married name as Whitfield. Read 25 Dec 2026. Numbers left out.",
+   "urls": [
+    "https://aad.archives.gov/aad/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S470",
+   "type": "social security index",
+   "kind": "record",
+   "title": "Social Security claim and death index: Irene Miori",
+   "detail": "National Archives, Numerical Identification Files (NUMIDENT), 1936 to 2007. Irene Miori, born 5 April 1895, made a claim through the Victoria, Texas, office in August 1963. The death file for the same birth date gives January 1992. It does not give a maiden name or a husband. Read 25 Dec 2026. Numbers left out.",
+   "urls": [
+    "https://aad.archives.gov/aad/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S471",
+   "type": "context",
+   "kind": "context",
+   "title": "How marriage could cost an American woman her citizenship, 1907 to 1922",
+   "detail": "National Archives, Prologue magazine, Spring 2014. Under a law of 2 March 1907, an American woman who married a foreigner took his nationality. The law was repealed on 22 September 1922, but women who had already lost their citizenship had to apply to get it back. A law of 2 July 1940 let them do it by taking an oath. Background only; it does not mention our family.",
+   "urls": [
+    "https://www.archives.gov/publications/prologue/2014/spring/women-citizenship-repatration"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S472",
+   "type": "context",
+   "kind": "context",
+   "title": "Who had to register as a non-citizen from 1940 to 1944",
+   "detail": "U.S. Citizenship and Immigration Services, Alien Registration Forms on Microfilm, 1940 to 1944. The Alien Registration Act of 1940 required every non-citizen age 14 or older to register, and people unsure of their citizenship had to register too. The form asked for the ship and port of arrival, work, clubs and more. File numbers from 1 million to 5,980,116 went to people already living in the country and late registrations. Background only; it does not mention our family.",
+   "urls": [
+    "https://www.uscis.gov/records/genealogy/historical-record-series/alien-registration-forms-on-microfilm-1940-1944"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }
