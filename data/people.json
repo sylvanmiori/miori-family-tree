@@ -6818,7 +6818,7 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1884-05-26",
+    "date": "1889-05-26",
     "place": null
    },
    "death": {
@@ -6835,11 +6835,12 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "The oldest of the ten children of James H. Mitchell and Lula Lenoir. She married Charles Thomas Gregg (1887 to 1945), and they had five children: Willie D., Clifford Tillman, Walter James, Myrtle Louise and Charles Wesley, who died young. She is buried at Montevallo Cemetery. (S358, S364)",
-   "notes": "Find a Grave gives her death as 15 September 1972 (S364); the LeNoir family book gives 16 September (S358).",
+   "bio": "The eldest daughter of James H. Mitchell and Lula Lenoir. She married Charles Thomas Gregg (1887 to 1945) in September 1908, and they had five children: Willie D., Clifford Tillman, Walter James, Myrtle Louise and Charles Wesley, who died young. She is buried at Montevallo Cemetery. (S358, S364, S545)",
+   "notes": "Find a Grave gives her death as 15 September 1972 (S364); the LeNoir family book gives 16 September (S358). The family book and Find a Grave give her birth as 26 May 1884. The Social Security Death Index gives 26 May 1889, and the censuses agree with that (S358, S364, S545).",
    "sources": [
     "S358",
-    "S364"
+    "S364",
+    "S545"
    ]
   },
   {
@@ -7164,7 +7165,7 @@
    "line": "boesswetter",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "probable",
+   "parentLinkConfidence": "confirmed",
    "bio": "Daughter of Adolph and Ida Boesswetter, born in 1895; she is the baby on her mother's lap in the family's 1896 portrait. She married Fredrick Bauer in 1916, and they raised eight children: Nora, Artie, Annie Lee, Paul, Carl, Cora, Alma and Jeanette (\"Net\"). A ninth child, Walter, was born in 1932 and died the next year. Her family gathered at her house every December for a Christmas supper, a tradition the family still keeps as the Emma Bauer Family Christmas. Buried at Germantown Cemetery. (S322, S323, S357)",
    "sources": [
     "S89",
@@ -7172,7 +7173,8 @@
     "S322",
     "S323",
     "S357",
-    "S434"
+    "S434",
+    "S541"
    ],
    "photos": [
     {
@@ -8277,20 +8279,23 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "A farmer at Stanton. Buried at Ebenezer Baptist Church Cemetery. The LeNoir family book gives his middle name as Hardy and says his first wife was named Mary. He married Lula Lenoir on 18 November 1882. (S358)",
+   "bio": "A farmer at Stanton. Buried at Ebenezer Baptist Church Cemetery. The LeNoir family book gives his middle name as Hardy and says his first wife was named Mary. He married Lula Lenoir in Chilton County on 18 October 1885. (S358, S542)",
    "sources": [
     "S86",
     "S123",
-    "S358"
+    "S358",
+    "S542"
    ],
    "marriage": {
     "spouseId": "lula-lenoir",
     "spouse": "Lula Rivers Lenoir",
-    "date": "1882-11-18",
-    "confidence": "unproven",
+    "date": "1885-10-18",
+    "confidence": "probable",
     "sources": [
+     "S542",
      "S358"
-    ]
+    ],
+    "place": "Chilton Co., Alabama"
    },
    "photos": [
     {
@@ -8307,7 +8312,8 @@
      "dateConfidence": "family",
      "added": "2026-12-12"
     }
-   ]
+   ],
+   "notes": "The LeNoir family book gives 18 November 1882 for the marriage (S358). The county marriage index says 18 October 1885, and the 1900 census fits that: it says they had been married 14 years, and their eldest child at home was 14 (S542)."
   },
   {
    "id": "lula-lenoir",
@@ -8334,13 +8340,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "confirmed",
-   "bio": "The daughter of Tom Lenoir and Rebecca Latham. She was about five when her father died, and in 1880 she was one of his children living with their mother in Chilton County. (S359) On 18 November 1882 she married James H. Mitchell, ten years her senior, and they raised their family at Stanton: ten children born between 1884 and 1912, Margaret among them. The LeNoir family book calls her Lula R. and Lou Rivers. (S358)",
-   "notes": "Records differ on her birth year: Find a Grave gives 1865 (S87), and her age of 64 at her death in 1932 (S125) points to about 1867 or 1868. The LeNoir family book also gives 1865, with her age at death as 67 (S358).",
+   "bio": "The daughter of Tom Lenoir and Rebecca Latham. She was about five when her father died, and in 1880 she was one of his children living with their mother in Chilton County. (S359) In October 1885 she married James H. Mitchell, ten years her senior, and they raised their family at Stanton: ten children born between about 1886 and 1912, Margaret among them. (S542) The LeNoir family book calls her Lula R. and Lou Rivers. (S358)",
+   "notes": "Records differ on her birth year: Find a Grave gives 1865 (S87), and her age of 64 at her death in 1932 (S125) points to about 1867 or 1868. The LeNoir family book also gives 1865, with her age at death as 67 (S358). The family book dates the wedding 18 November 1882; the county index and the 1900 census point to 1885 (S358, S542).",
    "sources": [
     "S87",
     "S125",
     "S359",
-    "S358"
+    "S358",
+    "S542"
    ],
    "photos": [
     {
@@ -9023,15 +9030,16 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "unproven",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
    "bio": "Born in Germany. Married Ida John in Manhattan, New York, on 30 July 1883, then settled in Alabama.",
    "sources": [
     "S92",
     "S94",
     "S322",
     "S354",
-    "S434"
+    "S434",
+    "S541"
    ],
    "photos": [
     {
@@ -9055,7 +9063,7 @@
     "y": 81,
     "size": 233
    },
-   "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet. The 1930 census says both of Emma's parents were born in \"Sexton Germany,\" probably meant for Saxony (S434)."
+   "notes": "A handwritten family note calls him Grandpa Boesswetter and says he and Ida came from places written as \"Weisbodden\" and \"Leitz\" (S354). The first may be Wiesbaden; neither place has been checked against records yet. The 1930 census says both of Emma's parents were born in \"Sexton Germany,\" probably meant for Saxony (S434). His death record names his parents as Karl August Boesswetter and Augusta Hircheis (S541)."
   },
   {
    "id": "ida-john",
@@ -9086,7 +9094,8 @@
     "S93",
     "S94",
     "S322",
-    "S354"
+    "S354",
+    "S541"
    ],
    "photos": [
     {
@@ -10288,11 +10297,12 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "WikiTree, a family tree anyone can edit, names Karl August Boeswetter as the father of Adolph Boesswetter. It gives no source for that.",
+   "bio": "Karl August was Adolph Boesswetter's father. Adolph's death record of 1940 names his parents, Karl August Boesswetter and Augusta Hircheis, and a family tree on WikiTree gives the same names. (S541, S94)",
    "sources": [
-    "S94"
+    "S94",
+    "S541"
    ]
   },
   {
@@ -10311,11 +10321,12 @@
    "side": "patterson",
    "line": "boesswetter",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "WikiTree, a family tree anyone can edit, names Augusta (Hircheis) Boeswetter as the mother of Adolph Boesswetter. It gives no source for that.",
+   "bio": "Augusta was Adolph Boesswetter's mother. Adolph's death record of 1940 names his parents, Karl August Boesswetter and Augusta Hircheis, and a family tree on WikiTree gives the same names. (S541, S94)",
    "sources": [
-    "S94"
+    "S94",
+    "S541"
    ]
   },
   {
@@ -12052,7 +12063,8 @@
     "S159",
     "S156",
     "S163",
-    "S229"
+    "S229",
+    "S543"
    ]
   },
   {
@@ -12065,7 +12077,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "probable",
-   "bio": "Pauline's mother. She grew up in a LaGrone family in Bibb County, Alabama, and she and Earnest raised Pauline and her sister Cathleen in Vance.",
+   "bio": "Pauline's mother. She grew up in a LaGrone family in Bibb County, Alabama, and she and Earnest raised Pauline and her sister Cathleen in Vance. They also had a baby daughter who died in 1933. (S543)",
    "id": "jessie-naomi-lagrone",
    "name": "Jessie Naomi (LaGrone) Reach",
    "sex": "F",
@@ -12091,7 +12103,8 @@
     "S198",
     "S199",
     "S231",
-    "S229"
+    "S229",
+    "S543"
    ]
   },
   {
@@ -12302,7 +12315,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, was widowed in 1908, and later married again. In 1930 he and his wife Mary were on their own farm in Vance, next to Earnest's family (S157). He is buried at Ada Chapel in Bibb County, Alabama.",
+   "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, and two of his brothers later married two of her sisters. He was widowed in 1908 and married again, and he married a third time in 1953, at 76. (S530) In 1930 he and his wife Mary were on their own farm in Vance, next to Earnest's family (S157). He is buried at Ada Chapel in Bibb County, Alabama.",
    "id": "osco-reach",
    "name": "Osco Reach",
    "sex": "M",
@@ -12317,7 +12330,7 @@
    "relationToKids": "great-great-great-grandparent",
    "side": "thomas",
    "line": "reach",
-   "confidence": "probable",
+   "confidence": "confirmed",
    "sources": [
     "S149",
     "S160",
@@ -12327,8 +12340,11 @@
     "S232",
     "S233",
     "S234",
-    "S157"
-   ]
+    "S157",
+    "S529",
+    "S530"
+   ],
+   "siblingOrder": 3
   },
   {
    "knownAs": "Pearl",
@@ -12340,7 +12356,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
-   "bio": "Earnest's mother. She died when he was about six years old. She is not the same person as Osco's younger sister Pearl, who appears in the 1900 census.",
+   "bio": "Earnest's mother. She died when he was about six years old. Two of her younger sisters also married Reach brothers: Lillie married Nim in 1904, and Tula married Pier in 1913. (S530) She is not the same person as Osco's younger sister Pearl, who appears in the 1900 census.",
    "id": "pearl-stewart",
    "name": "Mary Pearl (Stewart) Reach",
    "sex": "F",
@@ -12365,8 +12381,11 @@
     "S334",
     "S343",
     "S350",
-    "S518"
-   ]
+    "S518",
+    "S530",
+    "S531"
+   ],
+   "siblingOrder": 4
   },
   {
    "id": "robert-bruce-lagrone",
@@ -12468,7 +12487,7 @@
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": null,
-   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama, and the census says they had married about 1871. He died in 1923 and is buried with Fereba at Ada Chapel Cemetery in Bibb County.",
+   "bio": "Osco's father. In 1900 he and Fereba were in Scottsville, Bibb County, Alabama, and the census says they had married about 1871. Records name seven of their children: Otho, Clem, Osco, Florence, Nim, Pier and Pearl. (S529, S235) He died in 1923 and is buried with Fereba at Ada Chapel Cemetery in Bibb County.",
    "id": "jerry-reach",
    "name": "Jerry M. Reach",
    "sex": "M",
@@ -12494,30 +12513,31 @@
     "S234",
     "S235",
     "S490",
-    "S492"
+    "S492",
+    "S529"
    ]
   },
   {
    "knownAs": null,
    "death": {
     "date": "1938-04-03",
-    "place": "Bibb Co., Alabama",
+    "place": "Vance, Alabama",
     "note": "From a transcription of the shared stone."
    },
-   "notes": "Spellings include Fereba, Ferbie, Ferbia and Feerbey. A death record calls Jerry's spouse Sis Reach, which may be a nickname for her.",
+   "notes": "Clerks spelled her name many ways: Fereba, Fariba, Ferby, Ferbie, Ferbia, Feerbey and Phereby among them (S529, S533, S534). Jerry's death record calls his wife Sis Reach, which may be a nickname for her (S203).",
    "living": false,
    "directAncestor": true,
-   "parentLinkConfidence": null,
-   "bio": "Osco's mother. Later records of her children name her as Fereba Hubbard, so Hubbard is her family name. In 1930 she was 79 and a widow, living in Vance with her son Pier, close to Osco and Earnest (S157). She and Jerry had married about 1871, and they are buried together at Ada Chapel Cemetery in Bibb County.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Osco's mother, the daughter of Hosea Hubbard and Minerva White. She was ten when her father died in July 1861. In 1870 she was still at home with her mother, and about 1871 she married Jerry Reach. (S528, S534, S233)\n\nIn 1930 she was 79 and a widow, living in Vance with her son Pier, close to Osco and Earnest. (S157) She died there in 1938 and is buried with Jerry at Ada Chapel. (S528, S166)",
    "id": "fereba-reach",
-   "name": "Fereba C. (Hubbard) Reach",
+   "name": "Fereba Caroline (Hubbard) Reach",
    "sex": "F",
    "birth": {
     "date": "1851-03-10",
-    "place": "Alabama"
+    "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "william-hosea-hubbard",
+   "motherId": "minerva-white",
    "generation": 7,
    "ahnentafel": 121,
    "relationToKids": "great-great-great-great-grandparent",
@@ -12533,7 +12553,12 @@
     "S234",
     "S235",
     "S236",
-    "S157"
+    "S157",
+    "S528",
+    "S529",
+    "S533",
+    "S534",
+    "S203"
    ]
   },
   {
@@ -14332,8 +14357,8 @@
     "date": "1934-02-11",
     "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "minor-carter-hubbard",
+   "motherId": "mary-caroline-howard",
    "generation": 7,
    "ahnentafel": 126,
    "relationToKids": "great-great-great-great-grandparent",
@@ -14341,15 +14366,19 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
-   "bio": "Marcella's father. He farmed near Scottsville in Bibb County, Alabama, where he and Sarah Caroline Stamps raised their children. They married in December 1876, and both are buried at Haysop Baptist Church Cemetery. (S348, S338, S342)",
-   "notes": "His stone gives 5 December 1853 (S342, S338); the 1900 census gives December 1854 (S348). The marriage date, 17 December 1876, is from a marriage index quoted on Find a Grave (S338); the 1900 census says they had been married 23 years, which fits. His children's death records name him as S. P. Hubbard (S349).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Marcella's father, a son of Minor and Mary Caroline Hubbard. In 1891 he was one of his mother's ten heirs. (S538) He farmed near Scottsville in Bibb County, Alabama, where he and Sarah Caroline Stamps raised their children. They married in December 1876, and both are buried at Haysop Baptist Church Cemetery. (S348, S338, S342)",
+   "notes": "His stone gives 5 December 1853 (S342, S338); the 1900 census gives December 1854 (S348). The marriage date, 17 December 1876, is from a marriage index quoted on Find a Grave (S338); the 1900 census says they had been married 23 years, which fits. His children's death records name him as S. P. Hubbard (S349). His mother's estate papers give his age as 38 at the end of 1891, which fits 1853 (S538). Find a Grave names a second wife, Jessie Alice Gay Wooddil (S535).",
    "sources": [
     "S338",
     "S342",
     "S334",
     "S348",
-    "S349"
+    "S349",
+    "S538",
+    "S537",
+    "S539",
+    "S535"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14769,7 +14798,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Pearl's father, a farmer who served four terms in the Alabama House of Representatives. He was born near Scottsville, in Bibb County, in 1854, and married Sarah Amanda Wood in August 1876. They had nine children. (S518, S350)\n\nBibb County sent him to Montgomery in 1919, 1923, 1927 and 1931. He spent twelve years on one idea: that county officers should show the public what they did with its money. It became law in March 1931 and was repealed 119 days later. The story is told in [Nathaniel Stewart goes to Montgomery](#/stories/nathaniel-stewart-legislator). (S519, S521)\n\nHe died at West Blocton in 1940, at 85. He and Sarah are buried at Ada Chapel, where Pearl is buried too. (S343, S166)",
+   "bio": "Pearl's father, a farmer who served four terms in the Alabama House of Representatives. He was born near Scottsville, in Bibb County, in 1854, and married Sarah Amanda Wood in August 1876. They had nine children, and three of their daughters, Pearl, Lillie and Tula, married three Reach brothers. (S518, S350, S530)\n\nBibb County sent him to Montgomery in 1919, 1923, 1927 and 1931. He spent twelve years on one idea: that county officers should show the public what they did with its money. It became law in March 1931 and was repealed 119 days later. The story is told in [Nathaniel Stewart goes to Montgomery](#/stories/nathaniel-stewart-legislator). (S519, S521)\n\nHe died at West Blocton in 1940, at 85. He and Sarah are buried at Ada Chapel, where Pearl is buried too. (S343, S166)",
    "notes": "His dates are from his stone (S166, S343); the 1900 census gives October 1854 (S350). The 1900 census lists Mary P., born March 1882, as his daughter (S350). His death record names his parents as George Stewart and Elizabeth Steele (S350). Pearl's baby son, who died in 1907, was named Myrtie Nathaniel (S166). The state yearbooks call him Nathaniel Edmond (S518); his death record and grave memorial say Nathaniel Edward (S350, S343). The yearbooks give his wedding day as 31 August 1876, and the marriage index says 29 August.",
    "sources": [
     "S343",
@@ -14780,7 +14809,9 @@
     "S519",
     "S520",
     "S521",
-    "S522"
+    "S522",
+    "S530",
+    "S531"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -14828,7 +14859,8 @@
     "S334",
     "S350",
     "S525",
-    "S518"
+    "S518",
+    "S531"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -15726,6 +15758,725 @@
    "sources": [
     "S518",
     "S525"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-hosea-hubbard",
+   "name": "William Hosea Hubbard",
+   "knownAs": "Hosea",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1825",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1861-07-04",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": "hadley-hubbard",
+   "motherId": "edith-caudle",
+   "generation": 8,
+   "ahnentafel": 242,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "unproven",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Fereba's father, a farmer. He was born in South Carolina, and he married Minerva White in Bibb County, Alabama, in June 1845. In 1860 they were on the west side of the Cahaba River with six children. (S532, S533)\n\nHe died on 4 July 1861 and is buried at Haysop. The papers of his estate are still in the county files, down to the price of his coffin. The story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S534, S342)",
+   "notes": "Records differ on his birth. His stone is transcribed as 12 March 1822, but it also gives his age as 33 years, 3 months and 23 days, which would mean March 1828 (S342). The censuses of 1850 and 1860 point to 1824 or 1825 (S533). A store account calls him William Hosea, the court papers W. H., his stone Hosey, and Fereba's death record Hosea (S534, S342, S528). His parents are named only in family trees (S535). He is probably not the William Hubbard in the county's 1860 slave schedule, whose neighbors lived on the other side of the river (S533).",
+   "sources": [
+    "S528",
+    "S532",
+    "S533",
+    "S534",
+    "S536",
+    "S342",
+    "S535"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "minerva-white",
+    "spouse": "Minerva White",
+    "date": "1845-06-26",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S532"
+    ]
+   }
+  },
+  {
+   "id": "minerva-white",
+   "name": "Minerva (White) Hubbard",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1827",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": {
+    "date": "1900",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 243,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Fereba's mother. She married Hosea Hubbard in 1845 and was widowed in July 1861, with a family of young children. In November 1870 five of them were still living with her, Fereba among them. Her story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S532, S533, S534)",
+   "notes": "Fereba's death record gives her family name and says she was born in Bibb County (S528). Her year of birth is worked out from her age in the 1850 and 1860 censuses (S533). The year she died comes only from Find a Grave (S535).",
+   "sources": [
+    "S528",
+    "S532",
+    "S533",
+    "S534",
+    "S536",
+    "S535"
+   ],
+   "photos": null
+  },
+  {
+   "id": "minor-carter-hubbard",
+   "name": "Minor Carter Hubbard",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1830-06-23",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1884-06-27",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": "hadley-hubbard",
+   "motherId": "edith-caudle",
+   "generation": 8,
+   "ahnentafel": 252,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "unproven",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Simon Peter's father. He married Elizabeth Medders in December 1849, and in 1850 they were living with three Medders children. By 1860 he was with Mary Caroline Howard on the west side of the Cahaba River, and Simon Peter was the six-year-old Peter in their house. (S537)\n\nHis stone at Haysop says he served in Company B of the 44th Alabama Infantry. He died in June 1884, and Simon Peter signed the bond for his estate. (S342, S538)",
+   "notes": "Find a Grave gives 1852 for his marriage to Mary Caroline. A descendant who has the family Bible records says his middle name was Carter, not Casten as it was once printed (S535). His parents are named only in family trees (S535).",
+   "sources": [
+    "S537",
+    "S538",
+    "S539",
+    "S342",
+    "S535"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "mary-caroline-howard",
+    "spouse": "Mary Caroline Howard",
+    "date": "1852",
+    "place": null,
+    "confidence": "unproven",
+    "sources": [
+     "S535"
+    ]
+   }
+  },
+  {
+   "id": "mary-caroline-howard",
+   "name": "Mary Caroline (Howard) Hubbard",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1833-10-27",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1891-11-25",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 253,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Simon Peter's mother. After Minor died in 1884 she was the guardian of their four youngest children, and her accounts to the court list their shoes, coats, school bills and singing school. Her story is told in [Two Hubbard widows](#/stories/hubbard-widows). (S538)\n\nShe made her will in April 1891 and died that November. Ten children were her heirs, and Simon Peter was one of them. (S538)",
+   "notes": "The year of birth on her stone has been read as 1822 and as 1833 (S342, S535). The 1860 census, where she is 26, fits 1833 (S537).",
+   "sources": [
+    "S538",
+    "S537",
+    "S539",
+    "S342",
+    "S535"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hadley-hubbard",
+   "name": "Hadley Hubbard",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1785",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1858",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 484,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Family trees make Hadley the father of both Hosea and Minor Hubbard. No record found so far says so, but in 1850 he and his wife, Edy, lived a few houses from both of them. He was in Bibb County, Alabama, by 1840. (S535, S540)\n\nIf he was the father of both, he is Emmalie's ancestor twice. The two lines met again when Earnest Reach married Jessie LaGrone.",
+   "notes": "His age of 65 in 1850 gives his year of birth (S540). The year he died comes only from Find a Grave (S535).",
+   "sources": [
+    "S540",
+    "S535"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "edith-caudle",
+    "spouse": "Edith \"Edy\" Caudle",
+    "date": null,
+    "place": null,
+    "confidence": "probable",
+    "sources": [
+     "S540"
+    ]
+   }
+  },
+  {
+   "id": "edith-caudle",
+   "name": "Edith \"Edy\" (Caudle) Hubbard",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1800",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1879",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 485,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Hadley's wife. When their daughter Sariah married John Phelps in March 1844, the record named Hadley and Edy as her parents. In 1860 Edith was 59 and living with the family of Rebecca Meadows. Hosea and Minerva's first daughter was also named Edy. (S540, S533)",
+   "notes": "Her family name, Caudle, and the year she died come only from Find a Grave (S535).",
+   "sources": [
+    "S540",
+    "S533",
+    "S535"
+   ],
+   "photos": null
+  },
+  {
+   "id": "otho-reach",
+   "name": "Otho Reach",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1872",
+    "place": "Vance, Alabama"
+   },
+   "death": {
+    "date": "1940",
+    "place": "Mobile, Alabama"
+   },
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Osco's older brother, the eldest of the Reach children we know of. He was living in Mobile with his wife, Emma Willey, when he died, and he was buried at Vance. (S529)",
+   "notes": null,
+   "sources": [
+    "S529"
+   ],
+   "photos": null
+  },
+  {
+   "id": "clem-reach",
+   "name": "Clem Reach",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1875",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1945",
+    "place": "Vance, Alabama"
+   },
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Osco's older brother. He was in his parents' household in 1880 and died at Vance at 70. (S529)",
+   "notes": null,
+   "sources": [
+    "S529"
+   ],
+   "photos": null
+  },
+  {
+   "id": "florence-reach",
+   "name": "Florence (Reach) Steele",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1880",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1948",
+    "place": "Woodstock, Alabama"
+   },
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "bio": "Osco's younger sister. She died at Woodstock, in Bibb County, at 68. (S529)",
+   "notes": null,
+   "sources": [
+    "S529"
+   ],
+   "photos": null
+  },
+  {
+   "id": "nim-reach",
+   "name": "Nim Reach",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1881",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": {
+    "date": "1929",
+    "place": "West Blocton, Alabama"
+   },
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 5,
+   "spouseIds": [
+    "lillie-stewart"
+   ],
+   "bio": "Osco's younger brother, a farmer. He married Lillie Stewart in January 1904, three years after Osco married her sister Pearl. He is buried at Ada Chapel. (S529, S530)",
+   "notes": "His death record calls him Jim (S529).",
+   "sources": [
+    "S529",
+    "S530",
+    "S236"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "lillie-stewart",
+    "spouse": "Lillie Stewart",
+    "date": "1904-01-17",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S530"
+    ]
+   }
+  },
+  {
+   "id": "pier-reach",
+   "name": "Pier Reach",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1885",
+    "place": "Tuscaloosa Co., Alabama"
+   },
+   "death": {
+    "date": "1960",
+    "place": "Vance, Alabama"
+   },
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 6,
+   "spouseIds": [
+    "tula-stewart"
+   ],
+   "bio": "Osco's younger brother, a miner. He married Tula Stewart in November 1913, and she was the third Stewart sister to marry a Reach brother. In 1930 his mother, Fereba, was living with him. He is buried at Ada Chapel. (S529, S530, S157)",
+   "notes": null,
+   "sources": [
+    "S529",
+    "S530",
+    "S157",
+    "S234"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "tula-stewart",
+    "spouse": "Tula Stewart",
+    "date": "1913-11-05",
+    "place": "Bibb Co., Alabama",
+    "confidence": "probable",
+    "sources": [
+     "S530"
+    ]
+   }
+  },
+  {
+   "id": "pearl-reach-freeman",
+   "name": "Pearl (Reach) Freeman",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1889",
+    "place": "Alabama"
+   },
+   "death": null,
+   "fatherId": "jerry-reach",
+   "motherId": "fereba-reach",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": 7,
+   "spouseIds": null,
+   "bio": "Osco's youngest sister. She was at home with her parents in the 1900 census, and later records call her Pearl Reach Freeman. (S233, S235)",
+   "notes": null,
+   "sources": [
+    "S233",
+    "S235"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-wood-stewart",
+   "name": "George Wood Stewart",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1877",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1960",
+    "place": "Woodstock, Alabama"
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "bio": "Pearl's eldest brother. His middle name was his mother's family name. He died at Woodstock, in Bibb County, at 82. (S531)",
+   "notes": null,
+   "sources": [
+    "S531",
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ellen-stewart",
+   "name": "Ellen Elizabeth (Stewart) Hubbard",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1879",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1930",
+    "place": null
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 2,
+   "spouseIds": null,
+   "bio": "Pearl's older sister. She married Prude Hubbard in November 1901 and is buried at Haysop. (S531)",
+   "notes": null,
+   "sources": [
+    "S531",
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-robert-stewart",
+   "name": "John Robert Stewart",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1881",
+    "place": "Bibb Co., Alabama"
+   },
+   "death": {
+    "date": "1930",
+    "place": "Bibb Co., Alabama"
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "bio": "Pearl's older brother. He was married to a wife named Frances when he died at 49, and he was buried at Ada Chapel. (S531)",
+   "notes": "The index spells his wife's name Francis (S531).",
+   "sources": [
+    "S531",
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "florence-stewart",
+   "name": "Florence (Stewart) Lewis",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1884-02-02",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1962-09-03",
+    "place": "Bessemer, Alabama"
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 5,
+   "spouseIds": null,
+   "bio": "Pearl's younger sister. She married Theophilus Lewis in December 1902. (S531)",
+   "notes": null,
+   "sources": [
+    "S531",
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "lillie-stewart",
+   "name": "Lillie (Stewart) Reach",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1887-08-13",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1978-08-30",
+    "place": null
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 6,
+   "spouseIds": [
+    "nim-reach"
+   ],
+   "bio": "Pearl's younger sister. She married Nim Reach, Osco's brother, in January 1904. She lived to 91 and is buried at Ada Chapel. (S531, S530)",
+   "notes": null,
+   "sources": [
+    "S531",
+    "S530",
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "tula-stewart",
+   "name": "Sarah Tula (Stewart) Reach",
+   "knownAs": "Tula",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1892",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1982",
+    "place": null
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 7,
+   "spouseIds": [
+    "pier-reach"
+   ],
+   "bio": "Pearl's younger sister. She married Pier Reach, Osco's brother, in November 1913 and is buried at Ada Chapel. (S531, S530)",
+   "notes": null,
+   "sources": [
+    "S531",
+    "S530",
+    "S518"
+   ],
+   "photos": null
+  },
+  {
+   "id": "commodore-stewart",
+   "name": "Edmund Commodore Stewart",
+   "knownAs": "Commodore",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1897",
+    "place": "Alabama"
+   },
+   "death": {
+    "date": "1924",
+    "place": "Vance, Alabama"
+   },
+   "fatherId": "nathaniel-stewart",
+   "motherId": "sarah-amanda-wood",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 8,
+   "spouseIds": null,
+   "bio": "Pearl's younger brother. He died at Vance at 27, leaving his wife, Florence. (S531)",
+   "notes": null,
+   "sources": [
+    "S531",
+    "S518"
    ],
    "photos": null
   }

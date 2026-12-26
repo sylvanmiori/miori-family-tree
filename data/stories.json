@@ -1300,6 +1300,95 @@
    ]
   },
   {
+   "id": "hubbard-widows",
+   "title": "Two Hubbard widows",
+   "side": "thomas",
+   "people": [
+    "minerva-white",
+    "william-hosea-hubbard",
+    "mary-caroline-howard",
+    "minor-carter-hubbard",
+    "fereba-reach",
+    "simon-peter-hubbard"
+   ],
+   "confidence": "probable",
+   "summary": "Two Alabama families in court papers: a coffin, a sow and her pigs, money that became worthless, and a dollar for singing school.",
+   "paragraphs": [
+    "In 1861 William Hosea Hubbard had an account at J. Wilbur's store in Bibb County, Alabama. He bought tobacco in January, indigo and thread in the spring, and gunpowder in June. The storekeeper drew a line under it, and the next entry is dated 4 July: cloth, gloves, socks, thread, a coffin for $5.00 and a case for the coffin for $2.50. Hosea was in his thirties. (S534, S342, S533)",
+    "He left his wife, Minerva, and a family of young children. That December neighbors listed what he owned: corn, cotton, hogs, two cows and a calf, a wagon, two feather beds, kitchen pots and a little over a hundred acres. George Stewart, a justice of the peace, swore them in. He was probably the father of Nathaniel Stewart, whose daughter would one day marry Hosea's grandson. On 1 February 1862 some of it was sold to pay the debts, and Minerva is on the list of buyers. She paid $6.00 for a sow and pigs and a dollar for a pot. (S534, S518)",
+    "That sale brought $175.34, paid in Confederate money. Notes like the one above promised to pay after a treaty of peace with the United States, and there never was one. In February 1871 the court wrote that the $175.34 \"is now worthless and lost to said Estate.\" The costs of the case, $28.05, had been paid \"in good money.\" (S534, S544)",
+    "Five of the children were still at home with Minerva in November 1870. One was Fereba, 19, who married Jerry Reach soon after. (S534, S233)",
+    "Minor Carter Hubbard bought things at that sale too, and family trees say he was Hosea's brother. He died in June 1884, and his widow, Mary Caroline, became guardian of their four youngest children. Her account to the court for 1886 and 1887 lists what she spent on them, line by line: shoes and more shoes, boots, two hats, coats, school, medicine, five dollars for filling teeth, a dollar each for singing school, and $3.60 for what looks like \"Spree on Train.\" (S534, S535, S538)",
+    "Mary Caroline died in November 1891, and ten children were her heirs. One was S. P. Hubbard, 38: Simon Peter, the father of Marcella LaGrone. The two families came together when Fereba's grandson Earnest Reach married Simon Peter's granddaughter Jessie LaGrone. Both widows are Emmalie's ancestors. (S538, S349, S163)"
+   ],
+   "sources": [
+    "S534",
+    "S538",
+    "S533",
+    "S528",
+    "S535",
+    "S544",
+    "S342",
+    "S518",
+    "S233",
+    "S349",
+    "S163"
+   ],
+   "images": [
+    {
+     "id": "confederate-five-dollars-1861",
+     "src": "media/history/confederate-five-dollars-1861-1600.jpg",
+     "width": 1600,
+     "height": 715,
+     "caption": "A five-dollar Confederate note of 2 September 1861. The woman on the left is the goddess Minerva, who shares a name with Hosea's widow. This is an example, not a note from the sale.",
+     "credit": "Confederate States of America, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Confederate_5_Dollars.png",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1861-09-02"
+    },
+    {
+     "id": "hubbard-store-account-1861",
+     "src": "media/history/hubbard-store-account-1861.jpg",
+     "width": 707,
+     "height": 709,
+     "caption": "William Hosea Hubbard's account at J. Wilbur's store, 1861. The lower half, from 4 July, is for his burial.",
+     "credit": "Bibb County court records, via FamilySearch",
+     "source": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRLQ-W8Q",
+     "license": "Public domain (written in 1861 and 1862)",
+     "scope": "actual-record",
+     "date": "1861",
+     "after": 1
+    },
+    {
+     "id": "hubbard-sale-1862",
+     "src": "media/history/hubbard-sale-1862.jpg",
+     "width": 877,
+     "height": 871,
+     "caption": "The list of the sale, 1 February 1862. \"Widdow\" is Minerva. M. C. Hubbard bought a sow, a brier hook, two plows and a bale of cotton.",
+     "credit": "Bibb County court records, via FamilySearch",
+     "source": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRLQ-W2F",
+     "license": "Public domain (written in 1862)",
+     "scope": "actual-record",
+     "date": "1862-02-01",
+     "after": 2
+    },
+    {
+     "id": "hubbard-guardian-account-1887",
+     "src": "media/history/hubbard-guardian-account-1887.jpg",
+     "width": 707,
+     "height": 1051,
+     "caption": "The first page of Mary Caroline's account for her children, 1886 and 1887.",
+     "credit": "Bibb County court records, via FamilySearch",
+     "source": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRLQ-4K2",
+     "license": "Public domain (written in 1887)",
+     "scope": "actual-record",
+     "date": "1887",
+     "after": 5
+    }
+   ]
+  },
+  {
    "id": "nathaniel-stewart-legislator",
    "title": "Nathaniel Stewart goes to Montgomery",
    "side": "thomas",
@@ -1404,7 +1493,7 @@
     "The Lenoirs were among the first settlers around Maplesville, in what was then Bibb County, Alabama. William Lenoir was a justice of the peace there by 1824, and in 1835 and 1837 he bought land from the government on ground that now lies around the crossing of U.S. 82 and Alabama 22. He and his wife Ann raised ten children. Family histories say the Lenoirs came from French Protestants who fled France after 1685, but no records yet connect William to them. (S359, S358)",
     "Like many landowners in Alabama then, William Lenoir enslaved people. When his estate was appraised in February 1849 it listed Jack, Wiley, Perry and a woman named Cillar, and in 1851 and 1852 the estate hired out an enslaved person named Will. Their names are kept here so that their own descendants can find them. More is in the story [Slavery](#/stories/slavery). (S359)",
     "William's son Tom married Rebecca Latham in December 1861, in the first year of the Civil War. Tom died in January 1871, leaving Rebecca with six young children: Robert, Josephine, Lula, Willie, Ida and Wilda. Rebecca married twice more, and in 1880 a court petition over the old Lenoir land named Tom's children, all still minors, living with her in Chilton County. Tom and Rebecca are buried at Pilgrim Rest Church Cemetery in Maplesville. (S100, S359, S361)",
-    "Lula married James H. Mitchell in 1882, and they raised ten children at Stanton. Their daughter Margaret married William Ernest Patterson in 1919, and Margaret's son was Nick Patterson, Emmalie's grandfather. (S358, S86, S87)",
+    "Lula married James H. Mitchell in 1885, and they raised ten children at Stanton. Their daughter Margaret married William Ernest Patterson in 1919, and Margaret's son was Nick Patterson, Emmalie's grandfather. (S542, S358, S86, S87)",
     "Lula's older brother Robert, called Bob, was a blacksmith and builder; the family credits him with building the Parnell House in Maplesville in 1908. He and his second wife, Susie Harris, raised a large family at Maplesville. His story has a hard side, which the LeNoir family book tells plainly. According to the family, Susie accused him of molesting their daughters and told him to leave. About 1915 he rode off to Florida with his brother Willie, married 19-year-old Rettie Suggs there, and then fled to Whiteville, North Carolina, where he lived as Robert Lee Clinton. The children of that marriage remembered a cruel and frightening home. He died at the Columbus County Home in 1935, and his Alabama family did not learn what had become of him until 2002. (S358, S362, S363)",
     "Nick Patterson helped bring this history together. He began searching for his LeNoir roots, bought a copy of Barbara LeNoir Ellison's family history, and showed it at the Mitchell family reunion in 2002. Cousins who saw it there got in touch with her, and their letters and photographs went into her revised edition of 2007, which is where these pictures come from. (S358)"
    ],
@@ -1416,7 +1505,8 @@
     "S86",
     "S87",
     "S362",
-    "S363"
+    "S363",
+    "S542"
    ],
    "images": [
     {

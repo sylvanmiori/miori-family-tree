@@ -162,6 +162,21 @@
    ]
   },
   {
+   "date": "1845-06-26",
+   "year": 1845,
+   "title": "Hosea Hubbard marries Minerva White",
+   "detail": "In Bibb County, Alabama. They were the parents of Fereba Reach.",
+   "side": "thomas",
+   "people": [
+    "william-hosea-hubbard",
+    "minerva-white"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S532"
+   ]
+  },
+  {
    "date": "1848-01-19",
    "year": 1848,
    "title": "Barney Kornegay's estate is appraised",
@@ -303,6 +318,23 @@
    ]
   },
   {
+   "date": "1861-07-04",
+   "year": 1861,
+   "title": "Hosea Hubbard dies in Bibb County",
+   "detail": "A store charged his coffin to his estate the same day. It cost five dollars.",
+   "side": "thomas",
+   "people": [
+    "william-hosea-hubbard",
+    "minerva-white",
+    "fereba-reach"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S534",
+    "S342"
+   ]
+  },
+  {
    "date": "1862-12-09",
    "year": 1862,
    "title": "Michele Miori is born in Mori",
@@ -386,6 +418,21 @@
    "confidence": "probable",
    "sources": [
     "S233"
+   ]
+  },
+  {
+   "date": "1871-02-13",
+   "year": 1871,
+   "title": "A court calls the Hubbards' money worthless",
+   "detail": "The $175.34 raised by selling Hosea Hubbard's things in 1862 had been paid in Confederate notes.",
+   "side": "thomas",
+   "people": [
+    "william-hosea-hubbard",
+    "minerva-white"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S534"
    ]
   },
   {
@@ -853,6 +900,25 @@
     "S210",
     "S242",
     "S245"
+   ]
+  },
+  {
+   "date": "1913-11-05",
+   "year": 1913,
+   "title": "A third Stewart sister marries a third Reach brother",
+   "detail": "Tula Stewart married Pier Reach. Her sister Pearl had married Osco in 1901, and Lillie had married Nim in 1904.",
+   "side": "thomas",
+   "people": [
+    "tula-stewart",
+    "pier-reach",
+    "lillie-stewart",
+    "nim-reach",
+    "pearl-stewart",
+    "osco-reach"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S530"
    ]
   },
   {
