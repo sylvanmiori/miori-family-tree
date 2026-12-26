@@ -607,7 +607,25 @@
    "lon": 9.3801,
    "group": "patterson",
    "coordSource": "https://de.wikipedia.org/wiki/L%C3%B6wenstein",
-   "note": "Very likely the Bauer family's home town. Rosine Bauer married Jacob Rupp here in 1873 (S573)."
+   "note": "The Bauers' church was here. Johann Friedrich Bauer's marriage was announced here in 1847, and his daughter Rosine was married here in 1873 (S578, S573)."
+  },
+  {
+   "id": "hoesslinsuelz",
+   "name": "Hößlinsülz, Württemberg, Germany",
+   "lat": 49.1122,
+   "lon": 9.3647,
+   "group": "patterson",
+   "coordSource": "https://de.wikipedia.org/wiki/H%C3%B6%C3%9Flins%C3%BClz",
+   "note": "The Bauer family's village in Germany. Two sisters of the elder Frederick Bauer were born here, in 1815 and 1821 (S579)."
+  },
+  {
+   "id": "abstatt",
+   "name": "Abstatt, Württemberg, Germany",
+   "lat": 49.067,
+   "lon": 9.3,
+   "group": "patterson",
+   "coordSource": "https://de.wikipedia.org/wiki/Abstatt",
+   "note": "Home of the Röhrich family. Friederike Röhrich married Johann Friedrich Bauer here in 1847 (S578)."
   }
  ]
 }

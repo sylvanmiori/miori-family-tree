@@ -920,8 +920,7 @@
    "confidence": "probable",
    "paragraphs": [
     "Frederick Bauer was born in Germany in 1848, and Adolph and Ida Boesswetter were born in Germany too. Adolph and Ida married in New York City in 1883. They all settled near other German farm families at Germantown in Limestone County, Alabama, where Cora Bauer grew up. (S90, S92, S93, S94, S103, S78)",
-    "For a long time the family could not say just where in Germany the Bauers came from. The typed family tree and a family history by Frederick's grandson, Dee Verle Bauer, both say \"Whittenburg\". In 1930 Frederick's brother John told the census taker that he and both his parents were born in \"Wurttemburg\". That is Württemberg, the old kingdom in Germany's southwestern wine country. (S323, S357, S572)",
-    "A church book there names a town. In 1873 Rosina Elisabeth Bauer, the daughter of Johann Friedrich Bauer, married Jacob Friedrich Rupp at Löwenstein, a small wine town about 12 miles from Heilbronn. Frederick's sister was Rosine Elisabeth, her husband was Jacob Rupp, and her Alabama death record names her father as Fredrick. It is very likely the same couple. A baptism at Löwenstein for Frederick, or for one of the others, would settle it. (S573, S574, S577)",
+    "The family's papers say the Bauers came from \"Whittenburg\". That is Württemberg, the old kingdom in Germany's southwestern wine country. Church books there still have them, in the parish of Löwenstein. [The wine village the Bauers left](#/stories/bauers-hoesslinsuelz) tells how they were found. (S323, S357, S572, S578, S579)",
     "Dee Verle Bauer's book tells how the Bauers came. Frederick's father was a wine maker who grew and leased vineyards in Germany. Frederick left home at 16, about 1864, spent time in New York and about three years in Illinois, and was farming at Germantown before 1885. (S357)",
     "On a cold, rainy afternoon in December 1885, his father and three of his brothers and sisters, John, Karolinene and Louese, stepped off the train in Athens. None of them spoke enough English to explain where they were going. Someone fetched a German immigrant who ran a small restaurant a couple of blocks away. He translated, took them home for the night, and the next day found a wagon to carry them the 12 miles to Frederick's farm. One of the two animals pulling it was a mule, the first they had ever seen, and the book says they had a lot to say about its long ears. (S357)",
     "Frederick married Elizabeth Gates, and their first child, Fredrick Aron, Cora's father, was born in 1886. They had nine children in all and lived in a log house on the farm until Frederick died in 1903. After Elizabeth died in 1907, Frederick's brother John and his wife Terry moved in and raised the younger children until all of them were grown. (S357, S90, S91)",
@@ -941,9 +940,8 @@
     "S91",
     "S434",
     "S572",
-    "S573",
-    "S574",
-    "S577"
+    "S578",
+    "S579"
    ],
    "images": [
     {
@@ -959,32 +957,6 @@
      "date": "about 1886"
     },
     {
-     "id": "loewenstein-1820",
-     "src": "media/history/loewenstein-1820-1600.jpg",
-     "width": 1600,
-     "height": 887,
-     "caption": "Löwenstein from the north, about 1820, when Frederick's father was a small boy. The town sits on its hill below the ruined castle, with the church tower in the middle and rows of vines on the slopes.",
-     "credit": "Hand-colored etching published by G. Ebner, about 1820, via Wikimedia Commons",
-     "source": "https://commons.wikimedia.org/wiki/File:Loewenstein-beiEbner-1820B.jpg",
-     "license": "Public domain",
-     "scope": "actual-place",
-     "date": "about 1820",
-     "after": 3
-    },
-    {
-     "id": "loewenstein-street-1930s",
-     "src": "media/history/loewenstein-street-1930s.jpg",
-     "width": 1200,
-     "height": 1288,
-     "caption": "A lane in Löwenstein leading up to the church, photographed between 1933 and 1944, about 50 years after the Bauers left.",
-     "credit": "Edmund Müller; Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart J 319 Nr. 111, via Wikimedia Commons",
-     "source": "https://commons.wikimedia.org/wiki/File:L%C3%B6wenstein_-_LABW_-_Hauptstaatsarchiv_Stuttgart_J_319_Nr._111_-1.jpeg",
-     "license": "CC BY 4.0",
-     "scope": "actual-place",
-     "date": "1933 to 1944",
-     "after": 4
-    },
-    {
      "id": "bauer-family-c1887",
      "src": "media/people/bauer-family-c1887-1600.jpg",
      "width": 1201,
@@ -995,7 +967,7 @@
      "license": "Family photo",
      "scope": "family",
      "date": "probably 1887",
-     "after": 6
+     "after": 4
     },
     {
      "id": "boesswetter-family-1896",
@@ -1008,7 +980,7 @@
      "license": "Family photo",
      "scope": "family",
      "date": "1896",
-     "after": 7
+     "after": 6
     },
     {
      "id": "bauer-children-c1914",
@@ -1021,7 +993,7 @@
      "license": "Family photo",
      "scope": "family",
      "date": "probably 1914",
-     "after": 6
+     "after": 5
     },
     {
      "id": "bauer-family-c1951",
@@ -1058,6 +1030,111 @@
      "license": "Family photo",
      "scope": "family",
      "date": "about 2004 to 2006"
+    }
+   ]
+  },
+  {
+   "id": "bauers-hoesslinsuelz",
+   "title": "The wine village the Bauers left",
+   "side": "patterson",
+   "people": [
+    "frederick-bauer-1817",
+    "frederike-bauer",
+    "michael-conrad-bauer",
+    "elisabeth-sammet",
+    "johannes-roehrich-1777",
+    "catharina-baeuchle",
+    "wilhelm-bauer",
+    "rosine-bauer-rupp",
+    "john-carl-bauer",
+    "frederick-a-bauer"
+   ],
+   "confidence": "confirmed",
+   "paragraphs": [
+    "For a long time the Bauers of Limestone County, Alabama, could not say just where in Germany they came from. The typed family tree and a family history by Dee Verle Bauer both say \"Whittenburg\". In 1930 Frederick's brother John told the census taker \"Wurttemburg\", and that was the clue. Württemberg was a kingdom in Germany's southwestern wine country, and its church books survive. (S323, S357, S572)",
+    "On 8 August 1847 [Johann Friedrich Bauer](#/person/frederick-bauer-1817) married [Friederike Röhrich](#/person/frederike-bauer) at Abstatt, a village near Heilbronn. He was born in 1817 and she on 3 April 1823. The typed family tree has Frederick, born 14 December 1817, and his wife Frederike, born in April 1823, maiden name unknown. They are the same couple, and Frederike has her last name back. Their son Frederick, born the next spring, was the first of the family to go to Alabama. (S578, S323)",
+    "The wedding was also announced at Löwenstein, a small town on a hill a few miles to the east, because that was the groom's parish. His parents were Michael Conrad Bauer and Elisabeth Sammet. The marriage records of two of his sisters say where the family lived: Hößlinsülz, a village about a mile and a half below the town. It had no church of its own, so its people walked up the hill to Löwenstein. (S578, S579, S583)",
+    "Hößlinsülz lived from fruit and wine, and there are grapes on its coat of arms. Its winepress house was already more than 200 years old when Johann Friedrich was born. Times were hard just then: the harvest of 1816 had failed almost completely, and people in the village starved. The family history says he grew up to be a wine maker who kept and leased vineyards, and that his son Frederick learned grafting and grape growing from him. (S583, S357)",
+    "Frederick left first, about 1864. His sister Rosine married Jacob Rupp at Löwenstein in 1873, and their mother died in 1882. In the 1880s about 20 people left Hößlinsülz for North America within five years. Johann Friedrich went in 1885, when he was about 68, with John, Karolinene and Louese, and Rosine followed with her children in 1887. (S357, S573, S583)",
+    "One son stayed. The family history says that [Wilhelm](#/person/wilhelm-bauer), a locksmith, died on 8 October 1862. A church book at Heilbronn shows that this was the day he was born. He married, and he died at Heilbronn in 1898, when his brothers and sisters had been in Alabama for more than ten years. The same page calls his mother Friedrike, born Röhrich. Her own family goes back further still at Abstatt, through three men in a row named Johannes Röhrich, to a wedding in 1741. (S580, S581, S582)"
+   ],
+   "sources": [
+    "S323",
+    "S357",
+    "S572",
+    "S573",
+    "S577",
+    "S578",
+    "S579",
+    "S580",
+    "S581",
+    "S582",
+    "S583"
+   ],
+   "images": [
+    {
+     "id": "hoesslinsuelz-from-loewenstein",
+     "src": "media/history/hoesslinsuelz-from-loewenstein.jpg",
+     "width": 1600,
+     "height": 960,
+     "caption": "Hößlinsülz, in the middle, seen from the hill at Löwenstein in 2007, with vineyards all around it. Two of Johann Friedrich Bauer's sisters were born here, and very likely he was too.",
+     "credit": "Rosenzweig, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:H%C3%B6%C3%9Flins%C3%BClz_von_L%C3%B6wenstein_20070313.jpg",
+     "license": "CC BY-SA 3.0",
+     "scope": "actual-place",
+     "date": "2007-03-13"
+    },
+    {
+     "id": "frederick-bauer-and-john-c1886",
+     "src": "media/people/frederick-bauer-and-john-c1886-1600.jpg",
+     "width": 1218,
+     "height": 1600,
+     "caption": "Johann Friedrich Bauer in Alabama, seated, with his youngest son, John, standing beside him at about 16. The family history calls it the only known picture of him.",
+     "credit": "From Dee Verle Bauer's family history, \"Bauer: A Brief Family History\"",
+     "source": null,
+     "license": "Family photo",
+     "scope": "family",
+     "date": "about 1886",
+     "after": 2
+    },
+    {
+     "id": "loewenstein-1820",
+     "src": "media/history/loewenstein-1820-1600.jpg",
+     "width": 1600,
+     "height": 887,
+     "caption": "Löwenstein from the north, about 1820, when Johann Friedrich was a small boy in its parish. The town sits on its hill below the ruined castle, with the church tower in the middle and rows of vines on the slopes.",
+     "credit": "Hand-colored etching published by G. Ebner, about 1820, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Loewenstein-beiEbner-1820B.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "about 1820",
+     "after": 3
+    },
+    {
+     "id": "hoesslinsuelz-winepress",
+     "src": "media/history/hoesslinsuelz-winepress.jpg",
+     "width": 1600,
+     "height": 962,
+     "caption": "The old winepress house in Hößlinsülz, photographed in 2007. It was built in 1597 and has stood on this spot since 1822, so the Bauers would have known it.",
+     "credit": "Rosenzweig, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Loewenstein_Hoesslinsuelz_Dorfkelter_20070414.jpg",
+     "license": "CC BY-SA 3.0",
+     "scope": "actual-place",
+     "date": "2007-04-14",
+     "after": 4
+    },
+    {
+     "id": "loewenstein-street-1930s",
+     "src": "media/history/loewenstein-street-1930s.jpg",
+     "width": 1200,
+     "height": 1288,
+     "caption": "A lane in Löwenstein leading up to the church, photographed between 1933 and 1944, about 50 years after the Bauers left.",
+     "credit": "Edmund Müller; Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart J 319 Nr. 111, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:L%C3%B6wenstein_-_LABW_-_Hauptstaatsarchiv_Stuttgart_J_319_Nr._111_-1.jpeg",
+     "license": "CC BY 4.0",
+     "scope": "actual-place",
+     "date": "1933 to 1944",
+     "after": 5
     }
    ]
   },

@@ -8880,7 +8880,7 @@
    "living": false,
    "birth": {
     "date": "1848-04-13",
-    "place": "Germany"
+    "place": "Württemberg, Germany"
    },
    "death": {
     "date": "1903-04-30",
@@ -8896,7 +8896,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. A family history written by his grandson, Dee Verle Bauer, calls him Fredrick Aaron Bauer II and says his father was a wine maker, from whom he learned to graft and grow grapes. The family's home was very likely Löwenstein, a wine town in Württemberg. (S573, S572)\n\nHe left Germany at 16, about 1864, the first of his family to go, and spent time in New York and about three years in Illinois before settling at Germantown, where he bought a 150-acre farm with a small house for $350 from a man named Gates. In December 1885 his father, his brother John and his sisters Karolinene and Louese joined him there, and his oldest sister, Rosine, followed with her children in 1887.\n\nHe married Elizabeth Gates, and they raised their nine children in the farm's log house. He died in 1903. (S357, S90)",
+   "bio": "A German immigrant who settled among German farmers at Germantown, Limestone County, Alabama. A family history written by his grandson, Dee Verle Bauer, calls him Fredrick Aaron Bauer II and says his father was a wine maker, from whom he learned to graft and grow grapes. The family came from the parish of Löwenstein in Württemberg, very likely from its wine village, Hößlinsülz. (S578, S579)\n\nHe left Germany at 16, about 1864, the first of his family to go, and spent time in New York and about three years in Illinois before settling at Germantown, where he bought a 150-acre farm with a small house for $350 from a man named Gates. In December 1885 his father, his brother John and his sisters Karolinene and Louese joined him there, and his oldest sister, Rosine, followed with her children in 1887.\n\nHe married Elizabeth Gates, and they raised their nine children in the farm's log house. He died in 1903. (S357, S90)",
    "sources": [
     "S88",
     "S90",
@@ -8907,9 +8907,11 @@
     "S573",
     "S572",
     "S574",
-    "S576"
+    "S576",
+    "S578",
+    "S579"
    ],
-   "notes": "The tie to Löwenstein rests on his sister Rosine, who married Jacob Rupp there in 1873 (S573, S574). His own baptism has not been found. His brother John told the 1930 census taker that the family came from Württemberg (S572), and the \"Whittenburg\" in the typed family tree and the family history is very likely the same word. (S323, S357) The 1930 census of his son's family says he was born in Heidelberg, in the same part of Germany (S434), while one cousin, and the book itself in one place, say the family lived near Hamburg (S322, S357). The book also says his brother Wilhelm died in Germany in 1862 and his sister Pauline in 1871. It is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
+   "notes": "His own baptism has not been found; the baptism books of Löwenstein are not in the index. His parents' marriage record of 1847 (S578) matches the birth dates in the family's papers, and the \"Whittenburg\" in those papers is Württemberg. (S323, S357, S572) The 1930 census of his son's family says he was born in Heidelberg, in the same part of Germany (S434), while one cousin, and the book itself in one place, say the family lived near Hamburg (S322, S357). The book is not always consistent: it dates his leaving to 1864, yet it also describes a preacher's letter of November 1877, written while the family was at Heilbronn, asking help to find him work; and it calls him the eldest son, but also calls Wilhelm the oldest of the children. The typed tree says he married Elizabeth in 1885; the book gives no wedding date. (S323, S357, S322)",
    "photos": [
     {
      "id": "bauer-family-c1887",
@@ -8933,7 +8935,7 @@
     "y": 4,
     "size": 369
    },
-   "siblingOrder": 2
+   "siblingOrder": 1
   },
   {
    "id": "frederick-bauer-1817",
@@ -8943,30 +8945,32 @@
    "living": false,
    "birth": {
     "date": "1817-12-14",
-    "place": "Germany"
+    "place": "Württemberg, Germany"
    },
    "death": {
     "date": "1901-08-23",
     "place": "Limestone Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "michael-conrad-bauer",
+   "motherId": "elisabeth-sammet",
    "generation": 7,
    "ahnentafel": 104,
    "relationToKids": null,
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Frederick A. Bauer's father. A typed family tree and a family history by his great-grandson Dee Verle Bauer both give his birth as 14 December 1817. The book says he was a wine maker who kept and leased vineyards in Germany. (S323, S357) The family very likely came from Löwenstein, a wine town in Württemberg, where a church book of 1873 calls his daughter Rosina's father Johann Friedrich Bauer. (S573, S574)\n\nAfter his wife Frederike died in 1882, he followed his son Frederick to America with three of his younger children, Karolinene, Louese and John, and they reached Athens, Alabama, in December 1885. (S357) He is buried at Germantown Cemetery. (S575)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Frederick A. Bauer's father, Johann Friedrich in the church books. The typed family tree, a family history by his great-grandson Dee Verle Bauer and his grave memorial all give his birth as 14 December 1817. (S323, S357, S575) Two of his sisters were born at Hößlinsülz, a wine village below Löwenstein in Württemberg, in 1815 and 1821, so he was very likely born there too. (S579) The book says he was a wine maker who kept and leased vineyards. (S357)\n\nHe married Friederike Röhrich at Abstatt on 8 August 1847. (S578) After she died in 1882, he followed his son Frederick to America with three of his younger children, Karolinene, Louese and John, and they reached Athens, Alabama, in December 1885. (S357) He is buried at Germantown Cemetery. (S575)",
    "sources": [
     "S323",
     "S357",
     "S573",
     "S574",
     "S575",
-    "S572"
+    "S572",
+    "S578",
+    "S579"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -8993,40 +8997,54 @@
     "y": 302,
     "size": 265
    },
-   "notes": "His grave memorial says he died on 23 August 1901 (S575); the family history's list says 28 August 1901, and its text once gives 1819 for his birth (S357)."
+   "notes": "His grave memorial says he died on 23 August 1901 (S575); the family history's list says 28 August 1901, and its text once gives 1819 for his birth (S357).",
+   "marriage": {
+    "spouseId": "frederike-bauer",
+    "spouse": "Friederike Röhrich",
+    "date": "1847-08-08",
+    "place": "Abstatt, Württemberg, Germany",
+    "confidence": "confirmed",
+    "sources": [
+     "S578"
+    ]
+   }
   },
   {
    "id": "frederike-bauer",
-   "name": "Frederike Bauer",
+   "name": "Frederike (Röhrich) Bauer",
    "knownAs": null,
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1823-04",
-    "place": "Germany"
+    "date": "1823-04-03",
+    "place": "Abstatt, Württemberg, Germany"
    },
    "death": {
     "date": "1882-10-03",
     "place": "Germany"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "johannes-roehrich-1777",
+   "motherId": "catharina-baeuchle",
    "generation": 7,
    "ahnentafel": 105,
-   "relationToKids": null,
+   "relationToKids": "great-great-great-great-grandparent",
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Named as Frederick A. Bauer's mother in a typed Bauer family tree kept by the family. Her maiden name is not known. A family history by her great-grandson Dee Verle Bauer agrees that she died in Germany on 3 October 1882, at 59, after her son Frederick had left for America. No record has been found yet. (S323, S357)",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Frederick A. Bauer's mother. The family's papers had only her first name. The church books of Abstatt and Löwenstein give the rest: she was Friederike Röhrich, born on 3 April 1823, and she married Johann Friedrich Bauer on 8 August 1847. (S578) The typed family tree says April 1823 too. (S323)\n\nDee Verle Bauer's family history says she died in Germany on 3 October 1882, at 59, after her son Frederick had left for America. (S357)",
    "sources": [
     "S323",
-    "S357"
+    "S357",
+    "S578",
+    "S580",
+    "S581"
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "notes": "Her last name is also in the burial record of her son Wilhelm, at Heilbronn in 1898. (S580) Her own death record has not been found."
   },
   {
    "id": "sarah-elizabeth-gates",
@@ -17727,9 +17745,9 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "siblingOrder": 3,
+   "siblingOrder": 2,
    "spouseIds": null,
-   "bio": "Frederick's sister, the oldest of the girls. In 1873 she married Jacob Friedrich Rupp in the church at Löwenstein, in Württemberg, and that record is how the family's home town was found. (S573) Dee Verle Bauer's family history says she was the last of the family to come, in 1887, with her children. (S357) She is buried at Germantown Cemetery. (S574)",
+   "bio": "Frederick's sister, the oldest of the girls. In 1873 she married Jacob Friedrich Rupp in the church at Löwenstein, in Württemberg, and that record was the first clue to where the family lived. (S573) Dee Verle Bauer's family history says she was the last of the family to come, in 1887, with her children. (S357) She is buried at Germantown Cemetery. (S574)",
    "notes": "The family history says Jacob died in Germany in 1875 (S357). Two of her sons were born in 1876 and 1877 by their death records, so he must have died later (S574).",
    "sources": [
     "S573",
@@ -17762,7 +17780,7 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "siblingOrder": 4,
+   "siblingOrder": 3,
    "spouseIds": null,
    "bio": "Frederick's sister. She came with her father in December 1885. She married Karl Sammet, and their farm was next to Frederick's. (S357, S575)",
    "notes": null,
@@ -17796,7 +17814,7 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "siblingOrder": 5,
+   "siblingOrder": 4,
    "spouseIds": null,
    "bio": "Frederick's sister. She came with her father in December 1885. She married Gottlieb Fredrick Eckstein, and they lived just south of Ardmore. She is buried at Germantown Cemetery. (S357, S575)",
    "notes": "The family history gives her birth as 11 December 1858 (S357), and her grave memorial gives 31 December 1858 (S575).",
@@ -17812,10 +17830,13 @@
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
-   "death": {
+   "birth": {
     "date": "1862-10-08",
-    "place": "Germany"
+    "place": "Württemberg, Germany"
+   },
+   "death": {
+    "date": "1898-08-26",
+    "place": "Heilbronn, Württemberg, Germany"
    },
    "fatherId": "frederick-bauer-1817",
    "motherId": "frederike-bauer",
@@ -17825,14 +17846,15 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": false,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "siblingOrder": 1,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": 5,
    "spouseIds": null,
-   "bio": "Frederick's brother, who trained as a locksmith. He died in Germany before any of the family left. (S357)",
-   "notes": "The family history calls him the oldest of the children, but it also calls Frederick the eldest son. (S357)",
+   "bio": "Frederick's younger brother, who trained as a locksmith and stayed in Germany. (S357) He was married to Johanne Friederike Schock, and he died at Heilbronn at 35. (S580)",
+   "notes": "The family history gives 8 October 1862 as the day he died and calls him the oldest of the children. (S357) His burial record shows it was the day he was born. (S580)",
    "sources": [
-    "S357"
+    "S357",
+    "S580"
    ],
    "photos": null
   },
@@ -17857,7 +17879,7 @@
    "directAncestor": false,
    "confidence": "unproven",
    "parentLinkConfidence": "unproven",
-   "siblingOrder": 6,
+   "siblingOrder": 7,
    "spouseIds": null,
    "bio": "Frederick's sister. She died in Germany in August 1871. (S357)",
    "notes": null,
@@ -17890,7 +17912,7 @@
    "directAncestor": false,
    "confidence": "confirmed",
    "parentLinkConfidence": "probable",
-   "siblingOrder": 7,
+   "siblingOrder": 6,
    "spouseIds": [
     "terry-sexton-bauer"
    ],
@@ -18400,6 +18422,372 @@
      "added": "2026-12-12"
     }
    ]
+  },
+  {
+   "id": "michael-conrad-bauer",
+   "name": "Michael Conrad Bauer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 208,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "The elder Frederick Bauer's father. His name comes from his children's marriage records. Two of his daughters were born at Hößlinsülz, a wine village below Löwenstein, in 1815 and 1821, so the family was living there when Frederick was born in 1817. (S578, S579)\n\nFive children of his are known: Elisabeth, Johannes, Friederike, Johann Friedrich and Rosine Katharine. (S578, S579)",
+   "notes": "The baptism and burial books of Löwenstein, where his own dates should be, are not in the index.",
+   "sources": [
+    "S578",
+    "S579"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "elisabeth-sammet",
+    "spouse": "Elisabeth Sammet",
+    "date": null,
+    "place": null,
+    "confidence": "confirmed",
+    "sources": [
+     "S578",
+     "S579"
+    ]
+   }
+  },
+  {
+   "id": "elisabeth-sammet",
+   "name": "Elisabeth (Sammet) Bauer",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 209,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "The elder Frederick Bauer's mother, named in the marriage records of her children. (S578, S579) Sammet is a name the family would meet again: her granddaughter Karolinene married Karl Sammet, and they farmed next to Frederick at Germantown, Alabama. (S357)",
+   "notes": "Whether Karl Sammet was a relative of hers is not known.",
+   "sources": [
+    "S578",
+    "S579",
+    "S357"
+   ],
+   "photos": null
+  },
+  {
+   "id": "johannes-roehrich-1777",
+   "name": "Johannes Röhrich",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1777-10-25",
+    "place": "Abstatt, Württemberg, Germany"
+   },
+   "death": {
+    "date": "1832-12",
+    "place": "Abstatt, Württemberg, Germany"
+   },
+   "fatherId": "johannes-roehrich-1742",
+   "motherId": "christina-barbara-utz",
+   "generation": 8,
+   "ahnentafel": 210,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Frederike Bauer's father. He was born, married, raised his family and died at Abstatt, a village about six miles southeast of Heilbronn, and was buried there on 23 December 1832. (S581) Four of his daughters are named in the marriage books: Elisabeth Katharine, Christiana, Friederike and Eva Katharina, who was married two weeks after Friederike in August 1847. (S581, S578)",
+   "notes": "The church books spell the name Rörich, Röhrich, Röhrig and Roerich.",
+   "sources": [
+    "S581",
+    "S578"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "catharina-baeuchle",
+    "spouse": "Catharina Bäuchle",
+    "date": "1805-10-13",
+    "place": "Württemberg, Germany",
+    "confidence": "confirmed",
+    "sources": [
+     "S581"
+    ]
+   }
+  },
+  {
+   "id": "catharina-baeuchle",
+   "name": "Catharina (Bäuchle) Röhrich",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1785-10",
+    "place": "Württemberg, Germany"
+   },
+   "death": {
+    "date": "1856-04",
+    "place": "Abstatt, Württemberg, Germany"
+   },
+   "fatherId": "adam-baeuchle",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 211,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Frederike Bauer's mother. She was baptized on 4 October 1785, married Johannes Röhrich on 13 October 1805, and was buried at Abstatt on 7 April 1856. She lived to see her daughter married, and her grandson Frederick, who would go to Alabama, was about to turn eight. (S581)",
+   "notes": "The index places her baptism at Unterheimbach; the FamilySearch tree says Unterheinriet, which is much closer to Abstatt.",
+   "sources": [
+    "S581",
+    "S578"
+   ],
+   "photos": null
+  },
+  {
+   "id": "johannes-roehrich-1742",
+   "name": "Johannes Röhrich",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1742-06-14",
+    "place": "Abstatt, Württemberg, Germany"
+   },
+   "death": {
+    "date": "1814-03",
+    "place": "Abstatt, Württemberg, Germany"
+   },
+   "fatherId": "johannes-roehrich-1741",
+   "motherId": "catharina-weik",
+   "generation": 9,
+   "ahnentafel": 420,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "The grandfather of Frederike Bauer. He married Christina Barbara Utz at Abstatt on 31 January 1769 and was buried there on 7 March 1814, at 71. (S582)",
+   "notes": "The index puts his birth in 1741. His age at burial, and his parents' wedding in 1741, fit 1742 better. (S582)",
+   "sources": [
+    "S582",
+    "S581"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "christina-barbara-utz",
+    "spouse": "Christina Barbara Utz",
+    "date": "1769-01-31",
+    "place": "Abstatt, Württemberg, Germany",
+    "confidence": "confirmed",
+    "sources": [
+     "S582"
+    ]
+   }
+  },
+  {
+   "id": "christina-barbara-utz",
+   "name": "Christina Barbara (Utz) Röhrich",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1817-12",
+    "place": "Abstatt, Württemberg, Germany"
+   },
+   "fatherId": "hans-jerg-utz",
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 421,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "The grandmother of Frederike Bauer. She married Johannes Röhrich at Abstatt on 31 January 1769. A burial there on 21 December 1817 is probably hers. (S582, S581)",
+   "notes": "In the index of the burial her husband's last name is read as \"Römsch\". No Römsch is known at Abstatt, and the first names and her father's name fit.",
+   "sources": [
+    "S582",
+    "S581"
+   ],
+   "photos": null
+  },
+  {
+   "id": "adam-baeuchle",
+   "name": "Adam Bäuchle",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 422,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Catharina Röhrich's father. Her baptism, marriage and burial records all name him, and two of them give his wife's first name as Catharina. (S581)",
+   "notes": "An Adam Bäuchle and Catharina Laicher had a son, Georg Adam, baptized on 21 March 1779 and buried at Unterheinriet in 1849. They may be the same couple, but nothing found so far proves it.",
+   "sources": [
+    "S581"
+   ],
+   "photos": null
+  },
+  {
+   "id": "johannes-roehrich-1741",
+   "name": "Johannes Röhrich",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 840,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "The first of three men in a row named Johannes Röhrich at Abstatt. He married Catharina Weik there in 1741. (S582)",
+   "notes": null,
+   "sources": [
+    "S582"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "catharina-weik",
+    "spouse": "Catharina Weik",
+    "date": "1741",
+    "place": "Abstatt, Württemberg, Germany",
+    "confidence": "confirmed",
+    "sources": [
+     "S582"
+    ]
+   }
+  },
+  {
+   "id": "catharina-weik",
+   "name": "Catharina (Weik) Röhrich",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "georg-friedrich-weik",
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 841,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "She married Johannes Röhrich at Abstatt in 1741, and their son Johannes was born there. (S582)",
+   "notes": "One index reads her last name as Weik and another as Weihe.",
+   "sources": [
+    "S582"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hans-jerg-utz",
+   "name": "Hans Jerg Utz",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 842,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Christina Barbara's father, named in her marriage record of 1769. Hans Jerg is a southern German short form of Johann Georg. (S582)",
+   "notes": "The burial record that is probably hers calls her parents Johann Georg and Barbara.",
+   "sources": [
+    "S582"
+   ],
+   "photos": null
+  },
+  {
+   "id": "georg-friedrich-weik",
+   "name": "Georg Friedrich Weik",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1682,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "siblingOrder": null,
+   "spouseIds": null,
+   "bio": "Catharina's father, named in her marriage record at Abstatt in 1741. Nothing else is known about him. (S582)",
+   "notes": null,
+   "sources": [
+    "S582"
+   ],
+   "photos": null
   }
  ]
 }

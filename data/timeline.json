@@ -192,6 +192,21 @@
    ]
   },
   {
+   "date": "1847-08-08",
+   "year": 1847,
+   "title": "Johann Friedrich Bauer marries Friederike Röhrich",
+   "detail": "At Abstatt, in Württemberg, Germany. He was a young man from the parish of Löwenstein, and their son Frederick would settle in Alabama.",
+   "side": "patterson",
+   "people": [
+    "frederick-bauer-1817",
+    "frederike-bauer"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S578"
+   ]
+  },
+  {
    "date": "1848-01-19",
    "year": 1848,
    "title": "Barney Kornegay's estate is appraised",
@@ -506,7 +521,7 @@
    "date": "1873",
    "year": 1873,
    "title": "Rosine Bauer marries Jacob Rupp at Löwenstein",
-   "detail": "In the church of a wine town in Württemberg, Germany. The record gives the Bauer family a home town.",
+   "detail": "In the church of a wine town in Württemberg, Germany. The Bauers belonged to its parish.",
    "side": "patterson",
    "people": [
     "rosine-bauer-rupp",
