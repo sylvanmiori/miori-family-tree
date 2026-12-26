@@ -7410,6 +7410,31 @@
     "https://www.familysearch.org/ark:/61903/3:1:3QHV-F38S-YDL4"
    ],
    "confidence": null
+  },
+  {
+   "id": "S674",
+   "type": "probate",
+   "kind": "record",
+   "title": "Will and estate of an older George Stewart, Bibb County, Alabama, 1844 to 1848",
+   "detail": "The will is dated 22 February 1844 and was proved on 11 February 1845. It leaves everything to his \"five younger children\", Levin George, Eunice Elby, Philemon Wesley, Sarah Sarepta and James William. Two others, Orren V. Stewart and Mary Ann Tibbs, already had a legacy from their grandfather, named Green or Greer. Levin G. Stewart and George Stewart gave bond as administrators on 26 February 1845. Their sworn list of the heirs, dated 14 January 1848, has the same five names. Neither paper says how the administrator George was related. The property included 183 acres, a desk and books, and eleven beehives.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTY-97V8",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTY-97XC",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTY-97PG",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTY-978X"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S675",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, Bibb County, Alabama: George Stewart",
+   "detail": "House 270: George, 33, born in Georgia, Elizabeth J., 22, John M., 4, Mary J., 1, and Levin G. Stewart, 37, born in Georgia. The census does not say how Levin was related. Index only.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-X87"
+   ],
+   "confidence": null
   }
  ]
 }

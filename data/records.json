@@ -1665,6 +1665,93 @@
    "story": "lizzies-boarding-house"
   },
   {
+   "id": "stewart-heirs-1848",
+   "title": "George Stewart's signature",
+   "date": "1848-01-14",
+   "place": "Bibb County, Alabama",
+   "intro": "A list of heirs that George Stewart and Levin G. Stewart swore to in 1848, when they were settling the estate of an older George Stewart. The younger George was the grandfather of Pearl Stewart Reach.",
+   "pages": [
+    {
+     "src": "media/history/stewart-heirs-1848.jpg",
+     "width": 678,
+     "height": 1060
+    }
+   ],
+   "people": [
+    "george-stewart"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.44,
+      0.045,
+      0.555,
+      0.062
+     ],
+     "title": "Two men in charge",
+     "text": "George Stewart and Levin G. Stewart were settling the estate together."
+    },
+    {
+     "box": [
+      0.03,
+      0.103,
+      0.96,
+      0.058
+     ],
+     "title": "An older George Stewart",
+     "text": "He made his will in Bibb County in February 1844 and had died by February 1845."
+    },
+    {
+     "box": [
+      0.03,
+      0.228,
+      0.955,
+      0.162
+     ],
+     "title": "Five heirs",
+     "text": "Levin, Eunice, Philemon, Sarah and James, who was still under 21. Each had an equal share. The younger George is not on the list, so he was probably another relative."
+    },
+    {
+     "box": [
+      0.05,
+      0.437,
+      0.53,
+      0.052
+     ],
+     "title": "The date",
+     "text": "14 January 1848."
+    },
+    {
+     "box": [
+      0.592,
+      0.452,
+      0.315,
+      0.037
+     ],
+     "title": "George Stewart, his own signature",
+     "text": "He was 30 years old.",
+     "person": "george-stewart"
+    },
+    {
+     "box": [
+      0.555,
+      0.489,
+      0.345,
+      0.034
+     ],
+     "title": "Levin's signature",
+     "text": "In 1850 Levin was living in George's home."
+    }
+   ],
+   "credit": "Bibb County Court, Alabama, via FamilySearch",
+   "license": "Public domain (written in 1848)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTY-97PG",
+   "sources": [
+    "S674",
+    "S675"
+   ]
+  },
+  {
    "id": "reach-declaration-1853",
    "title": "Jeremiah Reach names his son",
    "date": "1853-10-10",
