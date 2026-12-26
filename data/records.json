@@ -3392,6 +3392,108 @@
     "S633"
    ],
    "story": "slavery"
+  },
+  {
+   "id": "map-1879-washington",
+   "kind": "map",
+   "title": "Washington County, Texas, in 1879",
+   "date": "1879",
+   "place": "Washington County, Texas",
+   "intro": "The Clays, the Sewards and the Thornhills all lived in this county. The map names the first owner of each piece of land, and many of the titles are from the 1820s and 1830s, long before the railroad. It does not show Independence, the town where Tacitus and Bettie Clay lived.",
+   "pages": [
+    {
+     "src": "media/history/map-1879-washington.jpg",
+     "width": 3840,
+     "height": 2463
+    }
+   ],
+   "people": [
+    "nestor-clay",
+    "tacitus-thomas-clay",
+    "tassie-clay",
+    "samuel-seward",
+    "samuel-fisher-thornhill"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.543,
+      0.3147,
+      0.0755,
+      0.1198
+     ],
+     "title": "Nestor Clay's land",
+     "text": "His title is dated 18 March 1831, when Texas was still part of Mexico. He was the father of Tacitus Clay."
+    },
+    {
+     "box": [
+      0.5182,
+      0.389,
+      0.0365,
+      0.0244
+     ],
+     "title": "Gay Hill",
+     "text": "The town beside the Clay land."
+    },
+    {
+     "box": [
+      0.4596,
+      0.3451,
+      0.0521,
+      0.0983
+     ],
+     "title": "Horatio Chriesman",
+     "text": "He helped list and price Nestor Clay's property in 1837. The list includes five enslaved people."
+    },
+    {
+     "box": [
+      0.5891,
+      0.1941,
+      0.0294,
+      0.1429
+     ],
+     "title": "John P. Coles",
+     "text": "He was the judge who approved that list."
+    },
+    {
+     "box": [
+      0.5568,
+      0.6285,
+      0.0401,
+      0.0349
+     ],
+     "title": "Brenham",
+     "text": "The county seat since 1844."
+    },
+    {
+     "box": [
+      0.8406,
+      0.2931,
+      0.0526,
+      0.0374
+     ],
+     "title": "Washington",
+     "text": "Texas declared its independence from Mexico here in March 1836."
+    },
+    {
+     "box": [
+      0.1,
+      0.052,
+      0.2646,
+      0.1673
+     ],
+     "title": "The title",
+     "text": "The state's land office made the map in 1879."
+    }
+   ],
+   "credit": "Texas General Land Office; Library of Congress, Geography and Map Division, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Map_of_Washington_County,_Texas._LOC_2012592078.jpg",
+   "sources": [
+    "S634",
+    "S484"
+   ],
+   "story": "slavery"
   }
  ]
 }

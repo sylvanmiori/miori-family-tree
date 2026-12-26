@@ -6765,12 +6765,16 @@
    "id": "S624",
    "type": "census",
    "kind": "record",
-   "title": "1860 census pages for enslaved people: Wells and Evans",
-   "detail": "Rusk County, Texas: 18 people under Wm Wells and three under Jesse Evans. Butts County, Georgia: ten under David Evans. Read from the FamilySearch index, 26 Dec 2026.",
+   "title": "1850 and 1860 census pages for enslaved people: Wells and Evans",
+   "detail": "Rusk County, Texas: 18 people under Wm Wells and three under Jesse Evans. Butts County, Georgia: ten under David Evans. 1850: Butts County, Georgia, seven people under D. T. Evans, five at the foot of one page and two at the top of the next. Marion County, Georgia, twenty people under William Wells and six under a second Wm Wells. Read from the FamilySearch index, 26 Dec 2026.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:WKT1-JQT2",
     "https://www.familysearch.org/ark:/61903/1:1:WKT1-6F2M",
-    "https://www.familysearch.org/ark:/61903/1:1:WKV7-GDN2"
+    "https://www.familysearch.org/ark:/61903/1:1:WKV7-GDN2",
+    "https://www.familysearch.org/ark:/61903/1:1:HR7D-SNPZ",
+    "https://www.familysearch.org/ark:/61903/1:1:HR7D-SCPZ",
+    "https://www.familysearch.org/ark:/61903/1:1:HR7X-FW6Z",
+    "https://www.familysearch.org/ark:/61903/1:1:HR7F-MQW2"
    ],
    "confidence": "probable"
   },
@@ -6790,7 +6794,7 @@
    "type": "deed",
    "kind": "record",
    "title": "Deeds of John Glenn, Butts County, Georgia, July 1854",
-   "detail": "Deed book pages recorded in July 1854. Jesse E. Evans and David Evans, a judge of the county's Inferior Court, signed together as witnesses. The deeds give eleven enslaved people to Glenn's daughter and grandson. The names come from FamilySearch's computer transcript, so some spellings may be off. Read 26 Dec 2026.",
+   "detail": "Deed book pages recorded in July 1854. Jesse E. Evans and David Evans, a judge of the county's Inferior Court, signed together as witnesses. The deeds give eleven enslaved people to Glenn's daughter and grandson. The names were read from the page images on 26 Dec 2026. Nine are clear. The names of Patsy's two children are harder to read: the first looks like Candia, and the second is written \"Roda an,\" probably Rhoda Ann. The computer transcript on FamilySearch spells some of the names differently.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-W3S6-M",
     "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSBY-W3S4-T"
@@ -6878,6 +6882,20 @@
    "urls": [
     "https://commons.wikimedia.org/wiki/File:Map_showing_the_distribution_of_the_slave_population_of_the_southern_states_of_the_United_States._Compiled_from_the_census_of_1860_LOC_99447026.jpg",
     "https://www.loc.gov/item/99447026/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S634",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Washington County, Texas, 1879",
+   "detail": "Texas General Land Office, certified by W. C. Walsh, Commissioner, and lithographed by August Gast & Co. It shows the first owner of each piece of land and the date of the title. Library of Congress, Geography and Map Division. The dates for Brenham and Washington are from Wikipedia, read 26 Dec 2026.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Map_of_Washington_County,_Texas._LOC_2012592078.jpg",
+    "https://www.loc.gov/item/2012592078/",
+    "https://en.wikipedia.org/wiki/Washington-on-the-Brazos,_Texas",
+    "https://en.wikipedia.org/wiki/Brenham,_Texas"
    ],
    "confidence": null
   }
