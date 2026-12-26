@@ -3602,6 +3602,122 @@
     "S439"
    ],
    "story": "slavery"
+  },
+  {
+   "id": "map-1819-alabama",
+   "kind": "map",
+   "title": "Alabama in 1819",
+   "date": "1819",
+   "place": "Alabama",
+   "intro": "John Kornegay and his wife, Civil, came to Alabama in 1819, the year this map was brought up to date and the year Alabama became a state. More of Emmalie's family followed them over the next 70 years.",
+   "pages": [
+    {
+     "src": "media/history/map-1819-alabama.jpg",
+     "width": 3840,
+     "height": 5588
+    }
+   ],
+   "people": [
+    "john-kornegay",
+    "civil-kornegay",
+    "felix-barney-kornegay",
+    "sarah-lee-kornegay",
+    "samuel-white",
+    "pheriba-bass",
+    "samuel-wear",
+    "brinson-hollis",
+    "jennet-anderson",
+    "merrill-gates",
+    "frederick-bauer-1817"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.4215,
+      0.3098,
+      0.1731,
+      0.1273
+     ],
+     "title": "Cahawba County",
+     "text": "It was renamed Bibb County in December 1820. The Kornegays settled here in 1819, and their son Barney married Sarah Lee here in 1821.",
+     "person": "felix-barney-kornegay"
+    },
+    {
+     "box": [
+      0.4538,
+      0.3079,
+      0.0508,
+      0.0159
+     ],
+     "title": "Tullavahajah",
+     "text": "The print says this town was \"Burnt by Gl. Jackson May 1st 1814,\" in the war against the Creek people. That August the Creeks were forced to give up 23 million acres, including much of central Alabama. The Kornegays came to live here five years later."
+    },
+    {
+     "box": [
+      0.374,
+      0.268,
+      0.056,
+      0.078
+     ],
+     "title": "Jones's Valley",
+     "text": "The map says 4,000 people lived in the valley. It became part of Jefferson County, where Samuel White married Phereby Bass in 1826 and where Samuel Wear was one of the first settlers of Clay. Birmingham was later built here.",
+     "person": "samuel-white"
+    },
+    {
+     "box": [
+      0.3704,
+      0.0845,
+      0.0807,
+      0.0686
+     ],
+     "title": "Limestone County",
+     "text": "Athens is already on the map. The Gates family lived in this county by 1870, and the Bauers came in the 1880s.",
+     "person": "frederick-bauer-1817"
+    },
+    {
+     "box": [
+      0.7013,
+      0.6404,
+      0.0693,
+      0.0531
+     ],
+     "title": "Where Dale County would be",
+     "text": "The map shows streams here but no towns. Dale County was made in 1824, and Brinson and Jennet Hollis were living there by 1850.",
+     "person": "brinson-hollis"
+    },
+    {
+     "box": [
+      0.827,
+      0.271,
+      0.135,
+      0.128
+     ],
+     "title": "Notes about the state",
+     "text": "The mapmaker gives the number of people as 29,683 \"and rapidly encreasing,\" and says the soil grows cotton, tobacco and wheat \"in great abundance.\""
+    },
+    {
+     "box": [
+      0.76,
+      0.1,
+      0.18,
+      0.135
+     ],
+     "title": "The title",
+     "text": "John Melish of Philadelphia made the map from government land surveys."
+    }
+   ],
+   "credit": "John Melish; Library of Congress, Geography and Map Division, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Map_of_Alabama_constructed_from_the_surveys_in_the_General_Land_Office_and_other_documents._Improved_to_1819._LOC_gm71005414.jpg",
+   "sources": [
+    "S650",
+    "S439",
+    "S340",
+    "S647",
+    "S643",
+    "S569",
+    "S97"
+   ]
   }
  ]
 }

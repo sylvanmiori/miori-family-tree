@@ -7089,6 +7089,24 @@
     "https://www.ncpedia.org/biography/price-jonathan"
    ],
    "confidence": null
+  },
+  {
+   "id": "S650",
+   "type": "map",
+   "kind": "reference",
+   "title": "Map of Alabama by John Melish, Philadelphia, improved to 1819",
+   "detail": "Entered 29 October 1818 and brought up to date in 1819. Library of Congress, Geography and Map Division. Wikipedia, read 26 Dec 2026, is used for the dates: Cahawba County, made in February 1818, was renamed Bibb County on 4 December 1820; Jefferson County dates from December 1819 and Dale County from December 1824; Alabama became a state on 14 December 1819; and the Treaty of Fort Jackson, 9 August 1814, took 23 million acres from the Creeks.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Map_of_Alabama_constructed_from_the_surveys_in_the_General_Land_Office_and_other_documents._Improved_to_1819._LOC_gm71005414.jpg",
+    "https://www.loc.gov/item/gm71005414/",
+    "https://en.wikipedia.org/wiki/Bibb_County,_Alabama",
+    "https://en.wikipedia.org/wiki/Jefferson_County,_Alabama",
+    "https://en.wikipedia.org/wiki/Birmingham,_Alabama",
+    "https://en.wikipedia.org/wiki/Dale_County,_Alabama",
+    "https://en.wikipedia.org/wiki/Alabama",
+    "https://en.wikipedia.org/wiki/Treaty_of_Fort_Jackson"
+   ],
+   "confidence": null
   }
  ]
 }
