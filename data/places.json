@@ -337,6 +337,14 @@
    "coordSource": "https://en.wikipedia.org/wiki/Selma%2C_Alabama"
   },
   {
+   "id": "craven-nc",
+   "name": "Craven County, North Carolina",
+   "lat": 35.12,
+   "lon": -77.08,
+   "group": "patterson",
+   "coordSource": "https://en.wikipedia.org/wiki/Craven_County%2C_North_Carolina"
+  },
+  {
    "id": "newton-al",
    "name": "Newton, Dale County, Alabama",
    "lat": 31.3619,

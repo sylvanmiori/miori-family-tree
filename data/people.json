@@ -19832,7 +19832,7 @@
     "place": "North Carolina"
    },
    "death": null,
-   "fatherId": null,
+   "fatherId": "isaac-hollis",
    "motherId": null,
    "ahnentafel": 388,
    "knownAs": null,
@@ -19843,12 +19843,13 @@
    "line": "patterson",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Possibly Henry's father. He married Jennet Anderson in Craven County, North Carolina, in January 1815. By 1850 they were in Dale County, Alabama, and two years later he bought about 54 acres there for $65. (S643)",
-   "notes": "The link to Henry comes from the FamilySearch tree and is not proven (S641). It fits: Henry was born in North Carolina in 1816 and was in Dale County by 1860 (S640).",
+   "parentLinkConfidence": "probable",
+   "bio": "Possibly Henry's father. When his own father, Isaac, died in 1814, Brinson was left the blacksmith's tools and, after his father's widow, the home land in Craven County, North Carolina. (S644)\n\nHe married Jennet Anderson there in January 1815. By 1850 they were in Dale County, Alabama, and two years later he bought about 54 acres there for $65. (S643)",
+   "notes": "The link to Henry comes from the FamilySearch tree and is not proven (S641). It fits: Henry was born in North Carolina in 1816 and was in Dale County by 1860 (S640). The Brinson in Isaac's will and the Brinson in Dale County are taken to be the same man because the name is rare, both were from North Carolina, and Jennet is his wife in the 1815 marriage and in the 1850 census (S643, S644).",
    "sources": [
     "S643",
-    "S641"
+    "S641",
+    "S644"
    ],
    "spouseIds": [
     "jennet-anderson"
@@ -19883,6 +19884,33 @@
    ],
    "spouseIds": [
     "brinson-hollis"
+   ]
+  },
+  {
+   "id": "isaac-hollis",
+   "name": "Isaac Hollis",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1814-12",
+    "place": "Craven Co., North Carolina"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 776,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Brinson's father. He made his will in September 1814 and died that December. He owned land in Craven County, North Carolina, some of it on Dawsons Creek. Brinson got his blacksmith's tools, James his watch and Zachariah his musket. (S644)\n\nThe will also hands three enslaved people, Bill, Light and Rose, to his family. They are part of the story called [Slavery](#/stories/slavery). (S644)",
+   "notes": "His tie to Emmalie's family depends on Brinson being Henry Hollis's father, which is not proven (S641, S643). His wife at the time of the will was Martha. The papers do not say whether she was Brinson's mother (S644).",
+   "sources": [
+    "S644"
    ]
   }
  ]
