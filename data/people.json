@@ -15981,10 +15981,11 @@
    "siblingOrder": null,
    "spouseIds": null,
    "bio": "Sarah Amanda's father. He married Martha Mink in Bibb County, Alabama, in November 1849, and they lived near Scottsville. (S518, S525)",
-   "notes": "His birth and death years come only from a family tree that anyone can edit (FST).",
+   "notes": "His birth and death years come from a family tree that anyone can edit (FST). The 1850 census gives his age as 21, which fits 1828 or 1829, and says he was born in Alabama. Charity Wood, 60, born in South Carolina, was living with him and Martha that year. She may have been his mother, but the census doesn't say (S672).",
    "sources": [
     "S518",
     "S525",
+    "S672",
     "FST"
    ],
    "photos": null,
@@ -16013,8 +16014,8 @@
     "date": "1875-06-26",
     "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "john-mink",
+   "motherId": "sally-atkinson",
    "generation": 8,
    "ahnentafel": 247,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -16022,16 +16023,108 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "siblingOrder": null,
    "spouseIds": null,
-   "bio": "Sarah Amanda's mother. She died in June 1875, a year before Sarah Amanda's wedding. A grave index places her at Scottsville Cemetery. (S525, S518)",
-   "notes": null,
+   "bio": "Sarah Amanda's mother. In 1850, the year after her wedding, she and John were living in Bibb County with a woman named Charity Wood, who was 60. (S672) She died in June 1875, a year before Sarah Amanda's wedding. A grave index places her at Scottsville Cemetery. (S525, S518)",
+   "notes": "Her parents were probably John and Sally Mink, who lived five houses away in 1850 (S672). No paper that names them as her parents has been found.",
    "sources": [
     "S518",
-    "S525"
+    "S525",
+    "S671",
+    "S672"
    ],
    "photos": null
+  },
+  {
+   "id": "john-mink",
+   "name": "John Mink",
+   "sex": "M",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": "jacob-mink",
+   "motherId": null,
+   "parentLinkConfidence": "probable",
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1800",
+    "place": "South Carolina"
+   },
+   "death": null,
+   "ahnentafel": 494,
+   "confidence": "unproven",
+   "bio": "Probably Martha's father, though no paper found so far says so. He was born in South Carolina about 1800 and married Sally Atkinson in Bibb County, Alabama, in October 1827. In 1850 they lived five houses from Martha and her new husband, John Wood. (S671, S672)\n\nHe was one of the heirs of Jacob Mink of Shelby County, the next county over, when that estate was settled in 1860. (S673)",
+   "notes": "What points to him: Martha was born in 1831, a little over three years after the wedding, she married in the same county, and the two homes were close together in 1850. Another Mink, Jesse, married in Bibb County in 1823, so John isn't the only possible father.",
+   "sources": [
+    "S671",
+    "S672",
+    "S673"
+   ]
+  },
+  {
+   "id": "sally-atkinson",
+   "name": "Sally (Atkinson) Mink",
+   "sex": "F",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1813",
+    "place": "Georgia"
+   },
+   "death": null,
+   "ahnentafel": 495,
+   "confidence": "unproven",
+   "bio": "Probably Martha's mother, though no paper found so far says so. She married John Mink in Bibb County, Alabama, on 13 October 1827. They were still living in the county in 1860. (S671, S672)",
+   "notes": "The 1850 census gives her age as 37 and the 1860 census makes her about 50, so she was born between about 1810 and 1813. Her name is also written Salley and Sallie. Her parents are not known.",
+   "sources": [
+    "S671",
+    "S672"
+   ]
+  },
+  {
+   "id": "jacob-mink",
+   "name": "Jacob Mink",
+   "sex": "M",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 10,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": null,
+   "death": null,
+   "ahnentafel": 988,
+   "confidence": "unproven",
+   "bio": "Probably John Mink's father. He had died by November 1860. When his estate in Shelby County, Alabama, was settled that month, the heirs were John, Alex, William, James, Eleanor Wallace, Jemima Gresham, and the children of Mary Hollifield and Nancy Owen. By then the family was spread over Alabama, Mississippi and Arkansas. (S673)",
+   "notes": "The court paper calls them heirs and does not say how each one was related to him. A list like this, with the children of two women standing in for their mothers, usually means sons and daughters. His link to this family also depends on John being Martha's father, which is not proven.",
+   "sources": [
+    "S673"
+   ]
   },
   {
    "id": "william-hosea-hubbard",

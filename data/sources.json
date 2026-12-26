@@ -7372,6 +7372,44 @@
     "https://en.wikipedia.org/wiki/Battle_of_Britton%27s_Lane"
    ],
    "confidence": null
+  },
+  {
+   "id": "S671",
+   "type": "marriage",
+   "kind": "record",
+   "title": "Alabama marriage index: John Mink and Sally Atkinson, Bibb County, 13 October 1827",
+   "detail": "Index only. The bride is Sally or Salley, and the last name is Atkinson or Atkimson, in different entries.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:FQSV-MXB",
+    "https://www.familysearch.org/ark:/61903/1:1:XTWK-JQV"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S672",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 and 1860 U.S. census, Bibb County, Alabama: the Wood and Mink households",
+   "detail": "1850, house 291: J. A. Wood, 21, Martha, 18, and Charity Wood, 60, born in South Carolina. House 296: John Mink, 50, born in South Carolina, Salley, 37, born in Georgia, Elias, 21, Elizabeth, 21, Ellene, 16, Reason, 12, Wiley, 11, Susan, 8, and Amanda, 3. In 1860 John, about 59, and Sallie, about 50, were on the west side of the Cahaba River. Neither census says how the people in a house were related. Index only.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-VXT",
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-VNQ",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-BV2",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-BVL"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S673",
+   "type": "probate",
+   "kind": "record",
+   "title": "Estate of Jacob Mink, Shelby County, Alabama, 12 November 1860",
+   "detail": "James Mink, who was settling the estate, swore that the heirs were John Mink of Bibb County, Alex Mink of Shelby County, William Mink of Itawamba County, Mississippi, himself, Eleanor Wallace of Bibb County, the children of Mary Hollifield and of Nancy Owen in Conway County, Arkansas, and Jemima Gresham of Itawamba County. Read from the transcript.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C957-ZS82-X",
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-F38S-YDL4"
+   ],
+   "confidence": null
   }
  ]
 }
