@@ -3718,6 +3718,228 @@
     "S569",
     "S97"
    ]
+  },
+  {
+   "id": "map-1853-georgia-alabama",
+   "kind": "map",
+   "title": "Georgia and Alabama in 1853",
+   "date": "1853",
+   "place": "Georgia and Alabama",
+   "intro": "Many of the families on this site lived in these two states before some of them went on to Texas. The map shows their counties, with the towns, the roads and the railroads of the day.",
+   "pages": [
+    {
+     "src": "media/history/map-1853-georgia-alabama.jpg",
+     "width": 3840,
+     "height": 3002
+    }
+   ],
+   "people": [
+    "david-t-evans",
+    "sarah-weaver",
+    "jesse-edward-evans",
+    "catherine-elizabeth-wells",
+    "henry-hollis",
+    "martha-reynaugh",
+    "stacy-hollis",
+    "brinson-hollis",
+    "george-stewart",
+    "henry-stamps",
+    "nancy-jane-walker",
+    "samuel-white",
+    "pheriba-bass",
+    "minerva-white",
+    "william-hosea-hubbard",
+    "jesse-miller-1805",
+    "edith-kornegay",
+    "sarah-lee-kornegay"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.1878,
+      0.3426,
+      0.0836,
+      0.1178
+     ],
+     "title": "Bibb County, Alabama",
+     "text": "Six families in Emmalie's tree were here when the map was printed: the Kornegays, Millers, Hubbards, Whites, Stampses and Stewarts."
+    },
+    {
+     "box": [
+      0.374,
+      0.6482,
+      0.044,
+      0.1038
+     ],
+     "title": "Dale County, Alabama",
+     "text": "Brinson Hollis bought about 54 acres here in 1852. Henry and Martha Hollis came from Georgia in the early 1850s with their daughter Stacy.",
+     "person": "stacy-hollis"
+    },
+    {
+     "box": [
+      0.4435,
+      0.3701,
+      0.0416,
+      0.0587
+     ],
+     "title": "Troup County, Georgia",
+     "text": "Henry and Martha Hollis lived here in 1850, before they moved to Dale County.",
+     "person": "henry-hollis"
+    },
+    {
+     "box": [
+      0.5779,
+      0.3128,
+      0.0373,
+      0.0655
+     ],
+     "title": "Butts County, Georgia",
+     "text": "David and Sarah Evans were early settlers here. In July 1854 David, a judge, and Jesse Evans, very likely his son, signed together as witnesses on deeds in this county.",
+     "person": "david-t-evans"
+    },
+    {
+     "box": [
+      0.7142,
+      0.2364,
+      0.0542,
+      0.0648
+     ],
+     "title": "Wilkes County, Georgia",
+     "text": "David Evans married Sarah Weaver here in 1824.",
+     "person": "sarah-weaver"
+    },
+    {
+     "box": [
+      0.5085,
+      0.4874,
+      0.0523,
+      0.0532
+     ],
+     "title": "Marion County, Georgia",
+     "text": "Catherine Wells, 15, lived here in 1850 with her parents and nine brothers and sisters. Eleven years later she married Jesse Evans in Texas.",
+     "person": "catherine-elizabeth-wells"
+    },
+    {
+     "box": [
+      0.6227,
+      0.3701,
+      0.0405,
+      0.0573
+     ],
+     "title": "Jones County, Georgia",
+     "text": "George Stewart is said to have been born here in 1817. He moved to Bibb County, Alabama.",
+     "person": "george-stewart"
+    },
+    {
+     "box": [
+      0.7784,
+      0.0635,
+      0.1197,
+      0.1319
+     ],
+     "title": "The title",
+     "text": "H. S. Tanner of New York made the map. Millard Fillmore signed the back of this copy in March 1853, the month he stopped being president."
+    }
+   ],
+   "credit": "H. S. Tanner; Library of Congress, Geography and Map Division, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Georgia_and_Alabama_LOC_2018588059.tif",
+   "sources": [
+    "S651",
+    "S625",
+    "S626",
+    "S614",
+    "S613",
+    "S640",
+    "S643",
+    "S546",
+    "S533",
+    "S647",
+    "S351",
+    "S478",
+    "S518"
+   ]
+  },
+  {
+   "id": "map-1610-norfolk",
+   "kind": "map",
+   "title": "Norfolk, England, about 1610",
+   "date": "about 1610",
+   "place": "Norfolk, England",
+   "intro": "In 1638 Stephen Gates and his group left Hingham, a town in this county, and sailed for Boston on the Diligent. He is believed to be Cora Bauer's ancestor, but the family line is not proven. The map was made when he was a boy.",
+   "pages": [
+    {
+     "src": "media/history/map-1610-norfolk.jpg",
+     "width": 3840,
+     "height": 3070
+    }
+   ],
+   "people": [
+    "stephen-gates-sr",
+    "cora-bauer"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.4894,
+      0.6214,
+      0.0253,
+      0.0237
+     ],
+     "title": "Hingham",
+     "text": "It is written \"Hinghm\" with a small a above the line.",
+     "person": "stephen-gates-sr"
+    },
+    {
+     "box": [
+      0.6286,
+      0.0894,
+      0.3,
+      0.2055
+     ],
+     "title": "Norwich",
+     "text": "A picture of the county's main city, with its walls and churches."
+    },
+    {
+     "box": [
+      0.3679,
+      0.7864,
+      0.0464,
+      0.0358
+     ],
+     "title": "Thetford",
+     "text": "This town is on the 1575 map of Suffolk too. Coney Weston, where Stephen was baptized, is close by in the next county."
+    },
+    {
+     "box": [
+      0.0701,
+      0.0919,
+      0.1383,
+      0.2833
+     ],
+     "title": "Two uprisings",
+     "text": "The print under the battle tells of two uprisings in Norfolk. A dyer, spelled John Litistar here, led one in 1381, and a tanner, Robert Ket, led the other in 1549."
+    },
+    {
+     "box": [
+      0.3107,
+      0.8489,
+      0.1102,
+      0.0377
+     ],
+     "title": "Who made it",
+     "text": "Christopher Saxton described the county first, and John Speed added to his work. The map was sold in Pope's Head Alley."
+    }
+   ],
+   "credit": "John Speed, after Christopher Saxton; Bibliothèque nationale de France, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Norfolk_-_A_countie_florishing_%26_populous_described_and_devided_with_the_armes_of_such_noble_familes_as_have_borne_thr_titles_therof_-_Discribed_by_Christopher_Saxton_;_Augmented_by_I._Speede_-_btv1b53056280w_(1_of_2).jpg",
+   "sources": [
+    "S652",
+    "S618",
+    "S101"
+   ],
+   "story": "gates-diligent"
   }
  ]
 }

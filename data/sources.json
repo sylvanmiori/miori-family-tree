@@ -7107,6 +7107,30 @@
     "https://en.wikipedia.org/wiki/Treaty_of_Fort_Jackson"
    ],
    "confidence": null
+  },
+  {
+   "id": "S651",
+   "type": "map",
+   "kind": "reference",
+   "title": "Georgia and Alabama, by H. S. Tanner, New York, 1853",
+   "detail": "Library of Congress, Geography and Map Division. The library notes that its copy is signed on the back \"Millard Fillmore, March 1853.\" His term as president ended on 4 March 1853 (Wikipedia, read 26 Dec 2026).",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Georgia_and_Alabama_LOC_2018588059.tif",
+    "https://www.loc.gov/item/2018588059/",
+    "https://en.wikipedia.org/wiki/Millard_Fillmore"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S652",
+   "type": "map",
+   "kind": "reference",
+   "title": "Norfolk, England, by John Speed after Christopher Saxton, about 1610",
+   "detail": "Bibliothèque nationale de France, which dates it 1610. A note printed on the map says it was described by Christopher Saxton, added to by John Speed, and sold in Pope's Head Alley. Hingham is written \"Hinghm\" with a small a above the line.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Norfolk_-_A_countie_florishing_%26_populous_described_and_devided_with_the_armes_of_such_noble_familes_as_have_borne_thr_titles_therof_-_Discribed_by_Christopher_Saxton_;_Augmented_by_I._Speede_-_btv1b53056280w_(1_of_2).jpg"
+   ],
+   "confidence": null
   }
  ]
 }
