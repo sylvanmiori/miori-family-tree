@@ -1665,6 +1665,108 @@
    "story": "lizzies-boarding-house"
   },
   {
+   "id": "teacher-bill-1835",
+   "title": "The schoolteacher's bill",
+   "date": "1835-01-22",
+   "place": "Bibb County, Alabama",
+   "intro": "Lawrence Carr taught two of Charles Reach's children in 1833. Charles died before he had finished paying, so the teacher sent this bill to his estate. The name is written Rich, as it often was.",
+   "pages": [
+    {
+     "src": "media/history/teacher-bill-1835.jpg",
+     "width": 724,
+     "height": 818
+    }
+   ],
+   "people": [
+    "charles-reach",
+    "milly-bailey",
+    "jeremiah-reach",
+    "john-steele"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.05,
+      0.075,
+      0.93,
+      0.245
+     ],
+     "title": "A year of school",
+     "text": "The charge is \"for teaching of two of his children for the term of one year at ten dollars per Schollar in the year 1833.\" The bill does not name the two. Charles's youngest boys were Crawford, Charles and Jeremiah, and his will left them extra money for school."
+    },
+    {
+     "box": [
+      0.12,
+      0.415,
+      0.84,
+      0.062
+     ],
+     "title": "One cow",
+     "text": "Charles had already paid part of the bill with a cow, counted at $10."
+    },
+    {
+     "box": [
+      0.12,
+      0.452,
+      0.84,
+      0.06
+     ],
+     "title": "Coffee",
+     "text": "Next comes \"one dollars worth of coffee.\""
+    },
+    {
+     "box": [
+      0.09,
+      0.495,
+      0.86,
+      0.155
+     ],
+     "title": "Beef",
+     "text": "He also gave the teacher 195 pounds of beef. The first hundred pounds counted at three cents a pound and the rest at two and a half cents, $5.37½ in all."
+    },
+    {
+     "box": [
+      0.09,
+      0.69,
+      0.9,
+      0.14
+     ],
+     "title": "Still owed",
+     "text": "With $16.37½ paid, the teacher swore that the estate still owed him three dollars and 62½ cents."
+    },
+    {
+     "box": [
+      0.03,
+      0.905,
+      0.46,
+      0.085
+     ],
+     "title": "John Steele",
+     "text": "He signed as justice of the peace. Elizabeth Steele Stewart's father was a John Steele who lived in this county. If this is the same man, his great-granddaughter Pearl Stewart married Charles Reach's great-grandson Osco in 1901.",
+     "person": "john-steele"
+    },
+    {
+     "box": [
+      0.55,
+      0.905,
+      0.42,
+      0.07
+     ],
+     "title": "Lawrence Carr",
+     "text": "The teacher signed on the right."
+    }
+   ],
+   "credit": "Bibb County probate court, Alabama, via FamilySearch",
+   "license": "Public domain (written in 1835)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRTP-K1F",
+   "sources": [
+    "S683",
+    "S660",
+    "S518",
+    "S530"
+   ]
+  },
+  {
    "id": "stewart-heirs-1848",
    "title": "George Stewart's signature",
    "date": "1848-01-14",

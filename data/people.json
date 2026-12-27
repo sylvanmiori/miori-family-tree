@@ -15981,10 +15981,12 @@
    "parentLinkConfidence": null,
    "siblingOrder": null,
    "spouseIds": null,
-   "bio": "Elizabeth's father. The state yearbook says he and Nancy lived near Scottsville, in Bibb County, and that the Steeles were of Scottish descent. (S518)",
+   "bio": "Elizabeth's father. The state yearbook says he and Nancy lived near Scottsville, in Bibb County, and that the Steeles were of Scottish descent. (S518)\n\nA John Steele was a justice of the peace in Bibb County in January 1835, and one sat that September on a jury about a new mill pond on Shultz Creek. Either could be this man, but the papers do not say more about who he was. (S683, S684)",
    "notes": null,
    "sources": [
-    "S518"
+    "S518",
+    "S683",
+    "S684"
    ],
    "photos": null
   },
@@ -20446,7 +20448,8 @@
     "S492",
     "S490",
     "S479",
-    "S142"
+    "S142",
+    "S683"
    ],
    "spouseIds": [],
    "notMarriedTo": [
@@ -20508,12 +20511,13 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "bio": "Jeremiah's father. He had a farm and a set of blacksmith's tools in Bibb County, Alabama, and he was the father of twelve children. (S660)\n\nHe signed his will on 3 November 1832, feeling it was time, he said, \"to set my house in order.\" He wanted Milly to stay on the farm and raise the younger children there. He left each of the three youngest boys, Crawford, Charles and Jeremiah, extra money for school. (S660)\n\nThe will and the papers after it also name seven people he enslaved: Liz, Sary, Edy, Alexander, Wiley, Tilman and Gilbert. (S660) The story called [Slavery](#/stories/slavery) has what is known of them.",
+   "bio": "Jeremiah's father. He had a farm and a set of blacksmith's tools in Bibb County, Alabama, and he was the father of twelve children. (S660)\n\nHe signed his will on 3 November 1832, feeling it was time, he said, \"to set my house in order.\" He wanted Milly to stay on the farm and raise the younger children there. He left each of the three youngest boys, Crawford, Charles and Jeremiah, extra money for school. (S660)\n\nIn 1833 two of his children had a year of school with a teacher named Lawrence Carr, at $10 each. Charles paid most of the bill with a cow, a dollar's worth of coffee and 195 pounds of beef. (S683) The bill is on the [Records](#/records/teacher-bill-1835) page.\n\nThe will and the papers after it also name seven people he enslaved: Liz, Sary, Edy, Alexander, Wiley, Tilman and Gilbert. (S660) The story called [Slavery](#/stories/slavery) has what is known of them.",
    "notes": "Two family researchers say he was married twice, first to Temperance Embry in Wake County, North Carolina, in 1792. They think he was born about 1762, a son of Jeremiah Parker Reach, or Rich, of Wake County. They say themselves that this isn't proven (S142).",
    "sources": [
     "S660",
     "S661",
-    "S142"
+    "S142",
+    "S683"
    ],
    "spouseIds": [
     "milly-bailey"
