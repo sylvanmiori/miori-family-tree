@@ -1828,6 +1828,116 @@
    ]
   },
   {
+   "id": "stamps-census-1850",
+   "title": "Three families side by side, 1850",
+   "date": "1850-09-26",
+   "place": "Bibb County, Alabama",
+   "intro": "The census taker wrote down the Walkers, the Stampses and the Creels one after the other. The Walkers start at the foot of one page and end at the top of the next. This is one part of each page.",
+   "pages": [
+    {
+     "src": "media/history/stamps-census-1850.jpg",
+     "width": 870,
+     "height": 561
+    }
+   ],
+   "people": [
+    "john-d-walker",
+    "henry-stamps",
+    "nancy-jane-walker",
+    "sarah-caroline-stamps",
+    "elizabeth-stamps-morgan",
+    "thomas-stamps"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      0.0802
+     ],
+     "title": "John D. Walker, with his wife, Clarissa",
+     "text": "John was 51 and Clarissa 36, both born in North Carolina. John may have been Nancy's father, but no paper found so far says so.",
+     "person": "john-d-walker"
+    },
+    {
+     "box": [
+      0.0,
+      0.4296,
+      1.0,
+      0.0446
+     ],
+     "title": "Vashti Walker",
+     "text": "She was 11. Ten years later she married William Stamps, who may have been Henry's brother."
+    },
+    {
+     "box": [
+      0.0,
+      0.4742,
+      1.0,
+      0.0481
+     ],
+     "title": "Henry Stamps",
+     "text": "He was 29, a farmer born in Georgia. The mark near the right side says he could not read and write.",
+     "person": "henry-stamps"
+    },
+    {
+     "box": [
+      0.0,
+      0.5223,
+      1.0,
+      0.0428
+     ],
+     "title": "Nancy Stamps",
+     "text": "She was 29, born in North Carolina, and has the same mark. In 1896 she signed her pension form with a mark, too.",
+     "person": "nancy-jane-walker"
+    },
+    {
+     "box": [
+      0.0,
+      0.6096,
+      1.0,
+      0.0446
+     ],
+     "title": "Karen E. Stamps",
+     "text": "She was two, and she is very likely the daughter later called Elizabeth. Her grave memorial says she died in 1952. If both are right, she lived past 100.",
+     "person": "elizabeth-stamps-morgan"
+    },
+    {
+     "box": [
+      0.0,
+      0.6542,
+      1.0,
+      0.0446
+     ],
+     "title": "Sarah C. Stamps",
+     "text": "She was one year old. She grew up to marry Simon Peter Hubbard.",
+     "person": "sarah-caroline-stamps"
+    },
+    {
+     "box": [
+      0.0,
+      0.6988,
+      1.0,
+      0.0481
+     ],
+     "title": "William Creel",
+     "text": "He was 48 and born in Georgia. Two men named Creel had settled the estate of Thomas Stamps, who was probably Henry's father, in 1837."
+    }
+   ],
+   "credit": "1850 U.S. census, National Archives, via FamilySearch",
+   "license": "Public domain",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-69Y3-KLF",
+   "sources": [
+    "S681",
+    "S682",
+    "S546",
+    "S548",
+    "S642"
+   ],
+   "story": "nancy-stamps-eight-acres"
+  },
+  {
    "id": "reach-declaration-1853",
    "title": "Jeremiah Reach names his son",
    "date": "1853-10-10",

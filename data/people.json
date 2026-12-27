@@ -16985,7 +16985,8 @@
     "S547",
     "S548",
     "S549",
-    "S642"
+    "S642",
+    "S681"
    ],
    "photos": null,
    "marriage": {
@@ -17013,7 +17014,7 @@
     "date": "1902-04-26",
     "place": "Bibb Co., Alabama"
    },
-   "fatherId": null,
+   "fatherId": "john-d-walker",
    "motherId": null,
    "generation": 8,
    "ahnentafel": 255,
@@ -17022,18 +17023,51 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "siblingOrder": null,
    "spouseIds": null,
    "bio": "Sarah's mother. The war left her a widow in 1862 with a house full of children, and she never remarried. From 1889 she applied to the state of Alabama for a widow's pension, and one form lists all her taxable property as eight acres of land. Her story is told in [Nancy Stamps and her eight acres](#/stories/nancy-stamps-eight-acres). (S546, S548)\n\nShe is buried in the Hubbard Family Cemetery at Harmon. (S549)",
-   "notes": "Her stone says she was about 85, which would mean a birth about 1817 (S549). The censuses of 1850 and 1860 point to 1820 or 1821 (S546). Find a Grave names her parents as John D. Walker and Clarissa, with no record cited (S549).",
+   "notes": "Her stone says she was about 85, which would mean a birth about 1817 (S549). The censuses of 1850 and 1860 point to 1820 or 1821 (S546). Find a Grave names her parents as John D. Walker and Clarissa, with no record cited (S549). A couple of those names lived next to her in 1850 (S681), but no paper that calls her their daughter has been found.",
    "sources": [
     "S546",
     "S547",
     "S548",
-    "S549"
+    "S549",
+    "S681"
    ],
    "photos": null
+  },
+  {
+   "id": "john-d-walker",
+   "name": "John D. Walker",
+   "sex": "M",
+   "knownAs": null,
+   "living": false,
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "fatherId": null,
+   "motherId": null,
+   "parentLinkConfidence": null,
+   "generation": 9,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null,
+   "birth": {
+    "date": "about 1800",
+    "place": "North Carolina"
+   },
+   "death": null,
+   "ahnentafel": 510,
+   "confidence": "unproven",
+   "bio": "Possibly Nancy's father, though no paper found so far says so. He was a farmer, born in North Carolina about 1800, and he was in Bibb County, Alabama, by 1840. In 1850 he and his wife, Clarissa, lived next to Henry and Nancy Stamps. (S681)\n\nThe two families were joined again in December 1860, when Vashti Walker, the girl in John's house, married William Stamps. William was born in Georgia, like Henry, and may have been his brother. (S682)",
+   "notes": "Find a Grave names Nancy's parents as John D. Walker and Clarissa, with no record cited (S549). His age, his birthplace and his house fit. The 1840 census does not fit so well: it counts two girls of 10 to 14 with him, and Nancy should have been about 19 (S681). A John D. Walker married Clarissa Thigpen in Greene County in 1835 (S682). If that is this couple, Clarissa was Nancy's stepmother, since Nancy was born about 1820. The census gives Clarissa's age as 36 in 1850, which would also make her too young to be Nancy's mother.",
+   "sources": [
+    "S681",
+    "S682",
+    "S549"
+   ]
   },
   {
    "id": "elizabeth-stamps-morgan",

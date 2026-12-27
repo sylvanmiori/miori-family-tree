@@ -7494,6 +7494,34 @@
     "https://www.loc.gov/item/2012586806/"
    ],
    "confidence": null
+  },
+  {
+   "id": "S681",
+   "type": "census",
+   "kind": "record",
+   "title": "John D. Walker in the censuses of 1840, 1850 and 1860, Bibb County, Alabama",
+   "detail": "1840: a man in his thirties, a woman in her thirties, a boy of 5 to 9, a girl under 5 and two girls of 10 to 14. 26 September 1850: John, 51, a farmer, and Clarissa, 36, both born in North Carolina, and Vashta, 11, born in Alabama. The next family is Henry and Nancy J. Stamps, both 29, with John, 4, a girl of 2 and Sarah C., 1. After them comes William Creel, 48, born in Georgia. A mark on the page says that Clarissa, Henry and Nancy could not read and write. 9 July 1860, west side of the Cahaba River: John D., 58, with land worth $200 and goods worth $300, Clarissa and Vashti. The page gives Clarissa 20 years and Vashti 56, which looks like the two ages switched. No page says how the Walkers and the Stampses were related. Page images read on FamilySearch, 26 Dec 2026.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYY6-9QHK",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-69Y3-NHY",
+    "https://www.familysearch.org/ark:/61903/3:1:S3HT-69Y3-KLF",
+    "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYTY-SF6R"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S682",
+   "type": "marriage",
+   "kind": "record",
+   "title": "Two Walker marriages in Alabama, 1835 and 1860",
+   "detail": "John D. Walker and Clarissa W. Thigpen, Greene County, 7 July 1835. William Stamps and Vashti Walker, Bibb County, 27 December 1860. William Stamps is in Bibb County in the 1850 and 1860 censuses, born in Georgia about 1823. Index only. The first entry does not say that this John D. Walker is the one who lived in Bibb County.",
+   "urls": [
+    "https://www.familysearch.org/ark:/61903/1:1:QKZ3-HQ95",
+    "https://www.familysearch.org/ark:/61903/1:1:FQDC-X7H",
+    "https://www.familysearch.org/ark:/61903/1:1:MHPR-7XS",
+    "https://www.familysearch.org/ark:/61903/1:1:MHDH-V86"
+   ],
+   "confidence": null
   }
  ]
 }
