@@ -8036,6 +8036,76 @@
     "https://archive.org/details/buryinggroundsof00vana"
    ],
    "confidence": null
+  },
+  {
+   "id": "S729",
+   "type": "book",
+   "kind": "record",
+   "title": "J. Bryan Grimes, Abstract of North Carolina Wills (1910), page 205: George Kornegey of Craven County",
+   "detail": "Will dated 2 November 1773 and proved on 29 November 1773. Sons Daniel, Elijah, John, Jacob, George, William, David, Joseph and Abraham, and daughter Mary DeBruhl. George was left 250 acres in the fork of the Beaverdam in Duplin County. John, Jacob and George were the executors.",
+   "urls": [
+    "https://archive.org/details/abstractofnorthc01nort"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S730",
+   "type": "book",
+   "kind": "record",
+   "title": "The Graffenried Manuscript C, edited by A. B. Faust (1914)",
+   "detail": "Christoph de Graffenried's own account in French of the colony he started at New Bern, with his maps and drawings. He wrote that 60 or 70 of the Swiss and Palatines were killed in the attack of September 1711.",
+   "urls": [
+    "https://archive.org/details/graffenriedmanus00graf"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S731",
+   "type": "book",
+   "kind": "record",
+   "title": "Vincent H. Todd, Baron Christoph von Graffenried's New Bern Adventures (1912)",
+   "detail": "Tells how the settlers came, how the baron found about twenty Indian families still living on land he had paid for, how he paid them as well, and how the attack began at sunrise on 22 September 1711. One chapter collects records of how traders and settlers had cheated and mistreated the Indians.",
+   "urls": [
+    "https://archive.org/details/baronchristophvo00toddrich"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S732",
+   "type": "website",
+   "kind": "record",
+   "title": "North Carolina Department of Natural and Cultural Resources, on the Tuscarora War",
+   "detail": "Two pages on the last battle, at the fort called Neoheroka or Nooherooka, 20 to 23 March 1713. About 950 Tuscarora were killed or captured there. For the whole war the state counts about 200 settlers and 1,000 Indians killed, about 1,000 Tuscarora sold into slavery, and more than 3,000 forced from their homes.",
+   "urls": [
+    "https://www.dncr.nc.gov/blog/2016/03/23/culminating-battle-tuscarora-war-1713",
+    "https://www.dncr.nc.gov/blog/2023/12/14/nooherooka-f-37"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S733",
+   "type": "website",
+   "kind": "record",
+   "title": "Kornegay family histories (user-submitted)",
+   "detail": "Three compiled accounts, two of them based on local histories. They say George was born about 1701, came with the Palatines in 1710, lost his family in the attack of 1711, and was placed as an orphan with Jacob Miller by the Craven County court. One gives the court date as 1712 and another as August 1713. One names his wife as Mary Fisher. The court minutes themselves have not been seen.",
+   "urls": [
+    "https://downsouthfamilystories.blogspot.com/2010_09_23_archive.html",
+    "https://sites.rootsmagic.com/NEHP/individual.php?p=30589",
+    "https://dirtandyellowflowers.substack.com/p/seeking-refuge"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S734",
+   "type": "record",
+   "kind": "record",
+   "title": "Colonial Records of North Carolina, volume 4: a land grant to George Kernegee and the petition of the Palatines",
+   "detail": "Page 447, council meetings of about 1740: George Kernegee asks for a patent for 640 acres. Pages 954 to 956: the Palatines' petition to the king in 1747, saying that their land had been taken from them after the war. Jacob Miller is one of the men who signed it. No Kornegay did.",
+   "urls": [
+    "https://docsouth.unc.edu/csr/index.php/page/p4-447",
+    "https://docsouth.unc.edu/csr/index.php/page/p4-954"
+   ],
+   "confidence": null
   }
  ]
 }

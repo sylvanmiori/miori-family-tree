@@ -2191,6 +2191,63 @@
    ]
   },
   {
+   "id": "new-bern-orphan",
+   "title": "The orphan boy at New Bern",
+   "side": "thomas",
+   "people": [
+    "george-kornegay-1701",
+    "george-kornegay",
+    "civil-kornegay",
+    "john-kornegay"
+   ],
+   "confidence": "probable",
+   "summary": "George Kornegay crossed the ocean as a boy in 1710. A year later he had no family left.",
+   "paragraphs": [
+    "In 1710 several hundred people from Germany and Switzerland came to the coast of North Carolina. They had left war, hard winters and poverty behind. Their leader was a Swiss baron, Christoph de Graffenried, and they named their town New Bern. (S731) One of them was a boy of about nine named [George Kornegay](#/person/george-kornegay-1701). (S733) He was very likely Emmalie's eighth great-grandfather.",
+    "The land was not empty. The baron had already paid for it, but the people who lived there never saw the money. They were about twenty families, with a chief the settlers called King Taylor. The baron paid them too, and they agreed to move away. Other newcomers were not as fair. Traders had been cheating the Indians of Carolina for years, and some children had been taken away and sold. (S731)",
+    "At sunrise on 22 September 1711 the Tuscarora and their allies attacked farms all along the rivers. (S731) The baron was their prisoner at the time. He wrote later that 60 or 70 of his Swiss and German settlers were killed. (S730) Family histories say that George's parents, his brother and his sisters were among them. (S733)",
+    "Those histories also quote the county's court minutes. In 1712 or 1713 the court placed George, an orphan, with a settler named Jacob Miller until he was grown. Miller was to teach him to read and write and have him taught carpentry. (S733)",
+    "The Tuscarora lost far more. In March 1713 soldiers from the Carolinas took their main fort, and about 950 people were killed or captured. By the end of the war about 1,000 Tuscarora had been sold into slavery, and more than 3,000 had been forced from their homes. (S732)",
+    "George stayed. About 1740 he asked for 640 acres, and when he died in 1773 he left nine sons and a daughter. (S734, S729) His son George very likely had a daughter named [Civil](#/person/civil-kornegay), who married [John Kornegay](#/person/john-kornegay). They went to Tennessee and then to Alabama, and Emmalie's mother's family comes from them. (S439)"
+   ],
+   "sources": [
+    "S729",
+    "S730",
+    "S731",
+    "S732",
+    "S733",
+    "S734",
+    "S439"
+   ],
+   "images": [
+    {
+     "id": "map-1710-new-bern",
+     "src": "media/history/map-1710-new-bern.jpg",
+     "width": 1583,
+     "height": 2250,
+     "caption": "The colony in October 1710, drawn by its leader. New Bern is at the bottom, where two rivers meet. The small marks along the water are settlers' houses.",
+     "credit": "Christoph von Graffenried; The Graffenried Manuscript C (1914); Internet Archive",
+     "source": "https://archive.org/details/graffenriedmanus00graf",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1710"
+    },
+    {
+     "id": "graffenried-captive-1711",
+     "src": "media/history/graffenried-captive-1711.jpg",
+     "width": 2375,
+     "height": 1527,
+     "caption": "The baron's drawing of himself as a prisoner in 1711. He sits by the fire with John Lawson, a surveyor, and an enslaved man he does not name. Lawson was killed. The baron wrote that the other man was freed too, but that he never saw him again.",
+     "credit": "Christoph von Graffenried; The Graffenried Manuscript C (1914); Internet Archive",
+     "source": "https://archive.org/details/graffenriedmanus00graf",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "after 1711",
+     "after": 3
+    }
+   ]
+  },
+  {
    "id": "louis-baptizes-steven",
    "title": "Two baptisms at Champion Forest",
    "side": "miori",

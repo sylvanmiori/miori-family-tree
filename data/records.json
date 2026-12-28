@@ -5300,6 +5300,144 @@
     "S101"
    ],
    "story": "gates-diligent"
+  },
+  {
+   "id": "kornegay-will-1773",
+   "title": "George Kornegay's will",
+   "date": "November 1773",
+   "place": "Craven County, North Carolina",
+   "intro": "A short copy of what the will says, printed in a book of North Carolina wills in 1910. The clerk spelled the name Kornegey.",
+   "pages": [
+    {
+     "src": "media/history/nc-wills-page-205.jpg",
+     "width": 1891,
+     "height": 3133
+    }
+   ],
+   "people": [
+    "george-kornegay-1701",
+    "george-kornegay"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.046,
+      0.6365,
+      0.825,
+      0.0475
+     ],
+     "title": "George Kornegay of Craven County",
+     "text": "He signed it on 2 November 1773, and it was proved in court on 29 November, so he died in between.",
+     "person": "george-kornegay-1701"
+    },
+    {
+     "box": [
+      0.046,
+      0.6835,
+      0.825,
+      0.0375
+     ],
+     "title": "His son George",
+     "text": "He was left 250 acres in the fork of the Beaverdam in Duplin County. He was very likely the father of Civil Kornegay.",
+     "person": "george-kornegay"
+    },
+    {
+     "box": [
+      0.046,
+      0.7365,
+      0.825,
+      0.0585
+     ],
+     "title": "A daughter and three executors",
+     "text": "Mary DeBruhl is the only daughter named. John, Jacob and George were to carry out the will."
+    }
+   ],
+   "credit": "J. Bryan Grimes, Abstract of North Carolina Wills (1910); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/abstractofnorthc01nort",
+   "sources": [
+    "S729"
+   ],
+   "story": "new-bern-orphan"
+  },
+  {
+   "id": "map-1710-new-bern",
+   "kind": "map",
+   "title": "The New Bern colony in 1710",
+   "date": "October 1710",
+   "place": "New Bern, North Carolina",
+   "intro": "A plan of the Swiss and Palatine colony in North Carolina, drawn by its leader, Christoph de Graffenried. The writing is in French. The compass shows that north is toward the upper right.",
+   "pages": [
+    {
+     "src": "media/history/map-1710-new-bern.jpg",
+     "width": 1583,
+     "height": 2250
+    }
+   ],
+   "people": [
+    "george-kornegay-1701"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.605,
+      0.7893,
+      0.115,
+      0.0718
+     ],
+     "title": "Neu Berne",
+     "text": "The town, on the point where the Trent and the Neuse meet."
+    },
+    {
+     "box": [
+      0.325,
+      0.527,
+      0.135,
+      0.208
+     ],
+     "title": "Houses along the Trent",
+     "text": "Each small mark is a settler's house. The map does not say whose. George Kornegay's family may have had one of them.",
+     "person": "george-kornegay-1701"
+    },
+    {
+     "box": [
+      0.39,
+      0.4849,
+      0.15,
+      0.037
+     ],
+     "title": "A fort",
+     "text": "\"Une Redoute,\" a small fort."
+    },
+    {
+     "box": [
+      0.255,
+      0.2037,
+      0.14,
+      0.0405
+     ],
+     "title": "The mill",
+     "text": "\"Moulin\" is French for mill. The settlers brought mill stones from England."
+    },
+    {
+     "box": [
+      0.19,
+      0.9016,
+      0.755,
+      0.0637
+     ],
+     "title": "The title",
+     "text": "\"Plan of the Swiss and Palatine colony in North Carolina, established in October 1710 by the Baron de Graffenried.\""
+    }
+   ],
+   "credit": "Christoph von Graffenried; The Graffenried Manuscript C (1914); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/graffenriedmanus00graf",
+   "sources": [
+    "S730",
+    "S731"
+   ],
+   "story": "new-bern-orphan"
   }
  ]
 }

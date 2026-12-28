@@ -15118,7 +15118,7 @@
    "confidence": "probable",
    "parentLinkConfidence": null,
    "bio": "Felix Barney Kornegay's father. He married Civil Kornegay in Duplin County, North Carolina, in the early 1780s. They moved to Smith County, Tennessee, about 1810 and to Bibb County, Alabama, in 1819, settling near Haysop Creek. He died there on 20 March 1823. (S439, S341)\n\nAbout 1818 to 1820 he sold the enslaved people his wife's father had left in trust for her, among them a woman named Easter, her children, and Jack. More about them is in the story [Slavery](#/stories/slavery). (S439)",
-   "notes": "Family histories say he and Civil were cousins (S341). His memorial says they came to Bibb County about 1818; the court papers say 1819 (S341, S439). His grave marker is lost.",
+   "notes": "Family histories say he and Civil were cousins (S341). If so, he was probably another grandson of the George Kornegay who came to New Bern in 1710, but no record found so far names his father. His memorial says they came to Bibb County about 1818; the court papers say 1819 (S341, S439). His grave marker is lost.",
    "sources": [
     "S341",
     "S334",
@@ -15149,12 +15149,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Felix Barney Kornegay's mother. She was born a Kornegay, the daughter of George Kornegay of Duplin County, North Carolina, and married John Kornegay in the early 1780s. They moved to Smith County, Tennessee, about 1810, and to Bibb County, Alabama, in 1819. (S439, S341)\n\nHer father's will left her the use of an enslaved woman named Easter, Easter's children, and a boy named Jack. John sold them. In 1828, aged 63 and unable to earn a living, Civil went to court over the sale, and the court made her son Barney her trustee. More about it is in the story [Slavery](#/stories/slavery). After John died she lived with Barney. (S439, S341)",
+   "bio": "Felix Barney Kornegay's mother. She was born a Kornegay, the daughter of George Kornegay of Duplin County, North Carolina, and married John Kornegay in the early 1780s. Her grandfather was very likely the [George Kornegay](#/person/george-kornegay-1701) who was orphaned at New Bern in 1711. They moved to Smith County, Tennessee, about 1810, and to Bibb County, Alabama, in 1819. (S439, S341)\n\nHer father's will left her the use of an enslaved woman named Easter, Easter's children, and a boy named Jack. John sold them. In 1828, aged 63 and unable to earn a living, Civil went to court over the sale, and the court made her son Barney her trustee. More about it is in the story [Slavery](#/stories/slavery). After John died she lived with Barney. (S439, S341)",
    "notes": "Her age of 63 in October 1828 puts her birth about 1765 (S439), which agrees with Rebecca's tree (S334). The court papers say she married in 1782, and John's memorial says 2 August 1783 (S439, S341). Her death date is unknown. Her first name is also spelled Civill, Siville, Sevil and Cevill.",
    "sources": [
     "S341",
     "S334",
-    "S439"
+    "S439",
+    "S729"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -15491,8 +15492,8 @@
     "date": "after 1808-01-31",
     "place": "Duplin Co., North Carolina"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "george-kornegay-1701",
+   "motherId": "mary-fisher-kornegay",
    "generation": 11,
    "ahnentafel": 2010,
    "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
@@ -15500,14 +15501,83 @@
    "line": "reach",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Civil Kornegay's father, of Duplin County, North Carolina. His will of 31 January 1808 names his wife Mourning, his sons George, Daniel, David, Basil and Jacob, and Civil and her husband John.\n\nHe was a slaveholder. The will left Civil the use of a woman named Easter, all of Easter's children, and a boy named Jack. More about them is in the story [Slavery](#/stories/slavery). (S439)",
-   "notes": "The will is known from a copy in his daughter's court case (S439). The summary does not say whether Mourning was Civil's mother.",
+   "parentLinkConfidence": "probable",
+   "bio": "Civil Kornegay's father, of Duplin County, North Carolina. His will of 31 January 1808 names his wife Mourning, his sons George, Daniel, David, Basil and Jacob, and Civil and her husband John.\n\nHe was very likely the son George in the will of [George Kornegay](#/person/george-kornegay-1701), who came to New Bern as a boy in 1710. That will left him 250 acres in Duplin County in 1773. (S729)\n\nHe was a slaveholder. The will left Civil the use of a woman named Easter, all of Easter's children, and a boy named Jack. More about them is in the story [Slavery](#/stories/slavery). (S439)",
+   "notes": "The will is known from a copy in his daughter's court case (S439). The summary does not say whether Mourning was Civil's mother. The link to his father rests on the same name, the same county and the land in the 1773 will (S729). His mother's name comes from an online family history only (S733).",
    "sources": [
-    "S439"
+    "S439",
+    "S729",
+    "S733"
    ],
    "siblingOrder": null,
    "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "george-kornegay-1701",
+   "name": "George Kornegay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1701",
+    "place": "Germany or Switzerland"
+   },
+   "death": {
+    "date": "1773-11",
+    "place": "Craven County, North Carolina"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 4020,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He came to North Carolina as a boy in 1710, with the Swiss and German families who started the town of New Bern. Family histories say he lost his parents, his brother and his sisters when the settlement was attacked in September 1711, and that a court placed him with a neighbor named Jacob Miller. (S733) The story is in [The orphan boy at New Bern](#/stories/new-bern-orphan).\n\nHe asked the colony for 640 acres about 1740. (S734) His will, signed on 2 November 1773, names nine sons and a daughter. He left his son George 250 acres in Duplin County. (S729)\n\nOne history says he told the council in 1742 that he had ten people in his family and six enslaved people. (S733)",
+   "notes": "The will and the land grant are records from his lifetime. His childhood comes from later family histories that quote the county's court minutes. One gives the year as 1712 and another as 1713, and the minutes themselves have not been seen (S733). In old papers the name is spelled Kernegee and Kornegey (S734, S729).",
+   "sources": [
+    "S729",
+    "S734",
+    "S733",
+    "S731"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-fisher-kornegay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-fisher-kornegay",
+   "name": "Mary (Fisher) Kornegay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 4021,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "thomas",
+   "line": "reach",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Named in an online family history as George Kornegay's wife. It says they married in 1726. (S733)",
+   "notes": "No record found so far names her. George's will of 1773 does not mention a wife (S729).",
+   "sources": [
+    "S733"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "george-kornegay-1701"
+   ],
    "photos": null
   },
   {
