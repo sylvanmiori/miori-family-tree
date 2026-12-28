@@ -1889,6 +1889,74 @@
    ]
   },
   {
+   "id": "gibsons-white-bird",
+   "title": "The Gibsons and the white bird",
+   "side": "patterson",
+   "people": [
+    "john-gibson-sr",
+    "rebecca-gibson",
+    "rebecca-gibson-stearns",
+    "john-gibson-jr",
+    "timothy-gibson",
+    "mary-gibson",
+    "nathaniel-gates-1675"
+   ],
+   "confidence": "unproven",
+   "summary": "A family accused its neighbors of witchcraft in 1659. Twenty years later one of those neighbors raised the family's youngest boy.",
+   "paragraphs": [
+    "In 1659, more than thirty years before the Salem witch trials, a farmer named [John Gibson](#/person/john-gibson-sr) told a Massachusetts court that two of his neighbors were witches. They were Winifred Holman, a widow, and her grown daughter Mary, who lived across the road from him in Cambridge. (S723) If one uncertain step in the family tree is right, John was an ancestor of Emmalie's.",
+    "The trouble started when John's married daughter [Rebecca](#/person/rebecca-gibson-stearns) began to have strange fits, and the family came to blame the Holmans. They wrote down everything that seemed odd to them. A milk-white bird kept landing by the house. John's son, [John Jr.](#/person/john-gibson-jr), threw stones at it and never hit it, and it always flew off toward the Holmans' house. John's wife said that on some days her spinning wheel would not work, and on other days it ran as well as ever. (S723)",
+    "Nothing came of the charge. Twenty-five neighbors signed papers in Winifred's favor, and two of them were deacons of the church. Then the Holmans took the Gibsons to court for slander. In April 1660 the jury let John and his wife go. It let Rebecca go because she had not been in her right mind. But it decided against John Jr., who was still under age. He told the court that he was heartily sorry and asked Mary Holman to forgive him. (S722, S723)",
+    "John Jr. died in 1679 and left small children, and the court told the town to find homes for them. The youngest boy, [Timothy](#/person/timothy-gibson), went to live with Abraham Holman, who was Winifred's son and Mary's brother. Abraham raised him. In 1703 he gave Timothy 60 acres \"to shew my love unto and care of Timothy Gibson now living with me,\" and he later trusted him to carry out his will. (S722)",
+    "Timothy's sister [Mary Gibson](#/person/mary-gibson) married [Nathaniel Gates](#/person/nathaniel-gates-1675) in October 1700. A month later Timothy married Nathaniel's sister. (S722) Court papers show that Nathaniel and Mary had a son, also named Nathaniel. Online family trees say he was the grandfather of Merrill Gates, and that is the uncertain step. No record found so far shows it. (S101)"
+   ],
+   "sources": [
+    "S723",
+    "S722",
+    "S101"
+   ],
+   "images": [
+    {
+     "id": "map-1635-cambridge",
+     "src": "media/history/map-1635-cambridge.jpg",
+     "width": 3209,
+     "height": 2027,
+     "caption": "Cambridge in 1635, drawn for a history of the town in 1877. The Gibsons and the Holmans lived a little way past the edge of this plan, out the highway to Watertown at the left.",
+     "credit": "Lucius R. Paige, History of Cambridge (1877); Internet Archive",
+     "source": "https://archive.org/details/historyofcambrid00paig",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1877"
+    },
+    {
+     "id": "cambridge-history-page-362",
+     "src": "media/history/cambridge-history-page-362.jpg",
+     "width": 1850,
+     "height": 3209,
+     "caption": "Part of what the Gibsons told the court in 1660, printed in 1877. The white bird is at the top, and the spinning wheel is farther down.",
+     "credit": "Lucius R. Paige, History of Cambridge (1877); Internet Archive",
+     "source": "https://archive.org/details/historyofcambrid00paig",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1877",
+     "after": 3
+    },
+    {
+     "id": "cambridge-history-page-364",
+     "src": "media/history/cambridge-history-page-364.jpg",
+     "width": 1850,
+     "height": 3209,
+     "caption": "The end of the case. Neighbors speak up for Winifred Holman at the top, and John Gibson Jr. says he is sorry near the bottom.",
+     "credit": "Lucius R. Paige, History of Cambridge (1877); Internet Archive",
+     "source": "https://archive.org/details/historyofcambrid00paig",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1877",
+     "after": 3
+    }
+   ]
+  },
+  {
    "id": "gates-diligent",
    "title": "Stephen Gates and the ship Diligent",
    "side": "patterson",
@@ -1899,14 +1967,16 @@
    ],
    "confidence": "unproven",
    "paragraphs": [
-    "Stephen Gates sailed from England on the Diligent and reached Boston on 10 August 1638. Old records say he once lost his job as town constable after quarreling with his neighbors. We still need records to prove every step from him down to Sarah Gates Bauer. (S101)",
+    "Stephen Gates sailed from England on the Diligent and reached Boston on 10 August 1638. Old records say he once lost his job as town constable after quarreling with his neighbors. Wills and court papers carry the family from him down to his great-grandson Nathaniel, born in 1712. The next step, from Nathaniel to Simon Gates, is only in online family trees so far. (S101, S722, S724)",
     "His family lived in some of the oldest towns in Massachusetts. The tree says his grandson Nathaniel was born at Marlborough in 1675, the year a war began between the colonists and the Native peoples of New England. [A map cut in 1677](#/records/map-1677-new-england) gives a number to every town that was attacked, and Marlborough is number 31. An even older map, [Suffolk in 1575](#/records/map-1575-suffolk), marks Coney Weston, the village in England where Stephen was baptized. [Norfolk about 1610](#/records/map-1610-norfolk) shows Hingham, the town his group left from. (S101, S618, S619, S652)"
    ],
    "sources": [
     "S101",
     "S618",
     "S619",
-    "S652"
+    "S652",
+    "S722",
+    "S724"
    ],
    "images": [
     {

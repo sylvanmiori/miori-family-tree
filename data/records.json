@@ -3772,6 +3772,242 @@
    "story": "robert-moulton-salem"
   },
   {
+   "id": "white-bird-1660",
+   "title": "The white bird and the spinning wheel",
+   "date": "April 1660",
+   "place": "Cambridge, Massachusetts",
+   "intro": "Part of the statement the Gibson family gave a court about their neighbors, Winifred and Mary Holman, whom they had accused of being witches. The papers were written by hand in 1660 and printed in a history of Cambridge in 1877.",
+   "pages": [
+    {
+     "src": "media/history/cambridge-history-page-362.jpg",
+     "width": 1850,
+     "height": 3209
+    }
+   ],
+   "people": [
+    "john-gibson-sr",
+    "john-gibson-jr",
+    "rebecca-gibson",
+    "rebecca-gibson-stearns"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.088,
+      0.0815,
+      0.82,
+      0.0585
+     ],
+     "title": "The bird",
+     "text": "\"It was all milk-white, save only a little gray on the wings.\" John Gibson was speaking.",
+     "person": "john-gibson-sr"
+    },
+    {
+     "box": [
+      0.088,
+      0.2575,
+      0.82,
+      0.0965
+     ],
+     "title": "\"The devilishest bird that ever I saw\"",
+     "text": "John Jr. was a good shot with a stone, and he could not hit it.",
+     "person": "john-gibson-jr"
+    },
+    {
+     "box": [
+      0.088,
+      0.4935,
+      0.82,
+      0.0965
+     ],
+     "title": "In the evening",
+     "text": "Rebecca Stearns saw it under her house. At first she took it for a cat.",
+     "person": "rebecca-gibson-stearns"
+    },
+    {
+     "box": [
+      0.088,
+      0.6295,
+      0.82,
+      0.0585
+     ],
+     "title": "The spinning wheel",
+     "text": "John's wife could not get it to work on some days. On others \"it would go very well.\"",
+     "person": "rebecca-gibson"
+    }
+   ],
+   "credit": "Lucius R. Paige, History of Cambridge (1877); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/historyofcambrid00paig",
+   "sources": [
+    "S723",
+    "S722"
+   ],
+   "story": "gibsons-white-bird"
+  },
+  {
+   "id": "holman-apology-1660",
+   "title": "The neighbors, the verdict and the apology",
+   "date": "April 1660",
+   "place": "Cambridge, Massachusetts",
+   "intro": "How the case ended. The Holmans had sued the Gibsons for calling them witches. This page has some of the neighbors who spoke up for Winifred Holman, the three verdicts, and John Gibson Jr.'s apology to Mary Holman.",
+   "pages": [
+    {
+     "src": "media/history/cambridge-history-page-364.jpg",
+     "width": 1850,
+     "height": 3209
+    }
+   ],
+   "people": [
+    "john-gibson-jr",
+    "john-gibson-sr",
+    "rebecca-gibson-stearns"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.088,
+      0.157,
+      0.82,
+      0.098
+     ],
+     "title": "The neighbors",
+     "text": "Eighteen people signed this paper. Seven others had signed another one. John Bridge and Gregory Stone were deacons."
+    },
+    {
+     "box": [
+      0.088,
+      0.2755,
+      0.82,
+      0.0975
+     ],
+     "title": "John Gibson and his wife",
+     "text": "The jury let them go.",
+     "person": "john-gibson-sr"
+    },
+    {
+     "box": [
+      0.088,
+      0.373,
+      0.82,
+      0.137
+     ],
+     "title": "Rebecca Stearns",
+     "text": "The court decided she was \"deprived of her natural reason\" when she spoke.",
+     "person": "rebecca-gibson-stearns"
+    },
+    {
+     "box": [
+      0.088,
+      0.7045,
+      0.82,
+      0.1175
+     ],
+     "title": "The apology",
+     "text": "John Gibson Jr. was \"heartily sorry\" and asked Mary Holman to forgive him.",
+     "person": "john-gibson-jr"
+    },
+    {
+     "box": [
+      0.088,
+      0.8225,
+      0.82,
+      0.078
+     ],
+     "title": "Afterward",
+     "text": "As far as the records show, no one accused the Holmans again."
+    }
+   ],
+   "credit": "Lucius R. Paige, History of Cambridge (1877); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/historyofcambrid00paig",
+   "sources": [
+    "S723",
+    "S722"
+   ],
+   "story": "gibsons-white-bird"
+  },
+  {
+   "id": "map-1635-cambridge",
+   "kind": "map",
+   "title": "Cambridge in 1635",
+   "date": "1635, drawn in 1877",
+   "place": "Cambridge, Massachusetts",
+   "intro": "A plan of the first streets of Cambridge, made from the town's old land records. The numbers match a list of who owned each lot in 1635 and in 1642.",
+   "pages": [
+    {
+     "src": "media/history/map-1635-cambridge.jpg",
+     "width": 3209,
+     "height": 2027
+    }
+   ],
+   "people": [
+    "john-gibson-sr",
+    "stephen-gates-sr"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0567,
+      0.265,
+      0.083,
+      0.125
+     ],
+     "title": "Highway to Watertown",
+     "text": "The Gibsons and the Holmans lived out this way, a little past the edge of the plan.",
+     "person": "john-gibson-sr"
+    },
+    {
+     "box": [
+      0.5415,
+      0.128,
+      0.0205,
+      0.0345
+     ],
+     "title": "3: Harvard College",
+     "text": "The college owned this lot by 1642."
+    },
+    {
+     "box": [
+      0.3735,
+      0.572,
+      0.0255,
+      0.0335
+     ],
+     "title": "39: the meeting house",
+     "text": "The town's first church."
+    },
+    {
+     "box": [
+      0.7445,
+      0.349,
+      0.0205,
+      0.0335
+     ],
+     "title": "8: Thomas Danforth",
+     "text": "He lived here in 1642. In 1659 he signed the paper that ordered the Holmans brought to court."
+    },
+    {
+     "box": [
+      0.118,
+      0.5475,
+      0.0265,
+      0.0335
+     ],
+     "title": "32: William Dickson",
+     "text": "He lived here in 1642. He was one of the neighbors who spoke up for Winifred Holman."
+    }
+   ],
+   "credit": "Lucius R. Paige, History of Cambridge (1877); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/historyofcambrid00paig",
+   "sources": [
+    "S723",
+    "S722"
+   ],
+   "story": "gibsons-white-bird"
+  },
+  {
    "id": "moulton-families-1873",
    "title": "The Moultons of Wales, Massachusetts",
    "date": "1873",

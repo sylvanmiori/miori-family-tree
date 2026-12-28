@@ -7959,6 +7959,83 @@
     "https://archive.org/details/hallsofnewenglan00hall"
    ],
    "confidence": null
+  },
+  {
+   "id": "S722",
+   "type": "book",
+   "kind": "record",
+   "title": "Mehitable C. C. Wilson, John Gibson of Cambridge, Massachusetts, and His Descendants (1900)",
+   "detail": "Pages 1 to 26. John Gibson was in Cambridge by 1634 and died there in 1694, aged 93. His granddaughter Mary Gibson married Nathaniel Gates in Concord on 17 October 1700. Nathaniel left no will. The inventory is dated 15 December 1731, and the 1732 settlement names his children Stephen, Mary, Martha, Rebecca, Sarah and Nathaniel, a minor with a guardian. Stephen Gates Jr. died in Stow on 9 July 1707, and his will left 300 acres to his six sons. Timothy Gibson was raised by Abraham Holman, a son of William and Winifred Holman.",
+   "urls": [
+    "https://archive.org/details/johngibsonofcamb00byuwils"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S723",
+   "type": "book",
+   "kind": "record",
+   "title": "Lucius R. Paige, History of Cambridge, Massachusetts, 1630 to 1877 (1877)",
+   "detail": "Pages 356 to 364 print the court papers of 1659 and 1660: the warrant for Winifred and Mary Holman on suspicion of witchcraft, the Gibsons' statement, two papers signed by neighbors in Winifred's favor, the verdicts, and John Gibson Jr.'s apology. The book also has a plan of the town in 1635 with a key to the lots.",
+   "urls": [
+    "https://archive.org/details/historyofcambrid00paig"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S724",
+   "type": "book",
+   "kind": "record",
+   "title": "Charles Otis Gates, Stephen Gates of Hingham and Lancaster, Massachusetts, and His Descendants (1898)",
+   "detail": "Pages 9 to 16. Stephen Gates made his will on 9 June 1662, and it was proved on 7 October 1662. It left the house and lot in Lancaster to his oldest son, Stephen. The younger Stephen's will was made in Stow on 5 September 1701 and proved in 1707. His children include Nathaniel, born in 1675. Nathaniel's children include Nathaniel, born on 19 August 1712.",
+   "urls": [
+    "https://archive.org/details/stephengateshin00gategoog"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S725",
+   "type": "book",
+   "kind": "record",
+   "title": "Vital Records of Stow, Massachusetts, to the Year 1850 (1911)",
+   "detail": "The births list Nathaniel, son of Nathaniel and Mary Gates, on 19 August 1712. No Simon Gates is listed for 1762 or any year near it.",
+   "urls": [
+    "https://archive.org/details/vitalrecordsofst00stow"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S726",
+   "type": "book",
+   "kind": "record",
+   "title": "Henry Bond, Genealogies of the Families and Descendants of the Early Settlers of Watertown, Massachusetts (1855)",
+   "detail": "Page 657. Richard Woodward's wife Rose died on 6 October 1662. He then married Ann, the widow of Stephen Gates of Cambridge; the marriage settlement is dated 18 April 1663. His son George and George's first wife, Mary, had a daughter Sarah, born on 6 February 1643, who married the younger Stephen Gates about 1664.",
+   "urls": [
+    "https://archive.org/details/familymemorialsg00bond"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S727",
+   "type": "book",
+   "kind": "record",
+   "title": "Newton Reed, Early History of Amenia (1875)",
+   "detail": "The pledge to support the Revolution that was carried around Amenia, New York, in June and July 1775, with the names of the signers. They include John, Nathaniel, Nathaniel Jr., Gerard and Stephen Gates.",
+   "urls": [
+    "https://archive.org/details/earlyhistoryofam00reed"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S728",
+   "type": "book",
+   "kind": "record",
+   "title": "L. Van Alstyne, Burying Grounds of Sharon, Connecticut, Amenia and North East, New York (1903)",
+   "detail": "The Amenia burying ground has a stone for Alice, wife of Nathaniel Gates Jr., who died on 18 August 1774, aged 24.",
+   "urls": [
+    "https://archive.org/details/buryinggroundsof00vana"
+   ],
+   "confidence": null
   }
  ]
 }

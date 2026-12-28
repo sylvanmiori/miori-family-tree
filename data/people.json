@@ -11207,9 +11207,10 @@
     "S101",
     "S127",
     "S700",
-    "S701"
+    "S701",
+    "S725"
    ],
-   "notes": "His birth in Stow, Massachusetts, and his own parents come from a family tree online (S101). No record found so far shows them.",
+   "notes": "His birth date and his parents come from a family tree online (S101). No record found so far shows them. The tree says he was born in Stow, Massachusetts, but that town's printed birth records do not have him (S725). It also says his parents had married in Canterbury, Connecticut, and that his father died in Sharon, so he may have been born in Connecticut or New York.",
    "spouseIds": [
     "catherine-moulton"
    ],
@@ -11332,7 +11333,7 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1712",
+    "date": "1712-08-19",
     "place": "Stow, Massachusetts"
    },
    "death": {
@@ -11348,11 +11349,20 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "WikiTree, a family tree anyone can edit, lists Nathaniel Gates as the father of Simon Robbins Gates Sr. We have not found the original records yet.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "The birth records of Stow have him as the son of Nathaniel and Mary Gates. (S725) His father died in 1731, and because he was under 21 the court named a guardian for him. (S722)\n\nWikiTree says he married Hannah Robbins in Canterbury, Connecticut, in 1736, and that Simon Robbins Gates Sr. was their son. (S101) No record found so far shows that he was Simon's father.",
    "sources": [
-    "S101"
-   ]
+    "S725",
+    "S722",
+    "S724",
+    "S101",
+    "S727",
+    "S728"
+   ],
+   "spouseIds": [
+    "hannah-robbins"
+   ],
+   "notes": "WikiTree says he died in Sharon, Connecticut, on 4 April 1774 (S101). Across the state line in Amenia, New York, a Nathaniel Gates and a Nathaniel Gates Jr. both signed a pledge to support the Revolution in the summer of 1775. John, Stephen and Gerard Gates signed it too, and WikiTree gives Nathaniel sons named John, Stephen and Jared (S727, S101). Amenia also has the gravestone of Alice, the wife of a Nathaniel Gates Jr., who died in August 1774 (S728). So he may have lived longer than the tree says."
   },
   {
    "id": "hannah-robbins",
@@ -11372,9 +11382,12 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "WikiTree, a family tree anyone can edit, lists Hannah (Robbins) Gates as the mother of Simon Robbins Gates Sr. We have not found the original records yet.",
+   "bio": "WikiTree says she was born in Canterbury, Connecticut, in 1716, and married Nathaniel Gates there in 1736. It gives them eleven children, and Simon Robbins Gates Sr. is the youngest. (S101) No record found so far shows this.",
    "sources": [
     "S101"
+   ],
+   "spouseIds": [
+    "nathaniel-gates-1712"
    ]
   },
   {
@@ -11459,11 +11472,17 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "WikiTree, a family tree anyone can edit, lists Nathaniel Gates as the father of the Nathaniel Gates born in 1712. We have not found the original records yet.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He was one of the six sons who shared their father's 300-acre farm in Stow. He married Mary Gibson in Concord on 17 October 1700. He died in 1731 without a will, so the court divided what he owned. The papers name his children: Stephen, Mary, Martha, Rebecca, Sarah and Nathaniel. (S722, S724)",
    "sources": [
+    "S722",
+    "S724",
     "S101"
-   ]
+   ],
+   "spouseIds": [
+    "mary-gibson"
+   ],
+   "notes": "The papers above are solid. The weak step is lower down: only online family trees say that Simon Gates was a son of the Nathaniel Gates born in 1712. (S101)"
   },
   {
    "id": "mary-gibson",
@@ -11471,10 +11490,13 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": null,
+    "place": "Cambridge, Massachusetts"
+   },
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "john-gibson-jr",
+   "motherId": "rebecca-errington",
    "generation": 10,
    "ahnentafel": 849,
    "relationToKids": "great-great-great-great-great-great-great-grandparent",
@@ -11482,11 +11504,26 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "WikiTree, a family tree anyone can edit, lists Mary (Gibson) Gates as the mother of Nathaniel Gates. We have not found the original records yet.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "She was a small child when her father died in 1679. She married Nathaniel Gates in Concord on 17 October 1700, and they lived in Stow. A month after the wedding her brother Timothy married Nathaniel's sister Rebecca. (S722)",
    "sources": [
+    "S722",
     "S101"
-   ]
+   ],
+   "spouseIds": [
+    "nathaniel-gates-1675"
+   ],
+   "notes": "The papers above are solid. The weak step is lower down: only online family trees say that Simon Gates was a son of the Nathaniel Gates born in 1712. (S101)",
+   "marriage": {
+    "spouseId": "nathaniel-gates-1675",
+    "spouse": "Nathaniel Gates",
+    "date": "1700-10-17",
+    "place": "Concord, Massachusetts",
+    "confidence": "confirmed",
+    "sources": [
+     "S722"
+    ]
+   }
   },
   {
    "id": "robert-wear",
@@ -11610,7 +11647,7 @@
     "place": "Hingham, England"
    },
    "death": {
-    "date": "1707",
+    "date": "1707-07-09",
     "place": "Stow, Massachusetts"
    },
    "fatherId": "stephen-gates-sr",
@@ -11622,11 +11659,18 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "Came to New England as a child with his parents in 1638.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He came to New England as a small child with his parents in 1638. (S101) His father's will left him the house and lot in Lancaster, Massachusetts. (S724) He later lived in Marlborough and Stow. His own will left his 300-acre farm to his six sons. (S722, S724)",
    "sources": [
+    "S724",
+    "S722",
+    "S726",
     "S101"
-   ]
+   ],
+   "spouseIds": [
+    "sarah-woodward"
+   ],
+   "notes": "WikiTree gives his birth as 1634. The 1898 family history guesses about 1640 (S101, S724)."
   },
   {
    "id": "sarah-woodward",
@@ -11634,10 +11678,13 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1643-02-06",
+    "place": "Watertown, Massachusetts"
+   },
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "george-woodward",
+   "motherId": "mary-woodward",
    "generation": 11,
    "ahnentafel": 1697,
    "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
@@ -11645,10 +11692,16 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "WikiTree, a family tree anyone can edit, lists Sarah (Woodward) Gates as the mother of Nathaniel Gates. We have not found the original records yet.",
+   "parentLinkConfidence": "confirmed",
+   "bio": "She married Stephen Gates Jr. about 1664. Her grandfather, Richard Woodward, had married Stephen's widowed mother the year before. (S726)",
    "sources": [
+    "S726",
+    "S722",
+    "S724",
     "S101"
+   ],
+   "spouseIds": [
+    "stephen-gates-jr"
    ]
   },
   {
@@ -11676,10 +11729,16 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": "unproven",
-   "bio": "Sailed on the ship Diligent from Hingham, England, and reached Boston on 10 August 1638. Old records say he lost his constable's staff after quarreling with neighbors. The immigrant is well documented in print; the chain of generations down to Merrill Gates is not yet proven.",
+   "bio": "He sailed on the ship Diligent from Hingham, England, and reached Boston on 10 August 1638. (S101) He lived in Hingham, Lancaster and Cambridge, Massachusetts. In Lancaster he was made constable in 1657, and he lost the job after quarreling with his neighbors. His will, made in June 1662, left the house in Lancaster to his oldest son, Stephen, and the home in Cambridge to his wife Ann and son Simon. His sons tried to have the will thrown out, and they lost. (S722, S724)",
    "sources": [
+    "S724",
+    "S722",
     "S101"
-   ]
+   ],
+   "spouseIds": [
+    "ann-neave"
+   ],
+   "notes": "Wills and court papers carry the family from him down to his great-grandson Nathaniel, born in 1712. The next step, from Nathaniel to Simon Gates, is only in online family trees (S101)."
   },
   {
    "id": "ann-neave",
@@ -11687,8 +11746,14 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
-   "death": null,
+   "birth": {
+    "date": "about 1603",
+    "place": "England"
+   },
+   "death": {
+    "date": "1683-02-05",
+    "place": "Stow, Massachusetts"
+   },
    "fatherId": null,
    "motherId": null,
    "generation": 12,
@@ -11699,10 +11764,18 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Wife of Stephen Gates; came with him in 1638.",
+   "bio": "She came to Massachusetts with her husband, Stephen Gates, and two children in 1638. After he died she married Richard Woodward of Watertown in 1663, and he died two years later. She lived to be about 80. (S722, S726)",
    "sources": [
+    "S722",
+    "S726",
+    "S724",
     "S101"
-   ]
+   ],
+   "spouseIds": [
+    "stephen-gates-sr",
+    "richard-woodward"
+   ],
+   "notes": "WikiTree gives her last name as Neave (S101). An older family history says it was Hill (S724)."
   },
   {
    "id": "eustace-gates",
@@ -22899,6 +22972,566 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-gibson-jr",
+   "name": "John Gibson Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1641",
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": {
+    "date": "1679-10-15",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": "john-gibson-sr",
+   "motherId": "rebecca-gibson",
+   "generation": 11,
+   "ahnentafel": 1698,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He was still under age in 1660 when a court found that he had slandered his neighbor Mary Holman by calling her a witch. He told the court he was sorry and asked her to forgive him. (S723) The story is in [The Gibsons and the white bird](#/stories/gibsons-white-bird).\n\nHe married Rebecca Errington on 9 December 1668. He rode with the Cambridge troopers in King Philip's War in 1675 and 1676. When he died in 1679 he left small children, and the court told the town to find homes for them. (S722)",
+   "notes": "The papers above are solid. The weak step is lower down: only online family trees say that Simon Gates was a son of the Nathaniel Gates born in 1712. (S101)",
+   "sources": [
+    "S722",
+    "S723"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "rebecca-errington"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "rebecca-errington",
+    "spouse": "Rebecca Errington",
+    "date": "1668-12-09",
+    "place": null,
+    "confidence": "confirmed",
+    "sources": [
+     "S722"
+    ]
+   }
+  },
+  {
+   "id": "rebecca-errington",
+   "name": "Rebecca (Errington) Gibson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": {
+    "date": "1713-12-04",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": "abraham-errington",
+   "motherId": "rebecca-cutler",
+   "generation": 11,
+   "ahnentafel": 1699,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A blacksmith's daughter from Cambridge. She outlived her husband, John Gibson Jr., by 34 years. (S722)",
+   "notes": "The papers above are solid. The weak step is lower down: only online family trees say that Simon Gates was a son of the Nathaniel Gates born in 1712. (S101)",
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-gibson-jr"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-gibson-sr",
+   "name": "John Gibson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1601",
+    "place": "England"
+   },
+   "death": {
+    "date": "1694",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3396,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "A farmer who was in Cambridge by 1634, when the town was still called Newtowne. In 1637 he agreed to look after 100 of the town's cows for a summer for 20 pounds. (S722) In 1659 he accused his neighbors Winifred Holman and her daughter Mary of being witches. (S723) The story is in [The Gibsons and the white bird](#/stories/gibsons-white-bird).\n\nIn 1688, when he was about 87, he signed a letter to the king of England asking him to protect the settlers' land. He died at 93. (S722)",
+   "notes": "The papers above are solid. The weak step is lower down: only online family trees say that Simon Gates was a son of the Nathaniel Gates born in 1712. (S101) His birthplace is a guess in the family history (S722).",
+   "sources": [
+    "S722",
+    "S723"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "rebecca-gibson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rebecca-gibson",
+   "name": "Rebecca Gibson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1661-12",
+    "place": "Roxbury, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3397,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "John Gibson's first wife. She told the court in 1660 that her spinning wheel would not work on some days and ran well on others, and that she suspected her neighbors. (S723) She was buried in Roxbury in December 1661. (S722)",
+   "notes": "No record found gives her last name before she married.",
+   "sources": [
+    "S722",
+    "S723"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-gibson-sr"
+   ],
+   "photos": null
+  },
+  {
+   "id": "abraham-errington",
+   "name": "Abraham Errington",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1622",
+    "place": "Newcastle upon Tyne, England"
+   },
+   "death": {
+    "date": "1677-05-09",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": "ann-errington",
+   "generation": 12,
+   "ahnentafel": 3398,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A blacksmith who came from Newcastle in the north of England. He lived in Cambridge by 1649. (S722)",
+   "notes": null,
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "rebecca-cutler"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rebecca-cutler",
+   "name": "Rebecca (Cutler) Errington",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "England"
+   },
+   "death": {
+    "date": "1697",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": "robert-cutler",
+   "motherId": "rebecca-cutler-sr",
+   "generation": 12,
+   "ahnentafel": 3399,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Deacon Robert Cutler's daughter. She and Abraham Errington had eight children, and three of them died young. In 1689, after a son died, the Cambridge church sent money to help her. (S722)",
+   "notes": null,
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "abraham-errington"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ann-errington",
+   "name": "Ann Errington",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1576",
+    "place": "Newcastle upon Tyne, England"
+   },
+   "death": {
+    "date": "1653-12-11",
+    "place": "Cambridge, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6797,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "A widow who came to Cambridge from Newcastle in the north of England with her children Abraham and Rebecca. She died at 77. (S722)",
+   "notes": null,
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "robert-cutler",
+   "name": "Robert Cutler",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "England"
+   },
+   "death": {
+    "date": "1665-03-07",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6798,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "He settled in Charlestown, Massachusetts, by 1637 and became a deacon of the church there in 1659. One of his grandsons, Timothy Cutler, was president of Yale. (S722)",
+   "notes": null,
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "rebecca-cutler-sr"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rebecca-cutler-sr",
+   "name": "Rebecca Cutler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1677",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6799,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Robert Cutler's wife. (S722)",
+   "notes": null,
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "robert-cutler"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-woodward",
+   "name": "George Woodward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1620",
+    "place": "Ipswich, England"
+   },
+   "death": {
+    "date": "1676-05-31",
+    "place": "Watertown, Massachusetts"
+   },
+   "fatherId": "richard-woodward",
+   "motherId": "rose-woodward",
+   "generation": 12,
+   "ahnentafel": 3394,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He came to Massachusetts as a boy in 1634 with his parents and his brother John. He and his first wife, Mary, had eight children. (S722, S726)",
+   "notes": "The 1898 Gates family history gives Sarah's mother as Elizabeth Hammond (S724). George married Elizabeth in 1659, sixteen years after Sarah was born (S726).",
+   "sources": [
+    "S726",
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-woodward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-woodward",
+   "name": "Mary Woodward",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3395,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "George Woodward's first wife, and Sarah's mother. The records give only her first name. (S726)",
+   "notes": null,
+   "sources": [
+    "S726"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "george-woodward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "richard-woodward",
+   "name": "Richard Woodward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1589",
+    "place": "Ipswich, England"
+   },
+   "death": {
+    "date": "1665-02-16",
+    "place": "Watertown, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6788,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "He came from Ipswich, England, in 1634 on the ship Elizabeth with his wife Rose and their two sons. He owned more than 300 acres in Watertown. (S722, S726)\n\nRose died in October 1662. The next spring he married Ann Gates, whose husband Stephen had died in September 1662. A year or so later Ann's son Stephen married Richard's granddaughter Sarah. So Richard is in the family twice, as an ancestor and as a stepfather. (S726)",
+   "notes": null,
+   "sources": [
+    "S726",
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "rose-woodward",
+    "ann-neave"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rose-woodward",
+   "name": "Rose Woodward",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1582",
+    "place": null
+   },
+   "death": {
+    "date": "1662-10-06",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6789,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Richard Woodward's first wife. She crossed the ocean with him and their two sons in 1634. (S722, S726)",
+   "notes": "Bond says she died at 80. The Gates family history gives her age as 50 in 1634, which is close (S724, S726).",
+   "sources": [
+    "S726",
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "richard-woodward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rebecca-gibson-stearns",
+   "name": "Rebecca (Gibson) Stearns",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1635",
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": null,
+   "fatherId": "john-gibson-sr",
+   "motherId": "rebecca-gibson",
+   "generation": 11,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "John Gibson's oldest daughter. She married Charles Stearns of Watertown on 22 June 1654. (S722) She believed that her neighbor Mary Holman had bewitched her. The court in 1660 decided that she had not been in her right mind when she said so. (S723) The story is in [The Gibsons and the white bird](#/stories/gibsons-white-bird).",
+   "notes": null,
+   "sources": [
+    "S722",
+    "S723"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "timothy-gibson",
+   "name": "Timothy Gibson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1679",
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": {
+    "date": "1757-07-14",
+    "place": "Stow, Massachusetts"
+   },
+   "fatherId": "john-gibson-jr",
+   "motherId": "rebecca-errington",
+   "generation": 10,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Mary Gibson's younger brother. He was a baby when their father died. Abraham Holman raised him, though the Gibsons had once accused Abraham's mother and sister of being witches. Abraham gave him 60 acres in 1703 and named him in his will. Timothy became a deacon in Stow. (S722) The story is in [The Gibsons and the white bird](#/stories/gibsons-white-bird).",
+   "notes": null,
+   "sources": [
+    "S722"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "rebecca-gates-gibson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "rebecca-gates-gibson",
+   "name": "Rebecca (Gates) Gibson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1682-07-23",
+    "place": "Marlborough, Massachusetts"
+   },
+   "death": {
+    "date": "1754-01-21",
+    "place": "Stow, Massachusetts"
+   },
+   "fatherId": "stephen-gates-jr",
+   "motherId": "sarah-woodward",
+   "generation": 10,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "unproven",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Nathaniel Gates's younger sister. She married Timothy Gibson in Concord on 17 November 1700, one month after her brother married Timothy's sister Mary. (S722)",
+   "notes": null,
+   "sources": [
+    "S722",
+    "S724"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "timothy-gibson"
+   ],
    "photos": null
   }
  ]
