@@ -10696,9 +10696,10 @@
    "sources": [
     "S41",
     "S1",
-    "S704"
+    "S704",
+    "S711"
    ],
-   "notes": "The same census counts 53 enslaved people in Joseph Andre's household (S704)."
+   "notes": "The same census counts 53 enslaved people in Joseph Andre's household (S704). A Joseph Andre married Marie Jeanne Pourciau in the parish on 24 November 1801 (S711). If he was the father, Jacques was a son of an earlier marriage."
   },
   {
    "id": "elise-bergeron",
@@ -11142,9 +11143,10 @@
    "bio": "His gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren. Buried in the Wear Family Cemetery, Clay, Alabama.\n\nIn 1850 he and Rebecca were farming in Jefferson County, Alabama, with ten children at home, from Andrew, 16, down to Matthew, six months. (S705) Jacob and Robert Wear, also born in Tennessee, lived nearby.",
    "sources": [
     "S96",
-    "S705"
+    "S705",
+    "S710"
    ],
-   "notes": "The 1850 census spells the name Ware (S705). That Samuel Wear was his father comes from Find a Grave and WikiTree. They are buried in the same family cemetery, but no paper found so far says so."
+   "notes": "The 1850 census spells the name Ware (S705). That Samuel Wear was his father comes from Find a Grave and WikiTree. They are buried in the same family cemetery, but no paper found so far says so. A list of the gravestones made in 2007 also calls him Samuel's son (S710)."
   },
   {
    "id": "rebecca-taylor-wear",
@@ -11245,16 +11247,19 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Merrill Gates's mother, very likely. She was born in July 1781, the oldest child of Ebenezer Moulton of South Brimfield, Massachusetts. (S695) Her first husband was Elias Munger. After he died she married Simon Gates in Clark County, Ohio, on 5 February 1820. (S127, S701)\n\nShe was widowed again and went on to Indiana. In 1850 she was 68 and living next door to Merrill, in the same house as Elijah and Sybil Munger, who look to be children of her first marriage. (S699) She is buried in Kosciusko County. (S701)\n\nHer family goes back to a shipbuilder who came to Salem in 1629. The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Merrill Gates's mother, very likely. She was born on 25 July 1781, the only child of Ebenezer Moulton and Jane Fuller of South Brimfield, Massachusetts. (S707) Her mother seems to have died before she was three. At sixteen she married Elias Munger, on 1 February 1798. (S709) After he died she married Simon Gates in Clark County, Ohio, on 5 February 1820. (S127, S701)\n\nShe was widowed again and went on to Indiana. In 1850 she was 68 and living next door to Merrill, in the same house as Elijah and Sybil Munger, who look to be children of her first marriage. (S699) She is buried in Kosciusko County. (S701)\n\nHer family goes back to a shipbuilder who came to Salem in 1629. The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).",
    "sources": [
     "S101",
     "S127",
     "S695",
     "S699",
-    "S701"
+    "S701",
+    "S706",
+    "S707",
+    "S709"
    ],
-   "notes": "The 1850 census says she was born in Connecticut (S699). The Moulton family history lists her with the family in South Brimfield, Massachusetts, a few miles from the Connecticut line (S695).",
+   "notes": "The 1850 census says she was born in Connecticut (S699). Her mother's family lived there, a few miles from South Brimfield, Massachusetts (S706).",
    "spouseIds": [
     "simon-gates-sr"
    ]
@@ -21255,25 +21260,23 @@
    "fatherId": "robert-moulton-1644",
    "motherId": "mary-cook",
    "generation": 11,
-   "ahnentafel": 1704,
-   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-great-granduncle",
    "side": "patterson",
    "line": "bauer",
-   "directAncestor": true,
+   "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "He was about sixteen when his father spoke at the witch trials. He married Hannah Groves of Beverly in April 1698. They lived in Salem, then in Windham, Connecticut, and at last in Brimfield, Massachusetts, and had thirteen children. (S695)",
+   "bio": "He was about sixteen when his father spoke at the witch trials. He married Hannah Groves of Beverly in April 1698. They lived in Salem, then in Windham, Connecticut, and at last in Brimfield, Massachusetts, and had thirteen children. (S695) His younger brother [Ebenezer](#/person/ebenezer-moulton-1678) is the one in Emmalie's line.",
    "notes": null,
    "sources": [
     "S695"
    ],
    "siblingOrder": null,
-   "spouseIds": [
-    "hannah-groves"
-   ],
+   "spouseIds": null,
    "photos": null,
    "marriage": {
-    "spouseId": "hannah-groves",
+    "spouseId": null,
     "spouse": "Hannah Groves",
     "date": "1698-04",
     "place": "Beverly, Massachusetts",
@@ -21284,126 +21287,21 @@
    }
   },
   {
-   "id": "hannah-groves",
-   "name": "Hannah (Groves) Moulton",
-   "knownAs": null,
-   "sex": "F",
-   "living": false,
-   "birth": null,
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
-   "generation": 11,
-   "ahnentafel": 1705,
-   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
-   "side": "patterson",
-   "line": "bauer",
-   "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "She was from Beverly, Massachusetts. She married Robert Moulton in April 1698 and had thirteen children, including twins. She was still living when he died in 1756. (S695)",
-   "notes": null,
-   "sources": [
-    "S695"
-   ],
-   "siblingOrder": null,
-   "spouseIds": [
-    "robert-moulton-1675"
-   ],
-   "photos": null
-  },
-  {
-   "id": "john-moulton-1721",
-   "name": "John Moulton",
-   "knownAs": null,
-   "sex": "M",
-   "living": false,
-   "birth": {
-    "date": "1721-02-01",
-    "place": null,
-    "note": "Written 1 February 1720-1 in the old calendar."
-   },
-   "death": {
-    "date": "about 1791",
-    "place": "South Brimfield, Massachusetts"
-   },
-   "fatherId": "robert-moulton-1675",
-   "motherId": "hannah-groves",
-   "generation": 10,
-   "ahnentafel": 852,
-   "relationToKids": "great-great-great-great-great-great-great-grandparent",
-   "side": "patterson",
-   "line": "bauer",
-   "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "The youngest of Robert and Hannah Moulton's thirteen children. He married Ruth Bound in Brimfield on 20 May 1742. They lived in Brimfield and South Brimfield. He married again, and his second wife, Dorothy, outlived him. He made his will in October 1790, and it was proved in April 1791. (S695)",
-   "notes": null,
-   "sources": [
-    "S695"
-   ],
-   "siblingOrder": null,
-   "spouseIds": [
-    "ruth-bound"
-   ],
-   "photos": null,
-   "marriage": {
-    "spouseId": "ruth-bound",
-    "spouse": "Ruth Bound",
-    "date": "1742-05-20",
-    "place": "Brimfield, Massachusetts",
-    "confidence": "probable",
-    "sources": [
-     "S695"
-    ]
-   }
-  },
-  {
-   "id": "ruth-bound",
-   "name": "Ruth (Bound) Moulton",
-   "knownAs": null,
-   "sex": "F",
-   "living": false,
-   "birth": null,
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
-   "generation": 10,
-   "ahnentafel": 853,
-   "relationToKids": "great-great-great-great-great-great-great-grandparent",
-   "side": "patterson",
-   "line": "bauer",
-   "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "She married John Moulton in Brimfield, Massachusetts, in May 1742. Their oldest son was named John Bound Moulton, after her family. (S695)",
-   "notes": null,
-   "sources": [
-    "S695"
-   ],
-   "siblingOrder": null,
-   "spouseIds": [
-    "john-moulton-1721"
-   ],
-   "photos": null
-  },
-  {
    "id": "ebenezer-moulton",
    "name": "Ebenezer Moulton",
    "knownAs": null,
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1747-01-28",
-    "place": "Brimfield, Massachusetts",
-    "note": "Written 28 January 1746-7 in the old calendar."
+    "date": "1756-03-08",
+    "place": "Brimfield, Massachusetts"
    },
    "death": {
-    "date": "1816",
-    "place": null
+    "date": "1816-02-24",
+    "place": "South Brimfield, Massachusetts"
    },
-   "fatherId": "john-moulton-1721",
-   "motherId": "ruth-bound",
+   "fatherId": "jonathan-moulton",
+   "motherId": "annah-moulton",
    "generation": 9,
    "ahnentafel": 426,
    "relationToKids": "great-great-great-great-great-great-grandparent",
@@ -21411,10 +21309,13 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "Catherine's father. He served in the Revolution and lived in South Brimfield, Massachusetts. Catherine was the oldest of his nine children, and two of them died as babies. His wife Mehitable outlived him. Catherine's mother seems to have been an earlier wife, Jane. (S695, S701)",
-   "notes": null,
+   "parentLinkConfidence": "confirmed",
+   "bio": "Catherine's father. He lived in South Brimfield, Massachusetts, now the town of Wales. He married three times: Jane Fuller in 1778, Mary Rogers in 1784 and Mehitabel Needham in 1786. Catherine was Jane's only child. (S707) The family history says he served in the Revolution, though it may mean the other Ebenezer. (S695)\n\nThe man who later wrote the town's history by hand said of him: \"It cannot be herein told that he ever did deport himself incompatibly with the requirements of moral right.\" (S707) The page is in Records: [the Moultons of Wales](#/records/moulton-families-1873).",
+   "notes": "There were two Ebenezer Moultons in Brimfield, second cousins. The printed family history and WikiTree give Catherine's father as the one born in 1747 to John and Ruth (S695, S701). The handwritten town history says he was the son of Jonathan and Annah and died at 60 in 1816 (S707), and the town records have that Ebenezer born on 8 March 1756 (S708).",
    "sources": [
+    "S707",
+    "S708",
+    "S709",
     "S695",
     "S701"
    ],
@@ -21422,7 +21323,18 @@
    "spouseIds": [
     "jane-fuller-moulton"
    ],
-   "photos": null
+   "photos": null,
+   "marriage": {
+    "spouseId": "jane-fuller-moulton",
+    "spouse": "Jane Fuller",
+    "date": "1778-09-17",
+    "place": null,
+    "confidence": "confirmed",
+    "sources": [
+     "S707",
+     "S709"
+    ]
+   }
   },
   {
    "id": "jane-fuller-moulton",
@@ -21430,22 +21342,27 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1759-01-10",
+    "place": "Mansfield, Connecticut"
+   },
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "william-fuller-mansfield",
+   "motherId": "jane-hall-fuller",
    "generation": 9,
    "ahnentafel": 427,
    "relationToKids": "great-great-great-great-great-great-grandparent",
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Catherine's mother, Ebenezer Moulton's first wife. The Moulton family history is not sure of her name and prints it as \"Jain (?).\" A family tree online says she was Jane Fuller of Mansfield, Connecticut. (S695, S701)",
-   "notes": null,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Catherine's mother. She married Ebenezer Moulton on 17 September 1778 and had one child, Catherine, in 1781. She seems to have died by June 1784, when Ebenezer married again. (S707)\n\nShe was very likely the Jane Fuller born in Mansfield, Connecticut, on 10 January 1759. That Jane had a sister Mehitable, born 7 December 1756. (S706) In 1777 a Mehitable Fuller with the very same birthday married Ichabod Munger of South Brimfield. (S709) Jane married there the next year, and her daughter Catherine later married a Munger too.",
+   "notes": "The date of her death is not recorded.",
    "sources": [
-    "S695",
+    "S706",
+    "S707",
+    "S709",
     "S701"
    ],
    "siblingOrder": null,
@@ -21557,10 +21474,13 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "about 1834",
+    "date": "1833-04-19",
     "place": "Jefferson County, Alabama"
    },
-   "death": null,
+   "death": {
+    "date": "1916-01-26",
+    "place": null
+   },
    "fatherId": "pleasant-wear",
    "motherId": "rebecca-taylor-wear",
    "generation": 7,
@@ -21571,11 +21491,12 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Lucinda's older brother. He was 16 in 1850, working on his father's farm in Jefferson County, Alabama. (S705) A historical marker lists an Andrew B. Wear, a Civil War soldier, among the graves in the family cemetery at Clay. (S97)",
+   "bio": "Lucinda's older brother. He was 16 in 1850, working on his father's farm in Jefferson County, Alabama. (S705) His grave in the family cemetery at Clay says he served in Company C of the 58th Alabama Infantry in the Civil War. (S710)",
    "notes": null,
    "sources": [
     "S705",
-    "S97"
+    "S97",
+    "S710"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -21806,12 +21727,13 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Lucinda's younger brother, 3 in 1850. (S705, S96) A historical marker says a David H. Wear buried in the family cemetery served in the Civil War. (S97)",
+   "bio": "Lucinda's younger brother, 3 in 1850. (S705, S96) A historical marker says a David H. Wear buried in the family cemetery served in the Civil War. (S97) He married Omelia Catherine Merriken in 1869. (S710)",
    "notes": null,
    "sources": [
     "S705",
     "S96",
-    "S97"
+    "S97",
+    "S710"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -21891,11 +21813,11 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "about 1795",
+    "date": "1790-11-25",
     "place": "Tennessee"
    },
    "death": {
-    "date": "1872",
+    "date": "1872-03-08",
     "place": null
    },
    "fatherId": "samuel-wear",
@@ -21909,11 +21831,12 @@
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
    "bio": "Listed on Find a Grave as Pleasant's older brother. (S96, S97) In 1850 he was 55, born in Tennessee, and farming in the same part of Jefferson County, Alabama, on land worth $2,500. (S705) A historical marker says a Jacob B. Wear buried in the family cemetery was in the War of 1812. (S97)",
-   "notes": "Find a Grave gives his birth as 1790. The 1850 census says he was 55, which makes it about 1795 (S705).",
+   "notes": "His gravestone says he was born in 1790 (S710). The 1850 census says he was 55, which would make it about 1795 (S705).",
    "sources": [
     "S96",
     "S97",
-    "S705"
+    "S705",
+    "S710"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -22127,6 +22050,303 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "jonathan-moulton",
+   "name": "Jonathan Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1785-09-05",
+    "place": null
+   },
+   "fatherId": "ebenezer-moulton-1678",
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 852,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He grew up in Salem, Massachusetts, and married Rebekah Daggett there in June 1737. They moved inland to Brimfield, where their first two children were born. By 1746 his wife was Annah, and they had six more. (S695, S708) Ebenezer was their only son.",
+   "notes": "The Moulton family history says all of his children were Rebekah's (S695). The town birth records name Annah as the mother from 1746 on (S708). That he was a son of Ebenezer Moulton of Salem comes from the family history alone.",
+   "sources": [
+    "S695",
+    "S708"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "annah-moulton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "annah-moulton",
+   "name": "Annah Moulton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 853,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Jonathan Moulton's second wife. The Brimfield records name her as the mother of Rachel, Rebecca, Anna, Abigail, Ebenezer and Ruth, born from 1746 to 1758. (S708) Her maiden name is not known.",
+   "notes": null,
+   "sources": [
+    "S708",
+    "S707"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jonathan-moulton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ebenezer-moulton-1678",
+   "name": "Ebenezer Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1678-04-23",
+    "place": "Salem, Massachusetts"
+   },
+   "death": {
+    "date": "before 1752",
+    "place": null
+   },
+   "fatherId": "robert-moulton-1644",
+   "motherId": "mary-cook",
+   "generation": 11,
+   "ahnentafel": 1704,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was fourteen when his father spoke at the witch trials. He stayed in Salem, and his son Jonathan moved to Brimfield. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "william-fuller-mansfield",
+   "name": "William Fuller",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 854,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He lived in Mansfield, Connecticut. His first wife, Mehitable Wood, died in 1752. He married Jane Hall on 19 April 1753, and they had six children. (S706)\n\nWikiTree says he was born in Rehoboth, Massachusetts, in 1711, a great-grandson of Robert Fuller, a bricklayer who came to Salem by 1639. No paper found so far ties the two places together. (S712)",
+   "notes": null,
+   "sources": [
+    "S706",
+    "S712"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jane-hall-fuller"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "jane-hall-fuller",
+    "spouse": "Jane Hall",
+    "date": "1753-04-19",
+    "place": "Mansfield, Connecticut",
+    "confidence": "probable",
+    "sources": [
+     "S706"
+    ]
+   }
+  },
+  {
+   "id": "jane-hall-fuller",
+   "name": "Jane (Hall) Fuller",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1725-03-05",
+    "place": "Mansfield, Connecticut"
+   },
+   "death": null,
+   "fatherId": "james-hall",
+   "motherId": "mehitabel-hall",
+   "generation": 10,
+   "ahnentafel": 855,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The fifth of James and Mehitabel Hall's six children in the Mansfield records. She was 28 when she married William Fuller, almost eleven years after her father died. (S706)",
+   "notes": null,
+   "sources": [
+    "S706"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-fuller-mansfield"
+   ],
+   "photos": null
+  },
+  {
+   "id": "james-hall",
+   "name": "James Hall",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1742-06-16",
+    "place": "Mansfield, Connecticut"
+   },
+   "fatherId": "william-hall-mansfield",
+   "motherId": "esther-hall",
+   "generation": 11,
+   "ahnentafel": 1710,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He married Mehitabel in Mansfield on 15 October 1716. They had six children between 1717 and 1728. (S706)",
+   "notes": null,
+   "sources": [
+    "S706"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mehitabel-hall"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mehitabel-hall",
+   "name": "Mehitabel Hall",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1711,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "James Hall's wife. The Mansfield records give only her first name. (S706)",
+   "notes": null,
+   "sources": [
+    "S706"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "james-hall"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-hall-mansfield",
+   "name": "Captain William Hall",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1651",
+    "place": null
+   },
+   "death": {
+    "date": "1727-06-11",
+    "place": "Mansfield, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3420,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "An early settler of Mansfield, Connecticut. (S712) The records call him Lieutenant and later Captain. He died in June 1727, four months after his wife. (S706)",
+   "notes": "His birth year comes from WikiTree, which says he was baptized in Barnstable, Massachusetts, on 8 June 1651.",
+   "sources": [
+    "S706",
+    "S712"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "esther-hall"
+   ],
+   "photos": null
+  },
+  {
+   "id": "esther-hall",
+   "name": "Esther Hall",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1727-02-19",
+    "place": "Mansfield, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3421,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Captain William Hall's wife. The Mansfield records spell her name Easter, Esther and Hester. (S706)",
+   "notes": "Written 19 February 1726-7 in the old calendar.",
+   "sources": [
+    "S706"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-hall-mansfield"
+   ],
    "photos": null
   }
  ]

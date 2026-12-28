@@ -7660,7 +7660,7 @@
    "type": "book",
    "kind": "record",
    "title": "Henry W. Moulton, Moulton Annals (Chicago, 1906)",
-   "detail": "A history of the Moultons in America. Pages 59 to 74 follow Robert Moulton, who came to Salem in 1629, down to Catherine Moulton, born 25 July 1781, a daughter of Ebenezer Moulton of South Brimfield, Massachusetts. It says she married a Munger. Pages 65 and 74 were read from pictures of the book, and the others from a computer reading of it.",
+   "detail": "A history of the Moultons in America. Pages 59 to 74 follow Robert Moulton, who came to Salem in 1629, down to Catherine Moulton, born 25 July 1781, a daughter of Ebenezer Moulton of South Brimfield, Massachusetts. It says she married a Munger. Pages 65 and 74 were read from pictures of the book, and the others from a computer reading of it. It puts her under an Ebenezer born in 1747. The town records point to his second cousin of the same name, born in 1756 (S707, S708).",
    "urls": [
     "https://archive.org/details/moultonannals00moul"
    ],
@@ -7777,6 +7777,85 @@
    "detail": "House 53: Pleasant \"Ware,\" 40, a farmer, and Rebecca, 38, both born in Tennessee, with Andrew, 16, Sarah A., 15, William, 14, Nancy, 12, John, 11, Cindy, 9, Elijah, 6, Isabella, 4, David, 3, and Matthew, six months. Jacob, 55, and Robert, 40, both born in Tennessee, are in the same district. Read from the USGenWeb transcription.",
    "urls": [
     "https://us-census.org/pub/usgenweb/census/al/jefferson/1850/pg0190a.txt"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S706",
+   "type": "book",
+   "kind": "record",
+   "title": "Susan W. Dimock, Births, Baptisms, Marriages and Deaths from the Records of the Town and Churches in Mansfield, Connecticut, 1703 to 1850 (New York, 1898)",
+   "detail": "Pages 84 and 85: the children of William and Jane (Hall) Fuller, with Mehitable, born 7 December 1756, and Jane, born 10 January 1759. The marriage pages have William Fuller and Jane Hall, daughter of James Hall, 19 April 1753, and James Hall, son of Lieutenant William Hall, and Mehitabel, 15 October 1716. The death pages have Captain William Hall, 11 June 1727, his wife Easter, 19 February 1727 in the new calendar, and James Hall Sr., 16 June 1742.",
+   "urls": [
+    "https://archive.org/details/birthsbaptismsma00dimo"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S707",
+   "type": "book",
+   "kind": "record",
+   "title": "Absalom Gardner, handwritten history of the town of Wales, Massachusetts (1873), page 286",
+   "detail": "A page headed \"Moulton Families.\" It lists Ebenezer Moulton's three marriages, to Jane Fuller on 17 September 1778, Mary Rogers and Mehitabel Needham, and his daughter Catharine, born 25 July 1781, who married E. Munger. It says he was the son of Jonathan and Annah and died 24 February 1816, aged 60. The picture on WikiTree does not name the book. The page numbers, the wording and the town match Gardner's history.",
+   "urls": [
+    "https://www.wikitree.com/wiki/Fuller-7855"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S708",
+   "type": "book",
+   "kind": "record",
+   "title": "Vital Records of Brimfield, Massachusetts, to the Year 1850",
+   "detail": "Page 105: Ebenezer, son of Jonathan and Annah, born 8 March 1756. Another Ebenezer, son of John and Ruth, was born 28 January 1747 in the new calendar.",
+   "urls": [
+    "https://archive.org/details/vitalrecordsofbr00newe_0"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S709",
+   "type": "book",
+   "kind": "record",
+   "title": "J. B. Munger, The Munger Book (1915)",
+   "detail": "Page 268: Elias Munger, born 27 May 1774, married Catharine Moulton on 1 February 1798, \"dau. Ebenezer and Jane (Fuller) Moulton.\" Page 240: Ichabod Munger married Mahetibel Fuller, born 7 December 1756, on 24 April 1777. Both pages were read from pictures of the book.",
+   "urls": [
+    "https://archive.org/details/mungerbooksometh01mung"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S710",
+   "type": "website",
+   "kind": "record",
+   "title": "Wear Family Cemetery, Clay, Alabama: the gravestones, copied in 2007",
+   "detail": "A list by Carl W. Dykes of every readable stone. It gives Andrew B. Wear, born 19 April 1833, died 26 January 1916, Company C, 58th Alabama Infantry, and David Harkey Wear, who married Omelia Catherine Merriken in 1869. Its notes call Pleasant a son of Samuel and a brother of Jacob.",
+   "urls": [
+    "https://interment.net/data/us/al/jefferson/wear/index.htm"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S711",
+   "type": "website",
+   "kind": "record",
+   "title": "Pointe Coupee Parish marriages, on LAGenWeb",
+   "detail": "Joseph Andre married Marie Jeanne Pourciau on 24 November 1801.",
+   "urls": [
+    "https://lagenweb.org/pointecoupee/marriages/pourciau.html"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S712",
+   "type": "website",
+   "kind": "record",
+   "title": "William Fuller, Robert Fuller and William Hall on WikiTree",
+   "detail": "These pages say William Fuller of Mansfield was the William born in Rehoboth, Massachusetts, on 24 September 1711, a great-grandson of Robert Fuller, a bricklayer who came to Salem by 1639. They give the birth record but nothing that ties it to the William in Mansfield. The page for Captain William Hall calls him an early settler and says he was baptized in Barnstable, Massachusetts, on 8 June 1651.",
+   "urls": [
+    "https://www.wikitree.com/wiki/Fuller-9368",
+    "https://www.wikitree.com/wiki/Fuller-682",
+    "https://www.wikitree.com/wiki/Hall-696"
    ],
    "confidence": null
   }

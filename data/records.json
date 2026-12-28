@@ -3637,6 +3637,91 @@
    "story": "robert-moulton-salem"
   },
   {
+   "id": "moulton-families-1873",
+   "title": "The Moultons of Wales, Massachusetts",
+   "date": "1873",
+   "place": "Wales, Massachusetts",
+   "intro": "One page from a history of the town of Wales, written by hand. South Brimfield was its older name. The author, Absalom Gardner, set down every family he could, and then said what he thought of them. The page settles which of two Ebenezer Moultons was Catherine's father.",
+   "pages": [
+    {
+     "src": "media/history/moulton-families-wales-1873.jpg",
+     "width": 2300,
+     "height": 2997
+    }
+   ],
+   "people": [
+    "ebenezer-moulton",
+    "jane-fuller-moulton",
+    "catherine-moulton",
+    "jonathan-moulton"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.248,
+      0.1,
+      0.725,
+      0.025
+     ],
+     "title": "Ebenezer Moulton",
+     "text": "He died on 24 February 1816, aged 60, so he was born about 1756.",
+     "person": "ebenezer-moulton"
+    },
+    {
+     "box": [
+      0.248,
+      0.123,
+      0.475,
+      0.03
+     ],
+     "title": "Jane Fuller",
+     "text": "His first wife. They were married on 17 September 1778.",
+     "person": "jane-fuller-moulton"
+    },
+    {
+     "box": [
+      0.24,
+      0.15,
+      0.725,
+      0.026
+     ],
+     "title": "Catharine",
+     "text": "Born 25 July 1781. The note at the end says she married E. Munger. Merrill Gates was very likely her son by her second husband, Simon Gates.",
+     "person": "catherine-moulton"
+    },
+    {
+     "box": [
+      0.225,
+      0.508,
+      0.755,
+      0.066
+     ],
+     "title": "What was said of him",
+     "text": "\"Son of Jonathan and Annah, No. 5. He had his life-enduring home on the 'Flynt Moulton Place' ... It cannot be herein told that he ever did deport himself incompatibly with the requirements of moral right.\"",
+     "person": "ebenezer-moulton"
+    },
+    {
+     "box": [
+      0.155,
+      0.15,
+      0.068,
+      0.51
+     ],
+     "title": "The note in the margin",
+     "text": "It says a Jonathan Moulton was the first to live on this place and the first to start cutting down its forest. Ebenezer moved there after 1792."
+    }
+   ],
+   "credit": "Absalom Gardner, 1873; picture from WikiTree",
+   "license": "Public domain",
+   "url": "https://www.wikitree.com/photo.php/9/98/Moulton-1201.jpg",
+   "sources": [
+    "S707",
+    "S708",
+    "S709"
+   ],
+   "story": "robert-moulton-salem"
+  },
+  {
    "id": "map-1677-new-england",
    "kind": "map",
    "title": "New England in 1677",
