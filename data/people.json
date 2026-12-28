@@ -9196,7 +9196,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Adolph was born in Saxony, very likely at Döhlen, a village beside Dresden with coal mines and a glassworks. (S584, S589) He was 24 when he sailed from Bremen on the Leipzig with his brother Bernhard's wife and her two small boys. They reached Baltimore on 15 September 1882. (S585, S587)\n\nHe married Ida John in New York City on 30 July 1883, and within a year they were in Alabama, where their first child, Annie, was born. They raised six children in Limestone County. He died at Athens in 1940, at 82. (S584, S588, S541, S92)",
+   "bio": "Adolph was born in Saxony, very likely at Döhlen, a village beside Dresden with coal mines and a glassworks. (S584, S589) He was 24 when he sailed from Bremen on the Leipzig with his brother Bernhard's wife and her two small boys. They reached Baltimore on 15 September 1882. (S585, S587)\n\nHe married Ida John in New York City on 30 July 1883, and within a year they were in Alabama, where their first child, Annie, was born. They raised six children in Limestone County. He died at Athens in 1940, at 82. (S584, S588, S541, S92)\n\nIn October 1914 he took fifty-one kinds of crops from his own farm to the Limestone County fair, and eight kinds of apples besides. A Montgomery newspaper [wrote about it](#/records/boesswetter-fair-1914). (S768)",
    "sources": [
     "S92",
     "S94",
@@ -9208,7 +9208,8 @@
     "S585",
     "S587",
     "S588",
-    "S589"
+    "S589",
+    "S768"
    ],
    "photos": [
     {
@@ -10593,11 +10594,13 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Buried at Lakeview Cemetery, Galveston.",
+   "bio": "Buried at Lakeview Cemetery, Galveston. He was the first husband of Carrie Michau and the father of Juanita Rudwick. (S50, S51) His brother Andrew Jackson was very likely the A. J. Outterside who was a plumber in San Antonio in the 1890s. (S54, S766)",
    "sources": [
     "S50",
     "S51",
-    "S517"
+    "S517",
+    "S54",
+    "S766"
    ],
    "spouseIds": [
     "carrie-michau"
@@ -10672,7 +10675,7 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Juanita Rudwick's stepfather. He married her mother, Carrie (Michau) Outterside, in Galveston on 17 December 1892 (S55). The 1899 to 1900 Galveston directory lists him as W. Sparkman Deats, carpenter, at the same home address as Arthur Rudwick and Percy Outterside (S409). The two families seem to have known each other before that. In 1886 the San Antonio paper told a funny story about A. J. Outterside, [a tame bird dog](#/records/deats-hunting-1886) and a crack shot from Dickinson's Bayou, who was very likely Wallen. (S760)\n\nIn the census of 2 June 1900 he was \"W. S. Deats,\" a house carpenter born in Texas in July 1841, with parents born in Alabama, at the head of the first of three families sharing one rented house (S406). He is not in the 1901 to 1902 directory (S410).\n\nIn January 1920 he and Carrie were living in Bexar County with Juanita, who was by then a widow; the census calls him Sparkman Deats and lists him as her father (S411). He died at Dickinson, in Galveston County, on 8 December 1937, and is buried at Dickinson Cemetery. His death certificate names his parents as W. S. Deats and Janie Thompson. (S417, S408)",
+   "bio": "Juanita Rudwick's stepfather. He married her mother, Carrie (Michau) Outterside, in Galveston on 17 December 1892 (S55). The 1899 to 1900 Galveston directory lists him as W. Sparkman Deats, carpenter, at the same home address as Arthur Rudwick and Percy Outterside (S409). The two families seem to have known each other before that. In 1886 the San Antonio paper told a funny story about A. J. Outterside, very likely the brother of Carrie's first husband, [a tame bird dog](#/records/deats-hunting-1886) and a crack shot from Dickinson's Bayou, who was very likely Wallen. (S760)\n\nIn the census of 2 June 1900 he was \"W. S. Deats,\" a house carpenter born in Texas in July 1841, with parents born in Alabama, at the head of the first of three families sharing one rented house (S406). He is not in the 1901 to 1902 directory (S410).\n\nIn January 1920 he and Carrie were living in Bexar County with Juanita, who was by then a widow; the census calls him Sparkman Deats and lists him as her father (S411). He died at Dickinson, in Galveston County, on 8 December 1937, and is buried at Dickinson Cemetery. His death certificate names his parents as W. S. Deats and Janie Thompson. (S417, S408)",
    "notes": "His birth year is not settled. His death certificate gives 4 July 1858 in Galveston and his age as 79 (S417), and the 1920 census gives his age as 65 (S411). The 1900 census gives July 1841 and his age as 58 (S406), and his grave memorial gives 1841 (S408). The month, July, agrees. The date from the death certificate is used here, and both years are kept. The census says he and Carrie had been married 5 years; the marriage index gives December 1892 (S406, S55). Arthur and Juanita's son Thomas, born in 1902, had the middle name Wallan (S400); whether he was named for Wallen is not known.",
    "sources": [
     "S55",
@@ -10683,7 +10686,8 @@
     "S400",
     "S411",
     "S417",
-    "S760"
+    "S760",
+    "S54"
    ]
   },
   {
@@ -10822,12 +10826,12 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1837",
-    "place": "Tennessee"
+    "date": "1837-04",
+    "place": "Hernando, Mississippi"
    },
    "death": {
-    "date": "1880-12",
-    "place": "Gonzales Co., Texas"
+    "date": "1880",
+    "place": "Gonzales, Texas"
    },
    "fatherId": "whitfield-harral",
    "motherId": "louisa-hotchkiss",
@@ -10838,16 +10842,18 @@
    "line": "cole",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
+   "parentLinkConfidence": "probable",
    "bio": "Married Milly Littlefield on 9 July 1858 in Gonzales County. His grave is marked as a veteran's. (S69)\n\nIn July 1860 he was 23 and the census counted five enslaved people under his name. They may well have been the five from Milly's share of her father's estate. More is in the story [Slavery](#/stories/slavery). (S477, S485, S489)",
    "sources": [
     "S69",
     "S477",
     "S485",
     "S489",
-    "S552"
+    "S552",
+    "S761",
+    "S762"
    ],
-   "notes": "The 1860 census says he was born in Mississippi (S485); his grave memorial and the 1880 census say Tennessee (S69, S552)."
+   "notes": "The 1860 census says he was born in Mississippi (S485); his grave memorial and the 1880 census say Tennessee (S69, S552). The 1966 family list says Hernando, Tennessee; the Hernando where his mother died is in Mississippi (S761). The same list says he died on 8 April 1880, and his grave memorial says December 1880 (S761, S69). The list gives his wedding as 13 July 1858 and the memorial 9 July (S761, S69)."
   },
   {
    "id": "milly-littlefield",
@@ -11672,11 +11678,13 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "A tinsmith in Galveston. A newspaper item calls him a Mexican War veteran and a Confederate cavalryman.",
+   "bio": "A tinsmith in Galveston. A newspaper item calls him a Mexican War veteran and a Confederate cavalryman. His sons were Edward, Thomas Ralph, Andrew Jackson and George. (S54) Some of the family went into plumbing. An A. J. Outterside, very likely Andrew Jackson, had [his own company](#/records/outterside-plumbers-1884) in San Antonio by 1897. (S766)",
    "sources": [
     "S54",
     "S55",
-    "S56"
+    "S56",
+    "S765",
+    "S766"
    ]
   },
   {
@@ -11849,32 +11857,35 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1818",
-    "place": "Georgia"
+    "date": "1818-07-14",
+    "place": "Madison, Georgia"
    },
    "death": {
-    "date": "1901",
+    "date": "1901-10-30",
     "place": "Houston, Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "whitfield-harral-sr",
+   "motherId": "judith-bird",
    "generation": 8,
    "ahnentafel": 188,
    "relationToKids": "great-great-great-great-great-grandparent",
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Find a Grave and WikiTree list Whitfield Harral as the father of Theophilus Eugene \"Theo\" Harral Sr. (S69, S72)\n\nIn 1860 a W. Harral, 42 and born in Georgia, was living in the town of Gonzales. He is probably Whitfield, since the age and birthplace fit. The census counted sixteen enslaved people under his name. More is in the story [Slavery](#/stories/slavery). (S485, S477)",
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Whitfield Harral was very likely the father of Theo Harral. A family list from 1966 names three sons: Theophilus Eugene, William Whitfield and Jared Alphonso. (S761) When Whitfield died in Houston in 1901, the newspaper named the two who were still living, W. W. and J. A. It also gave the same birthday as the list, 14 July 1818. (S762)\n\nHe was born in Georgia and married Louisa Hotchkiss in Winchester, Tennessee, in 1835. She died in Mississippi in 1854. (S761) The next year he married a widow, Mildred Tillar, and in 1857 he moved the family to Gonzales. Her daughter Alice grew up to marry the cattleman George W. Littlefield, whose sister Milly had married Theo. (S763, S69) So the paper listed Mrs. George W. Littlefield as one of Whitfield's children too. (S762)\n\nIn 1860 a W. Harral, 42 and born in Georgia, was living in the town of Gonzales. He is probably Whitfield, since the age and birthplace fit. The census counted sixteen enslaved people under his name. More is in the story [Slavery](#/stories/slavery). (S485, S477)",
    "sources": [
     "S69",
     "S72",
     "S477",
     "S485",
-    "S516"
+    "S516",
+    "S761",
+    "S762",
+    "S763"
    ],
-   "notes": "No record that names him as Theo's father has been found. The 1913 death record of William Whitefield Harral, born in 1840, names Whitefield Harral and Louise Graham as his parents (S516). In 1860 Theo had a household of his own in the same county, with a W. W. Harral, 25, born in Alabama (S485)."
+   "notes": "The 1966 list says he died on 31 October 1901, but the newspaper of that morning says it was the evening before (S761, S762). The 1913 death record of William Whitefield Harral names Whitefield Harral and Louise Graham as his parents (S516). In 1860 Theo had a household of his own in the same county, with a W. W. Harral, 25, born in Alabama (S485). Find a Grave and WikiTree also list Whitfield as Theo's father (S69, S72)."
   },
   {
    "id": "louisa-hotchkiss",
@@ -11883,28 +11894,29 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1816",
-    "place": null
+    "date": "1817-01-28",
+    "place": "Winchester, Tennessee"
    },
    "death": {
-    "date": "1854",
-    "place": null
+    "date": "1854-11-04",
+    "place": "Hernando, Mississippi"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "jared-hotchkiss",
+   "motherId": "elizabeth-van-iderstine",
    "generation": 8,
    "ahnentafel": 189,
    "relationToKids": "great-great-great-great-great-grandparent",
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Find a Grave and WikiTree list Louisa Graham (Hotchkiss) Harral as the mother of Theophilus Eugene \"Theo\" Harral Sr. (S69, S72) The 1913 death record of William Whitefield Harral names his parents as Whitefield Harral and Louise Graham, with a surname that looks like Hotchkiss, which supports the couple. No record found so far names them as Theo's parents. (S516)",
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Find a Grave and WikiTree list Louisa Graham (Hotchkiss) Harral as the mother of Theophilus Eugene \"Theo\" Harral Sr. (S69, S72) The 1913 death record of William Whitefield Harral names his parents as Whitefield Harral and Louise Graham, with a surname that looks like Hotchkiss, which supports the couple. No record found so far names them as Theo's parents. (S516)\n\nA family list from 1966 says she was born in Winchester, Tennessee, on 28 January 1817, married Whitfield Harral there on 13 September 1835, and died at Hernando, Mississippi, on 4 November 1854. (S761)",
    "sources": [
     "S69",
     "S72",
-    "S516"
+    "S516",
+    "S761"
    ]
   },
   {
@@ -11921,8 +11933,8 @@
     "date": "1853-01",
     "place": "Gonzales Co., Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "phillip-b-littlefield",
+   "motherId": "martha-nance",
    "generation": 8,
    "ahnentafel": 190,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -11930,17 +11942,19 @@
    "line": "cole",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "He was a plantation overseer in Mississippi who married the owner, Mildred, a widow whose family objected. About the end of 1850 or soon after, they moved to a plantation near Belmont, Gonzales County, Texas, worked by enslaved people. He made his will on 3 January 1853, added to it the next day, signing with a mark, and had died by 11 January. He left everything in equal shares to Mildred and their children, George Washington, Martha Mildred (Milly) and William Phillip. (S71, S446, S480, S489)\n\nHis estate papers name twenty-two enslaved people. Their names are in the story [Slavery](#/stories/slavery). (S489)",
+   "parentLinkConfidence": "unproven",
+   "bio": "He was a plantation overseer in Mississippi who married the owner, Mildred, a widow whose family objected. About the end of 1850 or soon after, they moved to a plantation near Belmont, Gonzales County, Texas, worked by enslaved people. He made his will on 3 January 1853, added to it the next day, signing with a mark, and had died by 11 January. He left everything in equal shares to Mildred and their children, George Washington, Martha Mildred (Milly) and William Phillip. (S71, S446, S480, S489)\n\nHis estate papers name twenty-two enslaved people. Their names are in the story [Slavery](#/stories/slavery). (S489)\n\nIn July 1838 a Fleming Littlefield, very likely the same man, was at Tchula, Mississippi. He and his neighbors signed a letter to the newspaper to say they were against gambling. (S769)",
    "sources": [
     "S70",
     "S71",
     "S446",
     "S480",
     "S489",
-    "S491"
+    "S491",
+    "S761",
+    "S769"
    ],
-   "notes": "The Handbook of Texas gives 1850 for the move (S71). The census still has him in Panola County, Mississippi, in October, with forty-six enslaved people under his name (S480), so the family can have moved to Texas only at the very end of 1850 or after."
+   "notes": "The Handbook of Texas gives 1850 for the move (S71). The census still has him in Panola County, Mississippi, in October, with forty-six enslaved people under his name (S480), so the family can have moved to Texas only at the very end of 1850 or after. A family list from 1966 says he was born in South Carolina in about 1814, and names his parents (S761). It gives his wedding as 16 September 1841 and his death as 8 January 1853."
   },
   {
    "id": "mildred-satterwhite",
@@ -11949,15 +11963,15 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1812",
-    "place": null
+    "date": "1812-06-11",
+    "place": "Elbert Co., Georgia"
    },
    "death": {
-    "date": "1880",
-    "place": null
+    "date": "1880-06-08",
+    "place": "Gonzales, Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "james-satterwhite",
+   "motherId": "mildred-wyche",
    "generation": 8,
    "ahnentafel": 191,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -11965,7 +11979,7 @@
    "line": "cole",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
+   "parentLinkConfidence": "unproven",
    "bio": "Mother of Milly and of George W. Littlefield. She was widowed twice, and after Fleming died in 1853 she ran the family's plantation near Belmont, Gonzales County, Texas. (S446) In 1860 the census counted thirty enslaved people under her name and sixteen more that she held as guardian for her children. Her husband's estate papers name twenty-two of the people the family enslaved, and one of them was probably Nathan Stokes. Their names are in the story [Slavery](#/stories/slavery). (S477, S489, S445)",
    "sources": [
     "S70",
@@ -11974,9 +11988,10 @@
     "S445",
     "S477",
     "S489",
-    "S491"
+    "S491",
+    "S761"
    ],
-   "notes": "Her first husband was John H. White of Mississippi, and in 1856 she was guardian of their son, Charles E. White. In 1860 twenty-seven enslaved people were counted under a Charles White close by, probably the same son (S477). In 1849 she and Fleming had a case against James S. Satterwhite, the administrator of James Satterwhite, which fits her maiden name. (S491)"
+   "notes": "Her first husband was John H. White of Mississippi, and in 1856 she was guardian of their son, Charles E. White. In 1860 twenty-seven enslaved people were counted under a Charles White close by, probably the same son (S477). In 1849 she and Fleming had a case against James S. Satterwhite, the administrator of James Satterwhite, which fits her maiden name. (S491) Her exact dates, her birthplace and her parents' names come from a family list sent to the Austin Genealogical Society in 1966 (S761). The 1849 court case supports her father's name but not her mother's."
   },
   {
    "id": "pleasant-wear",
@@ -16297,7 +16312,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Tacitus Thomas Clay's father, and a second cousin of the statesman Henry Clay. (S741, S742) He had been in the Kentucky Senate. (S742) He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441) The back of their stone quotes a lawyer of the time, Robert Williamson, who called Nestor \"the master spirit of the convention of 1833.\" (S742) The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).\n\nHe was a slaveholder. The list of his property made in October 1837 names Jason, 30, written over another word; Joe, 15; Ned, 18; Jinny, 17; and a woman of 35 whose name is hard to read. More is in the story [Slavery](#/stories/slavery). (S484)",
+   "bio": "Tacitus Thomas Clay's father, and a second cousin of the statesman Henry Clay. (S741, S742) He had been in the Kentucky Senate. (S742) He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. In December 1831 a traveler rode out with him to see [his cattle](#/records/clay-cattle-1832), and wrote that he had hardly ever seen fatter beef. (S764) He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441) The back of their stone quotes a lawyer of the time, Robert Williamson, who called Nestor \"the master spirit of the convention of 1833.\" (S742) The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).\n\nHe was a slaveholder. The list of his property made in October 1837 names Jason, 30, written over another word; Joe, 15; Ned, 18; Jinny, 17; and a woman of 35 whose name is hard to read. More is in the story [Slavery](#/stories/slavery). (S484)",
    "notes": "The Handbook of Texas says he and Nancy had three children but does not name them (S444). An 1853 lawsuit does: Tacitus T. Clay, Lucy A. Heiskell and Mary J. Burton, who call themselves his only heirs (S488). The Clay family book of 1899 lists a fourth child, Matthew, and says Nestor came to Texas in about 1834 (S741). He was already in Texas for the conventions of 1832 and 1833 (S742).",
    "sources": [
     "S444",
@@ -16305,7 +16320,8 @@
     "S484",
     "S488",
     "S741",
-    "S742"
+    "S742",
+    "S764"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -25310,6 +25326,540 @@
    "siblingOrder": null,
    "spouseIds": [
     "timothy-gibson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "phillip-b-littlefield",
+   "name": "Phillip B. Littlefield",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1778",
+    "place": "South Carolina"
+   },
+   "death": {
+    "date": "1864",
+    "place": "Belmont, Gonzales Co., Texas"
+   },
+   "fatherId": "william-littlefield",
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 380,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed as the father of Fleming Littlefield, and so the grandfather of the cattleman George W. Littlefield. He and Martha had at least nine children, and both of them died at Belmont, near Fleming's family. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "martha-nance"
+   ],
+   "photos": null
+  },
+  {
+   "id": "martha-nance",
+   "name": "Martha (Nance) Littlefield",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1787",
+    "place": null
+   },
+   "death": {
+    "date": "1859-06-10",
+    "place": "Belmont, Gonzales Co., Texas"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 381,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Fleming Littlefield. Her other children were William, Zachariah, Andrew, Perry, Robert, George Washington, Phillip and Caroline. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "phillip-b-littlefield"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-littlefield",
+   "name": "William Littlefield",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 760,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the father of Phillip B. Littlefield, who was born in South Carolina in 1778. Only his name is given. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "james-satterwhite",
+   "name": "James Satterwhite",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "by March 1849",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 382,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Very likely the father of Mildred Satterwhite Littlefield. A list of the family sent to the Austin Genealogical Society in 1966 names him. (S761) In March 1849 Mildred and her husband, Fleming, went to court in Panola County, Mississippi, against the man who was settling James Satterwhite's estate. (S491)",
+   "notes": "",
+   "sources": [
+    "S761",
+    "S491"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mildred-wyche"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mildred-wyche",
+   "name": "Mildred (Wyche) Satterwhite",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 383,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Mildred Satterwhite Littlefield, who was born in Elbert County, Georgia, in 1812. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "james-satterwhite"
+   ],
+   "photos": null
+  },
+  {
+   "id": "whitfield-harral-sr",
+   "name": "Whitfield Harral Sr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 376,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the father of Whitfield Harral. He married Judith Bird in Eatonton, Georgia, and their children were John, Whitfield, Job, Sarah, Martha, Lorinzo, William and Parmenio. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "judith-bird"
+   ],
+   "photos": null
+  },
+  {
+   "id": "judith-bird",
+   "name": "Judith (Bird) Harral",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1787",
+    "place": "Cumberland Co., Virginia"
+   },
+   "death": null,
+   "fatherId": "job-bird",
+   "motherId": "judith-scott",
+   "generation": 9,
+   "ahnentafel": 377,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed as the mother of Whitfield Harral. She was born in Virginia and married in Eatonton, Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "whitfield-harral-sr"
+   ],
+   "photos": null
+  },
+  {
+   "id": "job-bird",
+   "name": "Job Bird",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1819-07-12",
+    "place": "Putnam Co., Georgia"
+   },
+   "fatherId": "philemon-bird",
+   "motherId": "mary-lee-bird",
+   "generation": 10,
+   "ahnentafel": 754,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed as the father of Judith Bird Harral. He married Judith Scott in Cumberland County, Virginia, in 1786, and later moved to Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "judith-scott"
+   ],
+   "photos": null
+  },
+  {
+   "id": "judith-scott",
+   "name": "Judith (Scott) Bird",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 755,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Judith Bird Harral. The list also spells her first name Judia. Her other children were Job, Lee and Ostile. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "job-bird"
+   ],
+   "photos": null
+  },
+  {
+   "id": "philemon-bird",
+   "name": "Philemon Bird",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1810",
+    "place": "Wilkes Co., Georgia"
+   },
+   "fatherId": "robert-bird",
+   "motherId": "dicey-bird",
+   "generation": 11,
+   "ahnentafel": 1508,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed as the father of Job Bird. He married Mary Lee in Middlesex County, Virginia, on 2 November 1762. They had at least eleven children, and he died in Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-lee-bird"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-lee-bird",
+   "name": "Mary (Lee) Bird",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1747-04-22",
+    "place": "Middlesex Co., Virginia"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1509,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Job Bird. She would have been 15 when she married Philemon Bird in 1762. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "philemon-bird"
+   ],
+   "photos": null
+  },
+  {
+   "id": "robert-bird",
+   "name": "Robert Bird",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3016,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the father of Philemon Bird, who married in Middlesex County, Virginia, in 1762. Only his name is given. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "dicey-bird"
+   ],
+   "photos": null
+  },
+  {
+   "id": "dicey-bird",
+   "name": "Dicey Bird",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3017,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Philemon Bird. Her last name before she married is not known. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "robert-bird"
+   ],
+   "photos": null
+  },
+  {
+   "id": "jared-hotchkiss",
+   "name": "Jared Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1783-11-12",
+    "place": "North Haven, Connecticut"
+   },
+   "death": {
+    "date": "1844-12-18",
+    "place": "Tennessee"
+   },
+   "fatherId": "daniel-hotchkiss",
+   "motherId": "achsah-andrews",
+   "generation": 9,
+   "ahnentafel": 378,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed as the father of Louisa Hotchkiss Harral. He was born in Connecticut, married in 1805 and died in Tennessee. One of Louisa's sons, Jared Alphonso Harral, carried his first name. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-van-iderstine"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-van-iderstine",
+   "name": "Elizabeth (Van Iderstine) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1786-01-02",
+    "place": null
+   },
+   "death": {
+    "date": "1853-05-31",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 379,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Louisa Hotchkiss Harral. She married Jared Hotchkiss on 10 October 1805. The list also spells her name Eyderstyne. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jared-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "daniel-hotchkiss",
+   "name": "Daniel Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 756,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the father of Jared Hotchkiss, who was born in North Haven, Connecticut, in 1783. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "achsah-andrews"
+   ],
+   "photos": null
+  },
+  {
+   "id": "achsah-andrews",
+   "name": "Achsah (Andrews) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 757,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed as the mother of Jared Hotchkiss. Jared named a daughter Achsah. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "notes": "",
+   "sources": [
+    "S761"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "daniel-hotchkiss"
    ],
    "photos": null
   }

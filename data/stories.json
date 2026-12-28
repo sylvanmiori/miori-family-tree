@@ -815,11 +815,13 @@
    "side": "swindler",
    "people": [
     "george-w-littlefield",
-    "milly-littlefield"
+    "milly-littlefield",
+    "whitfield-harral"
    ],
    "confidence": "probable",
    "paragraphs": [
     "George Washington Littlefield was the brother of Milly Littlefield, Steven's great-great-great-grandmother. He fought in the Civil War with Terry's Texas Rangers and was wounded in 1863. (S70, S71)",
+    "The Littlefields and the Harrals were tied together twice. In 1858 Milly married Theo Harral. In 1863 George married Alice Tillar, who had grown up as Theo's stepsister, because her widowed mother had married Theo's father, Whitfield. (S69, S763) When Whitfield died in Houston in 1901, the newspaper listed Mrs. George W. Littlefield as one of his children. (S762)",
     "Afterward he became a cattle baron with big ranches, started a bank in Austin, owned the Driskill Hotel and gave generously to the University of Texas. The town of Littlefield, Texas is named for him, and Milly's grandson George Littlefield Cole was named for him too. (S71, S66)",
     "The family's money began on a plantation worked by enslaved people. One of them, Nathan Stokes, nursed George after he was wounded and is buried beside him in Austin. More about him is in the story [Slavery](#/stories/slavery). (S445, S446)"
    ],
@@ -830,7 +832,10 @@
     "S305",
     "S306",
     "S445",
-    "S446"
+    "S446",
+    "S69",
+    "S762",
+    "S763"
    ],
    "images": [
     {
@@ -3311,7 +3316,8 @@
     "S746",
     "S441",
     "S484",
-    "S476"
+    "S476",
+    "S764"
    ],
    "images": [
     {

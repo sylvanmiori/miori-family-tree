@@ -356,6 +356,20 @@
    ]
   },
   {
+   "date": "1831-12-18",
+   "year": 1831,
+   "title": "A traveler admires Nestor Clay's cattle",
+   "detail": "He wrote that he had hardly ever seen fatter beef. Texas was still part of Mexico.",
+   "side": "miori",
+   "people": [
+    "nestor-clay"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S764"
+   ]
+  },
+  {
    "date": "1832-11-03",
    "year": 1832,
    "title": "Charles Reach signs his will in Bibb County, Alabama",
@@ -1573,6 +1587,20 @@
    "confidence": "probable",
    "sources": [
     "S530"
+   ]
+  },
+  {
+   "date": "1914-10",
+   "year": 1914,
+   "title": "Adolph Boesswetter's 51 crops at the county fair",
+   "detail": "He showed them at the Limestone County fair in Alabama, with eight kinds of apples.",
+   "side": "patterson",
+   "people": [
+    "adolph-boesswetter"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S768"
    ]
   },
   {
