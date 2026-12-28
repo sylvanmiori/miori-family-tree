@@ -5623,7 +5623,7 @@
       0.013
      ],
      "title": "Mishoes",
-     "text": "Written three times beside the Santee River crossing. It is very likely the French name Michau, spelled the way people said it. The mapmaker, Henry Mouzon, had the same name as one of the Michaus' neighbors. Reverend Manasseh Michau probably came from this family, but that is not proven."
+     "text": "Written three times beside the Santee River crossing. It is the French name Michau, spelled the way people said it. A map printed fifty years later writes Michau at the same spot. The mapmaker, Henry Mouzon, had the same name as one of the Michaus' neighbors. Reverend Manasseh Michau probably came from this family, but that is not proven."
     }
    ],
    "credit": "Henry Mouzon and others, 1775; Library of Congress, Wikimedia Commons",
@@ -5633,7 +5633,8 @@
     "S740",
     "S737",
     "S729",
-    "S747"
+    "S747",
+    "S748"
    ],
    "story": "captain-felder"
   },
@@ -5747,6 +5748,437 @@
     "S741"
    ],
    "story": "clays-of-kentucky"
+  },
+  {
+   "id": "map-1825-williamsburg",
+   "kind": "map",
+   "title": "Williamsburg District, South Carolina, in 1825",
+   "date": "1825",
+   "place": "Williamsburg County, South Carolina",
+   "intro": "The Michaus' corner of South Carolina, from an atlas of the whole state by Robert Mills, who later designed the Washington Monument. Engineers of the Union army traced this copy by hand during the Civil War.",
+   "pages": [
+    {
+     "src": "media/history/map-1825-williamsburg.jpg",
+     "width": 3840,
+     "height": 3140
+    }
+   ],
+   "people": [
+    "manasseh-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.1456,
+      0.7867,
+      0.0219,
+      0.0088
+     ],
+     "title": "Michau",
+     "text": "The 1775 map marks this same spot \"Mishoes.\" It is the same family name, once as people said it and once as they wrote it."
+    },
+    {
+     "box": [
+      0.1425,
+      0.7955,
+      0.025,
+      0.0157
+     ],
+     "title": "Two Perdriau houses",
+     "text": "The neighbors were also relatives. When Paul Michau made his will in 1811, he chose two nephews named Perdreau to carry it out."
+    },
+    {
+     "box": [
+      0.1775,
+      0.7599,
+      0.0275,
+      0.0099
+     ],
+     "title": "Captain Guerry",
+     "text": "In the 1790 census a Guerry is listed right beside the older Manasseh Michau."
+    },
+    {
+     "box": [
+      0.0635,
+      0.864,
+      0.0329,
+      0.0151
+     ],
+     "title": "Lenud's Ferry",
+     "text": "The Santee River crossing that brought French Protestant families here in the 1720s and 1730s."
+    }
+   ],
+   "credit": "Robert Mills's atlas, 1825; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/item/2007627941/",
+   "sources": [
+    "S748",
+    "S752",
+    "S747",
+    "S740"
+   ]
+  },
+  {
+   "id": "map-1825-sumter",
+   "kind": "map",
+   "title": "Sumter District, South Carolina, in 1825",
+   "date": "1825",
+   "place": "Sumter County, South Carolina",
+   "intro": "Reverend Manasseh Michau's grave memorial says he was born in Sumter County in June 1823. This map was surveyed in 1821 and printed in 1825, and it has a Michau house on it. Engineers of the Union army traced this copy by hand during the Civil War.",
+   "pages": [
+    {
+     "src": "media/history/map-1825-sumter.jpg",
+     "width": 3840,
+     "height": 5085
+    }
+   ],
+   "people": [
+    "manasseh-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.3616,
+      0.3255,
+      0.0347,
+      0.0059
+     ],
+     "title": "Mechau",
+     "text": "The name Michau, spelled a little differently, on the road north of Sumterville. The map gives no first name, so it does not prove that this was Manasseh's family."
+    },
+    {
+     "box": [
+      0.3634,
+      0.3503,
+      0.0218,
+      0.0049
+     ],
+     "title": "Guerry",
+     "text": "The Guerrys lived near the Michaus in Williamsburg District too."
+    },
+    {
+     "box": [
+      0.3634,
+      0.4454,
+      0.0583,
+      0.0094
+     ],
+     "title": "Sumterville",
+     "text": "The town is called Sumter now."
+    }
+   ],
+   "credit": "Robert Mills's atlas, 1825; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/item/2007627914/",
+   "sources": [
+    "S749",
+    "S748",
+    "S53"
+   ]
+  },
+  {
+   "id": "map-1825-orangeburg",
+   "kind": "map",
+   "title": "Orangeburg, South Carolina, in 1825",
+   "date": "1825",
+   "place": "Orangeburg County, South Carolina",
+   "intro": "Dr. Edmund Felder and Eliza Glover were married at Orangeburg in 1825, the year this map was printed, and both of their family names are on it. This is a hand tracing. The two sides of the map are missing.",
+   "pages": [
+    {
+     "src": "media/history/map-1825-orangeburg.jpg",
+     "width": 3840,
+     "height": 5368
+    }
+   ],
+   "people": [
+    "edmund-junius-felder",
+    "eliza-lydia-glover",
+    "saunders-glover",
+    "samuel-felder",
+    "henry-felder-captain",
+    "john-myers-felder",
+    "eliza-lydia-felder"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.6578,
+      0.5091,
+      0.1114,
+      0.0354
+     ],
+     "title": "Orangeburgh",
+     "text": "The town where the Felders came from Switzerland in 1735."
+    },
+    {
+     "box": [
+      0.7156,
+      0.6165,
+      0.0317,
+      0.0104
+     ],
+     "title": "Felder",
+     "text": "A Felder place beside the Edisto River, just below the town. The map gives no first name."
+    },
+    {
+     "box": [
+      0.88,
+      0.8596,
+      0.0291,
+      0.0101
+     ],
+     "title": "Glover",
+     "text": "Eliza Glover's father, Saunders, was born in Orangeburg. The map does not say which Glover lived here."
+    }
+   ],
+   "credit": "Robert Mills's atlas, 1825; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/item/2007627696/",
+   "sources": [
+    "S750",
+    "S735",
+    "S737"
+   ],
+   "story": "captain-felder"
+  },
+  {
+   "id": "map-1863-fauquier",
+   "kind": "map",
+   "title": "Fauquier County, Virginia, in 1863",
+   "date": "March 1863",
+   "place": "Fauquier County, Virginia",
+   "intro": "The Thornhills lived here before they went west. Bryant Thornhill took out his marriage license in this county in 1770, and his grandson Samuel was born at Warrenton in 1810. Jedediah Hotchkiss, a Confederate mapmaker, drew this map by hand in the middle of the Civil War.",
+   "pages": [
+    {
+     "src": "media/history/map-1863-fauquier.jpg",
+     "width": 3840,
+     "height": 5069
+    }
+   ],
+   "people": [
+    "samuel-fisher-thornhill",
+    "elijah-thornhill",
+    "bryant-thornhill"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.5047,
+      0.5,
+      0.0932,
+      0.0153
+     ],
+     "title": "Warrenton",
+     "text": "Elijah Thornhill and Ann Fisher lived here and had eleven children. Their sons left for Natchez, New Orleans, Arkansas and Texas."
+    },
+    {
+     "box": [
+      0.757,
+      0.0224,
+      0.2275,
+      0.0894
+     ],
+     "title": "The title",
+     "text": "Hotchkiss wrote that he made the map from army and railroad surveys and from riding over the ground himself."
+    }
+   ],
+   "credit": "Jedediah Hotchkiss, 1863; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/item/2002627437/",
+   "sources": [
+    "S751",
+    "S735",
+    "S449"
+   ],
+   "story": "thornhill-oyster-boats"
+  },
+  {
+   "id": "michau-conference-1843",
+   "title": "A young preacher on trial, 1843",
+   "date": "February 1843",
+   "place": "Cokesbury, South Carolina",
+   "intro": "Part of a newspaper page about a meeting of Methodist preachers. \"On trial\" meant that a new preacher was still being tried out. Manasseh Michau was 19. The second picture shows where he was sent that year: Spartanburg.",
+   "pages": [
+    {
+     "src": "media/history/michau-conference-1843.jpg",
+     "width": 1622,
+     "height": 936
+    },
+    {
+     "src": "media/history/michau-spartanburg-1843.jpg",
+     "width": 1536,
+     "height": 920
+    }
+   ],
+   "people": [
+    "manasseh-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.02,
+      0.715,
+      0.97,
+      0.245
+     ],
+     "title": "Manasseh Michau",
+     "text": "\"The case of Manasseh Michau, which was laid over, was called, and he was continued on trial.\"",
+     "person": "manasseh-michau"
+    }
+   ],
+   "credit": "Southern Christian Advocate, 24 February 1843; Library of Congress, Chronicling America",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/sn87065702/1843-02-24/ed-1/?sp=2",
+   "sources": [
+    "S753",
+    "S53"
+   ],
+   "story": "michau-preacher-dentist"
+  },
+  {
+   "id": "michau-letter-1850",
+   "title": "Manasseh Michau's letter from Florida, 1850",
+   "date": "19 July 1850",
+   "place": "Jefferson County, Florida",
+   "intro": "He wrote to his church's newspaper about preaching in a country schoolhouse. This is one part of the page, with the whole letter.",
+   "pages": [
+    {
+     "src": "media/history/michau-letter-1850.jpg",
+     "width": 1470,
+     "height": 1538
+    }
+   ],
+   "people": [
+    "manasseh-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.02,
+      0.035,
+      0.97,
+      0.055
+     ],
+     "title": "Jefferson County, Florida",
+     "text": "It is the county next to Tallahassee, where he had married Louisiana Newsom four years before."
+    },
+    {
+     "box": [
+      0.02,
+      0.925,
+      0.97,
+      0.06
+     ],
+     "title": "His name",
+     "text": "Signed \"M. M. Michau,\" 19 July.",
+     "person": "manasseh-michau"
+    }
+   ],
+   "credit": "Southern Christian Advocate, 23 August 1850; Library of Congress, Chronicling America",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/sn87065702/1850-08-23/ed-1/?sp=3",
+   "sources": [
+    "S755",
+    "S53"
+   ],
+   "story": "michau-preacher-dentist"
+  },
+  {
+   "id": "michau-dental-1869",
+   "title": "The Texas Dental Association begins, 1869",
+   "date": "June 1869",
+   "place": "Houston, Texas",
+   "intro": "Part of a page of the Dallas Herald. Dentists from around the state had met in Houston on 16 June.",
+   "pages": [
+    {
+     "src": "media/history/michau-dental-1869.jpg",
+     "width": 1258,
+     "height": 1388
+    }
+   ],
+   "people": [
+    "manasseh-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.03,
+      0.42,
+      0.95,
+      0.075
+     ],
+     "title": "The president",
+     "text": "\"President, Dr. M. M. Michau.\" He was very likely Juanita Rudwick's grandfather.",
+     "person": "manasseh-michau"
+    }
+   ],
+   "credit": "Dallas Herald, 3 July 1869; Library of Congress, Chronicling America",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/sn84022278/1869-07-03/ed-1/?sp=3",
+   "sources": [
+    "S756",
+    "S757",
+    "S758"
+   ],
+   "story": "michau-preacher-dentist"
+  },
+  {
+   "id": "deats-hunting-1886",
+   "title": "A narrow escape from a bird dog, 1886",
+   "date": "September 1886",
+   "place": "San Antonio, Texas",
+   "intro": "Two men went out hunting birds near the Pleasanton road, and it did not go well. The paper printed the second name as \"Deals.\" He was very likely W. S. Deats of Dickinson, who later married Carrie Outterside and became Juanita Rudwick's stepfather.",
+   "pages": [
+    {
+     "src": "media/history/deats-hunting-1886.jpg",
+     "width": 1378,
+     "height": 1220
+    }
+   ],
+   "people": [
+    "wallen-deats"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.03,
+      0.095,
+      0.95,
+      0.105
+     ],
+     "title": "The two hunters",
+     "text": "A. J. Outterside, and \"a crack shot from Dickinson's Bayou, near Galveston.\" The paper does not say how this Outterside was related to Carrie's first husband, Edward.",
+     "person": "wallen-deats"
+    },
+    {
+     "box": [
+      0.03,
+      0.29,
+      0.95,
+      0.21
+     ],
+     "title": "The dog",
+     "text": "He was nearly \"eaten up by a tame bird dog, and only saved himself by pretending to shoot the dog.\""
+    },
+    {
+     "box": [
+      0.03,
+      0.65,
+      0.95,
+      0.3
+     ],
+     "title": "The young lady",
+     "text": "She told them they could not hunt there. Then she saw the empty game bag and let them walk on through the fields."
+    }
+   ],
+   "credit": "San Antonio Daily Light, 9 September 1886; Library of Congress, Chronicling America",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/sn86090439/1886-09-09/ed-1/?sp=4",
+   "sources": [
+    "S760",
+    "S55",
+    "S417"
+   ]
   }
  ]
 }

@@ -3353,6 +3353,81 @@
      "date": "1899"
     }
    ]
+  },
+  {
+   "id": "michau-preacher-dentist",
+   "title": "Reverend Michau, preacher and dentist",
+   "side": "swindler",
+   "people": [
+    "manasseh-michau",
+    "louisiana-newsom",
+    "carrie-michau",
+    "juanita-outterside"
+   ],
+   "confidence": "probable",
+   "summary": "Juanita Rudwick's grandfather preached in a Florida schoolhouse, and was very likely the first president of the Texas Dental Association.",
+   "paragraphs": [
+    "Manasseh Michau, Juanita Rudwick's grandfather, started young. He was born in Sumter County, South Carolina, in June 1823. (S53) In February 1843, when he was 19, the Methodist preachers of the state met and took up his case. He was \"continued on trial,\" which meant he was still being tried out, and they sent him to Spartanburg. (S753)",
+    "It was hard work. At the end of 1845 the church let him rest \"in consequence of ill health.\" (S754) The next year he married Louisiana Newsom in Tallahassee, Florida. (S53) He did not stay quiet for long. In July 1850 he wrote to the church newspaper from Jefferson County, just east of Tallahassee. He had begun preaching in a schoolhouse that February, and a meeting there had lasted ten days. Now there was a church of 31 members, and a house was going up for it. \"I would modestly say,\" he wrote, \"this is the second appointment I have made in the waste places of Zion, at which Societies have formed within the last eight months.\" (S755)",
+    "The family moved on to Texas, and his grave page says Louisiana died there in 1865. (S53) Then his story takes a turn. On 16 June 1869 a group of dentists met in Houston and started the Texas Dental Association, and they elected Dr. M. M. Michau as president. (S756) A state historical marker in Austin remembers him as the first one. (S757)",
+    "Was the dentist the same man as the preacher? Very likely. In 1888 a Georgia newspaper printed news from Florida about Dr. M. M. Michau, \"once a preacher of the Florida conference.\" (S758) Then a Reverend M. M. Michau in 1889, and a Doctor M. M. Michau in 1893, turn up in the Sumter paper, back where he was born. (S759)",
+    "He spent his last days in Galveston with his daughter Carrie, in the same house as Juanita, Arthur and their babies. He died on 26 June 1900, at 77. (S406, S53)",
+    "This is marked probable. The state marker gives the dentist's first name as Menard. The 1893 paper gives the doctor's age as 65, when Manasseh would have been 70. And no record found so far calls the preacher a dentist in so many words. His parents are not known for certain either, but old maps show Michaus in two parts of South Carolina: [by the Santee River](#/records/map-1825-williamsburg) and [in Sumter](#/records/map-1825-sumter). (S748, S749)"
+   ],
+   "sources": [
+    "S53",
+    "S52",
+    "S406",
+    "S748",
+    "S749",
+    "S753",
+    "S754",
+    "S755",
+    "S756",
+    "S757",
+    "S758",
+    "S759"
+   ],
+   "images": [
+    {
+     "id": "michau-letter-1850",
+     "src": "media/history/michau-letter-1850.jpg",
+     "width": 1470,
+     "height": 1538,
+     "caption": "His letter from Jefferson County, Florida, printed in the Southern Christian Advocate. This is one part of the page.",
+     "credit": "Southern Christian Advocate, 23 August 1850; Library of Congress, Chronicling America",
+     "source": "https://www.loc.gov/resource/sn87065702/1850-08-23/ed-1/?sp=3",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1850-07-19"
+    },
+    {
+     "id": "michau-conference-1843",
+     "src": "media/history/michau-conference-1843.jpg",
+     "width": 1622,
+     "height": 936,
+     "caption": "Part of the report on the 1843 meeting. His name is near the bottom.",
+     "credit": "Southern Christian Advocate, 24 February 1843; Library of Congress, Chronicling America",
+     "source": "https://www.loc.gov/resource/sn87065702/1843-02-24/ed-1/?sp=2",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1843-02",
+     "after": 1
+    },
+    {
+     "id": "michau-dental-1869",
+     "src": "media/history/michau-dental-1869.jpg",
+     "width": 1258,
+     "height": 1388,
+     "caption": "The Dallas Herald reports the new Texas Dental Association and its president, Dr. M. M. Michau.",
+     "credit": "Dallas Herald, 3 July 1869; Library of Congress, Chronicling America",
+     "source": "https://www.loc.gov/resource/sn84022278/1869-07-03/ed-1/?sp=3",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1869-06",
+     "after": 3
+    }
+   ]
   }
  ]
 }

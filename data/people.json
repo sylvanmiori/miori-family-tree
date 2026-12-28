@@ -9469,7 +9469,8 @@
     "S441",
     "FST",
     "S476",
-    "S735"
+    "S735",
+    "S751"
    ],
    "notes": "His dates are the same in a Find a Grave memorial (S449) and in his son's book (S735). The place of his death is taken from where he is buried.",
    "spouseIds": [
@@ -9695,7 +9696,8 @@
    "notes": "His dates and parents come from a book by his grandson, T. J. Thornhill (S735). A Find a Grave memorial names the same wife but also links another woman, Sarah Zilpha Felder, as Eliza's mother (S449).",
    "sources": [
     "S735",
-    "S449"
+    "S449",
+    "S750"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -9731,7 +9733,8 @@
    "notes": "",
    "sources": [
     "S735",
-    "S449"
+    "S449",
+    "S750"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -10669,7 +10672,7 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Juanita Rudwick's stepfather. He married her mother, Carrie (Michau) Outterside, in Galveston on 17 December 1892 (S55). The 1899 to 1900 Galveston directory lists him as W. Sparkman Deats, carpenter, at the same home address as Arthur Rudwick and Percy Outterside (S409).\n\nIn the census of 2 June 1900 he was \"W. S. Deats,\" a house carpenter born in Texas in July 1841, with parents born in Alabama, at the head of the first of three families sharing one rented house (S406). He is not in the 1901 to 1902 directory (S410).\n\nIn January 1920 he and Carrie were living in Bexar County with Juanita, who was by then a widow; the census calls him Sparkman Deats and lists him as her father (S411). He died at Dickinson, in Galveston County, on 8 December 1937, and is buried at Dickinson Cemetery. His death certificate names his parents as W. S. Deats and Janie Thompson. (S417, S408)",
+   "bio": "Juanita Rudwick's stepfather. He married her mother, Carrie (Michau) Outterside, in Galveston on 17 December 1892 (S55). The 1899 to 1900 Galveston directory lists him as W. Sparkman Deats, carpenter, at the same home address as Arthur Rudwick and Percy Outterside (S409). The two families seem to have known each other before that. In 1886 the San Antonio paper told a funny story about A. J. Outterside, [a tame bird dog](#/records/deats-hunting-1886) and a crack shot from Dickinson's Bayou, who was very likely Wallen. (S760)\n\nIn the census of 2 June 1900 he was \"W. S. Deats,\" a house carpenter born in Texas in July 1841, with parents born in Alabama, at the head of the first of three families sharing one rented house (S406). He is not in the 1901 to 1902 directory (S410).\n\nIn January 1920 he and Carrie were living in Bexar County with Juanita, who was by then a widow; the census calls him Sparkman Deats and lists him as her father (S411). He died at Dickinson, in Galveston County, on 8 December 1937, and is buried at Dickinson Cemetery. His death certificate names his parents as W. S. Deats and Janie Thompson. (S417, S408)",
    "notes": "His birth year is not settled. His death certificate gives 4 July 1858 in Galveston and his age as 79 (S417), and the 1920 census gives his age as 65 (S411). The 1900 census gives July 1841 and his age as 58 (S406), and his grave memorial gives 1841 (S408). The month, July, agrees. The date from the death certificate is used here, and both years are kept. The census says he and Carrie had been married 5 years; the marriage index gives December 1892 (S406, S55). Arthur and Juanita's son Thomas, born in 1902, had the middle name Wallan (S400); whether he was named for Wallen is not known.",
    "sources": [
     "S55",
@@ -10679,7 +10682,8 @@
     "S410",
     "S400",
     "S411",
-    "S417"
+    "S417",
+    "S760"
    ]
   },
   {
@@ -11732,15 +11736,24 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "A minister, and Juanita Rudwick's grandfather. When the census was taken on 2 June 1900 he was 76 and a widower, living in Galveston with his daughter Carrie and listed as grandfather in Arthur and Juanita's family (S406). He died in Galveston three weeks later, on 26 June 1900, a little more than two months before the great storm, and is buried at Lakeview Cemetery there. (S53)\n\nMichau is a French name. A Huguenot named Abraham Michau settled in Williamsburg County, South Carolina, some time between 1720 and 1737. In 1790 an older Manasseh Michau had a house there, with three boys in it and 25 enslaved people. (S747) A map of 1775 shows three places called \"Mishoes\" beside the Santee River, very likely the same name spelled the way people said it. (S740) The Reverend Manasseh probably came from this family, but no record found so far shows how. The map is [The Carolinas in 1775](#/records/map-1775-carolinas).",
+   "bio": "A Methodist preacher, and very likely a dentist too. He was Juanita Rudwick's grandfather. He was preaching in South Carolina at 19 and in Florida at 27, and a Dr. M. M. Michau, very likely the same man, was elected the first president of the Texas Dental Association in Houston in 1869. The story is in [Reverend Michau, preacher and dentist](#/stories/michau-preacher-dentist). (S753, S755, S756, S758)\n\nWhen the census was taken on 2 June 1900 he was 76 and a widower, living in Galveston with his daughter Carrie and listed as grandfather in Arthur and Juanita's family (S406). He died in Galveston three weeks later, on 26 June 1900, a little more than two months before the great storm, and is buried at Lakeview Cemetery there. (S53)\n\nMichau is a French name. A Huguenot named Abraham Michau settled in Williamsburg County, South Carolina, some time between 1720 and 1737. In 1790 an older Manasseh Michau had a house there, with three boys in it and 25 enslaved people. (S747) A [map of 1775](#/records/map-1775-carolinas) shows three places called \"Mishoes\" beside the Santee River, and a [map of 1825](#/records/map-1825-williamsburg) writes Michau at the same spot. (S740, S748)\n\nBy 1821 a Michau was living in Sumter District too. The [Sumter map](#/records/map-1825-sumter) shows the house, with a family named Guerry nearby. The Guerrys had been the Michaus' neighbors in Williamsburg as well. (S749, S747) The Reverend Manasseh was born in Sumter two years later, so he probably came from this family. No record found so far names his parents for certain.",
    "sources": [
     "S53",
     "S406",
     "S418",
     "S747",
-    "S740"
+    "S740",
+    "S748",
+    "S749",
+    "S753",
+    "S754",
+    "S755",
+    "S756",
+    "S757",
+    "S758",
+    "S759"
    ],
-   "notes": "The 1900 census gives his birthplace, and both of his parents' birthplaces, as France, and says he came to the United States in 1840 and was naturalized (S406). His grave memorial gives Sumter County, South Carolina, and links a father, Jacob Frances Michau (1785 to 1826), who is not on this site (S53). Both are kept here; neither has been proven. The census spells his name \"Michheu, Mannassa.\" His daughter Carrie's death certificate names her parent as M. M. Micheau (S418)."
+   "notes": "The 1900 census gives his birthplace, and both of his parents' birthplaces, as France, and says he came to the United States in 1840 and was naturalized (S406). His grave memorial gives Sumter County, South Carolina, and links a father, Jacob Frances Michau (1785 to 1826), who is not on this site (S53). Both are kept here. The 1821 survey that shows a Michau house in Sumter District fits the grave memorial better than the census, but it does not prove it (S749). The census spells his name \"Michheu, Mannassa.\" His daughter Carrie's death certificate names her parent as M. M. Micheau (S418). The South Carolina church records of 1843, when he was 19, also fit a man born there and not in France (S753). The state marker for the Texas Dental Association calls its first president Menard Michau (S757). The Sumter paper of 1893 gives Dr. M. M. Michau's age as 65, five years younger than Manasseh would have been (S759)."
   },
   {
    "id": "louisiana-newsom",

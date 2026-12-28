@@ -8249,6 +8249,148 @@
     "https://archive.org/details/historyofwilliam00bodd"
    ],
    "confidence": null
+  },
+  {
+   "id": "S748",
+   "type": "record",
+   "kind": "record",
+   "title": "Williamsburgh District, South Carolina, surveyed 1820, from Robert Mills's atlas of 1825 (hand tracing)",
+   "detail": "Library of Congress, Geography and Map Division. Shows \"Michau\" and two houses marked \"Perdriau\" just above Lenud's Ferry on the Santee River, with \"Capt. Guerry\" to the north. The tracing is approved by Charles R. Suter, 1st Lieutenant, U.S. Engineers.",
+   "urls": [
+    "https://www.loc.gov/item/2007627941/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S749",
+   "type": "record",
+   "kind": "record",
+   "title": "Sumter District, South Carolina, surveyed 1821, from Robert Mills's atlas of 1825 (hand tracing)",
+   "detail": "Library of Congress, Geography and Map Division. Shows \"Mechau\" and \"Guerry\" on the road north of Sumterville. The tracing is approved by C. R. Suter, 1st Lieutenant, U.S. Engineers.",
+   "urls": [
+    "https://www.loc.gov/item/2007627914/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S750",
+   "type": "record",
+   "kind": "record",
+   "title": "Orangeburgh District, South Carolina, from Robert Mills's atlas of 1825 (hand tracing, incomplete)",
+   "detail": "Library of Congress, Geography and Map Division. Shows \"Felder\" beside the Edisto River just below the town, and \"Glover\" farther down the river. The eastern and western parts of the tracing are missing.",
+   "urls": [
+    "https://www.loc.gov/item/2007627696/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S751",
+   "type": "record",
+   "kind": "record",
+   "title": "Jedediah Hotchkiss, A Map of Fauquier Co. Virginia, March 1863",
+   "detail": "Library of Congress, Geography and Map Division. Drawn by hand in pen and ink for the Second Corps of the Army of Northern Virginia, from surveys and personal scouting.",
+   "urls": [
+    "https://www.loc.gov/item/2002627437/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S752",
+   "type": "website",
+   "title": "Robert Mills (architect), Wikipedia",
+   "detail": "The architect and mapmaker who designed the Washington Monument in Washington, D.C.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Robert_Mills_(architect)"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S753",
+   "type": "record",
+   "title": "Southern Christian Advocate (South Carolina), 24 February 1843, page 2",
+   "detail": "Minutes of the South Carolina Conference, held at Cokesbury in February 1843: \"The case of Manasseh Michau, which was laid over, was called, and he was continued on trial.\" The list of appointments sends M. M. Michau to Spartanburg. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn87065702/1843-02-24/ed-1/?sp=2"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S754",
+   "type": "record",
+   "title": "Southern Christian Advocate, 26 December 1845, page 3",
+   "detail": "The appointments for 1846 say M. M. Michau was \"permitted to rest in consequence of ill health.\" Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn87065702/1845-12-26/ed-1/?sp=3"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S755",
+   "type": "record",
+   "title": "M. M. Michau, letter from Jefferson County, Florida, 19 July 1850, in the Southern Christian Advocate, 23 August 1850, page 3",
+   "detail": "He tells how he began preaching at Ward's School-house in February 1850. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn87065702/1850-08-23/ed-1/?sp=3"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S756",
+   "type": "record",
+   "title": "Dallas Herald, 3 July 1869, page 3",
+   "detail": "Reports the dental convention held in Houston on 16 June 1869, which organized the Texas Dental Association. President, Dr. M. M. Michau. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn84022278/1869-07-03/ed-1/?sp=3"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S757",
+   "type": "website",
+   "title": "Texas Dental Association, state historical marker in Austin (Texas Historical Commission, 1997)",
+   "detail": "Says Dr. Menard Michau of Houston was elected the first president.",
+   "urls": [
+    "https://www.hmdb.org/m.asp?m=25715"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S758",
+   "type": "record",
+   "title": "The Morning News (Savannah, Georgia), 16 November 1888, page 6",
+   "detail": "A column of Florida news calls Dr. M. M. Michau \"once a preacher of the Florida conference.\" Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn86063034/1888-11-16/ed-1/?sp=6"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S759",
+   "type": "record",
+   "title": "The Watchman and Southron (Sumter, South Carolina), 22 May 1889 and 25 October 1893, page 5",
+   "detail": "In 1889 Rev. M. M. Michau is on the program of a Sunday school meeting. In 1893 Dr. M. M. Michau, given as sixty-five, is a guest at the birthday of an old Sumter citizen. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn93067846/1889-05-22/ed-1/?sp=5",
+    "https://www.loc.gov/resource/sn93067846/1893-10-25/ed-1/?sp=5"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S760",
+   "type": "record",
+   "title": "San Antonio Daily Light, 9 September 1886, page 4",
+   "detail": "\"Narrow Escape,\" about A. J. Outterside and \"W. S. Deals,\" a crack shot from Dickinson's Bayou, near Galveston. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn86090439/1886-09-09/ed-1/?sp=4"
+   ],
+   "confidence": null,
+   "kind": "record"
   }
  ]
 }
