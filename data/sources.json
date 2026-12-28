@@ -8653,6 +8653,17 @@
     "https://content.lib.auburn.edu/digital/collection/maps/id/231"
    ],
    "confidence": null
+  },
+  {
+   "id": "S785",
+   "type": "map",
+   "kind": "record",
+   "title": "Map of Kosciusko County, Indiana, 1866",
+   "detail": "Drawn by C. S. Warner and published by E. B. Gerber and C. S. Warner. It prints the name of each landowner, with the number of acres. In Tippecanoe Township it has E. Munger with 160 acres in section 17 and 40 acres in section 33, and its directory of farmers lists \"Munger, Elijah\" in section 17. Library of Congress, Geography and Map Division.",
+   "urls": [
+    "https://www.loc.gov/resource/g4093k.la000153/"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }

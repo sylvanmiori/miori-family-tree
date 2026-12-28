@@ -12129,7 +12129,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "confirmed",
-   "bio": "Merrill Gates's mother, very likely. She was born on 25 July 1781, the only child of Ebenezer Moulton and Jane Fuller of South Brimfield, Massachusetts. (S707) Her mother seems to have died before she was three. At sixteen she married Elias Munger, on 1 February 1798. (S709) After he died she married Simon Gates in Clark County, Ohio, on 5 February 1820. (S127, S701)\n\nShe was widowed again and went on to Indiana. In 1850 she was 68 and living next door to Merrill, in the same house as Elijah and Sybil Munger, who look to be children of her first marriage. (S699) She is buried in Kosciusko County. (S701)\n\nHer family goes back to a shipbuilder who came to Salem in 1629. The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).",
+   "bio": "Merrill Gates's mother, very likely. She was born on 25 July 1781, the only child of Ebenezer Moulton and Jane Fuller of South Brimfield, Massachusetts. (S707) Her mother seems to have died before she was three. At sixteen she married Elias Munger, on 1 February 1798. (S709) After he died she married Simon Gates in Clark County, Ohio, on 5 February 1820. (S127, S701)\n\nShe was widowed again and went on to Indiana. In 1850 she was 68 and living next door to Merrill, in the same house as Elijah and Sybil Munger, who look to be children of her first marriage. (S699) [Elijah's farm](#/records/map-1866-kosciusko) is on a map of the county from 1866. (S785) She is buried in Kosciusko County. (S701)\n\nHer family goes back to a shipbuilder who came to Salem in 1629. The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).",
    "sources": [
     "S101",
     "S127",
@@ -12138,7 +12138,8 @@
     "S701",
     "S706",
     "S707",
-    "S709"
+    "S709",
+    "S785"
    ],
    "notes": "The 1850 census says she was born in Connecticut (S699). Her mother's family lived there, a few miles from South Brimfield, Massachusetts (S706).",
    "spouseIds": [
@@ -24356,10 +24357,11 @@
    "directAncestor": false,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Very likely Catherine's son from her first marriage. In 1850 he was 34, a farmer, and she and Sybil lived with him. Merrill Gates lived next door, and he named a son Elijah. (S699)",
+   "bio": "Very likely Catherine's son from her first marriage. In 1850 he was 34, a farmer, and she and Sybil lived with him. Merrill Gates lived next door, and he named a son Elijah. (S699)\n\nA [map of 1866](#/records/map-1866-kosciusko) shows his farm in the same township, 160 acres near the shore of Tippecanoe Lake, and another 40 acres to the south. (S785)",
    "notes": "The census does not say how the people in a house were related.",
    "sources": [
-    "S699"
+    "S699",
+    "S785"
    ],
    "siblingOrder": null,
    "spouseIds": null,

@@ -6922,6 +6922,83 @@
     "S564",
     "S659"
    ]
+  },
+  {
+   "id": "map-1866-kosciusko",
+   "kind": "map",
+   "title": "Elijah Munger's farm in Indiana, 1866",
+   "date": "1866",
+   "place": "Kosciusko County, Indiana",
+   "intro": "This map of Kosciusko County prints the name of each landowner and how many acres they had. The first page is Tippecanoe Township, where Merrill Gates and his mother, Catherine, lived next door to each other in 1850. She was in the house of Elijah Munger, very likely a son from her first marriage. By 1860 Merrill had moved to Wayne Township, around the town of Warsaw, and his name is not on that part of the map. The second page is the whole county.",
+   "pages": [
+    {
+     "src": "media/history/map-1866-kosciusko-tippecanoe.jpg",
+     "width": 2757,
+     "height": 2673
+    },
+    {
+     "src": "media/history/map-1866-kosciusko.jpg",
+     "width": 2931,
+     "height": 3600
+    }
+   ],
+   "people": [
+    "elijah-munger",
+    "merrill-gates",
+    "catherine-moulton",
+    "sybil-munger",
+    "sarah-elizabeth-gates"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.2193,
+      0.419,
+      0.0791,
+      0.0796
+     ],
+     "title": "E. Munger, 160 acres",
+     "text": "Elijah's farm, on both sides of the creek. A list printed on the same map gives his first name."
+    },
+    {
+     "box": [
+      0.3346,
+      0.8283,
+      0.0428,
+      0.0419
+     ],
+     "title": "E. Munger, 40 acres",
+     "text": "A second piece of land with the same name on it, about two and a half miles south."
+    },
+    {
+     "box": [
+      0.0053,
+      0.1536,
+      0.4142,
+      0.3018
+     ],
+     "title": "Tippecanoe Lake",
+     "text": "The biggest lake in the township. Elijah's farm began near its south shore."
+    },
+    {
+     "box": [
+      0.5203,
+      0.2695,
+      0.0997,
+      0.0449
+     ],
+     "title": "Webster",
+     "text": "The village in this township, with its streets drawn in."
+    }
+   ],
+   "credit": "C. S. Warner and E. B. Gerber, 1866; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/g4093k.la000153/",
+   "sources": [
+    "S785",
+    "S699",
+    "S568"
+   ]
   }
  ]
 }
