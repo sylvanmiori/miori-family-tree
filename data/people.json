@@ -22216,10 +22216,11 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "The fifth of James and Mehitabel Hall's six children in the Mansfield records. She was 28 when she married William Fuller, almost eleven years after her father died. (S706)",
+   "bio": "The fifth of James and Mehitabel Hall's ten children. (S721) She was 28 when she married William Fuller, almost eleven years after her father died. (S706)",
    "notes": null,
    "sources": [
-    "S706"
+    "S706",
+    "S721"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -22247,11 +22248,12 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "probable",
-   "bio": "He married Mehitabel in Mansfield on 15 October 1716. They had six children between 1717 and 1728. (S706)",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He married Mehitabel in Mansfield on 15 October 1716. They had ten children between 1717 and 1738. (S706, S721)",
    "notes": null,
    "sources": [
-    "S706"
+    "S706",
+    "S721"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -22266,7 +22268,10 @@
    "sex": "F",
    "living": false,
    "birth": null,
-   "death": null,
+   "death": {
+    "date": "1758-10-26",
+    "place": "Mansfield, Connecticut"
+   },
    "fatherId": null,
    "motherId": null,
    "generation": 11,
@@ -22277,10 +22282,11 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "James Hall's wife. The Mansfield records give only her first name. (S706)",
-   "notes": null,
+   "bio": "James Hall's wife. The records give only her first name. She raised ten children and outlived James by 16 years. (S706, S721)",
+   "notes": "The family history says she died on 26 October 1758 (S721). The town records say 27 October (S706).",
    "sources": [
-    "S706"
+    "S706",
+    "S721"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -22296,13 +22302,13 @@
    "living": false,
    "birth": {
     "date": "about 1651",
-    "place": null
+    "place": "Yarmouth, Massachusetts"
    },
    "death": {
     "date": "1727-06-11",
     "place": "Mansfield, Connecticut"
    },
-   "fatherId": null,
+   "fatherId": "john-hall-yarmouth",
    "motherId": null,
    "generation": 12,
    "ahnentafel": 3420,
@@ -22311,11 +22317,12 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "An early settler of Mansfield, Connecticut. (S712) The records call him Lieutenant and later Captain. He died in June 1727, four months after his wife. (S706)",
-   "notes": "His birth year comes from WikiTree, which says he was baptized in Barnstable, Massachusetts, on 8 June 1651.",
+   "parentLinkConfidence": "probable",
+   "bio": "He grew up in Yarmouth, on Cape Cod, where he was baptized on 8 June 1651. He and his brothers Joseph and Benjamin were among the 14 people named in the charter for the town of Mansfield, Connecticut. In 1710 they were among the ten people who started its church. (S721) The records call him Lieutenant and later Captain. He died in June 1727, four months after his wife. (S706)",
+   "notes": "WikiTree gives his baptism as Barnstable, the next town over (S712).",
    "sources": [
     "S706",
+    "S721",
     "S712"
    ],
    "siblingOrder": null,
@@ -22348,7 +22355,8 @@
    "bio": "Captain William Hall's wife. The Mansfield records spell her name Easter, Esther and Hester. (S706)",
    "notes": "Written 19 February 1726-7 in the old calendar.",
    "sources": [
-    "S706"
+    "S706",
+    "S721"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -22853,6 +22861,41 @@
     "S718",
     "S719",
     "S717"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-hall-yarmouth",
+   "name": "John Hall",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1609",
+    "place": "England"
+   },
+   "death": {
+    "date": "1696-07-23",
+    "place": "Yarmouth, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6840,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He came from Coventry, England, in 1630, and was one of the first members of the church in Charlestown, Massachusetts. (S721) [Robert Moulton](#/person/robert-moulton-1629), another of Emmalie's ancestors, lived in Charlestown at the same time. (S714) About ten years later John moved to Cape Cod and settled in Yarmouth. A family history written in 1883 says he had twelve sons and no daughters, though the names of only ten are known. He was buried on his own farm. (S721)",
+   "notes": "His wife in Charlestown was named Bethia, and his wife in Yarmouth was Elizabeth. The family history says Elizabeth was William's mother (S721). WikiTree says it was Bethia (S712).",
+   "sources": [
+    "S721",
+    "S714",
+    "S712"
    ],
    "siblingOrder": null,
    "spouseIds": null,

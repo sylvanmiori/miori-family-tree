@@ -7948,6 +7948,17 @@
     "https://www.wikitree.com/wiki/Wilmarth-10"
    ],
    "confidence": null
+  },
+  {
+   "id": "S721",
+   "type": "book",
+   "kind": "record",
+   "title": "David B. Hall, The Halls of New England (Albany, 1883)",
+   "detail": "Pages 211 to 215: John Hall came from Coventry, England, in 1630, was an early member of the church at Charlestown, Massachusetts, and settled in Yarmouth on Cape Cod. His will of 15 July 1694 names eight sons, and he died on 23 July 1696. His son William was baptized on 8 June 1651, moved to Mansfield, Connecticut, and died there on 11 June 1727. William's sons were Isaac, William, James and Theophilus.",
+   "urls": [
+    "https://archive.org/details/hallsofnewenglan00hall"
+   ],
+   "confidence": null
   }
  ]
 }
