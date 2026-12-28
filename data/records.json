@@ -6999,6 +6999,94 @@
     "S699",
     "S568"
    ]
+  },
+  {
+   "id": "map-1856-stow",
+   "kind": "map",
+   "title": "The Gates houses in Stow, 1856",
+   "date": "1856",
+   "place": "Stow, Massachusetts",
+   "intro": "This map of Middlesex County marks the houses and prints the names of the people who lived in them. The first page is the town of Stow. When Stephen Gates Jr. died in 1707 he left his 300-acre farm there to his six sons, and about 150 years later seven houses in town still had the name Gates beside them. The map does not say how those families were related to him. Family trees online connect Merrill Gates to the Gateses of Stow, but no record found so far proves it. The second page is the whole county.",
+   "pages": [
+    {
+     "src": "media/history/map-1856-middlesex-stow.jpg",
+     "width": 2207,
+     "height": 2033
+    },
+    {
+     "src": "media/history/map-1856-middlesex.jpg",
+     "width": 3309,
+     "height": 3266
+    }
+   ],
+   "people": [
+    "stephen-gates-jr",
+    "nathaniel-gates-1675",
+    "nathaniel-gates-1712",
+    "mary-gibson",
+    "timothy-gibson"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.3108,
+      0.3748,
+      0.0707,
+      0.063
+     ],
+     "title": "J., Henry, H. and G. W. Gates",
+     "text": "Four Gates houses close together on the main road, west of the town center."
+    },
+    {
+     "box": [
+      0.396,
+      0.3738,
+      0.0335,
+      0.0305
+     ],
+     "title": "A. Gates",
+     "text": "A little farther east on the same road."
+    },
+    {
+     "box": [
+      0.2012,
+      0.1682,
+      0.0462,
+      0.0256
+     ],
+     "title": "E. Gates",
+     "text": "At the end of a lane in the northwest part of town."
+    },
+    {
+     "box": [
+      0.4318,
+      0.5017,
+      0.0449,
+      0.0187
+     ],
+     "title": "E. Gates, again",
+     "text": "At a fork in the road south of the center. The map does not say if this is the same person."
+    },
+    {
+     "box": [
+      0.3806,
+      0.3502,
+      0.1368,
+      0.0275
+     ],
+     "title": "Stow Center",
+     "text": "The middle of town, with houses along both sides of the road."
+    }
+   ],
+   "credit": "Henry F. Walling, 1856; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/g3763m.la000316/",
+   "sources": [
+    "S786",
+    "S722",
+    "S724",
+    "S101"
+   ]
   }
  ]
 }

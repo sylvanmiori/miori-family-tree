@@ -12541,12 +12541,13 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": "confirmed",
-   "bio": "He came to New England as a small child with his parents in 1638. (S101) His father's will left him the house and lot in Lancaster, Massachusetts. (S724) He later lived in Marlborough and Stow. His own will left his 300-acre farm to his six sons. (S722, S724)",
+   "bio": "He came to New England as a small child with his parents in 1638. (S101) His father's will left him the house and lot in Lancaster, Massachusetts. (S724) He later lived in Marlborough and Stow. His own will left his 300-acre farm to his six sons. (S722, S724) A [map from 1856](#/records/map-1856-stow) still shows seven Gates houses in Stow. (S786)",
    "sources": [
     "S724",
     "S722",
     "S726",
-    "S101"
+    "S101",
+    "S786"
    ],
    "spouseIds": [
     "sarah-woodward"

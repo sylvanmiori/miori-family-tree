@@ -8664,6 +8664,17 @@
     "https://www.loc.gov/resource/g4093k.la000153/"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S786",
+   "type": "map",
+   "kind": "record",
+   "title": "Map of Middlesex County, Massachusetts, 1856",
+   "detail": "Surveyed under Henry F. Walling and published in Boston by Smith and Bumstead. It marks the houses with the names of the people in them. In Stow it has E. Gates twice, and A. Gates, G. W. Gates, H. Gates, Henry Gates and J. Gates. Library of Congress, Geography and Map Division.",
+   "urls": [
+    "https://www.loc.gov/resource/g3763m.la000316/"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }
