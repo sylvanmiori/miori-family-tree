@@ -65,6 +65,11 @@ for pid, items in site.get("biographyIllustrations", {}).items():
             errs.append(f"invalid illustration for {pid}")
         scan(pid, json.dumps(item, ensure_ascii=False))
 for r in json.load(open("data/records.json"))["records"]:
+    for l in r["lines"]:
+        # the strip a person's page shows for this line (tools/thumbs.py makes it; run tools/stamp.py if it is missing)
+        strip = "media/strips/" + r["id"] + "-" + "-".join(str(int(v * 10000 + 0.5)) for v in l["box"]) + ".jpg"
+        if l.get("person") and r.get("kind") != "map" and not os.path.exists(strip):
+            errs.append(f"record {r['id']}: no strip for {l['title']} ({strip})")
     rid = r["id"]
     need("record people", rid, r["people"] + [l["person"] for l in r["lines"] if l.get("person")], by)
     need("record sources", rid, r["sources"], src)

@@ -6,6 +6,12 @@
 const {D,V,Panel,esc,fdate,avatarHTML,plink,srcLinks,isContext,storyImageItem,smallAttrs,openPhotoLb,setTitle,emptyState,$,$$}=window.MFT;
 /* pages of one record are shown side by side at the same height */
 const sheet=r=>{ const h=Math.max(...r.pages.map(p=>p.height)); let x=0; const pages=r.pages.map(p=>{ const w=p.width*h/p.height, o={...p,x,w,h}; x+=w; return o; }); return {pages,w:x,h}; };
+/* the strip of a page with one line on it, cut by tools/thumbs.py (strip_name there makes the same name) */
+const stripSrc=(r,l)=>`media/strips/${r.id}-${l.box.map(v=>Math.floor(v*10000+.5)).join("-")}.jpg`;
+/* the lines about one person, for their own page */
+const linesOf=window.MFT.linesOf=p=>D.records.filter(r=>r.kind!=="map").flatMap(r=>{ const S=sheet(r); return r.lines.map((l,i)=>({r,l,i,a:l.box[2]*S.w/(l.box[3]*S.h)})); }).filter(x=>x.l.person===p.id&&x.a>2).sort((a,b)=>String(a.r.date||"").localeCompare(String(b.r.date||"")));
+window.MFT.recLines=p=>{ const L=linesOf(p);
+  return L.length?`<p class="muted small">What the papers themselves say. Each strip is cut from the full page, and it opens that page.</p><div class="rec-lines">${L.map(({r,l,i,a})=>`<a class="rec-line" href="#/records/${encodeURIComponent(r.id)}?line=${i}"><span class="rec-from">${esc([r.title,fdate(r.date),r.place].filter(Boolean).join(" \u00b7 "))}</span><span class="rec-strip${a<10?" tall":""}"><img src="${esc(stripSrc(r,l))}" alt="" loading="lazy" decoding="async"></span><span class="rec-says">${esc(l.title)}</span><small>${esc(l.text)}</small></a>`).join("")}</div>`:""; };
 function history_(){ const seen=new Map(), own=new Set(D.records.flatMap(r=>r.pages.map(p=>p.src))), fam=new Set((D.album||[]).map(p=>p.src));
   const add=ph=>{ if(ph&&ph.src&&!own.has(ph.src)&&!fam.has(ph.src)&&!seen.has(ph.src)) seen.set(ph.src,ph); };
   D.stories.forEach(s=>(s.images||[]).forEach(add)); D.people.forEach(p=>(p.photos||[]).filter(isContext).forEach(add)); return [...seen.values()]; }
@@ -45,6 +51,8 @@ V.recordsAfter=id=>{
     /* a census row is far wider than the screen: come in close on the names at its left end */
     const f=free(), full=l.box[2]===1, phone=f.w<500, wide=(full||phone)&&b[2]>b[3]*18; const v=wide?[b[0],b[1]-b[3]*1.5,Math.min(b[2],b[3]*(!full?13:phone?9:15)),b[3]*4]:[b[0]-b[2]*.12,b[1]-b[3]*.6,b[2]*1.24,b[3]*2.2]; to(v,900); };
   const bindLines=()=>$$("#panel [data-line]").forEach((b,i)=>b.onclick=()=>line(i)); bindLines();
+  /* #/records/<id>?line=2 opens on that line */
+  const at=/[?&]line=(\d+)/.exec(location.hash); if(at&&r.lines[+at[1]]) line(+at[1]);
   $$(".doc-zoom [data-z]").forEach(b=>b.onclick=()=>{ if(b.dataset.z==="fit"){ mark.hidden=true; $$("[data-line]").forEach(x=>x.classList.remove("on")); all(500); } else sel.transition().duration(250).call(zoom.scaleBy,b.dataset.z==="in"?1.5:1/1.5); });
 };
 })();

@@ -24,6 +24,11 @@ the same path as the original without the leading "media/", the whole frame,
 nothing cropped, no metadata. Tapping a picture still opens the original.
 Copies that are no longer used are only counted, never deleted.
 
+It also writes media/strips/: for every line on a record page that has a
+`person` (maps left out), the part of the page with that line on it, for the
+Records part of that person's page. The box is in the file name, as with the
+faces. A tap opens the whole page.
+
 Needs Pillow. Without it this prints a warning and does nothing.
 """
 import json, os, re, sys
@@ -35,6 +40,7 @@ EDGE = 240
 FACE = 160
 SMALL = os.path.join(ROOT, "media", "small")
 WALL_H = 520   # tall enough for a wall row on a sharp screen
+STRIPS = os.path.join(ROOT, "media", "strips")
 CARD_W = 760   # wide enough for a story or record card on a sharp screen
 
 
@@ -71,7 +77,54 @@ def main():
     print(f"thumbs: {len(want)} portraits, {made} written, {len(stale)} removed")
     faces(people, Image)
     small(people, Image)
+    strips(Image)
     return 0
+
+
+def strip_name(rec, box):
+    """The same name as stripSrc() in assets/js/records.js."""
+    return rec["id"] + "-" + "-".join(str(int(v * 10000 + 0.5)) for v in box) + ".jpg"
+
+
+def strips(Image):
+    records = json.load(open(os.path.join(ROOT, "data", "records.json"), encoding="utf-8"))["records"]
+    want = {}
+    for r in records:
+        if r.get("kind") != "map":
+            for l in r["lines"]:
+                if l.get("person"):
+                    want[strip_name(r, l["box"])] = (r["pages"], l["box"])
+    os.makedirs(STRIPS, exist_ok=True)
+    made = 0
+    for name, (pages, box) in want.items():
+        dst = os.path.join(STRIPS, name)
+        srcs = [os.path.join(ROOT, p["src"]) for p in pages]
+        if not all(os.path.isfile(s) for s in srcs):
+            print(f"thumbs: missing page for {name}")
+            continue
+        if os.path.isfile(dst) and os.path.getmtime(dst) >= max(os.path.getmtime(s) for s in srcs):
+            continue
+        # the pages stand side by side at the same height, as on the record page
+        h = max(p["height"] for p in pages)
+        widths = [round(p["width"] * h / p["height"]) for p in pages]
+        w = sum(widths)
+        pad = min(box[3] * h * 0.4, 18)
+        x0, x1 = max(0, box[0] * w - 6), min(w, (box[0] + box[2]) * w + 6)
+        y0, y1 = max(0, box[1] * h - pad), min(h, (box[1] + box[3]) * h + pad)
+        x0, x1, y0, y1 = (round(v) for v in (x0, x1, y0, y1))
+        out, left = Image.new("RGB", (x1 - x0, y1 - y0), (239, 236, 227)), 0
+        for p, src, pw in zip(pages, srcs, widths):
+            if left < x1 and left + pw > x0:
+                with Image.open(src) as im:
+                    im = im.convert("RGB")
+                    if im.size != (pw, h):
+                        im = im.resize((pw, h), Image.LANCZOS)
+                    out.paste(im, (left - x0, -y0))
+            left += pw
+        out.save(dst, "JPEG", quality=84, optimize=True, progressive=True)
+        made += 1
+    unused = [f for f in os.listdir(STRIPS) if f.endswith(".jpg") and f not in want]
+    print(f"thumbs: {len(want)} record strips, {made} written, {len(unused)} no longer used")
 
 
 def small(people, Image):

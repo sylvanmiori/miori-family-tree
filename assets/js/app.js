@@ -987,7 +987,7 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   const rel=toKids(p);
   const srcs=p.sourcesRaw.map(s=>{ const sid=typeof s==="object"?String(first(s,["id","ref"])||""):String(s); const S=D.srcById.get(sid)||D.srcById.get(sid.toLowerCase()); return S?`<li><a href="#/sources/${encodeURIComponent(S.id)}">${esc(S.id)}</a> · ${esc(S.title)}</li>`:`<li>${esc(typeof s==="object"?text(s):s)}</li>`; });
   const stories=D.stories.filter(s=>s.people.includes(p));
-  const recs=D.records.filter(r=>(r.people||[]).includes(p.id));
+  const recs=D.records.filter(r=>(r.people||[]).includes(p.id)), lined=new Set((window.MFT.linesOf?window.MFT.linesOf(p):[]).map(x=>x.r.id)), pages=recs.filter(r=>!lined.has(r.id));
   const evs=D.timeline.filter(e=>e.people.includes(p));
   const sibs=[...new Set(p.parents.flatMap(x=>x.children))].filter(x=>x!==p);
   const isMichele=/michele/i.test(p.name)&&/miori/i.test(p.name);
@@ -1069,7 +1069,8 @@ V.person=(id)=>{ const p=D.byId.get(decodeURIComponent(id||"")); if(!p) return `
   ${recs.length?`
   <section class="section section-rule">
     <h2>Records</h2>
-    <div class="doc-wall doc-few">${recs.map(r=>`<a class="doc-card" href="#/records/${encodeURIComponent(r.id)}"><span class="doc-thumb"><img ${smallAttrs(r.pages[0].src)} alt="" loading="lazy" decoding="async" width="${r.pages[0].width}" height="${r.pages[0].height}"></span><span class="doc-name">${esc(r.title)}</span><small>${esc([fdate(r.date),r.place].filter(Boolean).join(" \u00b7 "))}</small></a>`).join("")}</div>
+    ${window.MFT.recLines?window.MFT.recLines(p):""}
+    ${pages.length?`<div class="doc-wall doc-few">${pages.map(r=>`<a class="doc-card" href="#/records/${encodeURIComponent(r.id)}"><span class="doc-thumb"><img ${smallAttrs(r.pages[0].src)} alt="" loading="lazy" decoding="async" width="${r.pages[0].width}" height="${r.pages[0].height}"></span><span class="doc-name">${esc(r.title)}</span><small>${esc([fdate(r.date),r.place].filter(Boolean).join(" \u00b7 "))}</small></a>`).join("")}</div>`:""}
   </section>`:""}
 
   ${p.funFacts.length?`

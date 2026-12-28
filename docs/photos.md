@@ -32,6 +32,10 @@ The same file may be listed on more than one person. Publish the JPEG once. The 
 - Person cards (Everyone), the tree page portrait list and the Family Tree cards: a small thumbnail only when `role` is `portrait`. The thumbnail loads a 240 px copy from `media/thumbs/` (same file name as the original), made by `tools/thumbs.py`, which `tools/stamp.py` runs. If the copy is missing the card falls back to the full photo, so nothing breaks; it is only slower.
 - Person cards (Everyone) and the Family Tree cards, for someone with no portrait: a round face picture when the person has an `avatar` (see below). The tree page portrait list stays portraits only.
 
+## Lines from the records
+
+A person's page shows the actual line about them from each record page they are on (ship list, census, court paper), under Records. It comes from `data/records.json` by itself: every entry in `lines` with a `person` gets a strip, and maps are left out. `tools/thumbs.py` cuts the strip into `media/strips/<record id>-<box>.jpg`; the box is in the file name, so moving it makes a new file. The page itself is never changed, and the text above the strips says each one is cut from the full page. A tap opens the record on that line (`#/records/<id>?line=2`, counted from 0). `stripSrc` in `records.js` and `strip_name` in `thumbs.py` must make the same name.
+
 ## Face pictures (`avatar`)
 
 The photo wall, home strip, story cards and record cards load a copy about 520 px high from `media/small/` (made by the same tool, never cropped). Tapping one opens the full picture: the small copy shows first and the full one replaces it. In code use `smallAttrs(src)`; it falls back to the full picture when the copy is missing.
