@@ -6329,6 +6329,101 @@
     "S768",
     "S588"
    ]
+  },
+  {
+   "id": "map-1748-new-haven",
+   "kind": "map",
+   "title": "New Haven, Connecticut, in 1748",
+   "date": "1748",
+   "place": "New Haven, Connecticut",
+   "intro": "Louisa Hotchkiss Harral's family very likely came from New Haven. This plan of the town shows every house in 1748, with the names of the people and the work they did. It was drawn in 1748 and printed in 1806. The list in the corner names some of the first landowners from a hundred years before, and dotted lines mark their lots.",
+   "pages": [
+    {
+     "src": "media/history/map-1748-new-haven.jpg",
+     "width": 3600,
+     "height": 4909
+    }
+   ],
+   "people": [
+    "hezekiah-hotchkiss",
+    "caleb-hotchkiss",
+    "john-cooper-settler",
+    "john-sackett",
+    "william-gibbard",
+    "jared-hotchkiss",
+    "louisa-hotchkiss"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.4695,
+      0.144,
+      0.065,
+      0.012
+     ],
+     "title": "Caleb Hotchkiss, farmer",
+     "text": "His house was on the same block as Yale College."
+    },
+    {
+     "box": [
+      0.6065,
+      0.15,
+      0.0465,
+      0.0225
+     ],
+     "title": "Hez. Hotchkiss, clockmaker",
+     "text": "Hezekiah was Caleb's oldest son, and he was only 19. The map uses the old long letter s, which looks like an f."
+    },
+    {
+     "box": [
+      0.468,
+      0.229,
+      0.049,
+      0.034
+     ],
+     "title": "Yale College",
+     "text": "The map says the building went up in 1717."
+    },
+    {
+     "box": [
+      0.869,
+      0.774,
+      0.064,
+      0.008
+     ],
+     "title": "John Cooper, lot 27",
+     "text": "One of the first landowners. He is in the family twice, through two of his grandchildren."
+    },
+    {
+     "box": [
+      0.803,
+      0.782,
+      0.064,
+      0.0072
+     ],
+     "title": "John Sacket, lot 9",
+     "text": "Another first landowner. His daughter Martha married Nathaniel Wooding."
+    },
+    {
+     "box": [
+      0.869,
+      0.8298,
+      0.064,
+      0.0076
+     ],
+     "title": "Gibbard, lot 33",
+     "text": "William Gibbard kept the records of the New Haven Colony."
+    }
+   ],
+   "credit": "A plan of the town of New Haven, 1748, printed in 1806; Library of Congress, Geography and Map Division",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/item/2011589297/",
+   "sources": [
+    "S774",
+    "S772",
+    "S773"
+   ],
+   "story": "clockmaker-new-haven"
   }
  ]
 }

@@ -8510,6 +8510,49 @@
     "https://georgiapioneers.com/backend/public/VA/genealogies/bird.html"
    ],
    "confidence": null
+  },
+  {
+   "id": "S772",
+   "type": "book",
+   "title": "Donald Lines Jacobus, Families of Ancient New Haven, 8 volumes, 1922 to 1932",
+   "detail": "A careful study of the first families of New Haven, Connecticut, put together from the town, church, court and grave records. Andrews: volume 1. Chatterton, Clark and Cooper: volume 2. Hotchkiss: volumes 3 and 4, pages 797 to 820. Munson and Peck: volumes 5 and 6. Sackett, Smith, Thompson and Wooding: volumes 7 and 8. It says Daniel Hotchkiss married Achsah Andrews on 20 August 1782 and had a child baptized on 16 May 1784.",
+   "urls": [
+    "https://archive.org/details/familiesofancien00jaco",
+    "https://archive.org/details/familiesofancien00jaco_0",
+    "https://archive.org/details/familiesofancien00jaco_1",
+    "https://archive.org/details/familiesofancien00jaco_2"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S773",
+   "type": "book",
+   "title": "Penrose R. Hoopes, Connecticut Clockmakers of the Eighteenth Century, 1930, pages 89 and 90",
+   "detail": "Hezekiah Hotchkiss had his own shop in New Haven by 1748, when he was 19. He was a clockmaker, a blacksmith and a dentist, and he sold hardware. When he died in 1761, the list of his tools showed one of the largest shops of its kind in that day.",
+   "urls": [
+    "https://archive.org/details/connecticutclock00hoop_0"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S774",
+   "type": "map",
+   "title": "A plan of the town of New Haven, with all the buildings in 1748",
+   "detail": "Drawn from James Wadsworth's plan of 1748 and printed in 1806, with the names and work of the people who lived there and the lots of many of the first owners. Library of Congress, Geography and Map Division.",
+   "urls": [
+    "https://www.loc.gov/item/2011589297/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S775",
+   "type": "book",
+   "title": "Charles Hervey Townshend, The British Invasion of New Haven, Connecticut, 1879",
+   "detail": "It prints accounts written in July 1779. One of them says, \"Also on our side John Hotchkiss, A.M., was slain by the enemy.\"",
+   "urls": [
+    "https://georgiapioneers.com/backend/public/GB/ctbooks/The%20British%20invasion%20of%20New%20Haven,%20CT%20(1879).pdf"
+   ],
+   "confidence": null
   }
  ]
 }

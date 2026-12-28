@@ -59,6 +59,21 @@
    ]
   },
   {
+   "date": "1642-09",
+   "year": 1642,
+   "title": "Samuel Hotchkiss marries in New Haven",
+   "detail": "The town in Connecticut was only four years old.",
+   "side": "swindler",
+   "people": [
+    "samuel-hotchkiss",
+    "elizabeth-cleverly"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S772"
+   ]
+  },
+  {
    "date": "1645-06",
    "year": 1645,
    "title": "Robert Fuller draws a lot in Rehoboth",
@@ -144,6 +159,22 @@
    "confidence": "confirmed",
    "sources": [
     "S737"
+   ]
+  },
+  {
+   "date": "1748",
+   "year": 1748,
+   "title": "Hezekiah Hotchkiss, clockmaker, at 19",
+   "detail": "A map of New Haven shows his shop, near Yale College.",
+   "side": "swindler",
+   "people": [
+    "hezekiah-hotchkiss",
+    "caleb-hotchkiss"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S773",
+    "S774"
    ]
   },
   {

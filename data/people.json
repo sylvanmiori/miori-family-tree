@@ -11910,14 +11910,15 @@
    "line": "cole",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": "unproven",
+   "parentLinkConfidence": "probable",
    "bio": "Find a Grave and WikiTree list Louisa Graham (Hotchkiss) Harral as the mother of Theophilus Eugene \"Theo\" Harral Sr. (S69, S72) The 1913 death record of William Whitefield Harral names his parents as Whitefield Harral and Louise Graham, with a surname that looks like Hotchkiss, which supports the couple. No record found so far names them as Theo's parents. (S516)\n\nA family list from 1966 says she was born in Winchester, Tennessee, on 28 January 1817, married Whitfield Harral there on 13 September 1835, and died at Hernando, Mississippi, on 4 November 1854. (S761)",
    "sources": [
     "S69",
     "S72",
     "S516",
     "S761"
-   ]
+   ],
+   "notes": "No record made in her lifetime that names her father has been found. Three things point to Jared Hotchkiss: the family list of 1966, her son Jared's name, and her son William's death record, which seems to give her last name as Hotchkiss (S761, S516)."
   },
   {
    "id": "fleming-littlefield",
@@ -25762,12 +25763,13 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": "unproven",
-   "bio": "Listed as the father of Louisa Hotchkiss Harral. He was born in Connecticut, married in 1805 and died in Tennessee. One of Louisa's sons, Jared Alphonso Harral, carried his first name. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
-   "notes": "Another Jared Hotchkiss, born in New Haven in 1761, died in Roane County, Tennessee, in 1838. He was a different man, and the two are easy to mix up.",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Jared was born in Connecticut, married Elizabeth Van Iderstine in 1805 and died in Tennessee. A family list from 1966 says he was the father of Louisa Hotchkiss Harral, and it names his own parents, Daniel and Achsah. (S761) The New Haven records have the same couple, married in 1782. (S772)\n\nHis grandfather Hezekiah was a clockmaker, and there is a story about him, [The clockmaker of New Haven](#/stories/clockmaker-new-haven). One of Louisa's sons, Jared Alphonso Harral, carried Jared's first name.",
+   "notes": "Jared had an uncle of the same name, born in New Haven in 1761 (S772). Another Jared Hotchkiss who came from New Haven died in Roane County, Tennessee, in 1838, and he was very likely that uncle. The two are easy to mix up.",
    "sources": [
-    "S761"
+    "S761",
+    "S772"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -25797,7 +25799,7 @@
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": null,
    "bio": "Listed as the mother of Louisa Hotchkiss Harral. She married Jared Hotchkiss on 10 October 1805. The list also spells her name Eyderstyne. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
    "notes": "",
@@ -25816,21 +25818,28 @@
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
-   "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "birth": {
+    "date": "1755-04-01",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1800-11-19",
+    "place": "North Haven, Connecticut"
+   },
+   "fatherId": "hezekiah-hotchkiss",
+   "motherId": "mary-wooding",
    "generation": 10,
    "ahnentafel": 756,
    "relationToKids": "great-great-great-great-great-great-great-grandparent",
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Listed as the father of Jared Hotchkiss, who was born in North Haven, Connecticut, in 1783. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Daniel was the son of the New Haven clockmaker Hezekiah Hotchkiss, who died when Daniel was six. He married Achsah Andrews on 20 August 1782. They lived in Hamden, next to New Haven, where three of their children were baptized. (S772)\n\nA family list from 1966 names Daniel and Achsah as the parents of Jared Hotchkiss, who was born in November 1783. The church book has a child of theirs baptized in May 1784, but it does not give the name. (S761, S772)",
    "notes": "",
    "sources": [
+    "S772",
     "S761"
    ],
    "siblingOrder": null,
@@ -25845,21 +25854,25 @@
    "knownAs": null,
    "sex": "F",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1757",
+    "place": "New Haven, Connecticut"
+   },
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "caleb-andrews",
+   "motherId": "mary-hodges",
    "generation": 10,
    "ahnentafel": 757,
    "relationToKids": "great-great-great-great-great-great-great-grandparent",
    "side": "swindler",
    "line": "cole",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Listed as the mother of Jared Hotchkiss. Jared named a daughter Achsah. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Achsah was baptized in New Haven on 13 March 1757, the ninth of ten children. She married Daniel Hotchkiss on 20 August 1782. (S772) Her son Jared named a daughter after her. (S761)",
    "notes": "",
    "sources": [
+    "S772",
     "S761"
    ],
    "siblingOrder": null,
@@ -25923,6 +25936,1866 @@
    "siblingOrder": null,
    "spouseIds": [
     "george-lee-middlesex"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hezekiah-hotchkiss",
+   "name": "Hezekiah Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1729-09-27",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1761-05-08",
+    "place": "New York"
+   },
+   "fatherId": "caleb-hotchkiss",
+   "motherId": "ruth-munson",
+   "generation": 11,
+   "ahnentafel": 1512,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Hezekiah was a clockmaker. By 1748, when he was only 19, he had his own shop in New Haven, and an old map of the town shows it. He was also a blacksmith and a dentist, and he made buckles, buttons, pewter spoons and nails. (S773, S774)\n\nHe married Sarah Bradley in 1751, and they had a son. She died in 1753, and the next year he married Mary Wooding. Their sons were Daniel and two boys named Jared, the first of whom died as a baby. (S772)\n\nHe died in New York when he was 31. The list of his tools is the oldest one known for a Connecticut clockmaker. (S772, S773) More is in the story [The clockmaker of New Haven](#/stories/clockmaker-new-haven).",
+   "notes": "",
+   "sources": [
+    "S772",
+    "S773",
+    "S774"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-wooding"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-wooding",
+   "name": "Mary (Wooding) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1731-11-20",
+    "place": "New Haven, Connecticut"
+   },
+   "death": null,
+   "fatherId": "john-wooding",
+   "motherId": "desire-cooper",
+   "generation": 11,
+   "ahnentafel": 1513,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Hezekiah Hotchkiss on 19 June 1754. She was a second cousin of his, since both of them came from the Cooper family. After he died she married Enos Johnson. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "hezekiah-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "caleb-hotchkiss",
+   "name": "Caleb Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1703-07-27",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1785-10-27",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "joshua-hotchkiss",
+   "motherId": "susanna-chatterton",
+   "generation": 12,
+   "ahnentafel": 3024,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Caleb was a farmer who lived on the same block as Yale College. The map of New Haven in 1748 has his name and his house on it. (S774) He and Ruth had eight children, with two pairs of twins among them. He lived to be 82. (S772)",
+   "notes": "",
+   "sources": [
+    "S772",
+    "S774"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ruth-munson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ruth-munson",
+   "name": "Ruth (Munson) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1708-01-30",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1785-05-21",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "john-munson",
+   "motherId": "sarah-cooper",
+   "generation": 12,
+   "ahnentafel": 3025,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Caleb Hotchkiss on 19 December 1728. They were married for 56 years, and they died five months apart. (S772)",
+   "notes": "Her birth year is written as 1707/8. The records write the year both ways, because the new year began in March then.",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "caleb-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "joshua-hotchkiss",
+   "name": "Joshua Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1675",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1741-08-14",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "john-hotchkiss",
+   "motherId": "elizabeth-peck",
+   "generation": 13,
+   "ahnentafel": 6048,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of Caleb Hotchkiss. His brother John married Mary Chatterton, a sister of his wife. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "susanna-chatterton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "susanna-chatterton",
+   "name": "Susanna (Chatterton) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1678-09-17",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1766-09",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "william-chatterton",
+   "motherId": "mary-clark-chatterton",
+   "generation": 13,
+   "ahnentafel": 6049,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The mother of Caleb Hotchkiss. After Joshua died she married Abraham Dickerman. She lived to be about 88. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "joshua-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-hotchkiss",
+   "name": "John Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1689",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "samuel-hotchkiss",
+   "motherId": "elizabeth-cleverly",
+   "generation": 14,
+   "ahnentafel": 12096,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The oldest son of Samuel Hotchkiss, the first of the family in New Haven. He married Elizabeth Peck on 4 December 1672. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-peck"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-peck",
+   "name": "Elizabeth (Peck) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1650-03-16",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "about 1730",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "henry-peck",
+   "motherId": "joan-peck",
+   "generation": 14,
+   "ahnentafel": 12097,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married John Hotchkiss in 1672 and lived about forty years after he died. (S772)",
+   "notes": "Her birth year is written as 1649 in one place and 1649/50 in another. The records write the year both ways, because the new year began in March then.",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "samuel-hotchkiss",
+   "name": "Samuel Hotchkiss",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1663-12-28",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24192,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The first of the Hotchkiss family in New Haven. He married Elizabeth Cleverly in September 1642, only four years after the town was started. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-cleverly"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-cleverly",
+   "name": "Elizabeth (Cleverly) Hotchkiss",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1681",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24193,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She married Samuel Hotchkiss in September 1642. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "samuel-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "henry-peck",
+   "name": "Henry Peck",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1651",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24194,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "One of the early settlers of New Haven. His daughter Elizabeth was a baby when he died. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "joan-peck"
+   ],
+   "photos": null
+  },
+  {
+   "id": "joan-peck",
+   "name": "Joan Peck",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24195,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The mother of Elizabeth Peck Hotchkiss. After Henry died she married again. Her last name before she married is not known. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "henry-peck"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-chatterton",
+   "name": "William Chatterton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1709",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12098,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The father of Susanna Chatterton Hotchkiss. Two of his daughters married two Hotchkiss brothers. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-clark-chatterton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-clark-chatterton",
+   "name": "Mary (Clark) Chatterton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1722-02-03",
+    "place": "Wallingford, Connecticut"
+   },
+   "fatherId": "james-clark-new-haven",
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12099,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The mother of Susanna Chatterton Hotchkiss, and a daughter of James Clark. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-chatterton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "james-clark-new-haven",
+   "name": "James Clark",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24198,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "An early settler of New Haven, and the father of Mary Clark Chatterton. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-munson",
+   "name": "John Munson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1673-01-28",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "before 1752",
+    "place": null
+   },
+   "fatherId": "samuel-munson",
+   "motherId": "martha-bradley",
+   "generation": 13,
+   "ahnentafel": 6050,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of Ruth Munson Hotchkiss. The records call him Captain. He married Sarah Cooper on 10 November 1692. (S772)",
+   "notes": "His birth year is written as 1672/3. The records write the year both ways, because the new year began in March then.",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "sarah-cooper"
+   ],
+   "photos": null
+  },
+  {
+   "id": "sarah-cooper",
+   "name": "Sarah (Cooper) Munson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1673-04-26",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "before 1736",
+    "place": null
+   },
+   "fatherId": "john-cooper-1642",
+   "motherId": "mary-thompson",
+   "generation": 13,
+   "ahnentafel": 6051,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The mother of Ruth Munson Hotchkiss. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-munson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "samuel-munson",
+   "name": "Samuel Munson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1643",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "about 1692",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "thomas-munson",
+   "motherId": "joanna-munson",
+   "generation": 14,
+   "ahnentafel": 12100,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was baptized in New Haven on 7 August 1643 and married Martha Bradley on 26 October 1665. The records call him Ensign, which was an officer in the town's militia. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "martha-bradley"
+   ],
+   "photos": null
+  },
+  {
+   "id": "martha-bradley",
+   "name": "Martha (Bradley) Munson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1648",
+    "place": "New Haven, Connecticut"
+   },
+   "death": null,
+   "fatherId": "william-bradley",
+   "motherId": "alice-pritchard",
+   "generation": 14,
+   "ahnentafel": 12101,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She was baptized in New Haven in October 1648. After Samuel died she married Eliasaph Preston, and then Matthew Sherman. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "samuel-munson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "thomas-munson",
+   "name": "Thomas Munson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1612",
+    "place": "Rattlesden, Suffolk, England"
+   },
+   "death": {
+    "date": "1685-03-07",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24200,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Thomas was baptized in the village of Rattlesden, England, on 13 September 1612. He fought in the Pequot War, and by 1642 he was a sergeant in New Haven's militia. Later he was called Captain. The town chose him as a judge, and he sat in the colony's assembly. (S772)\n\nHe has a gravestone in New Haven. It gives his age as 73. (S772)",
+   "notes": "The gravestone record gives his death as 7 March 1685, which may mean 1686 by today's calendar.",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "joanna-munson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "joanna-munson",
+   "name": "Joanna Munson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1611",
+    "place": null
+   },
+   "death": {
+    "date": "1678-12-13",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24201,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The wife of Thomas Munson. Her gravestone in New Haven gives her age as 68. Her last name before she married is not known. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-munson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-bradley",
+   "name": "William Bradley",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24202,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "An early settler of New Haven, and the father of Martha Bradley Munson. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "alice-pritchard"
+   ],
+   "photos": null
+  },
+  {
+   "id": "alice-pritchard",
+   "name": "Alice (Pritchard) Bradley",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24203,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The mother of Martha Bradley Munson. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-bradley"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-cooper-1642",
+   "name": "John Cooper",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1642",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1703",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "john-cooper-settler",
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12102,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was baptized in New Haven on 28 May 1642 and married Mary Thompson on 27 December 1666. (S772)\n\nHe is in the family twice. His daughter Sarah was the grandmother of Hezekiah Hotchkiss, and his son Samuel was the grandfather of Hezekiah's wife, Mary Wooding.",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-thompson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-thompson",
+   "name": "Mary (Thompson) Cooper",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1714-11",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "john-thompson",
+   "motherId": "dorothy-thompson",
+   "generation": 14,
+   "ahnentafel": 12103,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The mother of Sarah Cooper Munson and Samuel Cooper. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-cooper-1642"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-cooper-settler",
+   "name": "John Cooper",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1689-11-23",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24204,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "One of New Haven's first landowners. The old map of the town lists his name and marks his lot with the number 27. (S774) He was a corporal in the militia, sat in the colony's assembly and was a judge for the town. (S772)\n\nHis second wife was Jane Woolen, the widow of John Hall. Jane is in this family tree too, through her daughter Sarah Hall.",
+   "notes": "",
+   "sources": [
+    "S772",
+    "S774"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jane-woolen"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-thompson",
+   "name": "John Thompson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24206,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The father of Mary Thompson Cooper. Other men in New Haven had the same name. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "dorothy-thompson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "dorothy-thompson",
+   "name": "Dorothy Thompson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24207,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The mother of Mary Thompson Cooper. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-thompson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-wooding",
+   "name": "John Wooding",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1698-08-13",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1783",
+    "place": null
+   },
+   "fatherId": "nathaniel-wooding",
+   "motherId": "martha-sackett",
+   "generation": 12,
+   "ahnentafel": 3026,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of Mary Wooding Hotchkiss. The records call him Captain. He married Desire Cooper on 6 April 1727. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "desire-cooper"
+   ],
+   "photos": null
+  },
+  {
+   "id": "desire-cooper",
+   "name": "Desire (Cooper) Wooding",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1709-02-05",
+    "place": "New Haven, Connecticut"
+   },
+   "death": null,
+   "fatherId": "samuel-cooper",
+   "motherId": "elizabeth-smith",
+   "generation": 12,
+   "ahnentafel": 3027,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The mother of Mary Wooding Hotchkiss. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-wooding"
+   ],
+   "photos": null
+  },
+  {
+   "id": "nathaniel-wooding",
+   "name": "Nathaniel Wooding",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1742",
+    "place": null
+   },
+   "fatherId": "william-wooding",
+   "motherId": "sarah-clark-wooding",
+   "generation": 13,
+   "ahnentafel": 6052,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He married Martha Sackett in December 1687. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "martha-sackett"
+   ],
+   "photos": null
+  },
+  {
+   "id": "martha-sackett",
+   "name": "Martha (Sackett) Wooding",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1662-11-19",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1726-02-25",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "john-sackett",
+   "motherId": "agnes-tinkham",
+   "generation": 13,
+   "ahnentafel": 6053,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The mother of John Wooding. Her gravestone is in New Haven. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "nathaniel-wooding"
+   ],
+   "photos": null
+  },
+  {
+   "id": "samuel-cooper",
+   "name": "Samuel Cooper",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1675-06-20",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1762-01-26",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "john-cooper-1642",
+   "motherId": "mary-thompson",
+   "generation": 13,
+   "ahnentafel": 6054,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of Desire Cooper Wooding. He was a brother of Sarah Cooper Munson. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-smith"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-smith",
+   "name": "Elizabeth (Smith) Cooper",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1676-06-11",
+    "place": "New Haven, Connecticut"
+   },
+   "death": null,
+   "fatherId": "thomas-smith",
+   "motherId": "elizabeth-patterson",
+   "generation": 13,
+   "ahnentafel": 6055,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Samuel Cooper on 15 November 1699. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "samuel-cooper"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-wooding",
+   "name": "William Wooding",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1684",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12104,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The first of the Wooding family in New Haven. He married on 25 October 1650. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "sarah-clark-wooding"
+   ],
+   "photos": null
+  },
+  {
+   "id": "sarah-clark-wooding",
+   "name": "Sarah (Clark) Wooding",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1692-02-02",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12105,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She married William Wooding in 1650. She may have been a daughter of James Clark, but that is only a guess in the book. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-wooding"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-sackett",
+   "name": "John Sackett",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1684-09-03",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12106,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He married Agnes Tinkham on 20 May 1652. (S772) The old map of New Haven has the name John Sacket on its list of first landowners. (S774)",
+   "notes": "",
+   "sources": [
+    "S772",
+    "S774"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "agnes-tinkham"
+   ],
+   "photos": null
+  },
+  {
+   "id": "agnes-tinkham",
+   "name": "Agnes (Tinkham) Sackett",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1707",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12107,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The mother of Martha Sackett Wooding. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-sackett"
+   ],
+   "photos": null
+  },
+  {
+   "id": "thomas-smith",
+   "name": "Thomas Smith",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1724-11-16",
+    "place": "East Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12110,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He lived in East Haven and married Elizabeth Patterson in 1662. They were married for 62 years. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-patterson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-patterson",
+   "name": "Elizabeth (Patterson) Smith",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1644",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1727-12-24",
+    "place": "East Haven, Connecticut"
+   },
+   "fatherId": "edward-patterson",
+   "motherId": "elizabeth-patterson-sr",
+   "generation": 14,
+   "ahnentafel": 12111,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She was baptized in New Haven on 12 July 1644. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-smith"
+   ],
+   "photos": null
+  },
+  {
+   "id": "edward-patterson",
+   "name": "Edward Patterson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1601",
+    "place": null
+   },
+   "death": {
+    "date": "1670-10-31",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24222,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "An early settler of New Haven. No link between him and Emmalie's Patterson family is known. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-patterson-sr"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-patterson-sr",
+   "name": "Elizabeth Patterson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24223,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The wife of Edward Patterson. Her last name before she married is not known. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "edward-patterson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "caleb-andrews",
+   "name": "Caleb Andrews",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1716-07-29",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "after 1790",
+    "place": null
+   },
+   "fatherId": "gideon-andrews",
+   "motherId": "lydia-johnson",
+   "generation": 11,
+   "ahnentafel": 1514,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of Achsah Andrews Hotchkiss. In 1790, when he was 74, the first United States census counted him in Hamden, next to New Haven. He and Mary were married for almost 49 years and had ten children. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-hodges"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-hodges",
+   "name": "Mary (Hodges) Andrews",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1784-03-29",
+    "place": "Hamden, Connecticut"
+   },
+   "fatherId": "john-hodges",
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1515,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Caleb Andrews on 4 May 1735. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "caleb-andrews"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-hodges",
+   "name": "John Hodges",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3030,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The father of Mary Hodges Andrews. Nothing more about him has been found yet. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "gideon-andrews",
+   "name": "Gideon Andrews",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1680-03-07",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1746",
+    "place": null
+   },
+   "fatherId": "nathan-andrews",
+   "motherId": "phebe-gibbard",
+   "generation": 12,
+   "ahnentafel": 3028,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of Caleb Andrews. The records call him Ensign, which was an officer in the town's militia. (S772)",
+   "notes": "His birth year is written as 1679/80. The records write the year both ways, because the new year began in March then.",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "lydia-johnson"
+   ],
+   "photos": null
+  },
+  {
+   "id": "lydia-johnson",
+   "name": "Lydia (Johnson) Andrews",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1681-07-07",
+    "place": "New Haven, Connecticut"
+   },
+   "death": null,
+   "fatherId": "william-johnson-nh",
+   "motherId": "sarah-hall",
+   "generation": 12,
+   "ahnentafel": 3029,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Gideon Andrews in 1699. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "gideon-andrews"
+   ],
+   "photos": null
+  },
+  {
+   "id": "nathan-andrews",
+   "name": "Nathan Andrews",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1639",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1712",
+    "place": null
+   },
+   "fatherId": "william-andrews",
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6056,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was baptized in New Haven on 17 November 1639, the year after the town was started. Phebe Gibbard was his second wife. She was also his stepsister, because his father had married her mother. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "phebe-gibbard"
+   ],
+   "photos": null
+  },
+  {
+   "id": "phebe-gibbard",
+   "name": "Phebe (Gibbard) Andrews",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1646",
+    "place": "New Haven, Connecticut"
+   },
+   "death": {
+    "date": "1720-12-19",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": "william-gibbard",
+   "motherId": "ann-tapp",
+   "generation": 13,
+   "ahnentafel": 6057,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Nathan Andrews on 6 January 1675. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "nathan-andrews"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-andrews",
+   "name": "William Andrews",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1676-03-04",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12112,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "One of the early settlers of New Haven. He was a sergeant in the militia by 1642 and a lieutenant of the artillery company in 1648. In 1665 he married Ann Tapp Gibbard, the widow of William Gibbard. Nine years later his son Nathan married her daughter Phebe. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ann-tapp"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-gibbard",
+   "name": "William Gibbard",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1663",
+    "place": "New Haven, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12114,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "William was the secretary of the New Haven Colony from 1658, which means he kept its records. He was also a judge for the town. (S772) The old map of New Haven has the name Gibbard on its list of first landowners. (S774)",
+   "notes": "",
+   "sources": [
+    "S772",
+    "S774"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ann-tapp"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ann-tapp",
+   "name": "Ann (Tapp) Gibbard",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1701",
+    "place": null
+   },
+   "fatherId": "edmund-tapp",
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12115,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married William Gibbard, and after he died, William Andrews. She is an ancestor of the family through her daughter Phebe Gibbard. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-gibbard",
+    "william-andrews"
+   ],
+   "photos": null
+  },
+  {
+   "id": "edmund-tapp",
+   "name": "Edmund Tapp",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1654",
+    "place": "Milford, Connecticut"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 15,
+   "ahnentafel": 24230,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "An early settler of Milford, near New Haven. In October 1643 he was one of the men who helped govern the New Haven Colony. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "william-johnson-nh",
+   "name": "William Johnson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1716",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6058,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The father of Lydia Johnson Andrews. He married Sarah Hall in December 1664. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "sarah-hall"
+   ],
+   "photos": null
+  },
+  {
+   "id": "sarah-hall",
+   "name": "Sarah (Hall) Johnson",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1646",
+    "place": "New Haven, Connecticut"
+   },
+   "death": null,
+   "fatherId": "john-hall-nh",
+   "motherId": "jane-woolen",
+   "generation": 13,
+   "ahnentafel": 6059,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She was baptized in New Haven on 9 August 1646. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-johnson-nh"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-hall-nh",
+   "name": "John Hall",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12118,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The father of Sarah Hall Johnson. The old map of New Haven has the name Hall on its list of first landowners, but gives no first name. (S772, S774)",
+   "notes": "",
+   "sources": [
+    "S772",
+    "S774"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jane-woolen"
+   ],
+   "photos": null
+  },
+  {
+   "id": "jane-woolen",
+   "name": "Jane (Woolen) Hall",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 12119,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The mother of Sarah Hall Johnson. After John Hall died she married John Cooper. (S772)",
+   "notes": "",
+   "sources": [
+    "S772"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-hall-nh",
+    "john-cooper-settler"
    ],
    "photos": null
   }

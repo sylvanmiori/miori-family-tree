@@ -3434,6 +3434,66 @@
      "after": 3
     }
    ]
+  },
+  {
+   "id": "clockmaker-new-haven",
+   "title": "The clockmaker of New Haven",
+   "side": "swindler",
+   "people": [
+    "hezekiah-hotchkiss",
+    "caleb-hotchkiss",
+    "mary-wooding",
+    "daniel-hotchkiss",
+    "jared-hotchkiss",
+    "louisa-hotchkiss",
+    "samuel-hotchkiss",
+    "thomas-munson",
+    "john-cooper-settler"
+   ],
+   "confidence": "probable",
+   "summary": "Hezekiah Hotchkiss had his own clock shop near Yale College when he was 19.",
+   "paragraphs": [
+    "In 1748 someone drew a plan of New Haven, Connecticut, and wrote down who lived in each house. On the block with Yale College it says, \"Caleb Hotchkiss, Farmer.\" Around the corner it says, \"Hez. Hotchkiss, Clockmaker.\" Hezekiah was Caleb's oldest son, and he was 19 years old. (S774, S773) They were very likely ancestors of Steven, through Louisa Hotchkiss, who married Whitfield Harral. (S761, S772)",
+    "Hezekiah did a bit of everything. A book about Connecticut's clockmakers calls him \"a typical Yankee Jack-of-all-trades.\" He was a blacksmith and a dentist as well as a clockmaker. He made buckles, buttons, pewter spoons, nails and scales, and he sold tools. For a few years he and his brother John, who had gone to Yale, sold goods from Europe and the West Indies. (S773)",
+    "He died in 1761, when he was 31. The list of everything in his shop is the oldest one known for a Connecticut clockmaker, and it was one of the largest shops of its kind at the time. (S772, S773)",
+    "His brother John was killed in July 1779, during the Revolutionary War, when British soldiers landed and raided New Haven. (S775, S772)",
+    "The family had been in New Haven almost from the start. English settlers began the town in 1638, and Samuel Hotchkiss was married there in 1642. Thomas Munson, John Cooper and William Gibbard were there early too, and all of them are in this part of the tree. (S772) The [map of the town](#/records/map-1748-new-haven) lists Cooper and Gibbard among the first landowners. (S774)",
+    "Hezekiah's son Daniel stayed near New Haven, but his grandson Jared went to Tennessee. Jared's daughter Louisa was born there in 1817, and her son Theo Harral moved on to Texas. (S761) The New Haven part comes from town and church records. The step from Louisa back to Jared comes from a family list written in 1966, so it is very likely but not proven."
+   ],
+   "sources": [
+    "S761",
+    "S772",
+    "S773",
+    "S774",
+    "S775"
+   ],
+   "images": [
+    {
+     "id": "new-haven-yale-block-1748",
+     "src": "media/history/new-haven-yale-block-1748.jpg",
+     "width": 1630,
+     "height": 1629,
+     "caption": "The block with Yale College in 1748. Caleb Hotchkiss is at the top left, and his son's clock shop is on the right. This is one part of the map.",
+     "credit": "A plan of the town of New Haven, 1748, printed in 1806; Library of Congress, Geography and Map Division",
+     "source": "https://www.loc.gov/item/2011589297/",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1748"
+    },
+    {
+     "id": "new-haven-green-1748",
+     "src": "media/history/new-haven-green-1748.jpg",
+     "width": 2000,
+     "height": 996,
+     "caption": "The middle of New Haven in 1748, with the meeting house and animals grazing in the graveyard. At the bottom right, a farmer named Cooper still lived on lot 27, which had been John Cooper's. This is one part of the map.",
+     "credit": "A plan of the town of New Haven, 1748, printed in 1806; Library of Congress, Geography and Map Division",
+     "source": "https://www.loc.gov/item/2011589297/",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "1748",
+     "after": 4
+    }
+   ]
   }
  ]
 }
