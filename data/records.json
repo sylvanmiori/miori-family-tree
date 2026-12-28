@@ -3555,6 +3555,141 @@
    "story": "gates-diligent"
   },
   {
+   "id": "disarmed-1637",
+   "title": "The men who had to give up their guns",
+   "date": "November 1637",
+   "place": "Massachusetts",
+   "intro": "A page from the record book of the Massachusetts Bay colony. The court was afraid of a religious group that followed John Wheelwright and Anne Hutchinson, and it ordered these men to turn in their weapons. The records were written by hand and printed in 1853.",
+   "pages": [
+    {
+     "src": "media/history/massachusetts-records-1637-page-212.jpg",
+     "width": 2085,
+     "height": 3224
+    }
+   ],
+   "people": [
+    "robert-moulton-1629"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.113,
+      0.366,
+      0.785,
+      0.058
+     ],
+     "title": "The men of Salem",
+     "text": "\"Goo: Robert Moulton\" is the fourth of five. Goo is short for goodman, a plain way of saying Mister.",
+     "person": "robert-moulton-1629"
+    },
+    {
+     "box": [
+      0.113,
+      0.554,
+      0.785,
+      0.04
+     ],
+     "title": "The men of Charlestown",
+     "text": "George Bunker is listed first. Bunker Hill is named for him."
+    },
+    {
+     "box": [
+      0.113,
+      0.593,
+      0.785,
+      0.072
+     ],
+     "title": "A way out",
+     "text": "A man could keep his guns if he told two magistrates that signing the group's paper had been wrong. The page does not say who did."
+    },
+    {
+     "box": [
+      0.113,
+      0.781,
+      0.785,
+      0.035
+     ],
+     "title": "Mrs. Hutchinson",
+     "text": "The town of Roxbury was told to hold Anne Hutchinson, and her husband was to pay for it."
+    }
+   ],
+   "credit": "Records of the Governor and Company of the Massachusetts Bay, volume 1 (1853); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/recordsofgoverno01mass",
+   "sources": [
+    "S713"
+   ],
+   "story": "moultons-point"
+  },
+  {
+   "id": "map-1775-charlestown",
+   "kind": "map",
+   "title": "Charlestown and Bunker Hill in 1775",
+   "date": "August 1775",
+   "place": "Boston, Massachusetts",
+   "intro": "A map of the Battle of Bunker Hill, printed in London six weeks after it was fought. The British landed at the tip of Charlestown. People there called it Moulton's Point, for Robert Moulton, a shipbuilder in Emmalie's family.",
+   "pages": [
+    {
+     "src": "media/history/map-1775-charlestown.jpg",
+     "width": 3840,
+     "height": 4082
+    }
+   ],
+   "people": [
+    "robert-moulton-1629"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.668,
+      0.498,
+      0.135,
+      0.068
+     ],
+     "title": "Moulton's Point",
+     "text": "The map calls it Charlestown Point and marks the \"Landing of the Troops.\" Robert Moulton lived here in the early 1630s."
+    },
+    {
+     "box": [
+      0.48,
+      0.5,
+      0.108,
+      0.019
+     ],
+     "title": "Bunker Hill",
+     "text": "Named for George Bunker, who owned land over the top of it."
+    },
+    {
+     "box": [
+      0.449,
+      0.565,
+      0.215,
+      0.08
+     ],
+     "title": "Charlestown",
+     "text": "The key at the top says the town was set on fire at the start of the battle."
+    },
+    {
+     "box": [
+      0.606,
+      0.716,
+      0.096,
+      0.046
+     ],
+     "title": "The boats",
+     "text": "British soldiers crossing from Boston. The red lines show the way they went."
+    }
+   ],
+   "credit": "Jefferys and Faden, 1775; National Archives of Sweden, Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Sketch_of_the_Battle_of_Bunker_Hill,_printed_in_August_1775.jpg",
+   "sources": [
+    "S715",
+    "S714"
+   ],
+   "story": "moultons-point"
+  },
+  {
    "id": "map-salem-1692",
    "kind": "map",
    "title": "Salem Village in 1692",

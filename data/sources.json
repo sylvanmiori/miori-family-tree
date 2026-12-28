@@ -7858,6 +7858,39 @@
     "https://www.wikitree.com/wiki/Hall-696"
    ],
    "confidence": null
+  },
+  {
+   "id": "S713",
+   "type": "book",
+   "kind": "record",
+   "title": "Records of the Governor and Company of the Massachusetts Bay in New England, volume 1 (Boston, 1853)",
+   "detail": "The colony's own record book, printed from the handwritten original. Page 394: Robert Moulton to have \"the cheife charge\" of the shipbuilding tools and supplies, 1629. Page 124: a fort to be built \"att the poynte neere Robte Moultons,\" 3 September 1634. Pages 211 and 212: the men ordered to give up their guns, 20 November 1637, with Robert Moulton under Salem and George Bunker under Charlestown.",
+   "urls": [
+    "https://archive.org/details/recordsofgoverno01mass"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S714",
+   "type": "book",
+   "kind": "record",
+   "title": "Richard Frothingham, The History of Charlestown, Massachusetts (Boston, 1845)",
+   "detail": "Pages 79 and 80: Robert Moulton, \"a celebrated ship-carpenter,\" sat in the assembly in 1634, and \"from him 'Moulton's Point,' found very early, took its name.\" Page 83: George Bunker owned a lot over the top of Bunker Hill, \"and hence its name.\" Page 338: the main body of the British troops formed at Moulton's Point.",
+   "urls": [
+    "https://archive.org/details/historyofcharles1845frot"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S715",
+   "type": "map",
+   "kind": "record",
+   "title": "A Sketch of the Action between the British Forces and the American Provincials, 17 June 1775 (Jefferys and Faden, London, 1 August 1775)",
+   "detail": "A map of the Battle of Bunker Hill printed six weeks after it was fought. It marks the \"Landing of the Troops\" at the tip of Charlestown, which it calls Charlestown Point.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Sketch_of_the_Battle_of_Bunker_Hill,_printed_in_August_1775.jpg"
+   ],
+   "confidence": null
   }
  ]
 }

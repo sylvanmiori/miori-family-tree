@@ -1713,6 +1713,70 @@
    ]
   },
   {
+   "id": "moultons-point",
+   "title": "Moulton's Point",
+   "side": "patterson",
+   "people": [
+    "robert-moulton-1629",
+    "robert-moulton-1644"
+   ],
+   "confidence": "probable",
+   "summary": "The British landed for the Battle of Bunker Hill at a place named for a shipbuilder in Emmalie's family.",
+   "paragraphs": [
+    "On 17 June 1775, British soldiers crossed the water from Boston and landed at the tip of Charlestown, Massachusetts. The Battle of Bunker Hill was fought that afternoon. People in Charlestown called the landing place Moulton's Point. It was named for [Robert Moulton](#/person/robert-moulton-1629), one of Emmalie's ancestors, who had lived there about 140 years before. (S714, S715)",
+    "Robert came from England in 1629, in charge of the tools and supplies for building ships. (S713) In 1634 he spoke for Charlestown in the colony's assembly. (S714) That September the colony ordered a fort built \"att the poynte neere Robte Moultons.\" (S713)",
+    "By 1637 he was living in Salem. That November the court said that John Wheelwright, a minister, and Anne Hutchinson had led people into \"dangerous errors\" about religion. It was afraid their followers might rise up, so it listed the men who had to hand over their guns, swords and powder. Robert was one of five men on the list from Salem. (S713)",
+    "George Bunker of Charlestown is on the same page. Bunker Hill is named for him. (S713, S714) Any man who said he had been wrong could keep his guns. The record does not say what either of them did.",
+    "The line from Robert down to Emmalie is marked probable, because one step of it comes from a single printed family history. (S695) His grandson has a story too: [Robert Moulton and the witch trials](#/stories/robert-moulton-salem)."
+   ],
+   "sources": [
+    "S713",
+    "S714",
+    "S715",
+    "S695"
+   ],
+   "images": [
+    {
+     "id": "map-1775-charlestown",
+     "src": "media/history/map-1775-charlestown.jpg",
+     "width": 3840,
+     "height": 4082,
+     "caption": "Charlestown and Boston on a map printed in London six weeks after the battle. The British soldiers are red and the Americans are blue. Moulton's Point is at the right, marked \"Landing of the Troops.\"",
+     "credit": "Jefferys and Faden; National Archives of Sweden",
+     "source": "https://commons.wikimedia.org/wiki/File:Sketch_of_the_Battle_of_Bunker_Hill,_printed_in_August_1775.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1775"
+    },
+    {
+     "id": "massachusetts-records-1634",
+     "src": "media/history/massachusetts-records-1634-page-124.jpg",
+     "width": 2144,
+     "height": 3219,
+     "caption": "The order of 3 September 1634 for a fort \"att the poynte neere Robte Moultons.\" It is the paragraph numbered 125, in the colony's records as printed in 1853.",
+     "credit": "Records of the Governor and Company of the Massachusetts Bay, volume 1, page 124",
+     "source": "https://archive.org/details/recordsofgoverno01mass",
+     "license": "Public domain",
+     "scope": "document",
+     "date": "1634",
+     "after": 4
+    },
+    {
+     "id": "massachusetts-records-1637",
+     "src": "media/history/massachusetts-records-1637-page-212.jpg",
+     "width": 2085,
+     "height": 3224,
+     "caption": "The men ordered to give up their guns in November 1637, in the colony's records as printed in 1853. Robert Moulton is under Salem. George Bunker is under Charlestown.",
+     "credit": "Records of the Governor and Company of the Massachusetts Bay, volume 1, page 212",
+     "source": "https://archive.org/details/recordsofgoverno01mass",
+     "license": "Public domain",
+     "scope": "document",
+     "date": "1637",
+     "after": 4
+    }
+   ]
+  },
+  {
    "id": "robert-moulton-salem",
    "title": "Robert Moulton and the witch trials",
    "side": "patterson",

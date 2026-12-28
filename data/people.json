@@ -21084,10 +21084,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "He came from England to Salem in 1629, in charge of the tools and supplies for building ships. A letter to Governor Endicott said he was to have \"cheife charge\" of the work. (S695)\n\nHe lived at Charlestown in the early 1630s and spoke for the town in the colony's assembly in 1634. The place where he lived was called Moulton's Point, and British soldiers landed there before the Battle of Bunker Hill in 1775. In his will, made in February 1655, he left his farm \"with the Apple trees\" to his son and then to his grandson Robert. (S695)",
+   "bio": "He came from England to Salem in 1629, in charge of the tools and supplies for building ships. A letter to Governor Endicott said he was to have \"cheife charge\" of the work. (S695)\n\nHe lived at Charlestown in the early 1630s and spoke for the town in the colony's assembly in 1634. The place where he lived was called Moulton's Point, and British soldiers landed there before the Battle of Bunker Hill in 1775. (S714) In 1637, after he had gone back to Salem, the colony ordered him to give up his guns in a dispute over religion. (S713) The story is in [Moulton's Point](#/stories/moultons-point). In his will, made in February 1655, he left his farm \"with the Apple trees\" to his son and then to his grandson Robert. (S695)",
    "notes": null,
    "sources": [
-    "S695"
+    "S695",
+    "S713",
+    "S714"
    ],
    "siblingOrder": null,
    "spouseIds": null,
