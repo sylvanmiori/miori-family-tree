@@ -6569,6 +6569,260 @@
     "S51"
    ],
    "story": "outterside-family"
+  },
+  {
+   "id": "map-1873-victoria",
+   "kind": "map",
+   "title": "Victoria, Texas, in 1873",
+   "date": "1873",
+   "place": "Victoria, Texas",
+   "intro": "Drawn by hand, as if from the air. The white gaps are holes worn in the paper. The Magnias were living in Victoria County by 1891, when Mary was born there. Michele Miori was in town by November 1903.",
+   "pages": [
+    {
+     "src": "media/history/map-1873-victoria.jpg",
+     "width": 3400,
+     "height": 2893
+    }
+   ],
+   "people": [
+    "santino-magnia",
+    "pauline-chiodini",
+    "mary-magnia",
+    "victorina",
+    "michele",
+    "angela-dallabona",
+    "james-louis"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.7283,
+      0.3576,
+      0.04,
+      0.037
+     ],
+     "title": "The Catholic church",
+     "text": "It stands beside the convent, with a D next to it for the key."
+    },
+    {
+     "box": [
+      0.5486,
+      0.5236,
+      0.09,
+      0.0425
+     ],
+     "title": "The town square",
+     "text": "The map calls it Constitution Square. It has a fence, a windmill tower and paths shaped like a star."
+    },
+    {
+     "box": [
+      0.005,
+      0.66,
+      0.155,
+      0.115
+     ],
+     "title": "The railroad depot",
+     "text": "People are waiting on the platform, and two trains are moving."
+    },
+    {
+     "box": [
+      0.81,
+      0.1,
+      0.18,
+      0.125
+     ],
+     "title": "The Guadalupe River",
+     "text": "A bridge crosses it at the edge of town."
+    },
+    {
+     "box": [
+      0.115,
+      0.93,
+      0.72,
+      0.055
+     ],
+     "title": "The key",
+     "text": "It names the hotels, a mill, a theatre and the churches."
+    }
+   ],
+   "credit": "Herman Brosius; Amon Carter Museum of American Art, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Old_map-Victoria-1873.jpg",
+   "sources": [
+    "S781",
+    "S503",
+    "S433",
+    "S136"
+   ],
+   "story": "miori-mountain-town-to-texas"
+  },
+  {
+   "id": "map-1881-brenham",
+   "kind": "map",
+   "title": "Brenham, Texas, in 1881",
+   "date": "1881",
+   "place": "Brenham, Texas",
+   "intro": "Drawn by hand, as if from the air. Brenham was the county seat for the Clays, the Sewards and the Thornhills, who lived nearby. Pauline Thornhill, Betty Brown Miori's mother, was baptized here in October 1899.",
+   "pages": [
+    {
+     "src": "media/history/map-1881-brenham.jpg",
+     "width": 3400,
+     "height": 2468
+    }
+   ],
+   "people": [
+    "samuel-fisher-thornhill",
+    "william-george-thornhill",
+    "tassie-clay",
+    "anna-seward",
+    "pauline-thornhill"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.5537,
+      0.4038,
+      0.0365,
+      0.0448
+     ],
+     "title": "The court house",
+     "text": "Horses are tied up all around it."
+    },
+    {
+     "box": [
+      0.5863,
+      0.4827,
+      0.046,
+      0.0484
+     ],
+     "title": "Goat Row",
+     "text": "A street with a name nobody would pick today."
+    },
+    {
+     "box": [
+      0.59,
+      0.21,
+      0.09,
+      0.075
+     ],
+     "title": "A train coming in",
+     "text": "Telegraph poles stand beside the tracks. Willie Thornhill was 19 that year, and he started out as a railroad telegrapher."
+    },
+    {
+     "box": [
+      0.436,
+      0.5527,
+      0.03,
+      0.0466
+     ],
+     "title": "The Methodist church",
+     "text": "Number 6 in the key, with two towers."
+    },
+    {
+     "box": [
+      0.155,
+      0.94,
+      0.71,
+      0.04
+     ],
+     "title": "The key",
+     "text": "It numbers 18 places, from the jail to the opera house."
+    }
+   ],
+   "credit": "Augustus Koch; Brenham Heritage Museum, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Old_map-Brenham-1881.jpg",
+   "sources": [
+    "S782",
+    "S497",
+    "S735"
+   ],
+   "story": "thornhill-oyster-boats"
+  },
+  {
+   "id": "map-1885-galveston",
+   "kind": "map",
+   "title": "Galveston in 1885",
+   "date": "1885",
+   "place": "Galveston, Texas",
+   "intro": "Drawn by hand, as if from the air over the bay. Two sides of the family knew this city. Juanita Outterside, who was six that year, was married here in 1897. Willie Thornhill worked in a railroad office here as a young man.",
+   "pages": [
+    {
+     "src": "media/history/map-1885-galveston.jpg",
+     "width": 3400,
+     "height": 2339
+    }
+   ],
+   "people": [
+    "juanita-outterside",
+    "edward-percival-outterside",
+    "carrie-michau",
+    "anna-vabel",
+    "arthur-rudwick",
+    "william-george-thornhill"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.675,
+      0.825,
+      0.195,
+      0.09
+     ],
+     "title": "Trains over the bay",
+     "text": "The tracks stand on posts in the water all the way to the mainland."
+    },
+    {
+     "box": [
+      0.27,
+      0.44,
+      0.24,
+      0.23
+     ],
+     "title": "The middle of town",
+     "text": "The red buildings are the brick ones."
+    },
+    {
+     "box": [
+      0.15,
+      0.77,
+      0.35,
+      0.17
+     ],
+     "title": "Ships",
+     "text": "Sailing ships and steamships wait outside the wharves."
+    },
+    {
+     "box": [
+      0.854,
+      0.244,
+      0.05,
+      0.045
+     ],
+     "title": "The Beach Hotel",
+     "text": "It faces the Gulf of Mexico, the side the great hurricane came from in September 1900."
+    },
+    {
+     "box": [
+      0.115,
+      0.943,
+      0.845,
+      0.05
+     ],
+     "title": "The key",
+     "text": "It numbers 61 places, among them the opera house, the iron works and the post office."
+    }
+   ],
+   "credit": "Augustus Koch; Amon Carter Museum of American Art, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Old_map-Galveston-1885.jpg",
+   "sources": [
+    "S783",
+    "S50",
+    "S55",
+    "S735"
+   ],
+   "story": "rudwicks-galveston-storm"
   }
  ]
 }

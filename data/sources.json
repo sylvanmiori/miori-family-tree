@@ -8609,6 +8609,39 @@
     "https://en.wikipedia.org/wiki/Lone_Star_Brewing_Company"
    ],
    "confidence": null
+  },
+  {
+   "id": "S781",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of Victoria, Victoria County, Texas, 1873",
+   "detail": "Drawn by Herman Brosius. The key names 14 places and 8 churches. Private collection, by way of the Amon Carter Museum and Wikimedia Commons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Old_map-Victoria-1873.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S782",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of the city of Brenham, Washington County, Texas, 1881",
+   "detail": "Drawn by Augustus Koch. The key numbers 18 places. Brenham Heritage Museum, by way of the Amon Carter Museum and Wikimedia Commons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Old_map-Brenham-1881.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S783",
+   "type": "map",
+   "kind": "reference",
+   "title": "Galveston, Texas, 1885, a bird's eye view",
+   "detail": "Drawn by Augustus Koch. The key numbers 61 places, and small pictures along the top show the biggest buildings. Amon Carter Museum, Fort Worth, by way of Wikimedia Commons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Old_map-Galveston-1885.jpg"
+   ],
+   "confidence": null
   }
  ]
 }
