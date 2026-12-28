@@ -1695,6 +1695,67 @@
    ]
   },
   {
+   "id": "robert-moulton-salem",
+   "title": "Robert Moulton and the witch trials",
+   "side": "patterson",
+   "people": [
+    "robert-moulton-1644",
+    "john-moulton-1655",
+    "robert-moulton-1629",
+    "robert-moulton-1675",
+    "catherine-moulton",
+    "ebenezer-moulton",
+    "merrill-gates",
+    "simon-gates-sr"
+   ],
+   "confidence": "probable",
+   "summary": "In 1692 one of Emmalie's ancestors told the court at Salem that an accuser had changed her story.",
+   "paragraphs": [
+    "In the spring and summer of 1692, girls and young women in Salem Village, Massachusetts, said that witches were hurting them. The people they named were put on trial for their lives. One of them was Rebecca Nurse. (S698)",
+    "[Robert Moulton](#/person/robert-moulton-1644) was in his forties and lived on the family farm. He had sat up with one of the accusers, Susannah Sheldon. He gave the court a signed statement. Susannah had told him that the witches dragged her \"upone her bely through the yeard like a snacke\" and pulled her over a stone wall. Soon after, he said, he heard her \"Controdict\" that and say she had come over the wall by herself. She also said she had ridden to Boston on a pole, and that the devil carried the pole. (S696)",
+    "His statement was meant to help Rebecca Nurse, and a Samuel Nurse saw him sign it. (S696) It did not save her. She was put to death that July. (S698)",
+    "The trials reached Robert's own family as well. His younger brother [John](#/person/john-moulton-1655) was married to Elizabeth Corey, whose father, Giles Corey, lived just up the road. (S695, S698) Giles and his wife Martha were both accused, and both were put to death. Eighteen years later John wrote to the government for the family about \"that which breakes our hearts and for which wee goe mourning still.\" (S697)",
+    "The Moultons had been in Salem almost from the start. Robert's grandfather, [the first Robert Moulton](#/person/robert-moulton-1629), landed there in 1629 in charge of building ships. Robert's son, a fourth Robert, moved to Connecticut and then to Brimfield, Massachusetts. (S695) That son's great-granddaughter, [Catherine Moulton](#/person/catherine-moulton), was very likely the mother of Merrill Gates, Emmalie's third great-grandfather. In 1850 she was living next door to him in Indiana, and he had a son the family called Ebenezer, which was her father's name. (S699, S357, S695)",
+    "This story is marked probable. No paper found so far names Merrill's parents, and the steps from Catherine back to Salem come from one printed family history. (S695, S701) The house numbers are on [the map of Salem Village](#/records/map-salem-1692). Robert Moulton's is number 138."
+   ],
+   "sources": [
+    "S695",
+    "S696",
+    "S697",
+    "S698",
+    "S699",
+    "S357",
+    "S701"
+   ],
+   "images": [
+    {
+     "id": "rebecca-nurse-house",
+     "src": "media/history/rebecca-nurse-house.jpg",
+     "width": 1600,
+     "height": 1068,
+     "caption": "Rebecca Nurse's house in Danvers, Massachusetts, which was called Salem Village in 1692. It is a museum now.",
+     "credit": "Fletcher, Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Rebecca_Nurse_Homestead.jpg",
+     "license": "CC BY 4.0",
+     "scope": "background",
+     "date": null
+    },
+    {
+     "id": "map-salem-village-1692",
+     "src": "media/history/map-salem-village-1692.jpg",
+     "width": 3840,
+     "height": 2733,
+     "caption": "Salem Village in 1692, on a map drawn in 1866. The small squares with numbers are houses.",
+     "credit": "W. P. Upham, from Charles W. Upham's Salem Witchcraft",
+     "source": "https://commons.wikimedia.org/wiki/File:Salem_Village_-_map_of_-_Project_Gutenberg_eText_17845.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1866",
+     "after": 5
+    }
+   ]
+  },
+  {
    "id": "gates-diligent",
    "title": "Stephen Gates and the ship Diligent",
    "side": "patterson",

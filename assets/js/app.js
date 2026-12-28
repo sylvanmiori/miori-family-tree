@@ -176,7 +176,7 @@ function findCenter(){
   D.father=k?.father||D.people.find(p=>/^steven\b/i.test(p.name)&&/miori/i.test(p.name))||null;
   D.mother=k?.mother||D.people.find(p=>/^emmalie\b/i.test(p.name))||null;
   D.slots=new Map(); D.slotOf=new Map();
-  const put=(n,p,g)=>{ if(!p||g>12) return; D.slots.set(n,p); if(!D.slotOf.has(p.id)) D.slotOf.set(p.id,n); put(2*n,p.father,g+1); put(2*n+1,p.mother,g+1); };
+  const put=(n,p,g)=>{ if(!p||g>15) return; D.slots.set(n,p); if(!D.slotOf.has(p.id)) D.slotOf.set(p.id,n); put(2*n,p.father,g+1); put(2*n+1,p.mother,g+1); };
   put(2,D.father,1); put(3,D.mother,1);
   const brByQuad={4:"miori",5:"swindler",6:"patterson",7:"thomas"};
   for(const [n,p] of D.slots){ const g=Math.floor(Math.log2(n)); if(g>=2&&!p.branch) p.branch=brByQuad[n>>(g-2)]; }

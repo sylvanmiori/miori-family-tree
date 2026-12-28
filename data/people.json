@@ -10389,17 +10389,21 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "confirmed",
-   "parentLinkConfidence": "unproven",
-   "bio": "Elizabeth Bauer's father, a farmer born in Ohio. He married Rachel Hunt in Kosciusko County, Indiana, on a license of 30 November 1843. (S567, S568) She died in 1857, and that December he married Polly Shut. (S101, S567) By July 1870 he had moved the family to Limestone County, Alabama, where he had land worth $400. (S569) He is buried at Gatlin Cemetery in Ardmore. (S570)",
+   "parentLinkConfidence": "probable",
+   "bio": "Elizabeth Bauer's father, a farmer born in Ohio. He married Rachel Hunt in Kosciusko County, Indiana, on a license of 30 November 1843. (S567, S568) She died in 1857, and that December he married Polly Shut. (S101, S567) By July 1870 he had moved the family to Limestone County, Alabama, where he had land worth $400. (S569) He is buried at Gatlin Cemetery in Ardmore. (S570)\n\nHe was born in Union County, Ohio, eleven months after Simon Gates and Catherine Munger were married. (S127, S101) In 1850 Catherine, a widow of 68, was living in the house next to his in Indiana, with Elijah and Sybil Munger. (S699) He had a son named Elijah and another the family called Ebenezer, which was the name of Catherine's father. (S568, S357, S695) All of that makes her very likely his mother.",
    "sources": [
     "S101",
     "S127",
     "S567",
     "S568",
     "S569",
-    "S570"
+    "S570",
+    "S357",
+    "S695",
+    "S699",
+    "S701"
    ],
-   "notes": "The indexes spell his first name Mariel, Merrel and Merriel. In 1880 a girl named Quinteria, 6, born in Alabama, was also in his house; who her parents were is not clear (S568).",
+   "notes": "No paper found so far names Merrill's parents. One family tree gives them as Simon Gates Jr. and Zipporah Spencer, who were married in Clark County, Ohio, in September 1819 and later lived in Illinois (S701). Simon Gates Sr. would be Merrill's grandfather then, and not his father. The indexes spell his first name Mariel, Merrel and Merriel. In 1880 a girl named Quinteria, 6, born in Alabama, was also in his house; who her parents were is not clear (S568).",
    "marriage": {
     "spouseId": "rachel-hunt",
     "spouse": "Rachel Hunt",
@@ -11167,7 +11171,7 @@
    "sex": "M",
    "living": false,
    "birth": {
-    "date": "1762",
+    "date": "1762-09-18",
     "place": "Stow, Massachusetts"
    },
    "death": {
@@ -11182,13 +11186,29 @@
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "unproven",
+   "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Probably Merrill Gates's father; the records do not settle it yet.",
+   "bio": "Merrill Gates's father, very likely. He came from Clark County, Ohio, to Union County about 1820 with his grown children and owned 61 acres there. He voted in the first election of Leesburg Township in October 1825 and paid tax that year on four cattle. He died a few years after he came. (S700)\n\nHe married Catherine Munger, a widow, in Clark County on 5 February 1820. (S127) Merrill was born the next January.",
    "sources": [
     "S101",
-    "S127"
-   ]
+    "S127",
+    "S700",
+    "S701"
+   ],
+   "notes": "His birth in Stow, Massachusetts, and his own parents come from a family tree online (S101). No record found so far shows them.",
+   "spouseIds": [
+    "catherine-moulton"
+   ],
+   "marriage": {
+    "spouseId": "catherine-moulton",
+    "spouse": "Catherine (Moulton) Munger",
+    "date": "1820-02-05",
+    "place": "Clark County, Ohio",
+    "confidence": "confirmed",
+    "sources": [
+     "S127"
+    ]
+   }
   },
   {
    "id": "catherine-moulton",
@@ -11197,27 +11217,34 @@
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "1781",
+    "date": "1781-07-25",
     "place": "Brimfield, Massachusetts"
    },
    "death": {
-    "date": "1853",
-    "place": "Kosciusko Co., Indiana"
+    "date": "1853-10-08",
+    "place": "Kosciusko County, Indiana"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "ebenezer-moulton",
+   "motherId": "jane-fuller-moulton",
    "generation": 8,
    "ahnentafel": 213,
    "relationToKids": "great-great-great-great-great-grandparent",
    "side": "patterson",
    "line": "bauer",
    "directAncestor": true,
-   "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Married Simon Gates on 5 February 1820 in Clark County, Ohio.",
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Merrill Gates's mother, very likely. She was born in July 1781, the oldest child of Ebenezer Moulton of South Brimfield, Massachusetts. (S695) Her first husband was Elias Munger. After he died she married Simon Gates in Clark County, Ohio, on 5 February 1820. (S127, S701)\n\nShe was widowed again and went on to Indiana. In 1850 she was 68 and living next door to Merrill, in the same house as Elijah and Sybil Munger, who look to be children of her first marriage. (S699) She is buried in Kosciusko County. (S701)\n\nHer family goes back to a shipbuilder who came to Salem in 1629. The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).",
    "sources": [
     "S101",
-    "S127"
+    "S127",
+    "S695",
+    "S699",
+    "S701"
+   ],
+   "notes": "The 1850 census says she was born in Connecticut (S699). The Moulton family history lists her with the family in South Brimfield, Massachusetts, a few miles from the Connecticut line (S695).",
+   "spouseIds": [
+    "simon-gates-sr"
    ]
   },
   {
@@ -21013,6 +21040,499 @@
     "S690",
     "S685",
     "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "robert-moulton-1629",
+   "name": "Robert Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1655",
+    "place": "Salem, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 14,
+   "ahnentafel": 13632,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He came from England to Salem in 1629, in charge of the tools and supplies for building ships. A letter to Governor Endicott said he was to have \"cheife charge\" of the work. (S695)\n\nHe lived at Charlestown in the early 1630s and spoke for the town in the colony's assembly in 1634. The place where he lived was called Moulton's Point, and British soldiers landed there before the Battle of Bunker Hill in 1775. In his will, made in February 1655, he left his farm \"with the Apple trees\" to his son and then to his grandson Robert. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "robert-moulton-1640",
+   "name": "Robert Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1665",
+    "place": "Salem, Massachusetts"
+   },
+   "fatherId": "robert-moulton-1629",
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6816,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was already grown when he came to Salem with his father in 1629. The family history says he was a minister. He married Abigail Goode about 1640 and lived in Salem. In his will, made on 5 September 1665, he left his house and land to his two youngest sons, John and Joseph, after his wife's death. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "abigail-goode"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "abigail-goode",
+    "spouse": "Abigail Goode",
+    "date": "1640",
+    "place": "Salem, Massachusetts",
+    "confidence": "probable",
+    "sources": [
+     "S695"
+    ]
+   }
+  },
+  {
+   "id": "abigail-goode",
+   "name": "Abigail (Goode) Moulton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "about 1666",
+    "place": "Salem, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6817,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She was a niece of Emanuel Downing, one of Salem's leading men. She married Robert Moulton about 1640, and they had eight children. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "robert-moulton-1640"
+   ],
+   "photos": null
+  },
+  {
+   "id": "robert-moulton-1644",
+   "name": "Robert Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1644",
+    "place": "Salem, Massachusetts",
+    "note": "Baptized 23 June 1644."
+   },
+   "death": {
+    "date": "about 1731",
+    "place": "Salem, Massachusetts"
+   },
+   "fatherId": "robert-moulton-1640",
+   "motherId": "abigail-goode",
+   "generation": 12,
+   "ahnentafel": 3408,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He spoke up for Rebecca Nurse in the witch trials of 1692. He told the court that one of the accusers had changed her story. (S696) The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).\n\nHis grandfather, who came to Salem in 1629, left him half of the family farm when he turned twenty-one, and all of it after his parents died. He married Mary Cook in Salem on 17 July 1672, and they had seven children. (S695) A map of the village shows his house just south of Giles Corey's. (S698)",
+   "notes": "The statement of 1692 is signed only Robert Moulton Sr. He is the one grown man of that name in the family history at the time, and he had a son Robert, so it is very likely his.",
+   "sources": [
+    "S695",
+    "S696",
+    "S698"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-cook"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "mary-cook",
+    "spouse": "Mary Cook",
+    "date": "1672-07-17",
+    "place": "Salem, Massachusetts",
+    "confidence": "probable",
+    "sources": [
+     "S695"
+    ]
+   }
+  },
+  {
+   "id": "mary-cook",
+   "name": "Mary (Cook) Moulton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3409,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She married Robert Moulton in Salem in July 1672. They had seven children. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "robert-moulton-1644"
+   ],
+   "photos": null
+  },
+  {
+   "id": "robert-moulton-1675",
+   "name": "Robert Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1675",
+    "place": "Salem, Massachusetts"
+   },
+   "death": {
+    "date": "1756-08-25",
+    "place": "Brimfield, Massachusetts"
+   },
+   "fatherId": "robert-moulton-1644",
+   "motherId": "mary-cook",
+   "generation": 11,
+   "ahnentafel": 1704,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was about sixteen when his father spoke at the witch trials. He married Hannah Groves of Beverly in April 1698. They lived in Salem, then in Windham, Connecticut, and at last in Brimfield, Massachusetts, and had thirteen children. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "hannah-groves"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "hannah-groves",
+    "spouse": "Hannah Groves",
+    "date": "1698-04",
+    "place": "Beverly, Massachusetts",
+    "confidence": "probable",
+    "sources": [
+     "S695"
+    ]
+   }
+  },
+  {
+   "id": "hannah-groves",
+   "name": "Hannah (Groves) Moulton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1705,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She was from Beverly, Massachusetts. She married Robert Moulton in April 1698 and had thirteen children, including twins. She was still living when he died in 1756. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "robert-moulton-1675"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-moulton-1721",
+   "name": "John Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1721-02-01",
+    "place": null,
+    "note": "Written 1 February 1720-1 in the old calendar."
+   },
+   "death": {
+    "date": "about 1791",
+    "place": "South Brimfield, Massachusetts"
+   },
+   "fatherId": "robert-moulton-1675",
+   "motherId": "hannah-groves",
+   "generation": 10,
+   "ahnentafel": 852,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The youngest of Robert and Hannah Moulton's thirteen children. He married Ruth Bound in Brimfield on 20 May 1742. They lived in Brimfield and South Brimfield. He married again, and his second wife, Dorothy, outlived him. He made his will in October 1790, and it was proved in April 1791. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ruth-bound"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "ruth-bound",
+    "spouse": "Ruth Bound",
+    "date": "1742-05-20",
+    "place": "Brimfield, Massachusetts",
+    "confidence": "probable",
+    "sources": [
+     "S695"
+    ]
+   }
+  },
+  {
+   "id": "ruth-bound",
+   "name": "Ruth (Bound) Moulton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 853,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She married John Moulton in Brimfield, Massachusetts, in May 1742. Their oldest son was named John Bound Moulton, after her family. (S695)",
+   "notes": null,
+   "sources": [
+    "S695"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-moulton-1721"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ebenezer-moulton",
+   "name": "Ebenezer Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1747-01-28",
+    "place": "Brimfield, Massachusetts",
+    "note": "Written 28 January 1746-7 in the old calendar."
+   },
+   "death": {
+    "date": "1816",
+    "place": null
+   },
+   "fatherId": "john-moulton-1721",
+   "motherId": "ruth-bound",
+   "generation": 9,
+   "ahnentafel": 426,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Catherine's father. He served in the Revolution and lived in South Brimfield, Massachusetts. Catherine was the oldest of his nine children, and two of them died as babies. His wife Mehitable outlived him. Catherine's mother seems to have been an earlier wife, Jane. (S695, S701)",
+   "notes": null,
+   "sources": [
+    "S695",
+    "S701"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jane-fuller-moulton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "jane-fuller-moulton",
+   "name": "Jane (Fuller) Moulton",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 427,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Catherine's mother, Ebenezer Moulton's first wife. The Moulton family history is not sure of her name and prints it as \"Jain (?).\" A family tree online says she was Jane Fuller of Mansfield, Connecticut. (S695, S701)",
+   "notes": null,
+   "sources": [
+    "S695",
+    "S701"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ebenezer-moulton"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-moulton-1655",
+   "name": "John Moulton",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1655",
+    "place": "Salem, Massachusetts"
+   },
+   "death": {
+    "date": "1741",
+    "place": "Salem, Massachusetts"
+   },
+   "fatherId": "robert-moulton-1640",
+   "motherId": "abigail-goode",
+   "generation": 12,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The younger brother of the Robert Moulton who spoke at the witch trials. In 1684 he married Elizabeth Corey, a daughter of Giles Corey. (S695, S698) In 1710 he wrote to the government for her family, asking them to make good what the trials had cost. (S697) The story is [Robert Moulton and the witch trials](#/stories/robert-moulton-salem).",
+   "notes": null,
+   "sources": [
+    "S695",
+    "S697",
+    "S698"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "simon-gates-jr",
+   "name": "Simon Gates Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1795-10-30",
+    "place": null
+   },
+   "death": {
+    "date": "1854-08-22",
+    "place": "Winnebago County, Illinois"
+   },
+   "fatherId": "simon-gates-sr",
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Merrill's older half brother. He was one of the first settlers of Leesburg Township in Union County, Ohio, and a justice of the peace there in 1825. The county's history calls him \"highly esteemed in those days of rough frontier life.\" He later moved west. (S700, S701)",
+   "notes": "He married Zipporah Spencer in Clark County, Ohio, in September 1819, five months before his father married Catherine. One family tree lists Merrill as his son and not his brother (S701).",
+   "sources": [
+    "S700",
+    "S701"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "sybil-gates",
+   "name": "Sybil (Gates) Winchester",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "simon-gates-sr",
+   "motherId": null,
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Merrill's older half sister. She married Hale Winchester, who came from Clark County, Ohio, with her family and settled on Blues Creek in Union County. They later moved west. (S700)",
+   "notes": null,
+   "sources": [
+    "S700"
    ],
    "siblingOrder": null,
    "spouseIds": null,

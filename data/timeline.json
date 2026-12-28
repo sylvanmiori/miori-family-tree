@@ -16,6 +16,20 @@
    ]
   },
   {
+   "date": "1629",
+   "year": 1629,
+   "title": "Robert Moulton lands at Salem",
+   "detail": "He was in charge of building ships for the new colony.",
+   "side": "patterson",
+   "people": [
+    "robert-moulton-1629"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S695"
+   ]
+  },
+  {
    "date": "1638-08-10",
    "year": 1638,
    "title": "Stephen Gates sails into Boston",
@@ -28,6 +42,20 @@
    "confidence": "unproven",
    "sources": [
     "S101"
+   ]
+  },
+  {
+   "date": "1692-06",
+   "year": 1692,
+   "title": "Robert Moulton speaks up for Rebecca Nurse",
+   "detail": "He told the court at Salem that one of the accusers in the witch trials had changed her story.",
+   "side": "patterson",
+   "people": [
+    "robert-moulton-1644"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S696"
    ]
   },
   {
@@ -147,6 +175,21 @@
    "confidence": "probable",
    "sources": [
     "S440"
+   ]
+  },
+  {
+   "date": "1820-02-05",
+   "year": 1820,
+   "title": "Simon Gates marries Catherine Munger",
+   "detail": "They were married in Clark County, Ohio. Both had been married before.",
+   "side": "patterson",
+   "people": [
+    "simon-gates-sr",
+    "catherine-moulton"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S127"
    ]
   },
   {

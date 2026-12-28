@@ -38,7 +38,7 @@ function down(p,row,allow){
   const groups=new Map();
   for(const k of kidItems){ const other=k.p.father===p?k.p.mother:k.p.mother===p?k.p.father:null; const oi=other&&unit.find(u=>u.p===other); const key=oi?oi.p.id:"";
     if(!groups.has(key)) groups.set(key,{parents:oi?[me,oi]:[me],kids:[]}); groups.get(key).kids.push(k); }
-  F.fams.push(...groups.values());
+  F.fams.push(...[...groups.values()].map((g,i)=>({...g,lift:i})));
   return F;
 }
 /* adds X's parents above X, X's brothers and sisters beside X, and (recursively) the parents' own families.
@@ -51,7 +51,10 @@ function block(X,r,DX,side,allow){
   const xi=DX.items.find(i=>i.p===X), row=xi.row;
   const S=newF(); const fi=f?add(S,f,row-1):null, mi=m?add(S,m,row-1):null;
   const sibs=allow?[...new Set([...(f?f.children:[]),...(m?m.children:[])])].filter(s=>s!==X&&!placed.has(s.id)):[];
-  const order=side==="L"?[...sortChildrenList(sibs),X]:side==="R"?[X,...sortChildrenList(sibs)]:sortChildrenList([...sibs,X]);
+  /* half brothers and sisters stand on the side of the parent they share, and hang from that parent alone */
+  const both=s=>!f||!m||s===X||(s.father===f&&s.mother===m), byDad=s=>!both(s)&&s.father===f, byMom=s=>!both(s)&&s.father!==f;
+  const row3=list=>{ const l=sortChildrenList(list); return [...l.filter(byDad),...l.filter(both),...l.filter(byMom)]; };
+  const order=side==="L"?[...row3(sibs),X]:side==="R"?[X,...row3(sibs)]:row3([...sibs,X]);
   const subs=order.map(s=>s===X?DX:down(s,row,true));
   const kidItems=subs.map(s=>s===DX?xi:s.items[0]);
   const M=packAll(subs);
@@ -63,7 +66,7 @@ function block(X,r,DX,side,allow){
   if(FB){ const d=need(FB,M,SG); if(d>0) shift(FB,-d); merge(M,FB); }
   if(MB){ const d=need(M,MB,SG,FB?{row:row-1,gap:CG}:null); if(d>0) shift(MB,d); merge(M,MB); }
   if(fi&&mi) M.couples.push([fi,mi]);
-  M.fams.push({parents:[fi,mi].filter(Boolean),kids:kidItems}); peds.push({fi,mi,kids:kidItems,child:xi,row:row-1});
+  M.fams.push({parents:[fi,mi].filter(Boolean),kids:kidItems.filter(k=>both(k.p))},{parents:[fi],kids:kidItems.filter(k=>byDad(k.p)),lift:1},{parents:[mi],kids:kidItems.filter(k=>byMom(k.p)),lift:2}); peds.push({fi,mi,kids:kidItems,child:xi,row:row-1});
   return M;
 }
 /* Packing can push a parent far from their spouse when one side has many cousins. Pull each pair of direct
@@ -125,7 +128,7 @@ function draw(focus,animate){
   const n=v=>Math.round(v*10)/10; let dl="",dh="";
   const seg=(hl,s)=>{ if(hl) dh+=s; else dl+=s; };
   for(const [a0,b0] of F.couples){ const [a,b]=a0.px<b0.px?[a0,b0]:[b0,a0]; seg(direct.has(a.p.id)&&direct.has(b.p.id),`M${n(a.px+W)} ${n(a.py+H/2)}H${n(b.px)}`); }
-  for(const f of F.fams){ if(!f.kids.length) continue; const ps=[...f.parents].sort((a,b)=>a.px-b.px), py=ps[0].py, by=py+H+VG/2;
+  for(const f of F.fams){ if(!f.kids.length) continue; const ps=[...f.parents].sort((a,b)=>a.px-b.px), py=ps[0].py, by=py+H+VG/2-10*Math.min(f.lift||0,2); /* a second marriage or a half brother gets a bar of its own, a little higher */
     const kx=f.kids.map(k=>k.px+W/2), cc=(Math.min(...kx)+Math.max(...kx))/2;
     let dx,dy; if(ps.length===2){ const aR=ps[0].px+W,bL=ps[1].px; dx=bL-aR>24?Math.min(bL-10,Math.max(aR+10,cc)):(aR+bL)/2; dy=py+H/2; } else { dx=ps[0].px+W/2; dy=py+H; }
     const pd=ps.every(q=>direct.has(q.p.id)), lo=Math.min(dx,...kx), hi=Math.max(dx,...kx);

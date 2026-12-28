@@ -7654,6 +7654,86 @@
     "https://en.wikipedia.org/wiki/Leonids"
    ],
    "confidence": null
+  },
+  {
+   "id": "S695",
+   "type": "book",
+   "kind": "record",
+   "title": "Henry W. Moulton, Moulton Annals (Chicago, 1906)",
+   "detail": "A history of the Moultons in America. Pages 59 to 74 follow Robert Moulton, who came to Salem in 1629, down to Catherine Moulton, born 25 July 1781, a daughter of Ebenezer Moulton of South Brimfield, Massachusetts. It says she married a Munger. Pages 65 and 74 were read from pictures of the book, and the others from a computer reading of it.",
+   "urls": [
+    "https://archive.org/details/moultonannals00moul"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S696",
+   "type": "court record",
+   "kind": "record",
+   "title": "Statement of Robert Moulton Sr. about Susannah Sheldon, Salem, 1692 (Salem Witchcraft Papers no. 121.1)",
+   "detail": "Given in support of Rebecca Nurse, about 29 June 1692. Samuel Nurse and Joseph Trumbull saw him sign it. The original is in the Essex County Court Archives.",
+   "urls": [
+    "https://salem.lib.virginia.edu/n121.html"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S697",
+   "type": "court record",
+   "kind": "record",
+   "title": "Petition of John Moulton for the family of Giles and Martha Corey, 13 September 1710 (Salem Witchcraft Papers no. 173.12)",
+   "detail": "He asked a committee of the Massachusetts government to repay what the family had lost in 1692.",
+   "urls": [
+    "https://salem.lib.virginia.edu/n173.html"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S698",
+   "type": "book",
+   "kind": "record",
+   "title": "Charles W. Upham, Salem Witchcraft (Boston, 1867), with W. P. Upham's map of Salem Village in 1692",
+   "detail": "The map marks each house with a number. Number 138 is Robert Moulton's, 128 is Giles Corey's and 95 is Francis Nurse's. The book names John Moulton as one of the men who married Giles Corey's daughters.",
+   "urls": [
+    "https://www.gutenberg.org/ebooks/17845",
+    "https://commons.wikimedia.org/wiki/File:Salem_Village_-_map_of_-_Project_Gutenberg_eText_17845.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S699",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, Tippecanoe Township, Kosciusko County, Indiana, 31 August 1850: Merrill Gates and Catharine Gates",
+   "detail": "House 103: Merrill Gates, 29, a farmer born in Ohio, with Rachael, Harriet, Miranda and Merrill. House 104, next door: Elijah Munger, 34, a farmer born in New York, Catharine Gates, 68, born in Connecticut, and Sybil Munger, 49, born in New York. Read from the USGenWeb transcription, which spells Merrill \"Manuel.\"",
+   "urls": [
+    "https://us-census.org/pub/usgenweb/census/in/kosciusko/1850/pg0336b.txt"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S700",
+   "type": "book",
+   "kind": "record",
+   "title": "The History of Union County, Ohio (1883), Leesburg Township",
+   "detail": "Simon Gates came from Clark County before 1820, with others. His father, Simon Gates Sr., owned 61 acres and died a few years after he came. Both voted in the first township election, on 11 October 1825, and each paid tax on four cattle that year. Simon Jr. was a justice of the peace and later moved west. Sybil Gates, a daughter of Simon Sr., married Hale Winchester (about pages 415 to 423).",
+   "urls": [
+    "https://archive.org/details/historyofunionco00dura"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S701",
+   "type": "website",
+   "kind": "record",
+   "title": "Catherine (Moulton) Gates on WikiTree",
+   "detail": "It copies the wording of her gravestone at Flory-Pendergast Cemetery in Kosciusko County, Indiana: widow of Elias Munger and wife of Simon Gates, died 8 October 1853. It says she and Merrill moved to Indiana with three of her Munger children after Simon died. It names her mother as Jane Fuller of Mansfield, Connecticut. The same site's page for Merrill lists different parents, Simon Gates Jr. and Zipporah Spencer.",
+   "urls": [
+    "https://www.wikitree.com/wiki/Moulton-1316",
+    "https://www.wikitree.com/wiki/Gates-3951",
+    "https://www.wikitree.com/wiki/Gates-3961"
+   ],
+   "confidence": null
   }
  ]
 }

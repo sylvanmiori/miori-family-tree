@@ -3471,6 +3471,88 @@
    "story": "gates-diligent"
   },
   {
+   "id": "map-salem-1692",
+   "kind": "map",
+   "title": "Salem Village in 1692",
+   "date": "1866",
+   "place": "Salem Village, Massachusetts",
+   "intro": "Every house in Salem Village at the time of the witch trials, worked out from old deeds and drawn in 1866. Each number stands for a family. Robert Moulton, very likely an ancestor of Emmalie's, lived at number 138.",
+   "pages": [
+    {
+     "src": "media/history/map-salem-village-1692.jpg",
+     "width": 3840,
+     "height": 2733
+    }
+   ],
+   "people": [
+    "robert-moulton-1644",
+    "john-moulton-1655"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.3685,
+      0.7165,
+      0.0118,
+      0.013
+     ],
+     "title": "138, Robert Moulton",
+     "text": "He told the court that one of the accusers had changed her story.",
+     "person": "robert-moulton-1644"
+    },
+    {
+     "box": [
+      0.379,
+      0.694,
+      0.0115,
+      0.0125
+     ],
+     "title": "128, Giles Corey",
+     "text": "His daughter Elizabeth married Robert's brother John. Numbers 127 and 129 were the homes of two more of his sons-in-law, John Parker and Henry Crosby.",
+     "person": "john-moulton-1655"
+    },
+    {
+     "box": [
+      0.563,
+      0.591,
+      0.0115,
+      0.017
+     ],
+     "title": "95, Francis and Rebecca Nurse",
+     "text": "The house is still standing."
+    },
+    {
+     "box": [
+      0.551,
+      0.652,
+      0.017,
+      0.013
+     ],
+     "title": "122, the widow Sheldon",
+     "text": "Her daughter Susannah was the accuser Robert Moulton had sat up with."
+    },
+    {
+     "box": [
+      0.79,
+      0.838,
+      0.108,
+      0.1
+     ],
+     "title": "The Town of Salem",
+     "text": "The first Robert Moulton landed here in 1629. The trials were held in the town, a few miles from the village."
+    }
+   ],
+   "credit": "W. P. Upham, from Charles W. Upham's Salem Witchcraft, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Salem_Village_-_map_of_-_Project_Gutenberg_eText_17845.jpg",
+   "sources": [
+    "S698",
+    "S695",
+    "S696"
+   ],
+   "story": "robert-moulton-salem"
+  },
+  {
    "id": "map-1677-new-england",
    "kind": "map",
    "title": "New England in 1677",
