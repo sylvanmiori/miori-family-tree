@@ -8642,6 +8642,17 @@
     "https://commons.wikimedia.org/wiki/File:Old_map-Galveston-1885.jpg"
    ],
    "confidence": null
+  },
+  {
+   "id": "S784",
+   "type": "map",
+   "kind": "reference",
+   "title": "Soil map, Alabama, Bibb County sheet, 1908",
+   "detail": "Made by the U.S. Bureau of Soils and the state of Alabama, one inch to the mile, with the towns, churches, roads, railroads and houses. Auburn University Libraries, Special Collections and Archives.",
+   "urls": [
+    "https://content.lib.auburn.edu/digital/collection/maps/id/231"
+   ],
+   "confidence": null
   }
  ]
 }

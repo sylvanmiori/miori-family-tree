@@ -6823,6 +6823,105 @@
     "S735"
    ],
    "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "map-1908-bibb",
+   "kind": "map",
+   "title": "Bibb County, Alabama, in 1908",
+   "date": "1908",
+   "place": "Bibb County, Alabama",
+   "intro": "The government made this map to show farmers their soil, and each color is a different kind. It also marks the roads, the churches and the houses, which are the small black squares. The LaGrones, the Hubbards, the Stewarts and the Reaches all lived in this county.",
+   "pages": [
+    {
+     "src": "media/history/map-1908-bibb.jpg",
+     "width": 4800,
+     "height": 4259
+    }
+   ],
+   "people": [
+    "robert-bruce-lagrone",
+    "marcella-lagrone",
+    "jessie-naomi-lagrone",
+    "nicholas-lagrone",
+    "simon-peter-hubbard",
+    "sarah-caroline-stamps",
+    "jerry-reach",
+    "nathaniel-stewart",
+    "pearl-stewart"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.34,
+      0.522,
+      0.034,
+      0.016
+     ],
+     "title": "Haysop Church",
+     "text": "Nicholas and Elizabeth LaGrone are buried in its cemetery, and so are their son Robert and his wife, Marcella."
+    },
+    {
+     "box": [
+      0.4143,
+      0.5068,
+      0.0375,
+      0.0165
+     ],
+     "title": "Scottsville",
+     "text": "Simon Peter Hubbard farmed near here, and Jerry and Fereba Reach lived here in 1900."
+    },
+    {
+     "box": [
+      0.354,
+      0.587,
+      0.0295,
+      0.0235
+     ],
+     "title": "Eoline",
+     "text": "Robert and Marcella LaGrone's family lived here after they left Blocton."
+    },
+    {
+     "box": [
+      0.5265,
+      0.3245,
+      0.061,
+      0.0315
+     ],
+     "title": "Blocton and West Blocton",
+     "text": "Mining towns, with houses packed close together. Jessie LaGrone was three and living in Blocton in 1910. Nathaniel Stewart died in West Blocton in 1940."
+    },
+    {
+     "box": [
+      0.512,
+      0.698,
+      0.03,
+      0.0245
+     ],
+     "title": "Centreville",
+     "text": "The county seat, spelled Centerville here. Robert and Marcella were married in town in January 1906."
+    },
+    {
+     "box": [
+      0.505,
+      0.53,
+      0.125,
+      0.12
+     ],
+     "title": "The Cahaba River",
+     "text": "In 1860 the Hubbards and the Stampses were living on its west side."
+    }
+   ],
+   "credit": "U.S. Bureau of Soils; Auburn University Libraries, Special Collections and Archives",
+   "license": "Public domain",
+   "url": "https://content.lib.auburn.edu/digital/collection/maps/id/231",
+   "sources": [
+    "S784",
+    "S337",
+    "S342",
+    "S345",
+    "S564",
+    "S659"
+   ]
   }
  ]
 }
