@@ -7544,6 +7544,116 @@
     "https://www.familysearch.org/ark:/61903/3:1:33S7-9B3P-QLW"
    ],
    "confidence": null
+  },
+  {
+   "id": "S685",
+   "type": "book",
+   "kind": "record",
+   "title": "Frederick Whittlesey Seward, Obadiah Seward of Long Island, New York, and His Descendants (Goshen, New York, 1949)",
+   "detail": "The descendants of Obadiah Seward, with William Henry Seward in one line and Samuel Seward of Independence, Texas, in another (pages 49, 76, 98 to 101 and 140 to 144). It prints Isaac Seward's 1766 will, two applications to the Daughters of the American Revolution by Samuel's granddaughters, birth dates from the Bible of Tacitus and Bettie Clay, and family memories written in 1946 by another granddaughter, Bettie Seward Bailey.",
+   "urls": [
+    "https://archive.org/details/obadiahsewardofl00sewa_0"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S686",
+   "type": "book",
+   "kind": "record",
+   "title": "Alvin Seaward Van Benthuysen, Seaward and Seward Families of America (Brooklyn, New York, 1949)",
+   "detail": "Pages 285 to 291 put William Henry Seward and Samuel Seward, who married Anna Stewart, in the same family, as great-grandsons of the same Obadiah. Page 317 lists Samuel's family a second time, among the Sewards of Maryland, from what the author calls scanty data, given \"for whatever value it may have.\" The two lists do not agree on where the family came from.",
+   "urls": [
+    "https://archive.org/details/seawardsewardfam00vanb"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S687",
+   "type": "probate",
+   "kind": "record",
+   "title": "Will of Isaac Seward of Morris County, New Jersey, 11 September 1766, and the court's order of 5 December 1769 (printed abstract)",
+   "detail": "From the Calendar of New Jersey Wills. Isaac left his land to his sons Samuel, Daniel and Abraham once Daniel was 21. His wife Phebe was to settle the estate, but she had died, so the court appointed \"John Seward, eldest brother.\" One printed copy of the will says it was proved in 1768 and not 1769 (S685).",
+   "urls": [
+    "https://www.usgenwebsites.org/NJMorris/vitalrecords/wills2.htm"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S688",
+   "type": "book",
+   "kind": "record",
+   "title": "Daughters of the American Revolution, Lineage Book, volume 47 (1904), no. 46921, Marian Seward Holt",
+   "detail": "She was a daughter of John Hoblit Seward and Laura Roberts, and she traced her family through Samuel Seward and Anna Stewart to Daniel Seward (1758 to 1794) and Mary Lee. It says Daniel served as a minute man in the Morris County, New Jersey, militia.",
+   "urls": [
+    "https://archive.org/details/lineagebook4746daug"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S689",
+   "type": "book",
+   "kind": "record",
+   "title": "Samuel Hoblit, in the 1878 history of Logan County, Illinois (Atlanta township)",
+   "detail": "Samuel Hoblit was a son of John Hoblit and Millicent Seward. It says that in 1826 he stayed at Quincy, Illinois, with \"his uncle, Samuel Seward, his mother's brother,\" and that this uncle later moved to Texas, \"where his family yet live.\"",
+   "urls": [
+    "https://logan.illinoisgenweb.org/1878atlanta.htm"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S690",
+   "type": "website",
+   "kind": "record",
+   "title": "Samuel Sweezey Seward, in the Seward Family Digital Archive, University of Rochester",
+   "detail": "The father of William Henry Seward (1801 to 1872), and a son of John and Mary Seward. He was a doctor in Florida, New York.",
+   "urls": [
+    "https://urprojects.lib.rochester.edu/s/seward/item/95467"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S691",
+   "type": "website",
+   "kind": "record",
+   "title": "Daniel Seward (1758 to 1794) on WikiTree",
+   "detail": "A compiled page that lists Daniel as a son of Isaac Seward and as the father of Millicent Hoblit and Samuel. It says his will was made in Hamilton County, Ohio, on 15 January 1794 and proved on 9 October 1794, that his widow Mary later married Samuel Lee, and that several men named Daniel Seward lived in the county. We have not seen the will.",
+   "urls": [
+    "https://www.wikitree.com/wiki/Seward-1115"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S692",
+   "type": "website",
+   "kind": "record",
+   "title": "William Henry Seward, Office of the Historian, United States Department of State",
+   "detail": "Born at Florida, New York, on 16 May 1801. He was governor of New York, a senator and a leading antislavery politician, and Secretary of State from 1861 to 1869. He arranged the purchase of Alaska in 1867.",
+   "urls": [
+    "https://history.state.gov/departmenthistory/people/seward-william-henry"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S693",
+   "type": "website",
+   "kind": "record",
+   "title": "The Hoblit family, on the family history blog Turn the Hearts (2010)",
+   "detail": "A list of the Hoblit family that says Millicent Seward Hoblit was \"a 1st cousin to Abe Lincoln's Seward.\" It gives no source. The records found so far would make them second cousins.",
+   "urls": [
+    "http://larkturnthehearts.blogspot.com/2010/10/6th-great-grandparents-michael-johannes.html"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S694",
+   "type": "website",
+   "kind": "record",
+   "title": "The meteor storm of 12 to 13 November 1833, in \"Leonids,\" Wikipedia",
+   "detail": "Hundreds of thousands of shooting stars in one night, seen across North America east of the Rocky Mountains.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Leonids"
+   ],
+   "confidence": null
   }
  ]
 }

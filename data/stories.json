@@ -693,6 +693,122 @@
    ]
   },
   {
+   "id": "secretary-seward",
+   "title": "A cousin in Lincoln's cabinet",
+   "side": "miori",
+   "people": [
+    "samuel-seward",
+    "william-henry-seward",
+    "daniel-seward",
+    "isaac-seward",
+    "john-seward-1730",
+    "obadiah-seward",
+    "samuel-sweezey-seward",
+    "millicent-seward",
+    "elizabeth-seward"
+   ],
+   "confidence": "probable",
+   "summary": "Samuel Seward of Texas was very likely a second cousin of William Henry Seward, Lincoln's Secretary of State.",
+   "paragraphs": [
+    "William Henry Seward was Abraham Lincoln's Secretary of State. He looked after the country's foreign affairs through the Civil War, and in 1867 he arranged the purchase of Alaska. (S692) He was also, very likely, a second cousin of Samuel Seward of Independence, Texas, who was Steven's fourth great-grandfather.",
+    "The two lines meet in Morris County, New Jersey, where Obadiah Seward's estate was settled in 1751. (S685) His son John became a colonel in the Revolution and was the Secretary's grandfather. (S686, S690) Another son, Isaac, made a will in 1766 and left his land to his own sons, Samuel, Daniel and Abraham. Isaac's wife died before the will came to court, so in December 1769 the judge handed the estate to John Seward, \"eldest brother.\" (S687)",
+    "Isaac's son Daniel served in the New Jersey militia and later settled in Ohio. He made his will in January 1794, and it was proved that October. (S688, S691) Samuel was his youngest child.",
+    "The family left some good clues of its own. In 1878 a county history in Illinois told how Samuel Hoblit had stayed at Quincy in 1826 with \"his uncle, Samuel Seward, his mother's brother,\" who later moved to Texas. (S689) In 1904 Samuel Seward's granddaughter Marian traced her family back to Daniel when she joined the Daughters of the American Revolution. (S688) And among the Hoblits the story is still told that Millicent, Samuel's sister, was a cousin of \"Abe Lincoln's Seward.\" (S693)",
+    "The cousins ended up on opposite sides of the great question of their time. William Henry Seward was one of the leading antislavery voices in the Senate. (S692) The 1860 census counted fourteen enslaved people under Samuel's name in Texas, and his son Columbus died in Virginia in 1864 while serving the Confederacy. (S476, S685) Nothing found so far shows that the two men ever met or wrote to each other. More about Samuel's household is in the story [Slavery](#/stories/slavery).",
+    "This is marked probable and not confirmed. Several men named Daniel Seward lived in New Jersey and Ohio at the same time, and one family history lists Samuel's family twice, once here and once among the Sewards of Maryland. (S691, S686)"
+   ],
+   "sources": [
+    "S685",
+    "S686",
+    "S687",
+    "S688",
+    "S689",
+    "S690",
+    "S691",
+    "S692",
+    "S693",
+    "S476"
+   ],
+   "images": [
+    {
+     "id": "emancipation-first-reading-1864",
+     "src": "media/history/emancipation-first-reading-1864.jpg",
+     "width": 1500,
+     "height": 915,
+     "caption": "Lincoln reads the Emancipation Proclamation to his cabinet for the first time, in July 1862. William Henry Seward is the man sitting sideways in front of the table. Painted in 1864.",
+     "credit": "Francis Bicknell Carpenter, United States Senate collection",
+     "source": "https://commons.wikimedia.org/wiki/File:Emancipation_proclamation.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1864"
+    },
+    {
+     "id": "william-henry-seward-1859",
+     "src": "media/history/william-henry-seward-1859.jpg",
+     "width": 1100,
+     "height": 1548,
+     "caption": "William Henry Seward in 1859, when he was a senator from New York.",
+     "credit": "Unknown photographer, Library of Congress. Restoration by Adam Cuerden",
+     "source": "https://commons.wikimedia.org/wiki/File:William_H._Seward_portrait_-_restoration.jpg",
+     "license": "Public domain",
+     "scope": "actual-person",
+     "date": "1859",
+     "after": 5
+    }
+   ]
+  },
+  {
+   "id": "night-the-stars-fell",
+   "title": "The night the stars fell",
+   "side": "miori",
+   "people": [
+    "anna-seward",
+    "samuel-seward",
+    "elizabeth-seward"
+   ],
+   "confidence": "probable",
+   "summary": "Samuel and Anna Seward were on the road to Texas when the sky filled with shooting stars.",
+   "paragraphs": [
+    "In 1946 Bettie Seward Bailey, a granddaughter of Samuel and Anna Seward, wrote down the family's stories about coming to Texas. Samuel had gone first, in 1828, to look the country over, and he put up a one-room log house near what became Independence. Later he and Anna set out from Illinois with covered wagons. Anna and the children rode in a carriage, and their son John, who was about ten, drove it. (S685)",
+    "Somewhere along the way came \"the noted shower of stars.\" The boys slept through it. Bettie's father, George, always wished that somebody had woken him. (S685)",
+    "That one detail helps to date the trip. The great storm of shooting stars came on the night of 12 November 1833, and people saw it all over the eastern half of the country. (S694) The family remembered reaching Independence on Christmas Eve of 1832, but if they were on the road when the stars fell, it was Christmas Eve of 1833. The history of the Seward Plantation gives 1833 too. (S685, S442)",
+    "They stopped on a hill with big live oaks and a spring. Anna said the grass was so green and the sun so warm that she thought it the most beautiful country she had ever seen. John burned a hole in his cap with a magnifying glass. They camped at the log house and stretched the wagon covers over posts to make a room for the boys. (S685)",
+    "Their new house was built mostly of cedar. (S685) Bettie's stories do not mention the people Samuel enslaved. What the records say about them is in the story [Slavery](#/stories/slavery). How the family was connected to Lincoln's Secretary of State is in [A cousin in Lincoln's cabinet](#/stories/secretary-seward)."
+   ],
+   "sources": [
+    "S685",
+    "S442",
+    "S694"
+   ],
+   "images": [
+    {
+     "id": "falling-stars-1833",
+     "src": "media/history/falling-stars-1833.jpg",
+     "width": 960,
+     "height": 1489,
+     "caption": "The shooting stars of November 1833, in an engraving made about 55 years later. It is based on another man's memory of that night, not on anything the Sewards saw.",
+     "credit": "Adolf Vollmy, after a painting by Karl Jauslin, from Bible Readings for the Home Circle",
+     "source": "https://commons.wikimedia.org/wiki/File:Leonids-1833.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "about 1888"
+    },
+    {
+     "id": "samuel-seward-house-1936-road",
+     "src": "media/history/samuel-seward-house-1936-1600.jpg",
+     "width": 1600,
+     "height": 1153,
+     "caption": "Samuel Seward's house near Independence, photographed in 1936. Accounts differ on when it was built, from the 1820s to 1855.",
+     "credit": "Harry L. Starnes, Historic American Buildings Survey, Library of Congress",
+     "source": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey,_Harry_L._Starnes,_Photographer_May_18,_1936_FRONT_AND_SIDE_ELEVATION._-_Samuel_Seward_House,_Northeast_of_Independence,_Independence,_HABS_TEX,239-INDEP,6-1.tif",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1936-05-18",
+     "after": 5
+    }
+   ]
+  },
+  {
    "id": "littlefield-cattle-king",
    "title": "George W. Littlefield, the cattle king",
    "side": "swindler",

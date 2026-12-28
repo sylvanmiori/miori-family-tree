@@ -31,6 +31,22 @@
    ]
   },
   {
+   "date": "1769-12-05",
+   "year": 1769,
+   "title": "Isaac Seward's will is proved in New Jersey",
+   "detail": "He left his land to his sons Samuel, Daniel and Abraham. His oldest brother, John, was put in charge.",
+   "side": "miori",
+   "people": [
+    "isaac-seward",
+    "john-seward-1730",
+    "daniel-seward"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S687"
+   ]
+  },
+  {
    "date": "1780",
    "year": 1780,
    "title": "Samuel Wear fights at Kings Mountain at age 14",
@@ -222,6 +238,23 @@
    "confidence": "probable",
    "sources": [
     "S683"
+   ]
+  },
+  {
+   "date": "1833-12-24",
+   "year": 1833,
+   "title": "The Sewards reach Independence, Texas",
+   "detail": "They had come by covered wagon from Illinois. The family remembered the year as 1832, but the falling stars they saw on the way fit 1833.",
+   "side": "miori",
+   "people": [
+    "samuel-seward",
+    "anna-seward"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S685",
+    "S442",
+    "S694"
    ]
   },
   {

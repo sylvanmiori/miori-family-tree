@@ -15213,8 +15213,8 @@
     "date": "1870-05-25",
     "place": "Independence, Washington County, Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "daniel-seward",
+   "motherId": "mary-lee-seward",
    "generation": 8,
    "ahnentafel": 158,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -15222,36 +15222,52 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Bettie Clay's father. He was born in Pennsylvania, served with the Ohio militia in the War of 1812, and settled near Independence, Texas, by the middle of the 1830s. He farmed, bought and sold land, and had an interest in a store in the town. (S444, S441, S442)\n\nHe was a slaveholder. By 1850 he held thirteen people, seven of them 18 or younger, and in April 1851 he sold two boys, Ben, 14, and Frank, 12, to his son John. In 1860 the census counted fourteen under his name. More about them is in the story [Slavery](#/stories/slavery). (S442, S443, S476)",
-   "notes": "Accounts of when he came to Texas differ: 1828 or 1835 in the Handbook of Texas (S444), and 1833 in the history of the Seward Plantation (S442).",
+   "parentLinkConfidence": "probable",
+   "bio": "Bettie Clay's father. He was born in Pennsylvania and served with the Ohio militia in the War of 1812. He married Anna Stewart in Indiana Territory in October 1815. (S685) They lived for some years at Quincy, Illinois, where a nephew stayed with him in 1826, and settled near Independence, Texas, by the middle of the 1830s. He farmed, bought and sold land, and had an interest in a store in the town. (S689, S444, S441, S442)\n\nHe was very likely a second cousin of William Henry Seward, Lincoln's Secretary of State. The story is [A cousin in Lincoln's cabinet](#/stories/secretary-seward). (S685) Another story, [The night the stars fell](#/stories/night-the-stars-fell), is about the family's trip to Texas.\n\nHe was a slaveholder. By 1850 he held thirteen people, seven of them 18 or younger, and in April 1851 he sold two boys, Ben, 14, and Frank, 12, to his son John. In 1860 the census counted fourteen under his name. More about them is in the story [Slavery](#/stories/slavery). (S442, S443, S476)",
+   "notes": "Accounts of when he came to Texas differ. The Handbook of Texas gives 1828 or 1835 (S444), the history of the Seward Plantation gives 1833 (S442), and a family history says he looked the country over in 1828 and brought the family on Christmas Eve of 1832 (S685). His stone and the family Bible say he was born on 29 December 1794 (S441, S685). The family history gives 1793 (S685).",
    "sources": [
     "S444",
     "S441",
     "S442",
     "S443",
-    "S476"
+    "S476",
+    "S685",
+    "S686",
+    "S688",
+    "S689"
    ],
    "siblingOrder": null,
-   "spouseIds": null,
-   "photos": null
+   "spouseIds": [
+    "anna-seward"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "anna-seward",
+    "spouse": "Anna Stewart",
+    "date": "1815-10-19",
+    "place": "Franklin County, Indiana Territory",
+    "confidence": "probable",
+    "sources": [
+     "S685"
+    ]
+   }
   },
   {
    "id": "anna-seward",
-   "name": "Anna Seward",
+   "name": "Anna (Stewart) Seward",
    "knownAs": null,
    "sex": "F",
    "living": false,
    "birth": {
-    "date": "about 1800",
-    "place": "Virginia"
+    "date": "1800-06-16",
+    "place": "Abingdon, Virginia"
    },
    "death": {
-    "date": "1882",
-    "place": null
+    "date": "1882-01-25",
+    "place": "Independence, Washington County, Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "charles-stewart",
+   "motherId": "sarah-orr",
    "generation": 8,
    "ahnentafel": 159,
    "relationToKids": "great-great-great-great-great-grandparent",
@@ -15259,16 +15275,21 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Bettie Clay's mother and the wife of Samuel Seward. After he died in 1870 she kept a home at Independence, Texas, for Bettie and her children, and in 1880 for several other grandchildren too. Her maiden name is not known. (S441)",
-   "notes": "The records call her Mary in 1850 and Ann or Anna later, and the history of the Seward Plantation calls her Mary Anne Elizabeth (S441, S442). Her census ages do not agree, so her birth year is approximate.",
+   "parentLinkConfidence": "probable",
+   "bio": "Bettie Clay's mother and the wife of Samuel Seward. After he died in 1870 she kept a home at Independence, Texas, for Bettie and her children, and in 1880 for several other grandchildren too. (S441)\n\nShe was born Ann Elizabeth Stewart at Abingdon, Virginia, one of at least eleven sisters. She moved to Ohio with her parents in 1810 and married Samuel in 1815. (S685) What she told her grandchildren about the road to Texas is in the story [The night the stars fell](#/stories/night-the-stars-fell).",
+   "notes": "The records call her Mary in 1850 and Ann or Anna later, and the history of the Seward Plantation calls her Mary Anne Elizabeth (S441, S442). Her birth and wedding dates come from the 1949 family history (S685).",
    "sources": [
     "S441",
     "S442",
-    "S444"
+    "S444",
+    "S685",
+    "S686",
+    "S688"
    ],
    "siblingOrder": null,
-   "spouseIds": null,
+   "spouseIds": [
+    "samuel-seward"
+   ],
    "photos": null
   },
   {
@@ -20568,6 +20589,434 @@
    "spouseIds": [
     "charles-reach"
    ]
+  },
+  {
+   "id": "obadiah-seward",
+   "name": "Obadiah Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1702",
+    "place": null
+   },
+   "death": {
+    "date": "1751",
+    "place": "Morris County, New Jersey"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1264,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Isaac's father. He was on the tax list at Brookhaven, Long Island, in 1749, and his estate was settled in Morris County, New Jersey, in June 1751. (S686, S685)\n\nTwo of his sons lead to two well-documented men. John was the grandfather of William Henry Seward, Lincoln's Secretary of State. Isaac was very likely the grandfather of Samuel Seward of Independence, Texas. The story is [A cousin in Lincoln's cabinet](#/stories/secretary-seward). (S685, S687)",
+   "notes": "His birth year comes from the 1949 family history (S685).",
+   "sources": [
+    "S685",
+    "S686",
+    "S687"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "isabel-seward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "isabel-seward",
+   "name": "Isabel Seward",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1265,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Obadiah's wife. On 3 June 1751 the court in New Jersey put her in charge of her husband's estate. (S685, S686) Family trees online give her maiden name as Luce, but no record found so far says so.",
+   "notes": null,
+   "sources": [
+    "S685",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "obadiah-seward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "isaac-seward",
+   "name": "Isaac Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1733",
+    "place": null
+   },
+   "death": {
+    "date": "1769",
+    "place": "Morris County, New Jersey",
+    "note": "Between 11 September 1766, when he made his will, and 5 December 1769, when it was proved. One copy says 1768."
+   },
+   "fatherId": "obadiah-seward",
+   "motherId": "isabel-seward",
+   "generation": 10,
+   "ahnentafel": 632,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Daniel's father. He farmed in Morris County, New Jersey. In September 1766 he made his will and left his land to his sons Samuel, Daniel and Abraham. (S687)\n\nHis wife Phebe died before the will came to court, so in December 1769 the judge handed the estate to John Seward, Isaac's \"eldest brother.\" (S687) John was the grandfather of William Henry Seward, Lincoln's Secretary of State. (S685)",
+   "notes": null,
+   "sources": [
+    "S687",
+    "S685",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "phebe-seward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "phebe-seward",
+   "name": "Phebe Seward",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "by 1769",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 633,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Isaac's wife. His will of 1766 left her the use of the land until their son Daniel was 21, but she died before it was carried out. (S687) Her maiden name is not known.",
+   "notes": null,
+   "sources": [
+    "S687",
+    "S685"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "isaac-seward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "daniel-seward",
+   "name": "Daniel Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1758-02-28",
+    "place": "Morris County, New Jersey"
+   },
+   "death": {
+    "date": "1794",
+    "place": "Hamilton County, Ohio",
+    "note": "His will was made on 15 January 1794 and proved on 9 October 1794."
+   },
+   "fatherId": "isaac-seward",
+   "motherId": "phebe-seward",
+   "generation": 9,
+   "ahnentafel": 316,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Samuel's father. He was about eleven when his father's will left him a share of the family's land in New Jersey. (S687) He served in the Morris County militia during the Revolution, married Mary Lee in 1782, and was among the early settlers of Hamilton County, Ohio. (S688, S685, S691)\n\nHe made his will in January 1794, and it was proved that October. (S691) His children were Millicent, Mehitable, Mahalon and Samuel. (S685)",
+   "notes": "Several men named Daniel Seward lived in New Jersey and Ohio at the same time (S691). The link to his father rests on two family histories printed in 1949 (S685, S686) and on Isaac's will, which names a son Daniel (S687).",
+   "sources": [
+    "S685",
+    "S687",
+    "S688",
+    "S691",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-lee-seward"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "mary-lee-seward",
+    "spouse": "Mary Lee",
+    "date": "1782-02-28",
+    "place": "Morris County, New Jersey",
+    "confidence": "probable",
+    "sources": [
+     "S685"
+    ]
+   }
+  },
+  {
+   "id": "mary-lee-seward",
+   "name": "Mary (Lee) Seward",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1761",
+    "place": null
+   },
+   "death": {
+    "date": "1828",
+    "place": null
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 317,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Samuel's mother. She married Daniel Seward in New Jersey in 1782 and went west with him to Ohio. (S685) After he died she married again, to a man named Lee. (S685, S691)",
+   "notes": "The family's own accounts give Lee as her maiden name (S688, S685). Lee was also her second husband's name, so her maiden name could be something else (S691).",
+   "sources": [
+    "S685",
+    "S688",
+    "S691"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "daniel-seward"
+   ],
+   "photos": null
+  },
+  {
+   "id": "charles-stewart",
+   "name": "Charles Stewart",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 318,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Anna Seward's father. A family history calls him Colonel Stewart and says he and his wife Sarah had at least eleven daughters, and moved from Virginia to Ohio in 1810. It adds that the records do not agree on his first name, which appears as Charles, Samuel or James. (S685)",
+   "notes": null,
+   "sources": [
+    "S685",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "sarah-orr"
+   ],
+   "photos": null
+  },
+  {
+   "id": "sarah-orr",
+   "name": "Sarah (Orr) Stewart",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 319,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Anna Seward's mother. She and her husband lived at Abingdon, Virginia, when Anna was born in 1800. (S685)",
+   "notes": null,
+   "sources": [
+    "S685",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "charles-stewart"
+   ],
+   "photos": null
+  },
+  {
+   "id": "millicent-seward",
+   "name": "Millicent (Seward) Hoblit",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1783-01-25",
+    "place": null
+   },
+   "death": {
+    "date": "1855-05-14",
+    "place": "Logan County, Illinois"
+   },
+   "fatherId": "daniel-seward",
+   "motherId": "mary-lee-seward",
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-grandaunt",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Samuel's sister. She married John Hoblit, had eleven children in Ohio, and moved with him to Logan County, Illinois, in 1829. (S685, S689) Samuel named his oldest son John Hoblit Seward. (S688)\n\nHer son Samuel Hoblit remembered staying with his uncle Samuel Seward at Quincy, Illinois, in 1826. That memory is one of the best clues to who Samuel's family were. (S689)",
+   "notes": "Her birth is given as 1782 and as 1783, and her death as 1854 and as 1855 (S685, S689, S691).",
+   "sources": [
+    "S689",
+    "S685",
+    "S691",
+    "S693"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-seward-1730",
+   "name": "John Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1730-05-22",
+    "place": "New Jersey"
+   },
+   "death": {
+    "date": "1797-12-29",
+    "place": "Sussex County, New Jersey"
+   },
+   "fatherId": "obadiah-seward",
+   "motherId": "isabel-seward",
+   "generation": 10,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Isaac's oldest brother, a colonel in the New Jersey militia during the Revolution. In 1769 the court put him in charge of Isaac's estate. (S687, S686) His grandson William Henry Seward was Lincoln's Secretary of State. (S685, S690)",
+   "notes": null,
+   "sources": [
+    "S687",
+    "S685",
+    "S686",
+    "S690"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "samuel-sweezey-seward",
+   "name": "Samuel Sweezey Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1768-12-05",
+    "place": null
+   },
+   "death": {
+    "date": "1849-08-24",
+    "place": "Florida, New York"
+   },
+   "fatherId": "john-seward-1730",
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": null,
+   "relationToKids": "first cousin eight times removed",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A doctor in Florida, New York, and the father of William Henry Seward. (S690)",
+   "notes": null,
+   "sources": [
+    "S690",
+    "S685",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "william-henry-seward",
+   "name": "William Henry Seward",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1801-05-16",
+    "place": "Florida, New York"
+   },
+   "death": {
+    "date": "1872-10-10",
+    "place": null
+   },
+   "fatherId": "samuel-sweezey-seward",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "second cousin seven times removed",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Abraham Lincoln's Secretary of State, and very likely a second cousin of Samuel Seward of Independence, Texas. He was governor of New York and a senator, and he arranged the purchase of Alaska in 1867. (S692, S685)\n\nThe story is [A cousin in Lincoln's cabinet](#/stories/secretary-seward).",
+   "notes": null,
+   "sources": [
+    "S692",
+    "S690",
+    "S685",
+    "S686"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
   }
  ]
 }
