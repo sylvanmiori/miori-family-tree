@@ -5558,7 +5558,8 @@
     "henry-felder-captain",
     "samuel-felder",
     "george-kornegay-1701",
-    "george-kornegay"
+    "george-kornegay",
+    "manasseh-michau"
    ],
    "lines": [
     {
@@ -5613,6 +5614,16 @@
      "title": "Duplin County",
      "text": "The map spells it Dublin. The elder George Kornegay left his son George land here.",
      "person": "george-kornegay"
+    },
+    {
+     "box": [
+      0.368,
+      0.7012,
+      0.04,
+      0.013
+     ],
+     "title": "Mishoes",
+     "text": "Written three times beside the Santee River crossing. It is very likely the French name Michau, spelled the way people said it. The mapmaker, Henry Mouzon, had the same name as one of the Michaus' neighbors. Reverend Manasseh Michau probably came from this family, but that is not proven."
     }
    ],
    "credit": "Henry Mouzon and others, 1775; Library of Congress, Wikimedia Commons",
@@ -5621,7 +5632,8 @@
    "sources": [
     "S740",
     "S737",
-    "S729"
+    "S729",
+    "S747"
    ],
    "story": "captain-felder"
   },

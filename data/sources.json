@@ -8238,6 +8238,17 @@
     "https://en.wikipedia.org/wiki/Henry_Clay"
    ],
    "confidence": null
+  },
+  {
+   "id": "S747",
+   "type": "book",
+   "kind": "record",
+   "title": "William Willis Boddie, History of Williamsburg (1923)",
+   "detail": "A history of Williamsburg County, South Carolina. Page 25 lists Abraham Michau and Henry Mouzon among the French Huguenots who crossed the Santee River into Williamsburg between 1720 and 1737. Page 164 prints the 1790 census, where \"Michau, Manassel\" has two men, three boys under 16 and five women and girls in his house, and 25 enslaved people.",
+   "urls": [
+    "https://archive.org/details/historyofwilliam00bodd"
+   ],
+   "confidence": null
   }
  ]
 }
