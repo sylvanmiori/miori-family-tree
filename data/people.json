@@ -25573,10 +25573,11 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": "unproven",
-   "bio": "Listed as the father of Judith Bird Harral. He married Judith Scott in Cumberland County, Virginia, in 1786, and later moved to Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "bio": "Listed as the father of Judith Bird Harral. He married Judith Scott in Cumberland County, Virginia, in 1786, and later moved to Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. A second family tree also lists him as a son of Philemon and Mary, and says he and Philemon witnessed a will in Wilkes County, Georgia, in 1798. (S761, S771)",
    "notes": "",
    "sources": [
-    "S761"
+    "S761",
+    "S771"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -25634,10 +25635,12 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": "unproven",
-   "bio": "Listed as the father of Job Bird. He married Mary Lee in Middlesex County, Virginia, on 2 November 1762. They had at least eleven children, and he died in Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "bio": "Listed as the father of Job Bird. He married Mary Lee in Middlesex County, Virginia, on 2 November 1762. They had at least eleven children, and he died in Georgia. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. The marriage bond survives, with the same date. James Lee signed as security. (S761, S770)",
    "notes": "",
    "sources": [
-    "S761"
+    "S761",
+    "S770",
+    "S771"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -25656,8 +25659,8 @@
     "place": "Middlesex Co., Virginia"
    },
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "george-lee-middlesex",
+   "motherId": "mary-buford-lee",
    "generation": 11,
    "ahnentafel": 1509,
    "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
@@ -25665,11 +25668,13 @@
    "line": "cole",
    "directAncestor": true,
    "confidence": "unproven",
-   "parentLinkConfidence": null,
-   "bio": "Listed as the mother of Job Bird. She would have been 15 when she married Philemon Bird in 1762. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed as the mother of Job Bird. She would have been 15 when she married Philemon Bird in 1762. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. The county's marriage bond from that day still exists, and a second family tree gives the same birthday. (S761, S770, S771)",
    "notes": "",
    "sources": [
-    "S761"
+    "S761",
+    "S770",
+    "S771"
    ],
    "siblingOrder": null,
    "spouseIds": [
@@ -25760,7 +25765,7 @@
    "confidence": "unproven",
    "parentLinkConfidence": "unproven",
    "bio": "Listed as the father of Louisa Hotchkiss Harral. He was born in Connecticut, married in 1805 and died in Tennessee. One of Louisa's sons, Jared Alphonso Harral, carried his first name. This comes from a list that a family member sent to the Austin Genealogical Society in 1966. No record made at the time has been found yet. (S761)",
-   "notes": "",
+   "notes": "Another Jared Hotchkiss, born in New Haven in 1761, died in Roane County, Tennessee, in 1838. He was a different man, and the two are easy to mix up.",
    "sources": [
     "S761"
    ],
@@ -25860,6 +25865,64 @@
    "siblingOrder": null,
    "spouseIds": [
     "daniel-hotchkiss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "george-lee-middlesex",
+   "name": "George Lee",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3018,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed in a family tree as the father of Mary Lee Bird, who was born in Middlesex County, Virginia, in 1747. No record that names him as her father has been read yet. (S771)",
+   "notes": "",
+   "sources": [
+    "S771"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-buford-lee"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-buford-lee",
+   "name": "Mary (Buford) Lee",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 3019,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "swindler",
+   "line": "cole",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Listed in a family tree as the mother of Mary Lee Bird. Mary named one of her sons Buford, which fits. (S771, S761)",
+   "notes": "",
+   "sources": [
+    "S771"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "george-lee-middlesex"
    ],
    "photos": null
   }

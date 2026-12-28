@@ -8489,6 +8489,27 @@
    ],
    "confidence": null,
    "kind": "record"
+  },
+  {
+   "id": "S770",
+   "type": "record",
+   "title": "Middlesex County, Virginia, marriage bonds, 1759 to 1803, as printed in the William and Mary College Quarterly",
+   "detail": "\"1762, November 2. Philemon Bird and Mary Lee; sec., James Lee; witn., Benjamin Rhodes.\"",
+   "urls": [
+    "https://georgiapioneers.com/backend/public/VA/probate/middlesex/middlesexmarrbonds1759-1803.pdf"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S771",
+   "type": "family tree",
+   "title": "Bird of Virginia and Georgia, Georgia Pioneers",
+   "detail": "A family tree someone put together from Virginia and Georgia records. It says Mary Lee was born on 22 April 1747 and christened on 3 May 1747, a daughter of George Lee and Mary Buford, and it lists Job among the children of Philemon and Mary Bird. It places Philemon and Job in Wilkes County, Georgia, in 1798.",
+   "urls": [
+    "https://georgiapioneers.com/backend/public/VA/genealogies/bird.html"
+   ],
+   "confidence": null
   }
  ]
 }
