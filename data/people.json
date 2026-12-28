@@ -10594,13 +10594,14 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "Buried at Lakeview Cemetery, Galveston. He was the first husband of Carrie Michau and the father of Juanita Rudwick. (S50, S51) His brother Andrew Jackson was very likely the A. J. Outterside who was a plumber in San Antonio in the 1890s. (S54, S766)",
+   "bio": "Buried at Lakeview Cemetery, Galveston. He was the first husband of Carrie Michau and the father of Juanita Rudwick. (S50, S51)\n\nIn 1887 a Mr. E. S. Outterside, very likely Edward, was the Lone Star Brewery's agent in Corpus Christi. A visitor praised his energetic work and wrote that he deserved [a new wagon, harness and horse](#/records/outterside-lone-star-1887). (S776)\n\nHis brother Andrew Jackson was very likely the A. J. Outterside who was a plumber in San Antonio in the 1890s. (S54, S766)",
    "sources": [
     "S50",
     "S51",
     "S517",
     "S54",
-    "S766"
+    "S766",
+    "S776"
    ],
    "spouseIds": [
     "carrie-michau"
@@ -11744,7 +11745,7 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "A Methodist preacher, and very likely a dentist too. He was Juanita Rudwick's grandfather. He was preaching in South Carolina at 19 and in Florida at 27, and a Dr. M. M. Michau, very likely the same man, was elected the first president of the Texas Dental Association in Houston in 1869. The story is in [Reverend Michau, preacher and dentist](#/stories/michau-preacher-dentist). (S753, S755, S756, S758)\n\nWhen the census was taken on 2 June 1900 he was 76 and a widower, living in Galveston with his daughter Carrie and listed as grandfather in Arthur and Juanita's family (S406). He died in Galveston three weeks later, on 26 June 1900, a little more than two months before the great storm, and is buried at Lakeview Cemetery there. (S53)\n\nMichau is a French name. A Huguenot named Abraham Michau settled in Williamsburg County, South Carolina, some time between 1720 and 1737. In 1790 an older Manasseh Michau had a house there, with three boys in it and 25 enslaved people. (S747) A [map of 1775](#/records/map-1775-carolinas) shows three places called \"Mishoes\" beside the Santee River, and a [map of 1825](#/records/map-1825-williamsburg) writes Michau at the same spot. (S740, S748)\n\nBy 1821 a Michau was living in Sumter District too. The [Sumter map](#/records/map-1825-sumter) shows the house, with a family named Guerry nearby. The Guerrys had been the Michaus' neighbors in Williamsburg as well. (S749, S747) The Reverend Manasseh was born in Sumter two years later, so he probably came from this family. No record found so far names his parents for certain.",
+   "bio": "A Methodist preacher, and very likely a dentist too. He was Juanita Rudwick's grandfather. He was preaching in South Carolina at 19, was sent to the country churches around Columbia in 1844, and was in Florida at 27, and a Dr. M. M. Michau, very likely the same man, was elected the first president of the Texas Dental Association in Houston in 1869. The story is in [Reverend Michau, preacher and dentist](#/stories/michau-preacher-dentist). (S753, S778, S755, S756, S758)\n\nWhen the census was taken on 2 June 1900 he was 76 and a widower, living in Galveston with his daughter Carrie and listed as grandfather in Arthur and Juanita's family (S406). He died in Galveston three weeks later, on 26 June 1900, a little more than two months before the great storm, and is buried at Lakeview Cemetery there. (S53)\n\nMichau is a French name. A Huguenot named Abraham Michau settled in Williamsburg County, South Carolina, some time between 1720 and 1737. In 1790 an older Manasseh Michau had a house there, with three boys in it and 25 enslaved people. (S747) A [map of 1775](#/records/map-1775-carolinas) shows three places called \"Mishoes\" beside the Santee River, and a [map of 1825](#/records/map-1825-williamsburg) writes Michau at the same spot. (S740, S748)\n\nBy 1821 a Michau was living in Sumter District too. The [Sumter map](#/records/map-1825-sumter) shows the house, with a family named Guerry nearby. The Guerrys had been the Michaus' neighbors in Williamsburg as well. (S749, S747) The Reverend Manasseh was born in Sumter two years later, so he probably came from this family. No record found so far names his parents for certain.",
    "sources": [
     "S53",
     "S406",
@@ -11759,7 +11760,8 @@
     "S756",
     "S757",
     "S758",
-    "S759"
+    "S759",
+    "S778"
    ],
    "notes": "The 1900 census gives his birthplace, and both of his parents' birthplaces, as France, and says he came to the United States in 1840 and was naturalized (S406). His grave memorial gives Sumter County, South Carolina, and links a father, Jacob Frances Michau (1785 to 1826), who is not on this site (S53). Both are kept here. The 1821 survey that shows a Michau house in Sumter District fits the grave memorial better than the census, but it does not prove it (S749). The census spells his name \"Michheu, Mannassa.\" His daughter Carrie's death certificate names her parent as M. M. Micheau (S418). The South Carolina church records of 1843, when he was 19, also fit a man born there and not in France (S753). The state marker for the Texas Dental Association calls its first president Menard Michau (S757). The Sumter paper of 1893 gives Dr. M. M. Michau's age as 65, five years younger than Manasseh would have been (S759)."
   },
@@ -25435,8 +25437,8 @@
    "living": false,
    "birth": null,
    "death": {
-    "date": "by March 1849",
-    "place": null
+    "date": "by June 1846",
+    "place": "Panola Co., Mississippi"
    },
    "fatherId": null,
    "motherId": null,
@@ -25448,11 +25450,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Very likely the father of Mildred Satterwhite Littlefield. A list of the family sent to the Austin Genealogical Society in 1966 names him. (S761) In March 1849 Mildred and her husband, Fleming, went to court in Panola County, Mississippi, against the man who was settling James Satterwhite's estate. (S491)",
-   "notes": "",
+   "bio": "Very likely the father of Mildred Satterwhite Littlefield. A list of the family sent to the Austin Genealogical Society in 1966 names him. (S761) In June 1846 the court in Panola County, Mississippi, put James S. Satterwhite in charge of his estate. (S777) In March 1849 Mildred and her husband, Fleming, went to court there against James S. (S491)",
+   "notes": "The place where he died is not written down. Panola County is where his estate was settled.",
    "sources": [
     "S761",
-    "S491"
+    "S491",
+    "S777"
    ],
    "siblingOrder": null,
    "spouseIds": [

@@ -6424,6 +6424,46 @@
     "S773"
    ],
    "story": "clockmaker-new-haven"
+  },
+  {
+   "id": "outterside-lone-star-1887",
+   "title": "Edward Outterside, the Lone Star Brewery's man in Corpus Christi",
+   "date": "July 1887",
+   "place": "Corpus Christi, Texas",
+   "intro": "A visitor in Corpus Christi wrote a letter about the town to a San Antonio newspaper. This is one part of it. It gives only the initials E. S., which fit Edward S. Outterside, the first husband of Carrie Michau and the father of Juanita Rudwick. Juanita was eight years old that summer.",
+   "pages": [
+    {
+     "src": "media/history/outterside-lone-star-1887.jpg",
+     "width": 1312,
+     "height": 378
+    }
+   ],
+   "people": [
+    "edward-outterside",
+    "juanita-outterside",
+    "carrie-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.01,
+      0.34,
+      0.98,
+      0.65
+     ],
+     "title": "E. S. Outterside",
+     "text": "He \"deserves a new wagon, harness and horse for his energetic work.\"",
+     "person": "edward-outterside"
+    }
+   ],
+   "credit": "San Antonio Daily Light, 29 July 1887; Library of Congress, Chronicling America",
+   "license": "Public domain",
+   "url": "https://www.loc.gov/resource/sn86090439/1887-07-29/ed-1/?sp=1",
+   "sources": [
+    "S776",
+    "S50",
+    "S51"
+   ]
   }
  ]
 }

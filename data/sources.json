@@ -8553,6 +8553,39 @@
     "https://georgiapioneers.com/backend/public/GB/ctbooks/The%20British%20invasion%20of%20New%20Haven,%20CT%20(1879).pdf"
    ],
    "confidence": null
+  },
+  {
+   "id": "S776",
+   "type": "record",
+   "title": "San Antonio Daily Light, 29 July 1887, page 1",
+   "detail": "A letter from Corpus Christi, dated 27 July. It says the Lone Star Brewery of San Antonio was doing a splendid business there through its agent, Mr. E. S. Outterside. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn86090439/1887-07-29/ed-1/?sp=1"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S777",
+   "type": "record",
+   "title": "The Mississippi Lynx (Panola, Mississippi), 1 August 1846, page 2",
+   "detail": "James S. Satterwhite's notice that the Panola County court had put him in charge of the estate of James Satterwhite, who had died, at its June 1846 term. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn87065518/1846-08-01/ed-1/?sp=2"
+   ],
+   "confidence": null,
+   "kind": "record"
+  },
+  {
+   "id": "S778",
+   "type": "record",
+   "title": "Southern Christian Advocate (Charleston), 23 February 1844, page 2",
+   "detail": "The list of where each Methodist preacher in South Carolina was sent for the year. Columbia circuit: John McMackin and M. M. Michau. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn87065702/1844-02-23/ed-1/?sp=2"
+   ],
+   "confidence": null,
+   "kind": "record"
   }
  ]
 }
