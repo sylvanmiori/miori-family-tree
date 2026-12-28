@@ -9586,7 +9586,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "unproven",
-   "bio": "A carpenter in Pointe Coupee Parish, Louisiana. The 1860 census lists him with Coralie and eight children, including Meril, age 8. James Merrill's death record names him as the father, so that parent link is confirmed. The 1850 census lists a Dorsey Swindler, age 35, with a wife Mary, 25, and children whose ages fit this family; Mary may be Coralie, but that reading is unproven. That he was the son of Dorsey P. Swindler and Elizabeth Mahier is still unproven.",
+   "bio": "A carpenter in Pointe Coupee Parish, Louisiana. The 1860 census lists him with Coralie and eight children, including Meril, age 8. James Merrill's death record names him as the father, so that parent link is confirmed. The 1850 census lists a Dorsey Swindler, age 35, with a wife Mary, 25, and children whose ages fit this family; Mary may be Coralie, but that reading is unproven. That he was the son of Dorsey P. Swindler and Elizabeth Mahier is still unproven.\n\nIn the 1860 census the family's house comes between two planters, Jean Pierre Bergeron and Pierre Bouanchaud. (S42) Both names are on farms along False River on [a map made two years earlier](#/records/map-1858-false-river). (S702)",
    "notes": "Records differ on his birth year: a compiled tree says 1819 (S41), and his census ages of 35 in 1850 and 45 in 1860 point to about 1815 (S221, S42). His death date, 27 December 1868, comes only from a compiled tree (S41) and is unproven.",
    "sources": [
     "S41",
@@ -9594,7 +9594,8 @@
     "S176",
     "S216",
     "S217",
-    "S221"
+    "S221",
+    "S702"
    ]
   },
   {
@@ -10124,11 +10125,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "probable",
-   "bio": "Buried at Marvins Chapel Cemetery.",
+   "bio": "Buried at Marvins Chapel Cemetery.\n\nShe grew up on a farm in Jefferson County, Alabama. The 1850 census calls her Cindy, 9, one of ten children at home with Pleasant and Rebecca Wear. (S705)",
    "sources": [
     "S95",
     "S96",
-    "S124"
+    "S124",
+    "S705"
    ]
   },
   {
@@ -10624,8 +10626,10 @@
     "S178",
     "S218",
     "S220",
-    "S440"
-   ]
+    "S440",
+    "S704"
+   ],
+   "notes": "A John Swindler was living in Pointe Coupee Parish in 1810 (S704). He may be a relative, but nothing found so far says how."
   },
   {
    "id": "elizabeth-mahiers",
@@ -10688,11 +10692,13 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Family trees put together by other researchers list Jacques Andre as the father of Marie Coralie (Andre) Swindler. The family had French Creole roots in Louisiana. We have not found the original records yet.",
+   "bio": "Family trees put together by other researchers list Jacques Andre as the father of Marie Coralie (Andre) Swindler. The family had French Creole roots in Louisiana. We have not found the original records yet.\n\nThe 1810 census of Pointe Coupee Parish has just one Andre household, Joseph Andre's, with two boys between 10 and 15. (S704) Jacques would have been about 14, so Joseph may be his father. No paper found so far says so.",
    "sources": [
     "S41",
-    "S1"
-   ]
+    "S1",
+    "S704"
+   ],
+   "notes": "The same census counts 53 enslaved people in Joseph Andre's household (S704)."
   },
   {
    "id": "elise-bergeron",
@@ -10718,10 +10724,13 @@
    "directAncestor": true,
    "confidence": "unproven",
    "parentLinkConfidence": null,
-   "bio": "Family trees put together by other researchers list Elise (Bergeron) Andre as the mother of Marie Coralie (Andre) Swindler. We have not found the original records yet.",
+   "bio": "Family trees put together by other researchers list Elise (Bergeron) Andre as the mother of Marie Coralie (Andre) Swindler. We have not found the original records yet.\n\nThere were many Bergerons around False River, in Pointe Coupee Parish. Most went back to Guillaume Bergeron, who came from Saintes in France and was at Pointe Coupee by the 1740s. (S703) In 1860 a Bergeron family lived next door to Elise's daughter Coralie. (S42) Whether Elise belonged to that family is not known yet.",
    "sources": [
     "S41",
-    "S1"
+    "S1",
+    "S42",
+    "S702",
+    "S703"
    ]
   },
   {
@@ -11130,10 +11139,12 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": "unproven",
-   "bio": "His gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren. Buried in the Wear Family Cemetery, Clay, Alabama.",
+   "bio": "His gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren. Buried in the Wear Family Cemetery, Clay, Alabama.\n\nIn 1850 he and Rebecca were farming in Jefferson County, Alabama, with ten children at home, from Andrew, 16, down to Matthew, six months. (S705) Jacob and Robert Wear, also born in Tennessee, lived nearby.",
    "sources": [
-    "S96"
-   ]
+    "S96",
+    "S705"
+   ],
+   "notes": "The 1850 census spells the name Ware (S705). That Samuel Wear was his father comes from Find a Grave and WikiTree. They are buried in the same family cemetery, but no paper found so far says so."
   },
   {
    "id": "rebecca-taylor-wear",
@@ -11159,9 +11170,10 @@
    "directAncestor": true,
    "confidence": "probable",
    "parentLinkConfidence": null,
-   "bio": "Married Pleasant Wear in 1832.",
+   "bio": "Married Pleasant Wear in 1832. In 1850 she was 38, born in Tennessee, and had ten children at home. (S705)",
    "sources": [
-    "S96"
+    "S96",
+    "S705"
    ]
   },
   {
@@ -21533,6 +21545,585 @@
    "notes": null,
    "sources": [
     "S700"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "andrew-wear",
+   "name": "Andrew Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1834",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": null,
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's older brother. He was 16 in 1850, working on his father's farm in Jefferson County, Alabama. (S705) A historical marker lists an Andrew B. Wear, a Civil War soldier, among the graves in the family cemetery at Clay. (S97)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S97"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "sallie-wear",
+   "name": "Sallie A. Wear",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1834",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1927",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's older sister. She was 15 in 1850, when the census calls her Sarah A. (S705) She lived to about 93, and hers is the last known burial in the Wear Family Cemetery at Clay, Alabama. (S96, S97)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96",
+    "S97"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "william-wear",
+   "name": "William Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1836",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": null,
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's older brother, 14 in 1850. (S705)",
+   "notes": null,
+   "sources": [
+    "S705"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "nancy-jane-wear",
+   "name": "Nancy Jane (Wear) Huddleston",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1838",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1888",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's older sister, 12 in 1850. (S705, S96)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-b-wear",
+   "name": "John B. Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1840",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1858",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's brother, 11 in 1850. He died young, at about 18. (S705, S96)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "elijah-wear",
+   "name": "Elijah S. Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1844",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1920",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's younger brother, 6 in 1850. (S705, S96)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "orenia-isabell-wear",
+   "name": "Orenia Isabell (Wear) Brown",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1846",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1922",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's younger sister. The 1850 census calls her Isabella, 4. (S705, S96)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "david-harky-wear",
+   "name": "David Harky Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1848",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1918",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's younger brother, 3 in 1850. (S705, S96) A historical marker says a David H. Wear buried in the family cemetery served in the Civil War. (S97)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96",
+    "S97"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "matthew-wear",
+   "name": "Matthew Tunnill Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1850",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1921",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Lucinda's younger brother. He was six months old in the 1850 census. (S705, S96)",
+   "notes": null,
+   "sources": [
+    "S705",
+    "S96"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "harris-wear",
+   "name": "Harris Emberry \"Hicks\" Wear",
+   "knownAs": "Hicks",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1854",
+    "place": "Jefferson County, Alabama"
+   },
+   "death": {
+    "date": "1946",
+    "place": null
+   },
+   "fatherId": "pleasant-wear",
+   "motherId": "rebecca-taylor-wear",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The youngest of Pleasant and Rebecca's children listed on Find a Grave, born after the 1850 census. (S96)",
+   "notes": null,
+   "sources": [
+    "S96"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "jacob-wear",
+   "name": "Jacob Wear",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1795",
+    "place": "Tennessee"
+   },
+   "death": {
+    "date": "1872",
+    "place": null
+   },
+   "fatherId": "samuel-wear",
+   "motherId": "sarah-bean",
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-granduncle",
+   "side": "patterson",
+   "line": "patterson",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Listed on Find a Grave as Pleasant's older brother. (S96, S97) In 1850 he was 55, born in Tennessee, and farming in the same part of Jefferson County, Alabama, on land worth $2,500. (S705) A historical marker says a Jacob B. Wear buried in the family cemetery was in the War of 1812. (S97)",
+   "notes": "Find a Grave gives his birth as 1790. The 1850 census says he was 55, which makes it about 1795 (S705).",
+   "sources": [
+    "S96",
+    "S97",
+    "S705"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "eugene-swindler",
+   "name": "Eugene Swindler",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1842",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's brother. He was 18 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "josephine-swindler",
+   "name": "Josephine Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1844",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's sister. She was 16 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "bernard-swindler",
+   "name": "Bernard Swindler",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1847",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's brother. He was 13 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "alexandre-swindler",
+   "name": "Alexandre Swindler",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1849",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's brother. He was 11 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "hermince-swindler",
+   "name": "Hermince Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1855",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's sister. She was 5 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "celia-swindler",
+   "name": "Celia Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1857",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's sister. She was 3 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "alida-swindler",
+   "name": "Alida Swindler",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1859",
+    "place": "Louisiana"
+   },
+   "death": null,
+   "fatherId": "james-dorsey-swindler",
+   "motherId": "marie-coralie-andre",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-grandaunt",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "James Merrill Swindler's sister. She was 1 in the 1860 census, living with the family on False River in Pointe Coupee Parish, Louisiana. (S42)",
+   "notes": null,
+   "sources": [
+    "S42"
    ],
    "siblingOrder": null,
    "spouseIds": null,

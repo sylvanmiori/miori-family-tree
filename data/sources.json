@@ -7734,6 +7734,51 @@
     "https://www.wikitree.com/wiki/Gates-3961"
    ],
    "confidence": null
+  },
+  {
+   "id": "S702",
+   "type": "map",
+   "kind": "record",
+   "title": "Norman's chart of the lower Mississippi River, by A. Persac (New Orleans, 1858)",
+   "detail": "A map of the farms along the river from Natchez to New Orleans, with the owners' names. On False River it shows J. P. Bergeron and P. Bouanchaud a few farms apart, on the inside of the bend. From the Library of Congress.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Norman%27s_chart_of_the_lower_Mississippi_River,_LOC_78692178.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S703",
+   "type": "website",
+   "kind": "record",
+   "title": "The Bergerons of Pointe Coupee, on Find a Grave and WikiTree",
+   "detail": "Guillaume Bergeron, from Saintes in France, died at Pointe Coupee in September 1762. His first child listed was born in 1744. The WikiTree page for his granddaughter Marie Anne cites the church registers of St. Francis of Pointe Coupee.",
+   "urls": [
+    "https://www.findagrave.com/memorial/183327107/george-guillaume-bergeron",
+    "https://www.wikitree.com/wiki/Bergeron-1505"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S704",
+   "type": "census",
+   "kind": "record",
+   "title": "1810 U.S. census, Pointe Coupee Parish, Louisiana: Joseph Andre and John Swindler",
+   "detail": "Page 268. Joseph Andre, aged 45 or more, with two boys between 10 and 15, two girls or young women, a woman of 45 or more, and 53 enslaved people. Two lines above him is John Swindler, with two younger men and one enslaved person. No other Andre household is on the list. Read from the USGenWeb transcription.",
+   "urls": [
+    "https://us-census.org/pub/usgenweb/census/la/pointecoupee/1810/"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S705",
+   "type": "census",
+   "kind": "record",
+   "title": "1850 U.S. census, Jefferson County, Alabama: the Wear families",
+   "detail": "House 53: Pleasant \"Ware,\" 40, a farmer, and Rebecca, 38, both born in Tennessee, with Andrew, 16, Sarah A., 15, William, 14, Nancy, 12, John, 11, Cindy, 9, Elijah, 6, Isabella, 4, David, 3, and Matthew, six months. Jacob, 55, and Robert, 40, both born in Tennessee, are in the same district. Read from the USGenWeb transcription.",
+   "urls": [
+    "https://us-census.org/pub/usgenweb/census/al/jefferson/1850/pg0190a.txt"
+   ],
+   "confidence": null
   }
  ]
 }

@@ -1678,20 +1678,38 @@
   },
   {
    "id": "wear-kings-mountain",
-   "title": "Samuel Wear, a 14-year-old soldier",
+   "title": "Samuel Wear, soldier at 14",
    "side": "patterson",
    "people": [
     "samuel-wear",
-    "pleasant-wear"
+    "pleasant-wear",
+    "lucinda-wear",
+    "jacob-wear"
    ],
    "confidence": "probable",
    "paragraphs": [
     "A historical marker says Samuel Wear was only 14 when he fought at the Battle of Kings Mountain in 1780, during the Revolutionary War. Later he helped settle Clay, Alabama. (S97)",
-    "His son Pleasant Wear had a very big family. His gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren! (S96)"
+    "Pleasant Wear, very likely his son, had a big family. In 1850 a census taker found Pleasant and his wife Rebecca on a farm in Jefferson County, Alabama, with ten children at home. The oldest was 16 and the youngest was six months. One of them is written down as Cindy, 9. She is [Lucinda](#/person/lucinda-wear), Emmalie's third great-grandmother. (S705)",
+    "Pleasant's gravestone says he left a wife, 10 living children, 85 grandchildren and 44 great-grandchildren! (S96)"
    ],
    "sources": [
     "S96",
-    "S97"
+    "S97",
+    "S705"
+   ],
+   "images": [
+    {
+     "id": "tennessee-1795-wear",
+     "src": "media/history/tennessee-government-map-1795.jpg",
+     "width": 1600,
+     "height": 964,
+     "caption": "Tennessee on a map of 1795. Samuel Wear was married there in 1789, and Pleasant was born there in 1810.",
+     "credit": "John Reid, from surveys by Daniel Smith (1795); Library of Congress, public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:A_map_of_the_Tennessee_government,_formerly_part_of_North_Carolina._LOC_99446175.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1795"
+    }
    ]
   },
   {

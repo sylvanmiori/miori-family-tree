@@ -3209,6 +3209,90 @@
    "story": "miori-mountain-town-to-texas"
   },
   {
+   "id": "map-1858-false-river",
+   "kind": "map",
+   "title": "False River, Louisiana, in 1858",
+   "date": "1858",
+   "place": "Pointe Coupee Parish, Louisiana",
+   "intro": "The farms around False River with their owners' names, from a long map of the Mississippi between Natchez and New Orleans. James Dorsey Swindler, Coralie Andre and their children lived here, and James Merrill Swindler was about six. Dorsey was a carpenter with no land listed, so his name is not on the map, but his neighbors' names are. The white stripe is a gap between two sheets of paper.",
+   "pages": [
+    {
+     "src": "media/history/map-1858-false-river.jpg",
+     "width": 3010,
+     "height": 2811
+    }
+   ],
+   "people": [
+    "james-dorsey-swindler",
+    "marie-coralie-andre",
+    "james-merrill-swindler",
+    "elise-bergeron"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.233,
+      0.348,
+      0.053,
+      0.044
+     ],
+     "title": "J. P. Bergeron",
+     "text": "Very likely Jean Pierre Bergeron, a planter. In the 1860 census his house is the one just before the Swindlers'.",
+     "person": "james-dorsey-swindler"
+    },
+    {
+     "box": [
+      0.299,
+      0.304,
+      0.04,
+      0.052
+     ],
+     "title": "P. Bouanchaud",
+     "text": "Pierre Bouanchaud, a planter born in France. In the 1860 census his house comes right after the Swindlers', so they probably lived along this bend.",
+     "person": "james-dorsey-swindler"
+    },
+    {
+     "box": [
+      0.518,
+      0.258,
+      0.062,
+      0.028
+     ],
+     "title": "Waterloo",
+     "text": "A river landing on the Mississippi. It was the post office for this part of the parish in 1860."
+    },
+    {
+     "box": [
+      0.204,
+      0.244,
+      0.05,
+      0.056
+     ],
+     "title": "V. Bergeron and Son",
+     "text": "One of several Bergeron farms on the map. Elise Bergeron, Coralie's mother, may have come from this big family.",
+     "person": "elise-bergeron"
+    },
+    {
+     "box": [
+      0.213,
+      0.476,
+      0.116,
+      0.066
+     ],
+     "title": "Cut off in 1722",
+     "text": "False River was once a bend of the Mississippi. The river broke through a shorter way in 1722 and left it behind as a lake."
+    }
+   ],
+   "credit": "A. Persac, published by B. M. Norman; Library of Congress, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Norman%27s_chart_of_the_lower_Mississippi_River,_LOC_78692178.jpg",
+   "sources": [
+    "S702",
+    "S42",
+    "S703"
+   ]
+  },
+  {
    "id": "map-1871-galveston",
    "kind": "map",
    "title": "Galveston in 1871",
