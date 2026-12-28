@@ -8675,6 +8675,165 @@
     "https://www.loc.gov/resource/g3763m.la000316/"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S787",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Galveston Tribune, 9 May 1908: George W. Outterside",
+   "detail": "Page 8. George was born in Galveston late in 1853, the fourth son of William T. and Anna Outterside, and left three brothers, Jackson, Thomas and John. It says his grandfather, William Outterside, was a Scotsman in the crew of the British frigate Guerriere, was taken to Philadelphia, became a citizen, was master of American merchant ships, moved to Velasco, Texas, in 1830 and soon after brought his family to Galveston. It dates the capture of the Guerriere to 1814; the battle was in 1812. George was a partner in the paint firm of Rice and Baulard. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1345917/m1/8/"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S788",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Texas City Sun, 13 January 1938: a painting of the Guerriere",
+   "detail": "Page 1. An oil painting, more than 50 years old, of the battle between the Guerriere and the Constitution, then in the office of the Ritter-Paul Company in Texas City. It was painted for G. W. Outterside by his friend J. Stockfleth, spelled Stockfelth in the paper, and had stayed in the family. The paper calls G. W. the grandfather of Charles and Melvin Outterside, but his own notice of 1908 says he never married, so he was more likely their uncle. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1808877/m1/1/"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S789",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Semi-Weekly Journal, Galveston, 8 March 1850: Outterside and Ball",
+   "detail": "Page 4: \"Outterside & Ball, Manufacturers of Copper, Tin and Sheet Iron Ware, Tremont Street, Galveston.\" Page 1 has a longer list of the hardware and stoves they sold. The notices ran through the spring of 1850. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth874543/m1/4/",
+    "https://texashistory.unt.edu/ark:/67531/metapth874543/m1/1/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S790",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Galveston Daily News, 4 July 1875: Outterside and Michau",
+   "detail": "Page 2. Ed. Outterside and Miss Carrie M. Michau, both of Galveston, were married on 30 June 1875 at the home of L. H. Bering by the Rev. Dr. T. W. Rogers. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth461330/m1/2/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S791",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Galveston Daily News, 14 and 15 April 1897: Rudwick and Outterside",
+   "detail": "The marriage license is listed on 14 April, page 12. The wedding is described on 15 April, page 8. The paper calls the hostess, Mrs. Deats, the bride's aunt. Juanita's mother, Carrie, was Mrs. Wallen Deats by then. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth465689/m1/8/",
+    "https://texashistory.unt.edu/ark:/67531/metapth465285/m1/12/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S792",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Texas Christian Advocate, 12 July 1900: the Rev. M. M. Michau",
+   "detail": "Page 14, written partly from his own papers. It gives his birth in Sumter County, South Carolina, on 2 June 1823, his father, Dr. Jacob Michau, and his mother as a daughter of Dr. Samuel Cummings. He trained as a dentist in Charleston. In 1846 at Tallahassee he married Louisiana Floyd Newsom, the only child of Capt. David Pew Floyd Newsom. He moved to Texas in 1856, was a chaplain in De Bray's 26th Texas Cavalry, lost his wife in 1865, lived in Florida and South Carolina from 1872 to 1896, and then came back to Texas. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1774575/m1/14/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S793",
+   "type": "family tree",
+   "kind": "reference",
+   "title": "Genealogy of the Cummings of South Carolina",
+   "detail": "A family tree kept by volunteers. It lists Mary Ann Cummings, daughter of Dr. Samuel Maxwell Cummings (1763 to 1826) and Susanna Magdalen Micheau (1778 to 1849), and her husband, Jacob Michaux, who died in 1834. Their children are Mary Ann (1821 to 1862), Jacob Francis Marion (1824 to 1892) and Manasseh. It puts Mary Ann's birth at about 1790, which cannot be right if her mother was born in 1778.",
+   "urls": [
+    "https://sites.rootsweb.com/~cummingsofscgen/Genealogy%20of%20the%20Cummings/n84.htm"
+   ],
+   "confidence": "unproven"
+  },
+  {
+   "id": "S794",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Watchman and Southron, Sumter, 8 June 1892: Capt. J. F. M. Michau",
+   "detail": "Page 3. Capt. J. F. M. Michau of Swimming Pens died on 5 June 1892. Library of Congress, Chronicling America.",
+   "urls": [
+    "https://www.loc.gov/resource/sn93067846/1892-06-08/ed-1/?sp=3"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S795",
+   "type": "reference",
+   "kind": "reference",
+   "title": "USS Constitution against HMS Guerriere",
+   "detail": "Wikipedia. The battle was fought on 19 August 1812, about 400 miles southeast of Halifax, Nova Scotia. The Constitution took the Guerriere's crew aboard and carried more than 200 prisoners to Boston.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/USS_Constitution_vs_HMS_Guerriere"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S796",
+   "type": "reference",
+   "kind": "reference",
+   "title": "Julius Stockfleth, painter",
+   "detail": "Wikipedia. A painter of ships and harbors, born in 1857 on the island of Föhr. He settled in Galveston in 1885 and worked there until 1907.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Julius_Stockfleth"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S797",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "The Mercedes Enterprise, 1949 and 1965: Sylvan Miori and Marvin Schwarz",
+   "detail": "The issue of 13 October 1949, page 12, lists Sylvan Miori of Pearsall among the guests at a rehearsal dinner. The issue of 16 September 1965, page 6, says the Mioris had been staying with Marvin Schwarz, and that the two men were roommates in college. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1631973/m1/12/",
+    "https://texashistory.unt.edu/ark:/67531/metapth1099020/m1/6/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S798",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Palacios Beacon, 1962, 1984 and 1995: Sylvan Miori",
+   "detail": "20 December 1962, page 2: he was to lead the Wharton Little League in 1963. 25 July 1984, page 6: he was president of the Wharton County Junior College Foundation and gave the college a check for its \"Fix-it Fund.\" 24 May 1995, page 14: he gave the Palacios High School seniors $500 after 40 percent of the class gave blood. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth411788/m1/2/",
+    "https://texashistory.unt.edu/ark:/67531/metapth727048/m1/6/",
+    "https://texashistory.unt.edu/ark:/67531/metapth724421/m1/14/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S799",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "The Rattler, San Antonio, 24 March 1938: the Catholic high school basketball tournament",
+   "detail": "Pages 3 and 5. Reynold Miori of Victoria was one of ten players named to the all-tournament team. The Rattler was the student newspaper of St. Mary's University. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth842152/m1/5/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S800",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Yoakum Herald-Times, 21 April 1967: a tour of homes in Victoria",
+   "detail": "Page 3. One of the modern houses open to visitors was on Miori Lane. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1121099/m1/3/"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }

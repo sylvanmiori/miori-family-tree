@@ -7087,6 +7087,235 @@
     "S724",
     "S101"
    ]
+  },
+  {
+   "id": "outterside-guerriere-1908",
+   "title": "The grandfather who sailed on the Guerriere",
+   "date": "9 May 1908",
+   "place": "Galveston, Texas",
+   "intro": "George Outterside's notice in the Galveston paper tells the family's oldest story: his grandfather was a Scottish sailor on a British warship. This is one part of the column. No record from the sailor's own time has been found yet.",
+   "pages": [
+    {
+     "src": "media/history/outterside-guerriere-1908.jpg",
+     "width": 970,
+     "height": 1380
+    }
+   ],
+   "people": [
+    "william-outterside-sailor",
+    "william-t-outterside",
+    "anna-vabel",
+    "george-outterside"
+   ],
+   "lines": [
+    {
+     "box": [
+      0,
+      0.168,
+      1,
+      0.092
+     ],
+     "title": "George's parents",
+     "text": "\"the fourth son of William T. and Anna Outterside\"",
+     "person": "william-t-outterside"
+    },
+    {
+     "box": [
+      0,
+      0.39,
+      1,
+      0.31
+     ],
+     "title": "The sailor",
+     "text": "\"His grandfather was a Scotchman, William Outterside, a member of the crew of the British frigate Guerriere.\" The paper gives the year as 1814. The battle was in 1812.",
+     "person": "william-outterside-sailor"
+    },
+    {
+     "box": [
+      0,
+      0.82,
+      1,
+      0.18
+     ],
+     "title": "Texas in 1830",
+     "text": "He settled at Velasco, where the Brazos River meets the Gulf, six years before Texas won its independence."
+    }
+   ],
+   "credit": "Galveston Tribune, 9 May 1908; The Portal to Texas History",
+   "license": "Public domain",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth1345917/m1/8/",
+   "sources": [
+    "S787"
+   ],
+   "story": "outterside-guerriere"
+  },
+  {
+   "id": "outterside-ball-1850",
+   "title": "Outterside and Ball, Tremont Street",
+   "date": "8 March 1850",
+   "place": "Galveston, Texas",
+   "intro": "William T. Outterside was a tinsmith, and this is his shop. The notice sat in a long column of Galveston merchants. This is one part of the column.",
+   "pages": [
+    {
+     "src": "media/history/outterside-ball-1850.jpg",
+     "width": 1100,
+     "height": 1080
+    }
+   ],
+   "people": [
+    "william-t-outterside"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.12,
+      0.545,
+      0.86,
+      0.2
+     ],
+     "title": "The shop",
+     "text": "\"Outterside & Ball, manufacturers of copper, tin and sheet iron ware, Tremont Street, Galveston.\"",
+     "person": "william-t-outterside"
+    }
+   ],
+   "credit": "The Semi-Weekly Journal, 8 March 1850; The Portal to Texas History",
+   "license": "Public domain",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth874543/m1/4/",
+   "sources": [
+    "S789",
+    "S56"
+   ],
+   "story": "outterside-family"
+  },
+  {
+   "id": "galveston-weddings",
+   "title": "A mother and a daughter marry in Galveston",
+   "date": "1875 and 1897",
+   "place": "Galveston, Texas",
+   "intro": "The first clipping is Juanita Outterside's wedding to Arthur Rudwick in April 1897. The second is her mother's: Carrie Michau married Edward Outterside in June 1875, and the paper printed it on the Fourth of July. In the first clipping, one line with a street address has been left out.",
+   "pages": [
+    {
+     "src": "media/history/rudwick-wedding-1897.jpg",
+     "width": 970,
+     "height": 956
+    },
+    {
+     "src": "media/history/outterside-michau-wedding-1875.jpg",
+     "width": 994,
+     "height": 728
+    }
+   ],
+   "people": [
+    "arthur-rudwick",
+    "juanita-outterside",
+    "edward-outterside",
+    "carrie-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0,
+      0,
+      1,
+      0.265
+     ],
+     "title": "The wedding",
+     "text": "\"Miss Juanita Outterside and Mr. Arthur Rudwick were united in marriage yesterday afternoon at 4 o'clock.\"",
+     "person": "juanita-outterside"
+    },
+    {
+     "box": [
+      0,
+      0.53,
+      1,
+      0.1
+     ],
+     "title": "His job",
+     "text": "Arthur worked for the Galveston street railway company.",
+     "person": "arthur-rudwick"
+    },
+    {
+     "box": [
+      0,
+      0.7,
+      1,
+      0.16
+     ],
+     "title": "A secret honeymoon",
+     "text": "\"In order to avoid all practical jokers, their destination was not given out.\""
+    }
+   ],
+   "credit": "Galveston Daily News, 15 April 1897 and 4 July 1875; The Portal to Texas History",
+   "license": "Public domain",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth465689/m1/8/",
+   "sources": [
+    "S791",
+    "S790"
+   ],
+   "story": "rudwicks-galveston-storm"
+  },
+  {
+   "id": "michau-family-1900",
+   "title": "Reverend Michau's family, in his church's paper",
+   "date": "12 July 1900",
+   "place": "Galveston, Texas",
+   "intro": "Two weeks after Manasseh Michau was buried, his church's newspaper told his life story. These are two parts of the column. The first names his father and his mother's father. The second names his wife's father.",
+   "pages": [
+    {
+     "src": "media/history/michau-family-1900.jpg",
+     "width": 1000,
+     "height": 1510
+    }
+   ],
+   "people": [
+    "manasseh-michau",
+    "jacob-michau",
+    "mary-ann-cummings",
+    "samuel-maxwell-cummings",
+    "louisiana-newsom",
+    "david-newsom"
+   ],
+   "lines": [
+    {
+     "box": [
+      0,
+      0.285,
+      1,
+      0.145
+     ],
+     "title": "His parents",
+     "text": "\"Born of an old Huguenot family in Sumter County, S. C., June 2, 1823, where his father, Dr. Jacob Michau, settled and married the daughter of Dr. Samuel Cummings.\"",
+     "person": "jacob-michau"
+    },
+    {
+     "box": [
+      0,
+      0.8,
+      1,
+      0.075
+     ],
+     "title": "A dentist",
+     "text": "He \"graduated as a dentist at Charleston.\""
+    },
+    {
+     "box": [
+      0,
+      0.885,
+      1,
+      0.115
+     ],
+     "title": "His wife",
+     "text": "\"In 1846, at Tallahassee, Fla., he married Miss Louisiana Floyd Newsom, the only child of Capt. David Pew Floyd Newsom.\"",
+     "person": "louisiana-newsom"
+    }
+   ],
+   "credit": "Texas Christian Advocate, 12 July 1900; The Portal to Texas History",
+   "license": "Public domain",
+   "url": "https://texashistory.unt.edu/ark:/67531/metapth1774575/m1/14/",
+   "sources": [
+    "S792"
+   ],
+   "story": "michau-preacher-dentist"
   }
  ]
 }
