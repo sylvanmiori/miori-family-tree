@@ -131,6 +131,22 @@
    ]
   },
   {
+   "date": "1735-07-13",
+   "year": 1735,
+   "title": "The Felders land at Charles Town",
+   "detail": "Hans Heinrich Felder, a tanner from Switzerland, came on the ship Samuel with his wife Ursula and their son Henry, who was nine.",
+   "side": "miori",
+   "people": [
+    "hans-heinrich-felder",
+    "ursula-zuber",
+    "henry-felder-captain"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S737"
+   ]
+  },
+  {
    "date": "1769-12-05",
    "year": 1769,
    "title": "Isaac Seward's will is proved in New Jersey",
@@ -144,6 +160,20 @@
    "confidence": "confirmed",
    "sources": [
     "S687"
+   ]
+  },
+  {
+   "date": "1778-09-03",
+   "year": 1778,
+   "title": "Captain Felder's house is burned",
+   "detail": "Henry Felder of Orangeburg, South Carolina, put a notice in the newspaper that his house had been robbed and burned and all his papers were gone.",
+   "side": "miori",
+   "people": [
+    "henry-felder-captain"
+   ],
+   "confidence": "confirmed",
+   "sources": [
+    "S738"
    ]
   },
   {

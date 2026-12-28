@@ -5438,6 +5438,192 @@
     "S731"
    ],
    "story": "new-bern-orphan"
+  },
+  {
+   "id": "felder-house-1778",
+   "title": "Captain Felder's house is burned",
+   "date": "September 1778",
+   "place": "Orangeburg, South Carolina",
+   "intro": "Two pages from a county history printed in 1898. The first has the notice Henry Felder put in the newspaper after his house was burned.",
+   "pages": [
+    {
+     "src": "media/history/salley-orangeburg-page-487.jpg",
+     "width": 2045,
+     "height": 3216
+    },
+    {
+     "src": "media/history/salley-orangeburg-page-488.jpg",
+     "width": 2002,
+     "height": 3148
+    }
+   ],
+   "people": [
+    "henry-felder-captain"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.063,
+      0.0935,
+      0.762,
+      0.2
+     ],
+     "title": "John's escape",
+     "text": "John Felder, one of the captain's seven sons, was captured with a man named Snell. Both tried to get away. Snell made it to the woods, and John was killed."
+    },
+    {
+     "box": [
+      0.063,
+      0.619,
+      0.762,
+      0.245
+     ],
+     "title": "The notice",
+     "text": "The house was \"plundered and burnt,\" and all his papers with it. He asked people he owed to come and be paid, and people who owed him to pay what they knew was fair."
+    },
+    {
+     "box": [
+      0.063,
+      0.8635,
+      0.762,
+      0.026
+     ],
+     "title": "Signed Henry Felder",
+     "text": "Dated 23 September 1778. The newspaper was the Gazette of the State of South Carolina.",
+     "person": "henry-felder-captain"
+    }
+   ],
+   "credit": "A. S. Salley, The History of Orangeburg County (1898); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/historyoforangeb00sall",
+   "sources": [
+    "S738"
+   ],
+   "story": "captain-felder"
+  },
+  {
+   "id": "felder-baptism-1755",
+   "title": "Samuel Felder's baptism",
+   "date": "June 1755",
+   "place": "Orangeburg, South Carolina",
+   "intro": "A page from the church book of the Swiss and German families at Orangeburg, printed in 1898. The names after \"Suscept\" are the godparents.",
+   "pages": [
+    {
+     "src": "media/history/salley-orangeburg-page-155.jpg",
+     "width": 2045,
+     "height": 3216
+    }
+   ],
+   "people": [
+    "samuel-felder",
+    "henry-felder-captain",
+    "mary-shaumloffel"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.083,
+      0.098,
+      0.757,
+      0.07
+     ],
+     "title": "Samuel, son of Henry and Mary Elizabeth Felder",
+     "text": "Born 5 June 1755. The godparents were Samuel Suther, John Inabnet, and Anne, the wife of Henry Rickenbacher.",
+     "person": "samuel-felder"
+    }
+   ],
+   "credit": "A. S. Salley, The History of Orangeburg County (1898); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/historyoforangeb00sall",
+   "sources": [
+    "S738"
+   ],
+   "story": "captain-felder"
+  },
+  {
+   "id": "map-1775-carolinas",
+   "kind": "map",
+   "title": "The Carolinas in 1775",
+   "date": "May 1775",
+   "place": "North and South Carolina",
+   "intro": "Part of a map printed in London as the Revolution began. Ancestors on both sides lived on it: Steven's Felders at Orangeburg, and Emmalie's Kornegays near New Bern.",
+   "pages": [
+    {
+     "src": "media/history/map-1775-carolinas.jpg",
+     "width": 3840,
+     "height": 3285
+    }
+   ],
+   "people": [
+    "henry-felder-captain",
+    "samuel-felder",
+    "george-kornegay-1701",
+    "george-kornegay"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.1424,
+      0.6735,
+      0.046,
+      0.018
+     ],
+     "title": "Orangeburg",
+     "text": "The town and its court house. The Felders came here in 1735.",
+     "person": "henry-felder-captain"
+    },
+    {
+     "box": [
+      0.121,
+      0.624,
+      0.054,
+      0.0475
+     ],
+     "title": "Orangeburg Township",
+     "text": "The dotted line is the edge of the land set aside for the settlers."
+    },
+    {
+     "box": [
+      0.292,
+      0.897,
+      0.036,
+      0.013
+     ],
+     "title": "Charles Town",
+     "text": "Charleston today. The Felders landed here from Switzerland."
+    },
+    {
+     "box": [
+      0.841,
+      0.1065,
+      0.047,
+      0.018
+     ],
+     "title": "New Bern",
+     "text": "The map spells it New Berne. George Kornegay was orphaned near here in 1711 and lived in this county until 1773.",
+     "person": "george-kornegay-1701"
+    },
+    {
+     "box": [
+      0.655,
+      0.144,
+      0.048,
+      0.131
+     ],
+     "title": "Duplin County",
+     "text": "The map spells it Dublin. The elder George Kornegay left his son George land here.",
+     "person": "george-kornegay"
+    }
+   ],
+   "credit": "Henry Mouzon and others, 1775; Library of Congress, Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:(An_accurate_map_of_North_and_South_Carolina,_with_their_Indian_frontier,_shewing_in_a_distinct_manner_all_the_mounta)ins,_rivers,_swamps,_marshes,_bays,_creeks,_harbours,_sandbanks_and_soundings_on_LOC_gm71002153.jpg",
+   "sources": [
+    "S740",
+    "S737",
+    "S729"
+   ],
+   "story": "captain-felder"
   }
  ]
 }

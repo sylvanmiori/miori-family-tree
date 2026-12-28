@@ -7860,15 +7860,20 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Pauline Brown's father, called Willy. He grew up on his father's farm in Washington County, Texas, where the 1870 census lists him at age 9. He married Tassie Clay. He died at Newgulf, where Pauline's family lived, and is buried at Old Independence Cemetery. (S441)",
+   "bio": "Pauline Brown's father, called Willie. He grew up on his father's farm in Washington County, Texas, one of twelve children. (S441, S735) He started out as a railroad telegrapher, worked in the railroad's offices in Galveston, and then ran stations in small Texas towns. At one of them, Yarborough, armed robbers shot him and he nearly died. (S735)\n\nHe married Tassie Clay at Independence on 2 December 1891. His last railroad job was at Matagorda, on the coast. He left the railroad there and went into the fish and oyster business with a fleet of boats. Storms and river mud ended it. (S735) The story is in [Willie Thornhill's oyster boats](#/stories/thornhill-oyster-boats).\n\nHe died at Newgulf, where Pauline's family lived, and is buried at Old Independence Cemetery. (S441)",
    "sources": [
     "S441",
     "S1",
     "FST",
     "S498",
-    "S497"
+    "S497",
+    "S735",
+    "S736"
    ],
-   "notes": "His stone gives the years 1862 and 1939 (S441). His death record gives the full dates and names his parents as Samuel Fisher Thornhill and Eliza Felder (S498)."
+   "notes": "His stone gives the years 1862 and 1939 (S441). His death record gives the full dates and names his parents as Samuel Fisher Thornhill and Eliza Felder (S498). The account of his working life was written by his brother T. J. Thornhill, who nursed him after the robbery and worked with him one winter at Matagorda (S735).",
+   "spouseIds": [
+    "tassie-clay"
+   ]
   },
   {
    "id": "tassie-clay",
@@ -7901,9 +7906,13 @@
     "FST",
     "S498",
     "S497",
-    "S496"
+    "S496",
+    "S735"
    ],
-   "notes": "Her death record gives the same dates as her stone and names her parents as Tacitus Clay and Betty Seward (S498). Her Find a Grave memorial copies out the 1870 and 1880 censuses, which show her growing up with her mother and grandmother (S441)."
+   "notes": "Her death record gives the same dates as her stone and names her parents as Tacitus Clay and Betty Seward (S498). Her Find a Grave memorial copies out the 1870 and 1880 censuses, which show her growing up with her mother and grandmother (S441).",
+   "spouseIds": [
+    "william-george-thornhill"
+   ]
   },
   {
    "id": "james-merrill-swindler",
@@ -9437,14 +9446,14 @@
    "living": false,
    "birth": {
     "date": "1810-11-16",
-    "place": "Virginia"
+    "place": "Warrenton, Fauquier County, Virginia"
    },
    "death": {
     "date": "1887-11-15",
     "place": "Washington County, Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "elijah-thornhill",
+   "motherId": "ann-fisher-thornhill",
    "generation": 7,
    "ahnentafel": 76,
    "relationToKids": "great-great-great-great-grandparent",
@@ -9452,15 +9461,19 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "William George Thornhill's father, a farmer in Washington County, Texas. The 1860 and 1870 censuses both say he was born in Virginia, and his son's memorial says he was from Warrenton. He is buried in the Thornhill Family Cemetery at Chappell Hill. (S449, S441)\n\nHe was a slaveholder. The 1860 census counts eighteen enslaved people under his name, twelve of them 14 or younger. It gives ages but no names. More is in the story [Slavery](#/stories/slavery). (S476)\n\nIn 1870, five years after slavery ended, the census lists two Black children in his household under the name Thornhill: R. S., a girl of 7 born in Texas, and James, 13, born in Georgia. It does not say who their parents were or why they were living there. (S441)",
+   "parentLinkConfidence": "probable",
+   "bio": "William George Thornhill's father, a farmer in Washington County, Texas. The 1860 and 1870 censuses both say he was born in Virginia, and his son's memorial says he was from Warrenton. He is buried in the Thornhill Family Cemetery at Chappell Hill. (S449, S441)\n\nHis first wife, Alice Dye, died young. He married Eliza Felder in Mississippi on 12 October 1848, and they lived in Arkansas before they came to Texas. Their son T. J. Thornhill wrote that he was a genius with tools, in wood and in iron. He built a cotton gin house and a press, with a giant wooden screw cut from a single pine tree. After his brother George and George's wife died, he took in their four children. (S735)\n\nHe was a slaveholder. The 1860 census counts eighteen enslaved people under his name, twelve of them 14 or younger. It gives ages but no names. More is in the story [Slavery](#/stories/slavery). (S476)\n\nIn 1870, five years after slavery ended, the census lists two Black children in his household under the name Thornhill: R. S., a girl of 7 born in Texas, and James, 13, born in Georgia. It does not say who their parents were or why they were living there. (S441)",
    "sources": [
     "S449",
     "S441",
     "FST",
-    "S476"
+    "S476",
+    "S735"
    ],
-   "notes": "His dates are from a Find a Grave memorial (S449). The place of his death is taken from where he is buried."
+   "notes": "His dates are the same in a Find a Grave memorial (S449) and in his son's book (S735). The place of his death is taken from where he is buried.",
+   "spouseIds": [
+    "eliza-lydia-felder"
+   ]
   },
   {
    "id": "eliza-lydia-felder",
@@ -9476,8 +9489,8 @@
     "date": "1870-04-02",
     "place": "Chappell Hill, Washington County, Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "edmund-junius-felder",
+   "motherId": "eliza-lydia-glover",
    "generation": 7,
    "ahnentafel": 77,
    "relationToKids": "great-great-great-great-grandparent",
@@ -9485,14 +9498,846 @@
    "line": "thornhill",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "William George Thornhill's mother. She was born in South Carolina, married Samuel Fisher Thornhill, and had twelve children. She is buried in the Thornhill Family Cemetery at Chappell Hill, Texas. (S449)",
+   "parentLinkConfidence": "probable",
+   "bio": "William George Thornhill's mother. Her own mother died the month she was born. She married Samuel Fisher Thornhill in 1848 at her sister Sophia's home in Mississippi and had twelve children, seven of whom grew up. The youngest was three weeks old when she died. (S735) She is buried near Chappell Hill, Texas. (S449)",
    "sources": [
     "S449",
     "S441",
-    "FST"
+    "FST",
+    "S735"
    ],
-   "notes": "From a Find a Grave memorial (S449), which says her father was Dr. Edmund Junius Felder and gives two different names for her mother."
+   "notes": "A Find a Grave memorial names her parents as Dr. Edmund Junius Felder and Elizabeth Lydia Glover, but links another woman, Sarah Zilpha Felder, as her mother (S449). Her son's book says her mother was Eliza Lydia Glover (S735).",
+   "spouseIds": [
+    "samuel-fisher-thornhill"
+   ]
+  },
+  {
+   "id": "elijah-thornhill",
+   "name": "Elijah Thornhill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1783",
+    "place": "Fauquier County, Virginia"
+   },
+   "death": {
+    "date": "1844",
+    "place": "Rankin County, Mississippi"
+   },
+   "fatherId": "bryant-thornhill",
+   "motherId": "leannah-nash",
+   "generation": 8,
+   "ahnentafel": 152,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He was the youngest child in his father's will of 1785. He and Ann Fisher lived at Warrenton, Virginia, and had eleven children. Their sons spread out across the South, to Natchez, New Orleans, Arkansas and Texas. (S735)",
+   "notes": "His birth year is an estimate from his grandson's book, which puts it between 1782 and 1785. The year he died comes from the same book's notes (S735).",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ann-fisher-thornhill"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ann-fisher-thornhill",
+   "name": "Ann (Fisher) Thornhill",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1862-07-18",
+    "place": null
+   },
+   "fatherId": "samuel-fisher-warrenton",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": 153,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The daughter of Dr. Samuel Fisher of Warrenton, Virginia. After Elijah died she lived with her sons in Mississippi and Louisiana. (S735)",
+   "notes": "The book gives the day she died and thinks she was at her son Thomas's home in Natchez (S735).",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elijah-thornhill"
+   ],
+   "photos": null
+  },
+  {
+   "id": "bryant-thornhill",
+   "name": "Bryant Thornhill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "about 1785",
+    "place": "Fauquier County, Virginia"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 304,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He took out a license to marry Leannah Nash in Fauquier County, Virginia, on 26 February 1770. His will of 13 October 1785 names two daughters, Elizabeth and Perthenia, and three sons, James, William and Elijah. The property was to be divided when the youngest son came of age. (S735)",
+   "notes": "The license and the will are described in his great-grandson's book. The papers themselves have not been seen (S735).",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "leannah-nash"
+   ],
+   "photos": null
+  },
+  {
+   "id": "leannah-nash",
+   "name": "Leannah (Nash) Thornhill",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 305,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She is named with Bryant Thornhill in their marriage license of 1770 in Fauquier County, Virginia. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "bryant-thornhill"
+   ],
+   "photos": null
+  },
+  {
+   "id": "samuel-fisher-warrenton",
+   "name": "Dr. Samuel Fisher",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 306,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "A doctor at Warrenton, Virginia. His grandson Samuel Fisher Thornhill was named for him. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "edmund-junius-felder",
+   "name": "Dr. Edmund Junius Felder",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1801-07-06",
+    "place": "Orangeburg, South Carolina"
+   },
+   "death": {
+    "date": "1865-01-24",
+    "place": "Montgomery County, Texas"
+   },
+   "fatherId": "samuel-felder",
+   "motherId": "ann-horger",
+   "generation": 8,
+   "ahnentafel": 154,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "A doctor from Orangeburg, South Carolina. He married Eliza Lydia Glover in 1825 and was left a widower in 1828 with two baby girls, Sophia and Eliza. Late in life he gave up the usual medicine of the day and practiced homeopathy. He died in Texas at the home of his daughter Sophia. (S735)",
+   "notes": "His dates and parents come from a book by his grandson, T. J. Thornhill (S735). A Find a Grave memorial names the same wife but also links another woman, Sarah Zilpha Felder, as Eliza's mother (S449).",
+   "sources": [
+    "S735",
+    "S449"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "eliza-lydia-glover"
+   ],
+   "photos": null
+  },
+  {
+   "id": "eliza-lydia-glover",
+   "name": "Eliza Lydia (Glover) Felder",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1806",
+    "place": "Orangeburg, South Carolina"
+   },
+   "death": {
+    "date": "1828-03",
+    "place": "Orangeburg, South Carolina"
+   },
+   "fatherId": "saunders-glover",
+   "motherId": "sophia-lesterjette",
+   "generation": 8,
+   "ahnentafel": 155,
+   "relationToKids": "great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Dr. Edmund Felder in Orangeburg in 1825. She died in March 1828, the month her second daughter was born, and the baby was given her name. (S735)",
+   "notes": "",
+   "sources": [
+    "S735",
+    "S449"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "edmund-junius-felder"
+   ],
+   "photos": null
+  },
+  {
+   "id": "samuel-felder",
+   "name": "Samuel Felder",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1755-06-05",
+    "place": "Orangeburg, South Carolina"
+   },
+   "death": {
+    "date": "1807-05-05",
+    "place": "Orangeburg County, South Carolina"
+   },
+   "fatherId": "henry-felder-captain",
+   "motherId": "mary-shaumloffel",
+   "generation": 9,
+   "ahnentafel": 308,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "The fifth of Captain Henry Felder's seven sons. His baptism is in the old church book at Orangeburg. (S738) He served in his father's company in the Revolution and was a judge of the county court in 1784. He married twice. His first wife was Mary Myers, and their son John went to Congress. Dr. Edmund Felder was a son of his second wife, Ann Horger. (S735) The story is in [Captain Felder and his seven sons](#/stories/captain-felder).",
+   "notes": "The date he died comes from an online family tree and has not been checked.",
+   "sources": [
+    "S738",
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ann-horger"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ann-horger",
+   "name": "Ann (Horger) Felder",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 309,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Samuel Felder's second wife. Their children were Edmund, Gabriel, Franklin, Nathaniel and Eliza. Gabriel and Franklin's family also moved to Washington County, Texas. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "samuel-felder"
+   ],
+   "photos": null
+  },
+  {
+   "id": "saunders-glover",
+   "name": "Saunders Glover",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1788",
+    "place": "Orangeburg, South Carolina"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 310,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He was born in Orangeburg. His wife Sophia came from France. (S735)",
+   "notes": "The book says he was born in 1788 and his daughter in 1806, so one of those years may be a little off (S735).",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "sophia-lesterjette"
+   ],
+   "photos": null
+  },
+  {
+   "id": "sophia-lesterjette",
+   "name": "Sophia Margaret (de Lesterjette) Glover",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1787",
+    "place": "France"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 311,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "She was born in France and married Saunders Glover of Orangeburg, South Carolina. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "saunders-glover"
+   ],
+   "photos": null
+  },
+  {
+   "id": "henry-felder-captain",
+   "name": "Captain Henry Felder",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1726",
+    "place": "Wattwil, St. Gallen, Switzerland"
+   },
+   "death": {
+    "date": "about 1780",
+    "place": "Orangeburg, South Carolina"
+   },
+   "fatherId": "hans-heinrich-felder",
+   "motherId": "ursula-zuber",
+   "generation": 10,
+   "ahnentafel": 616,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He was baptized in Wattwil, Switzerland, on 21 March 1726 and came to South Carolina at nine. His father died when he was about twelve and his mother when he was thirteen. (S737) He grew up to be a planter and storekeeper, and a leader on the American side in the Revolution. All seven of his sons are said to have served in his militia company. Tories burned his house in 1778, and later in the war they came back and killed him. (S738) The story is in [Captain Felder and his seven sons](#/stories/captain-felder).",
+   "notes": "The Orangeburg society says he was killed in 1780 (S737). An older book says he helped General Sumter take Orangeburg, which was in May 1781, and was killed at or about the close of the war (S738). Those do not fit together. He married twice. His second wife was Catharina Magdalena Snell (S737).",
+   "sources": [
+    "S737",
+    "S738",
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-shaumloffel"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-shaumloffel",
+   "name": "Mary Elizabeth (Shaumloffel) Felder",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1761",
+    "place": "Orangeburg, South Carolina"
+   },
+   "fatherId": "john-shaumloffel",
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": 617,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Henry Felder at Orangeburg on 15 December 1747. (S737) They had seven sons and a daughter between 1748 and 1761. (S735)",
+   "notes": "",
+   "sources": [
+    "S737",
+    "S738",
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "henry-felder-captain"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hans-heinrich-felder",
+   "name": "Hans Heinrich Felder",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1672-03-23",
+    "place": "Kappel, St. Gallen, Switzerland"
+   },
+   "death": {
+    "date": "about 1738",
+    "place": "Orangeburg, South Carolina"
+   },
+   "fatherId": "bernhard-felder",
+   "motherId": "eva-grob",
+   "generation": 11,
+   "ahnentafel": 1232,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A master tanner in Wattwil, Switzerland, who made the red leather used for boots and shoes. In 1735, when he was 63, he took his wife and son down the Rhine and across the ocean on the ship Samuel. They landed at Charles Town on 13 July and went on to the new settlement at Orangeburg, where he was given 200 acres and a town lot. (S737)",
+   "notes": "",
+   "sources": [
+    "S737"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ursula-zuber"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ursula-zuber",
+   "name": "Ursula (Zuber) Felder",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1692",
+    "place": "Wattwil, St. Gallen, Switzerland"
+   },
+   "death": {
+    "date": "1739",
+    "place": "Orangeburg, South Carolina"
+   },
+   "fatherId": "jorg-zuber",
+   "motherId": "anna-bosch",
+   "generation": 11,
+   "ahnentafel": 1233,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "She was baptized on 28 January 1692 and married Hans Heinrich Felder in 1721. They had eight children, and only Henry is known to have grown up. She was sick when she made her will on 30 August 1739. It was written in German. She left everything to Henry, who was 13, and asked a neighbor named Henry Wurtzer to be a father to him. (S737)",
+   "notes": "",
+   "sources": [
+    "S737"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "hans-heinrich-felder"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-shaumloffel",
+   "name": "John Shaumloffel",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1234,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "A settler in Orangeburg Township, South Carolina. The old church book there names him several times. (S735, S738)",
+   "notes": "",
+   "sources": [
+    "S735",
+    "S738"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "bernhard-felder",
+   "name": "Bernhard Felder",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2464,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Hans Heinrich's father, named in the Swiss church books. Eva Grob was his second wife. (S737)",
+   "notes": "",
+   "sources": [
+    "S737"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "eva-grob"
+   ],
+   "photos": null
+  },
+  {
+   "id": "eva-grob",
+   "name": "Eva (Grob) Felder",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2465,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Hans Heinrich's mother. (S737)",
+   "notes": "",
+   "sources": [
+    "S737"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "bernhard-felder"
+   ],
+   "photos": null
+  },
+  {
+   "id": "jorg-zuber",
+   "name": "Jörg Zuber",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2466,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Ursula's father, named in the Swiss church books at Wattwil. (S737)",
+   "notes": "",
+   "sources": [
+    "S737"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "anna-bosch"
+   ],
+   "photos": null
+  },
+  {
+   "id": "anna-bosch",
+   "name": "Anna (Bösch) Zuber",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2467,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Ursula's mother. (S737)",
+   "notes": "",
+   "sources": [
+    "S737"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jorg-zuber"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-myers-felder",
+   "name": "John Myers Felder",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1782-07-07",
+    "place": "Orangeburg District, South Carolina"
+   },
+   "death": {
+    "date": "1851-09-01",
+    "place": null
+   },
+   "fatherId": "samuel-felder",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Dr. Edmund Felder's half brother. He roomed with John C. Calhoun at Yale, became a lawyer, and served in Congress from 1831 to 1835. (S739) His mother was Samuel Felder's first wife, Mary Myers. (S735) He never married. (S739)",
+   "notes": "",
+   "sources": [
+    "S735",
+    "S739"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "sophia-felder-minnock",
+   "name": "Sophia Ann (Felder) Minnock",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1826-10-06",
+    "place": "Orangeburg, South Carolina"
+   },
+   "death": {
+    "date": "1924-01-08",
+    "place": "Montgomery County, Texas"
+   },
+   "fatherId": "edmund-junius-felder",
+   "motherId": "eliza-lydia-glover",
+   "generation": 7,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-grandaunt",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Eliza's older sister. She married Dr. William A. Minnock. When Eliza died in 1870, Sophia took in her three-week-old son, Thomas James, and raised him in Montgomery County, Texas. She lived to be 97. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "thomas-james-thornhill",
+   "name": "Thomas James Thornhill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1870-03-12",
+    "place": "Washington County, Texas"
+   },
+   "death": null,
+   "fatherId": "samuel-fisher-thornhill",
+   "motherId": "eliza-lydia-felder",
+   "generation": 6,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The youngest of twelve children. His mother died when he was three weeks old, and his Aunt Sophia raised him. He spent years collecting the family's history and printed it in 1940. Much of what is known about the Thornhills comes from his book. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "tacitus-clay-thornhill",
+   "name": "Tacitus Clay Thornhill",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1895-12-16",
+    "place": "Independence, Texas"
+   },
+   "death": null,
+   "fatherId": "william-george-thornhill",
+   "motherId": "tassie-clay",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline's older brother. He and his brother Will ran a store in the sulphur town of Gulf, near Matagorda. Later he was a merchant and cotton ginner in Chappell Hill. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": 1,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "william-george-thornhill-jr",
+   "name": "William George \"Will\" Thornhill Jr.",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1901-12-07",
+    "place": null
+   },
+   "death": null,
+   "fatherId": "william-george-thornhill",
+   "motherId": "tassie-clay",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline's younger brother. He kept a store at Gulf with his brother Tacitus and later worked for a sulphur company at Rosenberg, Texas. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": 3,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "lila-elizabeth-thornhill",
+   "name": "Lila Elizabeth (Thornhill) Long",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1904-09-04",
+    "place": "Matagorda, Texas"
+   },
+   "death": null,
+   "fatherId": "william-george-thornhill",
+   "motherId": "tassie-clay",
+   "generation": 5,
+   "ahnentafel": null,
+   "relationToKids": "great-great-grandaunt",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Pauline's younger sister. She studied at San Marcos and taught school at Donna, Texas. In 1933 she married Walter Keirn Long, and they moved to Mississippi. (S735)",
+   "notes": "",
+   "sources": [
+    "S735"
+   ],
+   "siblingOrder": 4,
+   "spouseIds": null,
+   "photos": null
   },
   {
    "id": "tacitus-thomas-clay",

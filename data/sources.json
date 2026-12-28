@@ -8106,6 +8106,72 @@
     "https://docsouth.unc.edu/csr/index.php/page/p4-954"
    ],
    "confidence": null
+  },
+  {
+   "id": "S735",
+   "type": "book",
+   "kind": "record",
+   "title": "T. J. Thornhill, Portions of the Book Thornhill Genealogy (1940)",
+   "detail": "A family history by Thomas James Thornhill, the youngest child of Samuel Fisher Thornhill and Eliza Lydia Felder and a brother of William George Thornhill. It cites Bryant Thornhill's marriage license of 26 February 1770 and his will of 13 October 1785 in Fauquier County, Virginia. For his own father's time it uses family memory and letters. It also covers his mother's family, the Felders.",
+   "urls": [
+    "https://archive.org/details/portionsofbookth00thor"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S736",
+   "type": "book",
+   "kind": "record",
+   "title": "H. F. Moore, Survey of Oyster Bottoms in Matagorda Bay, Texas, U.S. Bureau of Fisheries (1907)",
+   "detail": "A government survey made in 1904 and 1905. It says the railroad had lately reached Matagorda, and that oyster shipments from the bay rose from 55,000 barrels in the 1902 to 1903 season to about 125,000 in 1904 to 1905. It also describes the mud the Colorado River carried into the bay.",
+   "urls": [
+    "https://archive.org/details/surveyofoysterbo00unit"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S737",
+   "type": "website",
+   "kind": "record",
+   "title": "Orangeburgh German-Swiss Genealogical Society, First Family Biography: Felder",
+   "detail": "Uses Swiss church books, South Carolina land records and the Charles Town newspaper. Hans Heinrich Felder, a tanner from Wattwil in the canton of St. Gallen, landed at Charles Town on the ship Samuel on 13 July 1735 with his wife Ursula Zuber. It prints Ursula's will of 30 August 1739, which left her son in the care of Henry Wurtzer. It says Captain Henry Felder was killed by Tories in 1780.",
+   "urls": [
+    "https://ogsgs.org/wp-content/uploads/2025/09/OGS-New-Website-First-Family-Biography-090625-Felder.pdf"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S738",
+   "type": "book",
+   "kind": "record",
+   "title": "A. S. Salley, The History of Orangeburg County, South Carolina (1898)",
+   "detail": "Page 155 prints the church record of Samuel Felder's baptism: born 5 June 1755, son of Henry and Mary Elizabeth Felder. Pages 486 to 489 tell of Captain Henry Felder, his seven sons in his militia company, his notice in the newspaper after his house was burned in 1778, and his death.",
+   "urls": [
+    "https://archive.org/details/historyoforangeb00sall"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S739",
+   "type": "website",
+   "kind": "record",
+   "title": "John M. Felder, Wikipedia",
+   "detail": "Born near Orangeburg on 7 July 1782. He roomed with John C. Calhoun at Yale, served in Congress from 1831 to 1835, and died on 1 September 1851. It says his Swiss grandfather was killed defending his house against Tories.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/John_M._Felder"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S740",
+   "type": "record",
+   "kind": "record",
+   "title": "Henry Mouzon, An Accurate Map of North and South Carolina (1775)",
+   "detail": "Printed in London in May 1775. It shows Orangeburg Township and its court house in South Carolina, and New Bern in North Carolina.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:(An_accurate_map_of_North_and_South_Carolina,_with_their_Indian_frontier,_shewing_in_a_distinct_manner_all_the_mounta)ins,_rivers,_swamps,_marshes,_bays,_creeks,_harbours,_sandbanks_and_soundings_on_LOC_gm71002153.jpg"
+   ],
+   "confidence": null
   }
  ]
 }

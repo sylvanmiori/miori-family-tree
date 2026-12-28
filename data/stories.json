@@ -3154,6 +3154,127 @@
      "date": "1895"
     }
    ]
+  },
+  {
+   "id": "thornhill-oyster-boats",
+   "title": "Willie Thornhill's oyster boats",
+   "side": "miori",
+   "people": [
+    "william-george-thornhill",
+    "tassie-clay",
+    "thomas-james-thornhill",
+    "pauline-thornhill"
+   ],
+   "confidence": "probable",
+   "summary": "He was a railroad man who was shot by robbers, then ran a fleet of oyster boats on the Texas coast until the bay filled in.",
+   "paragraphs": [
+    "William George Thornhill, called Willie, was Steven's great-great-grandfather. His youngest brother, [T. J. Thornhill](#/person/thomas-james-thornhill), printed a family history in 1940, and most of this story comes from it. (S735)",
+    "Willie started out as a railroad telegrapher and became a station agent. At Yarborough, a small stop near Navasota, armed men robbed the station and shot him. T. J. helped nurse him. One night he held the lamp while the doctor changed the bandages, and he felt so sick that he had to hand it over. (S735)",
+    "His last railroad job was at Matagorda, on the Gulf coast. The tracks had only just reached the town. Now oysters could be sent inland by train, and in two years the bay's shipments went from 55,000 barrels to about 125,000. (S736) Willie left the railroad and went into business. He sold fish and oysters wholesale and had a fleet of boats bringing them in. T. J. worked with him one winter. (S735)",
+    "It did not last. Storms wrecked most of the boats. Mud from the Colorado River filled the bay in front of the town and buried the oyster beds. T. J. remembered boats sailing freely where brush was growing by 1940. Willie lost a small fortune, and his health was too poor to start over somewhere else. (S735)",
+    "His daughter [Pauline](#/person/pauline-thornhill) married John Edgar Brown at Matagorda in 1925 and moved to the new sulphur town of Newgulf. Willie died there on 4 March 1939. (S735, S498)"
+   ],
+   "sources": [
+    "S735",
+    "S736",
+    "S498"
+   ],
+   "images": [
+    {
+     "id": "matagorda-bay-shucking-house-1905",
+     "src": "media/history/matagorda-bay-shucking-house-1905.jpg",
+     "width": 1732,
+     "height": 1182,
+     "caption": "An oyster house on Matagorda Bay about 1905, with its boats tied up beside a hill of shells. The report does not say which town it was in or who owned it.",
+     "credit": "H. F. Moore, U.S. Bureau of Fisheries (1907); Internet Archive",
+     "source": "https://archive.org/details/surveyofoysterbo00unit",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "about 1905"
+    },
+    {
+     "id": "matagorda-bay-oyster-shells-1905",
+     "src": "media/history/matagorda-bay-oyster-shells-1905.jpg",
+     "width": 1722,
+     "height": 1188,
+     "caption": "Another oyster house on the bay, about the same year. The shells were piled outside after the oysters were opened.",
+     "credit": "H. F. Moore, U.S. Bureau of Fisheries (1907); Internet Archive",
+     "source": "https://archive.org/details/surveyofoysterbo00unit",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "about 1905",
+     "after": 3
+    }
+   ]
+  },
+  {
+   "id": "captain-felder",
+   "title": "Captain Felder and his seven sons",
+   "side": "miori",
+   "people": [
+    "henry-felder-captain",
+    "hans-heinrich-felder",
+    "ursula-zuber",
+    "samuel-felder",
+    "edmund-junius-felder",
+    "eliza-lydia-felder"
+   ],
+   "confidence": "probable",
+   "summary": "A Swiss boy orphaned in South Carolina at 13 grew up to lead a company in the Revolution, with all seven of his sons in it.",
+   "paragraphs": [
+    "In July 1735 a Swiss tanner named [Hans Heinrich Felder](#/person/hans-heinrich-felder) landed at Charles Town, South Carolina, on a ship called the Samuel. He was 63. With him were his wife, Ursula, and their son Henry, who was nine. They settled at Orangeburg, a new town of Swiss and German families. (S737) Hans and Ursula were Steven's 7th great-grandparents.",
+    "Within about four years Henry had lost them both. Ursula was sick when she made her will in August 1739. She left everything to Henry, who was 13, and asked a neighbor named Henry Wurtzer to be a father to him. (S737)",
+    "[Henry](#/person/henry-felder-captain) grew up to be a captain of militia and a member of the state legislature, and in the Revolution he took the American side. In September 1778 his house was robbed and burned. He put a notice in the newspaper that all his papers were gone, and asked anyone he owed to come by the first of January and be paid. His seven sons are said to have served in his company. One of them, John, was captured. He jumped into the Congaree River with his hands tied and swam across, but a guard shot him on the far bank. (S738)",
+    "Later in the war the Tories, who were on the king's side, came for the captain. He and his overseer fired from the house while his wife and servants loaded the guns. They drove the Tories off once, but the Tories came back and set the house on fire. Felder put on some of his wife's clothes and ran for the woods. His boots gave him away, and he was shot as he jumped the fence. He died a day or two later. (S738)",
+    "Part of that story comes from a man who was enslaved there. He was young then, and was cutting wood close by. He went to help Felder after he was shot. He told the family about it when he was old. The book that printed the story does not give his name. (S738)",
+    "The accounts do not all agree. [T. J. Thornhill](#/person/thomas-james-thornhill) heard that the captain jumped out of a window and was shot as he reached a spring. (S735) The Orangeburg society says he was killed in 1780. (S737) Another writer says he helped General Sumter take Orangeburg, and that was in May 1781. (S738) His fifth son, [Samuel](#/person/samuel-felder), was the grandfather of [Eliza Felder](#/person/eliza-lydia-felder), who married Samuel Fisher Thornhill and came to Texas. (S735)"
+   ],
+   "sources": [
+    "S737",
+    "S738",
+    "S735",
+    "S740"
+   ],
+   "images": [
+    {
+     "id": "map-1775-orangeburg-part",
+     "src": "media/history/map-1775-orangeburg-part.jpg",
+     "width": 1600,
+     "height": 998,
+     "caption": "Orangeburg Township in 1775, part of a map of the Carolinas. The town and its court house are at the lower left.",
+     "credit": "Henry Mouzon and others, 1775; Library of Congress, Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:(An_accurate_map_of_North_and_South_Carolina,_with_their_Indian_frontier,_shewing_in_a_distinct_manner_all_the_mounta)ins,_rivers,_swamps,_marshes,_bays,_creeks,_harbours,_sandbanks_and_soundings_on_LOC_gm71002153.jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1775"
+    },
+    {
+     "id": "salley-orangeburg-page-487",
+     "src": "media/history/salley-orangeburg-page-487.jpg",
+     "width": 2045,
+     "height": 3216,
+     "caption": "The county history of 1898 tells of John Felder's escape and prints the captain's notice from the newspaper of October 1778.",
+     "credit": "A. S. Salley, The History of Orangeburg County (1898); Internet Archive",
+     "source": "https://archive.org/details/historyoforangeb00sall",
+     "license": "Public domain",
+     "scope": "background",
+     "after": 3,
+     "date": "1898"
+    },
+    {
+     "id": "salley-orangeburg-page-488",
+     "src": "media/history/salley-orangeburg-page-488.jpg",
+     "width": 2002,
+     "height": 3148,
+     "caption": "The next page tells of the captain's last fight, as his family remembered it.",
+     "credit": "A. S. Salley, The History of Orangeburg County (1898); Internet Archive",
+     "source": "https://archive.org/details/historyoforangeb00sall",
+     "license": "Public domain",
+     "scope": "background",
+     "after": 3,
+     "date": "1898"
+    }
+   ]
   }
  ]
 }
