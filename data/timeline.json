@@ -59,6 +59,35 @@
    ]
   },
   {
+   "date": "1645-06",
+   "year": 1645,
+   "title": "Robert Fuller draws a lot in Rehoboth",
+   "detail": "The new town in Massachusetts divided its land by drawing lots.",
+   "side": "patterson",
+   "people": [
+    "robert-fuller-rehoboth"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S716"
+   ]
+  },
+  {
+   "date": "1676-10-14",
+   "year": 1676,
+   "title": "Sarah Fuller dies in Rehoboth",
+   "detail": "It was the year of King Philip's War. Two of her sons had died that August.",
+   "side": "patterson",
+   "people": [
+    "sarah-fuller-rehoboth",
+    "robert-fuller-rehoboth"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S716"
+   ]
+  },
+  {
    "date": "1692-06",
    "year": 1692,
    "title": "Robert Moulton speaks up for Rebecca Nurse",

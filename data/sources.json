@@ -7785,7 +7785,7 @@
    "type": "book",
    "kind": "record",
    "title": "Susan W. Dimock, Births, Baptisms, Marriages and Deaths from the Records of the Town and Churches in Mansfield, Connecticut, 1703 to 1850 (New York, 1898)",
-   "detail": "Pages 84 and 85: the children of William and Jane (Hall) Fuller, with Mehitable, born 7 December 1756, and Jane, born 10 January 1759. The marriage pages have William Fuller and Jane Hall, daughter of James Hall, 19 April 1753, and James Hall, son of Lieutenant William Hall, and Mehitabel, 15 October 1716. The death pages have Captain William Hall, 11 June 1727, his wife Easter, 19 February 1727 in the new calendar, and James Hall Sr., 16 June 1742.",
+   "detail": "Pages 84 and 85: the children of William and Jane (Hall) Fuller, with Mehitable, born 7 December 1756, and Jane, born 10 January 1759. The marriage pages have William Fuller and Jane Hall, daughter of James Hall, 19 April 1753, and James Hall, son of Lieutenant William Hall, and Mehitabel, 15 October 1716. The death pages have Captain William Hall, 11 June 1727, his wife Easter, 19 February 1727 in the new calendar, and James Hall Sr., 16 June 1742. Page 84 also has a child of Thomas and Mary Fuller born in Mansfield on 29 November 1726, and an Ann Fuller, \"daughter of Thomas Fuller, of Rehoboth.\"",
    "urls": [
     "https://archive.org/details/birthsbaptismsma00dimo"
    ],
@@ -7851,7 +7851,7 @@
    "type": "website",
    "kind": "record",
    "title": "William Fuller, Robert Fuller and William Hall on WikiTree",
-   "detail": "These pages say William Fuller of Mansfield was the William born in Rehoboth, Massachusetts, on 24 September 1711, a great-grandson of Robert Fuller, a bricklayer who came to Salem by 1639. They give the birth record but nothing that ties it to the William in Mansfield. The page for Captain William Hall calls him an early settler and says he was baptized in Barnstable, Massachusetts, on 8 June 1651.",
+   "detail": "These pages say William Fuller of Mansfield was the William born in Rehoboth, Massachusetts, on 24 September 1711, a great-grandson of Robert Fuller, a bricklayer who came to Salem by 1639. They do not say how the two places are tied together. The town records do (S706, S716). The page for Captain William Hall calls him an early settler and says he was baptized in Barnstable, Massachusetts, on 8 June 1651.",
    "urls": [
     "https://www.wikitree.com/wiki/Fuller-9368",
     "https://www.wikitree.com/wiki/Fuller-682",
@@ -7889,6 +7889,63 @@
    "detail": "A map of the Battle of Bunker Hill printed six weeks after it was fought. It marks the \"Landing of the Troops\" at the tip of Charlestown, which it calls Charlestown Point.",
    "urls": [
     "https://commons.wikimedia.org/wiki/File:Sketch_of_the_Battle_of_Bunker_Hill,_printed_in_August_1775.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S716",
+   "type": "book",
+   "kind": "record",
+   "title": "James N. Arnold, Vital Record of Rehoboth, Massachusetts, 1642 to 1896 (1897)",
+   "detail": "Births, pages 613 and 614: Thomas, son of Jonathan and Elizabeth Fuller, 28 June 1671, a twin; Thomas's children Ann, Thomas and Meriam by his wife Ann, and Isaac and William (24 September 1711) by \"Mary, 2d wife.\" Marriages, pages 143 and 144: Jonathan Fuller and Elizabeth Willmot, 14 December 1664; Elizabeth Fuller and Eleazer Whellock, 17 April 1678; Mary Fuller and Stephen Cross of Mansfield, 1703; Thomas Fuller and Mary White, 15 November 1722. Deaths in 1676: Samuel Fuller, John Fuller and Sarah, wife of Robert. Robert Fuller Sr. died 10 May 1706. A list of lots drawn in June 1645 has Robert Fuller, and a list of people who lent money for King Philip's War has Robert and Jonathan.",
+   "urls": [
+    "https://archive.org/details/cu31924028816714"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S717",
+   "type": "book",
+   "kind": "record",
+   "title": "Vital Records of Mendon, Massachusetts, to the Year 1850 (1920)",
+   "detail": "Page 209: Ralph, son of Eleazer and Elizebeth Wheelock, born 12 February 1682. Page 514: Elizebeth, wife of Eleazer, died 11 January 1689 in the new calendar.",
+   "urls": [
+    "https://archive.org/details/vitalrecordsofme00mendo"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S718",
+   "type": "book",
+   "kind": "record",
+   "title": "Baxter Perry Smith, The History of Dartmouth College (1878)",
+   "detail": "The founder, Eleazar Wheelock, was born in Windham, Connecticut, on 22 April 1711, the son of Ralph Wheelock and the grandson of Eleazar Wheelock of Mendon. The college grew out of his school for Native American students. Its charter is dated 13 December 1769.",
+   "urls": [
+    "https://www.gutenberg.org/ebooks/28641"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S719",
+   "type": "website",
+   "kind": "record",
+   "title": "Eleazar Wheelock, Slavery and Dartmouth project, Dartmouth Library",
+   "detail": "The college library's own research. It says he enslaved at least 17 people of African descent, and that some of them went with him to New Hampshire and \"very likely participated in the building\" of the college.",
+   "urls": [
+    "https://web.archive.org/web/20260211123723/https://www.library.dartmouth.edu/slavery-project/biographies/wheelock"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S720",
+   "type": "website",
+   "kind": "record",
+   "title": "Robert Fuller, Jonathan Fuller and Elizabeth Wilmarth on WikiTree",
+   "detail": "These pages give Robert Fuller's wife as Sarah Bowen and call him a bricklayer who lived in Salem before and after Rehoboth. They give Elizabeth Wilmarth's birth in Braintree in 1647 and her parents, Thomas Wilmarth and Elizabeth Bliss.",
+   "urls": [
+    "https://www.wikitree.com/wiki/Fuller-682",
+    "https://www.wikitree.com/wiki/Fuller-680",
+    "https://www.wikitree.com/wiki/Wilmarth-10"
    ],
    "confidence": null
   }

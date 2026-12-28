@@ -1840,6 +1840,55 @@
    ]
   },
   {
+   "id": "fullers-dartmouth",
+   "title": "The Fullers and Dartmouth College",
+   "side": "patterson",
+   "people": [
+    "robert-fuller-rehoboth",
+    "sarah-fuller-rehoboth",
+    "elizabeth-fuller-wheelock",
+    "ralph-wheelock",
+    "eleazar-wheelock",
+    "jonathan-fuller-rehoboth",
+    "thomas-fuller-rehoboth",
+    "william-fuller-mansfield",
+    "jane-fuller-moulton"
+   ],
+   "confidence": "probable",
+   "summary": "A family that lost three people in 1676 leads to Emmalie, and also to the man who founded Dartmouth.",
+   "paragraphs": [
+    "[Eleazar Wheelock](#/person/eleazar-wheelock), a minister, founded Dartmouth College in New Hampshire in 1769. (S718) He was very likely a distant cousin of Emmalie's.",
+    "They both go back to [Robert Fuller](#/person/robert-fuller-rehoboth), who was in Rehoboth, Massachusetts, by 1645. In 1675 and 1676 the English colonies and the Native people of the region fought King Philip's War. Rehoboth's list of deaths grew long in the summer and fall of 1676. Robert's sons Samuel and John died in August, and his wife Sarah died in October. (S716)",
+    "Robert's daughter [Elizabeth](#/person/elizabeth-fuller-wheelock) married Eleazer Wheelock in April 1678. (S716) Their son [Ralph](#/person/ralph-wheelock) was born in Mendon, Massachusetts. (S717) Ralph's son was the Eleazar who founded the college. (S718)",
+    "Robert's son [Jonathan](#/person/jonathan-fuller-rehoboth) is the one in Emmalie's line. His grandson [William Fuller](#/person/william-fuller-mansfield) was born in September 1711, five months after Eleazar Wheelock. (S716, S718) William settled in Mansfield, Connecticut, right beside Windham, the town where Eleazar was born. (S706) The two were second cousins. That makes Eleazar Wheelock Emmalie's second cousin eight times removed.",
+    "The college grew out of a school that Wheelock ran for Native American students. (S718) He also enslaved people. Dartmouth's own library counts at least 17, and it says some of them very likely helped build the college. (S719)",
+    "This story is marked probable. No paper found so far says outright that William of Mansfield was the boy from Rehoboth. The names, the dates and the family's move from one town to the other all fit. (S706, S716)"
+   ],
+   "sources": [
+    "S716",
+    "S717",
+    "S718",
+    "S719",
+    "S706",
+    "S712",
+    "S720"
+   ],
+   "images": [
+    {
+     "id": "dartmouth-college-1793",
+     "src": "media/history/dartmouth-college-1793.jpg",
+     "width": 750,
+     "height": 476,
+     "caption": "Dartmouth College in 1793, from a magazine of the time. Eleazar Wheelock had died in 1779.",
+     "credit": "Josiah Dunham, engraved by Samuel Hill",
+     "source": "https://commons.wikimedia.org/wiki/File:A_Front_View_of_Dartmouth_College_(1793).jpg",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "1793"
+    }
+   ]
+  },
+  {
    "id": "gates-diligent",
    "title": "Stephen Gates and the ship Diligent",
    "side": "patterson",

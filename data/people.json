@@ -22157,10 +22157,13 @@
    "knownAs": null,
    "sex": "M",
    "living": false,
-   "birth": null,
+   "birth": {
+    "date": "1711-09-24",
+    "place": "Rehoboth, Massachusetts"
+   },
    "death": null,
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "thomas-fuller-rehoboth",
+   "motherId": "mary-fuller-rehoboth",
    "generation": 10,
    "ahnentafel": 854,
    "relationToKids": "great-great-great-great-great-great-great-grandparent",
@@ -22168,11 +22171,12 @@
    "line": "bauer",
    "directAncestor": true,
    "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "He lived in Mansfield, Connecticut. His first wife, Mehitable Wood, died in 1752. He married Jane Hall on 19 April 1753, and they had six children. (S706)\n\nWikiTree says he was born in Rehoboth, Massachusetts, in 1711, a great-grandson of Robert Fuller, a bricklayer who came to Salem by 1639. No paper found so far ties the two places together. (S712)",
-   "notes": null,
+   "parentLinkConfidence": "probable",
+   "bio": "He was very likely the William Fuller born in Rehoboth, Massachusetts, on 24 September 1711. (S716) He lived in Mansfield, Connecticut. His first wife, Mehitable Wood, died in 1752. He married Jane Hall on 19 April 1753, and they had six children. (S706)\n\nWikiTree says the two Williams were the same man, and the town records fit. Thomas Fuller of Rehoboth had children named Thomas, Meriam and William. By 1726 a Thomas Fuller was in Mansfield, and the records there name an Ann Fuller, \"daughter of Thomas Fuller, of Rehoboth.\" William of Mansfield named two of his own children Thomas and Miriam. (S706, S712, S716)",
+   "notes": "No paper found so far says outright that William of Mansfield was the boy from Rehoboth.",
    "sources": [
     "S706",
+    "S716",
     "S712"
    ],
    "siblingOrder": null,
@@ -22476,6 +22480,379 @@
    "notes": "The census does not say how the people in a house were related.",
    "sources": [
     "S699"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "thomas-fuller-rehoboth",
+   "name": "Thomas Fuller",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1671-06-28",
+    "place": "Rehoboth, Massachusetts"
+   },
+   "death": null,
+   "fatherId": "jonathan-fuller-rehoboth",
+   "motherId": "elizabeth-wilmarth",
+   "generation": 11,
+   "ahnentafel": 1708,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "confirmed",
+   "bio": "He and his brother Robert were twins. The Rehoboth records list five of his children: Ann, Thomas and Meriam by his wife Ann, then Isaac and William by a second wife, Mary. (S716) By 1726 he seems to have moved to Mansfield, Connecticut, where one of his sisters had married. (S706, S716)",
+   "notes": null,
+   "sources": [
+    "S716",
+    "S706"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-fuller-rehoboth"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-fuller-rehoboth",
+   "name": "Mary Fuller",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1709,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Thomas Fuller's second wife. The Rehoboth records name her as the mother of Isaac and William. (S716)",
+   "notes": "WikiTree gives her maiden name as White (S712). Thomas did marry a Mary White, but in November 1722, eleven years after William was born (S716). So this Mary was probably someone else.",
+   "sources": [
+    "S716",
+    "S712"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-fuller-rehoboth"
+   ],
+   "photos": null
+  },
+  {
+   "id": "jonathan-fuller-rehoboth",
+   "name": "Jonathan Fuller",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1645",
+    "place": null
+   },
+   "death": {
+    "date": "1709-02-10",
+    "place": null
+   },
+   "fatherId": "robert-fuller-rehoboth",
+   "motherId": "sarah-fuller-rehoboth",
+   "generation": 12,
+   "ahnentafel": 3416,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He married Elizabeth Wilmarth in Rehoboth on 14 December 1664, and they had at least ten children. He was one of the people who lent money to pay for King Philip's War in 1675 and 1676. (S716)",
+   "notes": "His birth and death dates come from WikiTree (S720).",
+   "sources": [
+    "S716",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-wilmarth"
+   ],
+   "photos": null,
+   "marriage": {
+    "spouseId": "elizabeth-wilmarth",
+    "spouse": "Elizabeth Wilmarth",
+    "date": "1664-12-14",
+    "place": "Rehoboth, Massachusetts",
+    "confidence": "probable",
+    "sources": [
+     "S716"
+    ]
+   }
+  },
+  {
+   "id": "elizabeth-wilmarth",
+   "name": "Elizabeth (Wilmarth) Fuller",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1647-04-04",
+    "place": "Braintree, Massachusetts"
+   },
+   "death": null,
+   "fatherId": "thomas-wilmarth",
+   "motherId": "elizabeth-bliss",
+   "generation": 12,
+   "ahnentafel": 3417,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Her last name is spelled Willmot in her marriage record. (S716) WikiTree says she was still living in 1709, when her husband's estate was settled. (S720)",
+   "notes": null,
+   "sources": [
+    "S716",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "jonathan-fuller-rehoboth"
+   ],
+   "photos": null
+  },
+  {
+   "id": "robert-fuller-rehoboth",
+   "name": "Robert Fuller",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1615",
+    "place": null
+   },
+   "death": {
+    "date": "1706-05-10",
+    "place": "Rehoboth, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6832,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "One of the first settlers of Rehoboth. He was there by June 1645, when the town drew lots for its land. In 1676, during King Philip's War, he lost two sons in August and his wife Sarah in October. He is on the list of people who lent money to pay for the war. (S716) WikiTree says he was a bricklayer and went back to Salem to work for some years afterward. (S720) He died in Rehoboth on 10 May 1706. (S716)",
+   "notes": "His birth year is an estimate (S720). He was not one of the Mayflower Fullers.",
+   "sources": [
+    "S716",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "sarah-fuller-rehoboth"
+   ],
+   "photos": null
+  },
+  {
+   "id": "sarah-fuller-rehoboth",
+   "name": "Sarah Fuller",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1676-10-14",
+    "place": "Rehoboth, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6833,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Robert Fuller's first wife. She died on 14 October 1676, less than two months after her sons Samuel and John. (S716)",
+   "notes": "WikiTree gives her maiden name as Bowen, daughter of Richard Bowen of Rehoboth (S720).",
+   "sources": [
+    "S716",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "robert-fuller-rehoboth"
+   ],
+   "photos": null
+  },
+  {
+   "id": "thomas-wilmarth",
+   "name": "Thomas Wilmarth",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6834,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "One of the early settlers of Rehoboth, where the records spell his name Wilmot, Wilmoth and Wilmouth. (S716, S720)",
+   "notes": null,
+   "sources": [
+    "S716",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-bliss"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-bliss",
+   "name": "Elizabeth (Bliss) Wilmarth",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1676-02",
+    "place": "Rehoboth, Massachusetts"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 6835,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "The Rehoboth records say only that \"the wife of Thomas Wilmouth, Sr.\" died in February 1676. (S716) Her name comes from WikiTree. (S720)",
+   "notes": null,
+   "sources": [
+    "S716",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-wilmarth"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-fuller-wheelock",
+   "name": "Elizabeth (Fuller) Wheelock",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": "1689-01-11",
+    "place": "Mendon, Massachusetts"
+   },
+   "fatherId": "robert-fuller-rehoboth",
+   "motherId": "sarah-fuller-rehoboth",
+   "generation": 12,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandaunt",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Jonathan Fuller's sister. She married Eleazer Wheelock in Rehoboth on 17 April 1678, and their son Ralph was born in Mendon. (S716, S717) Her grandson founded Dartmouth College. (S718)",
+   "notes": "WikiTree says her first husband was Nehemiah Sabin (S720). The Rehoboth records have that marriage in 1672 (S716).",
+   "sources": [
+    "S716",
+    "S717",
+    "S718",
+    "S720"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "ralph-wheelock",
+   "name": "Ralph Wheelock",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1682-02-12",
+    "place": "Mendon, Massachusetts"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": "elizabeth-fuller-wheelock",
+   "generation": 11,
+   "ahnentafel": null,
+   "relationToKids": "first cousin ten times removed",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Elizabeth Fuller's son. He moved to Windham, Connecticut, where he farmed and served as a church officer. (S717, S718)",
+   "notes": null,
+   "sources": [
+    "S717",
+    "S718"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "eleazar-wheelock",
+   "name": "Eleazar Wheelock",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1711-04-22",
+    "place": "Windham, Connecticut"
+   },
+   "death": {
+    "date": "1779",
+    "place": null
+   },
+   "fatherId": "ralph-wheelock",
+   "motherId": null,
+   "generation": 10,
+   "ahnentafel": null,
+   "relationToKids": "second cousin nine times removed",
+   "side": "patterson",
+   "line": "bauer",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "A minister who founded Dartmouth College in New Hampshire in 1769. It grew out of a school he ran for Native American students. (S718) Dartmouth's own library says he enslaved at least 17 people, and that some of them very likely helped build the college. (S719)\n\nHe and William Fuller were second cousins, born five months apart. The story is in [The Fullers and Dartmouth College](#/stories/fullers-dartmouth).",
+   "notes": null,
+   "sources": [
+    "S718",
+    "S719",
+    "S717"
    ],
    "siblingOrder": null,
    "spouseIds": null,
