@@ -7907,9 +7907,10 @@
     "S498",
     "S497",
     "S496",
-    "S735"
+    "S735",
+    "S741"
    ],
-   "notes": "Her death record gives the same dates as her stone and names her parents as Tacitus Clay and Betty Seward (S498). Her Find a Grave memorial copies out the 1870 and 1880 censuses, which show her growing up with her mother and grandmother (S441).",
+   "notes": "Her death record gives the same dates as her stone and names her parents as Tacitus Clay and Betty Seward (S498). Her Find a Grave memorial copies out the 1870 and 1880 censuses, which show her growing up with her mother and grandmother (S441). The Clay family book of 1899 says she was born on 6 March 1867 (S741). Her other records say 1868.",
    "spouseIds": [
     "william-george-thornhill"
    ]
@@ -10361,17 +10362,18 @@
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": "probable",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
    "bio": "Tassie Thornhill's father, called Tas. He was a merchant at Independence, Texas, in 1860. In the Civil War he was captain of Company I, 5th Texas Infantry, in the Confederate army. In 1853 he and his sisters, Lucy Heiskell and Mary Burton, sued their uncle Tacitus Clay as the heirs of Nestor Clay. (S488)\n\nHe was a slaveholder. The 1860 census counts four enslaved people under his name, and ten under a T. T. Clay in 1850, who is probably him. More is in the story [Slavery](#/stories/slavery). (S476, S481)\n\nHe died in 1868, the year Tassie was born, and is buried at Old Independence Cemetery. (S441)",
    "sources": [
     "S441",
     "FST",
     "S476",
     "S481",
-    "S488"
+    "S488",
+    "S741"
    ],
-   "notes": "His years and his service are from his stones (S441). His link to Nestor Clay rests on the 1853 lawsuit, in which Tacitus T. Clay is one of Nestor's three heirs (S488), and on the family's grave memorials (S441). The 1860 page writes his name \"Tastus Clay Jr\" (S476)."
+   "notes": "His years and his service are from his stones (S441). His link to Nestor Clay rests on the 1853 lawsuit, in which Tacitus T. Clay is one of Nestor's three heirs (S488), and on the family's grave memorials (S441). The 1860 page writes his name \"Tastus Clay Jr\" (S476). The Clay family book of 1899 also names him as Nestor's son, with his children, and calls him a colonel (S741). His stone says captain."
   },
   {
    "id": "elizabeth-seward",
@@ -16270,23 +16272,25 @@
     "date": "1835-10-31",
     "place": "Texas"
    },
-   "fatherId": null,
-   "motherId": null,
+   "fatherId": "thomas-clay",
+   "motherId": "polly-dawson-clay",
    "generation": 8,
    "ahnentafel": 156,
    "relationToKids": "great-great-great-great-great-grandparent",
    "side": "miori",
    "line": "thornhill",
    "directAncestor": true,
-   "confidence": "probable",
-   "parentLinkConfidence": null,
-   "bio": "Tacitus Thomas Clay's father. He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441)\n\nHe was a slaveholder. The list of his property made in October 1837 names Jason, 30, written over another word; Joe, 15; Ned, 18; Jinny, 17; and a woman of 35 whose name is hard to read. More is in the story [Slavery](#/stories/slavery). (S484)",
-   "notes": "The Handbook of Texas says he and Nancy had three children but does not name them (S444). An 1853 lawsuit does: Tacitus T. Clay, Lucy A. Heiskell and Mary J. Burton, who call themselves his only heirs (S488).",
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Tacitus Thomas Clay's father, and a second cousin of the statesman Henry Clay. (S741, S742) He had been in the Kentucky Senate. (S742) He came to Texas in 1822, went home to Kentucky to marry Nancy Johnson, and settled with her near Independence in 1824. He was a delegate to the Texas conventions of 1832 and 1833, and by 1834 he held title to 25,000 acres. He died in 1835. He and Nancy are now buried at the Texas State Cemetery in Austin. (S444, S441) The back of their stone quotes a lawyer of the time, Robert Williamson, who called Nestor \"the master spirit of the convention of 1833.\" (S742) The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).\n\nHe was a slaveholder. The list of his property made in October 1837 names Jason, 30, written over another word; Joe, 15; Ned, 18; Jinny, 17; and a woman of 35 whose name is hard to read. More is in the story [Slavery](#/stories/slavery). (S484)",
+   "notes": "The Handbook of Texas says he and Nancy had three children but does not name them (S444). An 1853 lawsuit does: Tacitus T. Clay, Lucy A. Heiskell and Mary J. Burton, who call themselves his only heirs (S488). The Clay family book of 1899 lists a fourth child, Matthew, and says Nestor came to Texas in about 1834 (S741). He was already in Texas for the conventions of 1832 and 1833 (S742).",
    "sources": [
     "S444",
     "S441",
     "S484",
-    "S488"
+    "S488",
+    "S741",
+    "S742"
    ],
    "siblingOrder": null,
    "spouseIds": null,
@@ -16321,6 +16325,851 @@
    "sources": [
     "S444",
     "S441"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "thomas-clay",
+   "name": "Captain Thomas Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1750-07",
+    "place": "Virginia"
+   },
+   "death": null,
+   "fatherId": "charles-clay-1716",
+   "motherId": "martha-green-clay",
+   "generation": 9,
+   "ahnentafel": 312,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Nestor Clay's father. He was a captain in the Virginia State Line for three years in the Revolution, and in 1784 he was given a warrant for 4,000 acres. He moved to Kentucky, where he and his brother, General Green Clay, both sat in the convention that wrote the state's first constitution. (S741) The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).",
+   "notes": "",
+   "sources": [
+    "S741",
+    "S742"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "polly-dawson-clay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "polly-dawson-clay",
+   "name": "Mary Jane \"Polly\" (Dawson) Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": 313,
+   "relationToKids": "great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "confirmed",
+   "parentLinkConfidence": null,
+   "bio": "Nestor Clay's mother. Her children were Nestor, Tacitus and Cynthia. (S741, S742)",
+   "notes": "The family book calls her Polly Callahan, \"late Polly Dawson,\" so she seems to have married twice (S741). The Handbook of Texas calls her Mary Jane \"Polly\" Dawson (S742).",
+   "sources": [
+    "S741",
+    "S742"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-clay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "charles-clay-1716",
+   "name": "Charles Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1716-01-31",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1789-02-25",
+    "place": "Powhatan County, Virginia"
+   },
+   "fatherId": "henry-clay-1672",
+   "motherId": "mary-mitchell-clay",
+   "generation": 10,
+   "ahnentafel": 624,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "He married Martha Green on 11 November 1741. Their sons included Thomas, General Green Clay, Matthew, who served in Congress, and Charles, a minister who was a friend of Thomas Jefferson. (S741) His brother John was the grandfather of the statesman Henry Clay. The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "martha-green-clay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "martha-green-clay",
+   "name": "Martha (Green) Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1719-11-25",
+    "place": null
+   },
+   "death": {
+    "date": "1793-09-06",
+    "place": null
+   },
+   "fatherId": "thomas-green-1665",
+   "motherId": "elizabeth-marston",
+   "generation": 10,
+   "ahnentafel": 625,
+   "relationToKids": "great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She and her sister Lucy married two Clay brothers, Charles and Henry. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "charles-clay-1716"
+   ],
+   "photos": null
+  },
+  {
+   "id": "henry-clay-1672",
+   "name": "Henry Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1672",
+    "place": "Henrico County, Virginia"
+   },
+   "death": {
+    "date": "1760-08-03",
+    "place": "Chesterfield County, Virginia"
+   },
+   "fatherId": "charles-clay-1638",
+   "motherId": "hannah-wilson-clay",
+   "generation": 11,
+   "ahnentafel": 1248,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "The Clays of Kentucky all come from him. He wrote his will in 1749 and left his land to his sons William, Henry, Charles and John. He lived to be about 88. (S741) Nestor Clay and the statesman Henry Clay were both his great-grandsons. The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "mary-mitchell-clay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "mary-mitchell-clay",
+   "name": "Mary (Mitchell) Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1693-01",
+    "place": null
+   },
+   "death": {
+    "date": "1777-08-07",
+    "place": "Chesterfield County, Virginia"
+   },
+   "fatherId": "william-mitchell-chesterfield",
+   "motherId": "elizabeth-mitchell-chesterfield",
+   "generation": 11,
+   "ahnentafel": 1249,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "She married Henry Clay in about 1708. Her parents had a farm on Swift Creek in Chesterfield County. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "henry-clay-1672"
+   ],
+   "photos": null
+  },
+  {
+   "id": "thomas-green-1665",
+   "name": "Thomas Green",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1665",
+    "place": null
+   },
+   "death": {
+    "date": "1730",
+    "place": null
+   },
+   "fatherId": "thomas-green-sea-gull",
+   "motherId": "martha-filmer",
+   "generation": 11,
+   "ahnentafel": 1250,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Martha Green's father, of Amelia County, Virginia. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-marston"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-marston",
+   "name": "Elizabeth (Marston) Green",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1672-11-25",
+    "place": null
+   },
+   "death": {
+    "date": "1759-08-11",
+    "place": null
+   },
+   "fatherId": "thomas-marston",
+   "motherId": null,
+   "generation": 11,
+   "ahnentafel": 1251,
+   "relationToKids": "great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "Martha Green's mother. She lived to be 86, and her will was proved in Amelia County, Virginia, in January 1760. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-green-1665"
+   ],
+   "photos": null
+  },
+  {
+   "id": "charles-clay-1638",
+   "name": "Charles Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1638",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1686",
+    "place": "Henrico County, Virginia"
+   },
+   "fatherId": "john-clay-grenadier",
+   "motherId": "ann-clay",
+   "generation": 12,
+   "ahnentafel": 2496,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "unproven",
+   "bio": "He took part in Bacon's Rebellion in 1676, when Virginia settlers rose against their governor. His name is in the court records of Henrico County about it. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "hannah-wilson-clay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "hannah-wilson-clay",
+   "name": "Hannah (Wilson) Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "john-wilson-henrico",
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2497,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "In 1686 Charles Clay told the court that he had received her share of her father's estate. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "charles-clay-1638"
+   ],
+   "photos": null
+  },
+  {
+   "id": "william-mitchell-chesterfield",
+   "name": "William Mitchell",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": null,
+    "place": "Chesterfield County, Virginia"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2498,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "He and Elizabeth lived and were buried on a farm west of Swift Creek in Chesterfield County. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "elizabeth-mitchell-chesterfield"
+   ],
+   "photos": null
+  },
+  {
+   "id": "elizabeth-mitchell-chesterfield",
+   "name": "Elizabeth Mitchell",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": {
+    "date": null,
+    "place": "Chesterfield County, Virginia"
+   },
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2499,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Mary Mitchell's mother. (S741)",
+   "notes": "Her family name is not known.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "william-mitchell-chesterfield"
+   ],
+   "photos": null
+  },
+  {
+   "id": "thomas-green-sea-gull",
+   "name": "Thomas Green, \"the Sea Gull\"",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "At sea"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2500,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "The family called him the Sea Gull because he was born on the ship that brought his parents to America. They settled near Petersburg, Virginia. (S741)",
+   "notes": "This comes from a manuscript that General Green Clay wrote about 1820, long after. No record found so far shows it.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "martha-filmer"
+   ],
+   "photos": null
+  },
+  {
+   "id": "martha-filmer",
+   "name": "Martha (Filmer) Green",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": "henry-filmer",
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2501,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": "unproven",
+   "bio": "The daughter of Major Henry Filmer of James City County, Virginia. (S741)",
+   "notes": "This comes from a manuscript that General Green Clay wrote about 1820, long after. No record found so far shows it.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "thomas-green-sea-gull"
+   ],
+   "photos": null
+  },
+  {
+   "id": "thomas-marston",
+   "name": "Thomas Marston",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 12,
+   "ahnentafel": 2502,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "A justice in Henrico County, Virginia, in 1682. (S741)",
+   "notes": "The family book gives him as Elizabeth's father. No record found so far shows it.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-clay-grenadier",
+   "name": "Captain John Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "England"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 4992,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "One of the early settlers of Virginia. He was living in Charles City in 1624, and in 1635 he was granted 1,200 acres near the James River. The family called him \"the English Grenadier.\" (S741)",
+   "notes": "The land grant is quoted in the family book. No record found so far proves that Charles Clay of Henrico was his son.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "ann-clay"
+   ],
+   "photos": null
+  },
+  {
+   "id": "ann-clay",
+   "name": "Ann Clay",
+   "knownAs": null,
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "England"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 4993,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "Captain John Clay came to Virginia first, and she followed him from England. (S741)",
+   "notes": "The family book gives her name. No record found so far shows that Charles Clay of Henrico was her son.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": [
+    "john-clay-grenadier"
+   ],
+   "photos": null
+  },
+  {
+   "id": "john-wilson-henrico",
+   "name": "John Wilson",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": null,
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 4994,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "probable",
+   "parentLinkConfidence": null,
+   "bio": "Hannah Wilson's father, of Henrico County, Virginia. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "henry-filmer",
+   "name": "Major Henry Filmer",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "England"
+   },
+   "death": null,
+   "fatherId": null,
+   "motherId": null,
+   "generation": 13,
+   "ahnentafel": 5002,
+   "relationToKids": "great-great-great-great-great-great-great-great-great-great-grandparent",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": true,
+   "confidence": "unproven",
+   "parentLinkConfidence": null,
+   "bio": "He sat in Virginia's House of Burgesses for James City County in 1642. (S741)",
+   "notes": "The family book gives him as Martha Filmer's father, from General Green Clay's manuscript of about 1820. No record found so far shows it.",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "tacitus-m-clay",
+   "name": "Tacitus M. Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "Kentucky"
+   },
+   "death": null,
+   "fatherId": "thomas-clay",
+   "motherId": "polly-dawson-clay",
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Nestor's brother. He came to Texas too, and in 1836 he finished Clay Castle, the big house near Independence that Nestor had started. (S444, S742) In 1853 Nestor's children took him to court over notes from Kentucky. (S488)",
+   "notes": "",
+   "sources": [
+    "S741",
+    "S742",
+    "S444",
+    "S488"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "green-clay",
+   "name": "General Green Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1757-08-14",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1828-10-21",
+    "place": "Kentucky"
+   },
+   "fatherId": "charles-clay-1716",
+   "motherId": "martha-green-clay",
+   "generation": 9,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "Captain Thomas Clay's younger brother. He was a surveyor in early Kentucky and grew very rich in land. He led the Kentucky militia to the relief of Fort Meigs in the War of 1812. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "charles-clay-minister",
+   "name": "Rev. Charles Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1745-12-24",
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1820",
+    "place": "Bedford County, Virginia"
+   },
+   "fatherId": "charles-clay-1716",
+   "motherId": "martha-green-clay",
+   "generation": 9,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Captain Thomas Clay's older brother, a minister in Albemarle County, Virginia. He preached for independence and was a friend of Thomas Jefferson. In his will he left his son a small silver can that Jefferson had given him. (S741)",
+   "notes": "The family book says he died in 1820 but gives 1819 for his will being proved (S741).",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "cassius-marcellus-clay",
+   "name": "Cassius Marcellus Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1810-10-19",
+    "place": "Madison County, Kentucky"
+   },
+   "death": {
+    "date": "1903-07-22",
+    "place": "Madison County, Kentucky"
+   },
+   "fatherId": "green-clay",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "first cousin seven times removed",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Nestor Clay's first cousin. He ran an antislavery newspaper in Kentucky, gathered men to guard Lincoln's White House, and was the American minister to Russia. Historians say he also kept some people enslaved for many years. (S743) The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).",
+   "notes": "",
+   "sources": [
+    "S741",
+    "S743",
+    "S745"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-clay-chesterfield",
+   "name": "John Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "1761",
+    "place": "Chesterfield County, Virginia"
+   },
+   "fatherId": "henry-clay-1672",
+   "motherId": "mary-mitchell-clay",
+   "generation": 10,
+   "ahnentafel": null,
+   "relationToKids": "great-great-great-great-great-great-great-granduncle",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "probable",
+   "parentLinkConfidence": "probable",
+   "bio": "Charles Clay's brother, and the grandfather of the statesman Henry Clay. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "john-clay-hanover",
+   "name": "John Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": null,
+    "place": "Virginia"
+   },
+   "death": {
+    "date": "about 1781",
+    "place": "Hanover County, Virginia"
+   },
+   "fatherId": "john-clay-chesterfield",
+   "motherId": null,
+   "generation": 9,
+   "ahnentafel": null,
+   "relationToKids": "first cousin eight times removed",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "probable",
+   "bio": "The father of the statesman Henry Clay. He wrote his will in November 1780, when Henry was three. (S741)",
+   "notes": "",
+   "sources": [
+    "S741"
+   ],
+   "siblingOrder": null,
+   "spouseIds": null,
+   "photos": null
+  },
+  {
+   "id": "henry-clay-statesman",
+   "name": "Henry Clay",
+   "knownAs": null,
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1777-04-12",
+    "place": "Hanover County, Virginia"
+   },
+   "death": {
+    "date": "1852-06-29",
+    "place": "Washington, D.C."
+   },
+   "fatherId": "john-clay-hanover",
+   "motherId": null,
+   "generation": 8,
+   "ahnentafel": null,
+   "relationToKids": "second cousin seven times removed",
+   "side": "miori",
+   "line": "thornhill",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "bio": "Speaker of the House, senator, Secretary of State, and three times a candidate for president. (S746) He and Nestor Clay were second cousins. (S741) The story is in [The Clays of Kentucky](#/stories/clays-of-kentucky).",
+   "notes": "",
+   "sources": [
+    "S741",
+    "S742",
+    "S746"
    ],
    "siblingOrder": null,
    "spouseIds": null,

@@ -5624,6 +5624,117 @@
     "S729"
    ],
    "story": "captain-felder"
+  },
+  {
+   "id": "clay-family-thomas",
+   "title": "Captain Thomas Clay in the family history",
+   "date": "1899",
+   "place": "Louisville, Kentucky",
+   "intro": "A page from The Clay Family, a history of the Clays of Virginia and Kentucky. Each number leads to that person's own entry in the book.",
+   "pages": [
+    {
+     "src": "media/history/clay-family-page-86.jpg",
+     "width": 1820,
+     "height": 2600
+    }
+   ],
+   "people": [
+    "thomas-clay",
+    "nestor-clay",
+    "tacitus-m-clay",
+    "green-clay"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.0643,
+      0.2427,
+      0.8456,
+      0.1319
+     ],
+     "title": "Captain Thomas Clay",
+     "text": "Born in July 1750. In 1784 he was given a warrant for land, for three years as a captain in the Revolution.",
+     "person": "thomas-clay"
+    },
+    {
+     "box": [
+      0.0643,
+      0.3746,
+      0.8456,
+      0.1358
+     ],
+     "title": "Kentucky's first constitution",
+     "text": "The warrant was for 4,000 acres. He and his brother, General Green Clay, both helped write Kentucky's first constitution. This part also gives his marriage."
+    },
+    {
+     "box": [
+      0.1082,
+      0.5173,
+      0.4011,
+      0.0231
+     ],
+     "title": "Nestor Clay, of Texas",
+     "text": "The first of three children listed. His brother Tacitus went to Texas too.",
+     "person": "nestor-clay"
+    }
+   ],
+   "credit": "Smith and Clay, The Clay Family (1899); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/clayfamily00smit_1",
+   "sources": [
+    "S741"
+   ],
+   "story": "clays-of-kentucky"
+  },
+  {
+   "id": "clay-family-tassie",
+   "title": "Tassie Clay in the family history",
+   "date": "1899",
+   "place": "Independence, Texas",
+   "intro": "A page from The Clay Family. At the top are the children of Tacitus Thomas Clay and Bettie Seward of Independence, Texas.",
+   "pages": [
+    {
+     "src": "media/history/clay-family-page-114.jpg",
+     "width": 1820,
+     "height": 2600
+    }
+   ],
+   "people": [
+    "tassie-clay",
+    "william-george-thornhill",
+    "tacitus-clay-thornhill",
+    "tacitus-thomas-clay"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.2231,
+      0.0708,
+      0.7192,
+      0.1523
+     ],
+     "title": "Tassie's brothers and sisters",
+     "text": "Nestor, Samuel, Anna, Mary and Carrie. Their grandfathers were Nestor Clay and Samuel Seward."
+    },
+    {
+     "box": [
+      0.2231,
+      0.2231,
+      0.7192,
+      0.0662
+     ],
+     "title": "Tassie E. Clay",
+     "text": "She married William G. Thornhill on 2 December 1891. The one child listed is Tacitus Clay Thornhill. The book came out in 1899, the year his sister Pauline was born.",
+     "person": "tassie-clay"
+    }
+   ],
+   "credit": "Smith and Clay, The Clay Family (1899); Internet Archive",
+   "license": "Public domain",
+   "url": "https://archive.org/details/clayfamily00smit_1",
+   "sources": [
+    "S741"
+   ],
+   "story": "clays-of-kentucky"
   }
  ]
 }

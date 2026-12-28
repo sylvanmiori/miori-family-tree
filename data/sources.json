@@ -8172,6 +8172,72 @@
     "https://commons.wikimedia.org/wiki/File:(An_accurate_map_of_North_and_South_Carolina,_with_their_Indian_frontier,_shewing_in_a_distinct_manner_all_the_mounta)ins,_rivers,_swamps,_marshes,_bays,_creeks,_harbours,_sandbanks_and_soundings_on_LOC_gm71002153.jpg"
    ],
    "confidence": null
+  },
+  {
+   "id": "S741",
+   "type": "book",
+   "kind": "record",
+   "title": "Zachary F. Smith and Mary Rogers Clay, The Clay Family (1899)",
+   "detail": "Published by the Filson Club in Louisville, Kentucky. It follows the Clays from early Virginia, using court records, wills and a manuscript by General Green Clay. Page 86 has Captain Thomas Clay and his children Nestor, Tacitus and Cynthia. Pages 113 and 114 have Nestor's family in Texas, down to Tassie Clay's wedding to William G. Thornhill on 2 December 1891. Page 71 says Henry Clay the statesman, General Green Clay and Captain Thomas Clay all come from one Henry Clay of Virginia, who died in 1760.",
+   "urls": [
+    "https://archive.org/details/clayfamily00smit_1"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S742",
+   "type": "website",
+   "kind": "record",
+   "title": "Texas State Cemetery: Nestor Clay",
+   "detail": "The cemetery's page prints the Handbook of Texas entry by James L. Hailey. It says Nestor was the son of Thomas and Mary Jane \"Polly\" (Dawson) Clay, that his father was a captain in the Revolutionary War, and that he was a cousin of Henry Clay. It says he sat in the Kentucky Senate before he came to Texas. It also gives the words on his stone.",
+   "urls": [
+    "https://cemetery.texas.gov/locate-a-plot/plotholder/nestor-clay"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S743",
+   "type": "website",
+   "kind": "record",
+   "title": "Cassius Marcellus Clay (politician), Wikipedia",
+   "detail": "His antislavery newspaper, his land for Berea, the men who guarded the White House in April 1861, and his years as minister to Russia. It says historians have found that he kept some people enslaved for many years, through the end of the Civil War. It also tells how his name came down to Muhammad Ali.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Cassius_Marcellus_Clay_(politician)"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S744",
+   "type": "website",
+   "kind": "record",
+   "title": "Muhammad Ali, Wikipedia",
+   "detail": "Says his father was named for the abolitionist Cassius Marcellus Clay, and gives Ali's own words about dropping the name.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Muhammad_Ali"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S745",
+   "type": "record",
+   "kind": "record",
+   "title": "National Archives photo 518141: Cassius M. Clay Battalion Defending White House, April 1861",
+   "detail": "A photo of armed men in rows on the lawn behind the White House.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Cassius_M._Clay_Battalion_Defending_White_House,_April_1861._Washington,_DC,_1961_-_1986_-_NARA_-_518141.tif"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S746",
+   "type": "website",
+   "kind": "record",
+   "title": "Henry Clay, Wikipedia",
+   "detail": "Born in Hanover County, Virginia, on 12 April 1777, died 29 June 1852. Speaker of the House, senator, Secretary of State, and three times a candidate for president. It quotes Lincoln calling him \"my ideal of a great man.\"",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Henry_Clay"
+   ],
+   "confidence": null
   }
  ]
 }

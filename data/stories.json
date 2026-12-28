@@ -710,7 +710,7 @@
    "confidence": "probable",
    "summary": "Samuel Seward of Texas was very likely a second cousin of William Henry Seward, Lincoln's Secretary of State.",
    "paragraphs": [
-    "William Henry Seward was Abraham Lincoln's Secretary of State. He looked after the country's foreign affairs through the Civil War, and in 1867 he arranged the purchase of Alaska. (S692) He was also, very likely, a second cousin of Samuel Seward of Independence, Texas, who was Steven's fourth great-grandfather.",
+    "William Henry Seward was Abraham Lincoln's Secretary of State. He looked after the country's foreign affairs through the Civil War, and in 1867 he arranged the purchase of Alaska. (S692) The American minister in Russia at the time was another cousin of the family, [Cassius Clay](#/person/cassius-marcellus-clay). (S743) He was also, very likely, a second cousin of Samuel Seward of Independence, Texas, who was Steven's fourth great-grandfather.",
     "The two lines meet in Morris County, New Jersey, where Obadiah Seward's estate was settled in 1751. (S685) His son John became a colonel in the Revolution and was the Secretary's grandfather. (S686, S690) Another son, Isaac, made a will in 1766 and left his land to his own sons, Samuel, Daniel and Abraham. Isaac's wife died before the will came to court, so in December 1769 the judge handed the estate to John Seward, \"eldest brother.\" (S687)",
     "Isaac's son Daniel served in the New Jersey militia and later settled in Ohio. He made his will in January 1794, and it was proved that October. (S688, S691) Samuel was his youngest child.",
     "The family left some good clues of its own. In 1878 a county history in Illinois told how Samuel Hoblit had stayed at Quincy in 1826 with \"his uncle, Samuel Seward, his mother's brother,\" who later moved to Texas. (S689) In 1904 Samuel Seward's granddaughter Marian traced her family back to Daniel when she joined the Daughters of the American Revolution. (S688) And among the Hoblits the story is still told that Millicent, Samuel's sister, was a cousin of \"Abe Lincoln's Seward.\" (S693)",
@@ -727,7 +727,8 @@
     "S691",
     "S692",
     "S693",
-    "S476"
+    "S476",
+    "S743"
    ],
    "images": [
     {
@@ -3273,6 +3274,83 @@
      "scope": "background",
      "after": 3,
      "date": "1898"
+    }
+   ]
+  },
+  {
+   "id": "clays-of-kentucky",
+   "title": "The Clays of Kentucky",
+   "side": "miori",
+   "people": [
+    "nestor-clay",
+    "thomas-clay",
+    "henry-clay-1672",
+    "henry-clay-statesman",
+    "cassius-marcellus-clay",
+    "green-clay",
+    "tacitus-thomas-clay",
+    "elizabeth-seward",
+    "tassie-clay"
+   ],
+   "confidence": "probable",
+   "summary": "Nestor Clay of Texas was a second cousin of Henry Clay, and a first cousin of the man whose name was passed down to Muhammad Ali.",
+   "paragraphs": [
+    "[Nestor Clay](#/person/nestor-clay), Steven's 4th great-grandfather, came to Texas from Kentucky in 1822. (S742) The Clays were a well-known family there. A history of them printed in 1899 starts in early Virginia and comes all the way down to Nestor's granddaughter [Tassie](#/person/tassie-clay), with her wedding to William Thornhill and the birth of their first child. (S741)",
+    "Nestor and the statesman [Henry Clay](#/person/henry-clay-statesman) were second cousins. Their grandfathers were brothers. (S741) Henry Clay was Speaker of the House, a senator and Secretary of State, and he ran for president three times. Abraham Lincoln called him \"my ideal of a great man.\" (S746)",
+    "[Cassius Marcellus Clay](#/person/cassius-marcellus-clay) was a closer cousin. His father, General Green Clay, and Nestor's father, [Captain Thomas Clay](#/person/thomas-clay), were brothers. (S741) Cassius grew up with slavery and turned against it. He printed an antislavery newspaper in Lexington, Kentucky, and kept two cannons in the office because of the threats. He gave land for the town of Berea, where a college opened to students of every race. But historians say he kept some people enslaved himself until the end of the Civil War. (S743)",
+    "When that war began, there were no federal troops in Washington. Cassius gathered about 300 men to guard the White House, and then Lincoln sent him to Russia as the American minister. (S743) He was there in 1867, when William Seward bought Alaska from Russia. Seward was a cousin of the family too, as told in [A cousin in Lincoln's cabinet](#/stories/secretary-seward). A Clay and a Seward had already married each other in Texas. They were Nestor's son [Tacitus](#/person/tacitus-thomas-clay) and [Bettie Seward](#/person/elizabeth-seward), Tassie's parents. (S741, S441)",
+    "In 1912 Herman Clay, a descendant of someone Henry Clay had enslaved, named his son after Cassius Clay. That son gave the name to his own son, who became the heavyweight champion of the world. In 1964 the boxer gave the name up and became Muhammad Ali. \"I didn't choose it and I don't want it,\" he said. (S743, S744)",
+    "Nestor and Tacitus were slaveholders in Texas. What is known about the people they held is in the story [Slavery](#/stories/slavery). (S484, S476)"
+   ],
+   "sources": [
+    "S741",
+    "S742",
+    "S743",
+    "S744",
+    "S745",
+    "S746",
+    "S441",
+    "S484",
+    "S476"
+   ],
+   "images": [
+    {
+     "id": "clay-battalion-white-house-1861",
+     "src": "media/history/clay-battalion-white-house-1861.jpg",
+     "width": 1920,
+     "height": 1447,
+     "caption": "Cassius Clay's volunteers on the lawn of the White House in April 1861. The photo does not name anyone in it.",
+     "credit": "U.S. National Archives, Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Cassius_M._Clay_Battalion_Defending_White_House,_April_1861._Washington,_DC,_1961_-_1986_-_NARA_-_518141.tif",
+     "license": "Public domain",
+     "scope": "background",
+     "date": "April 1861"
+    },
+    {
+     "id": "clay-family-page-86",
+     "src": "media/history/clay-family-page-86.jpg",
+     "width": 1820,
+     "height": 2600,
+     "caption": "Captain Thomas Clay in the family history of 1899, with his children Nestor, Tacitus and Cynthia.",
+     "credit": "Smith and Clay, The Clay Family (1899); Internet Archive",
+     "source": "https://archive.org/details/clayfamily00smit_1",
+     "license": "Public domain",
+     "scope": "background",
+     "after": 2,
+     "date": "1899"
+    },
+    {
+     "id": "clay-family-page-114",
+     "src": "media/history/clay-family-page-114.jpg",
+     "width": 1820,
+     "height": 2600,
+     "caption": "Tassie Clay is number six at the top of this page, with her wedding to William Thornhill in 1891.",
+     "credit": "Smith and Clay, The Clay Family (1899); Internet Archive",
+     "source": "https://archive.org/details/clayfamily00smit_1",
+     "license": "Public domain",
+     "scope": "background",
+     "after": 2,
+     "date": "1899"
     }
    ]
   }
