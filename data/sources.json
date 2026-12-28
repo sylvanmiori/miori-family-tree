@@ -8586,6 +8586,29 @@
    ],
    "confidence": null,
    "kind": "record"
+  },
+  {
+   "id": "S779",
+   "type": "map",
+   "kind": "reference",
+   "title": "Bird's eye view of Corpus Christi, Nueces County, Texas, 1887",
+   "detail": "Drawn by Augustus Koch. The key at the bottom numbers 17 places. Corpus Christi Public Library, by way of the Amon Carter Museum and Wikimedia Commons.",
+   "urls": [
+    "https://commons.wikimedia.org/wiki/File:Old_map-Corpus_Christi-1887.jpg"
+   ],
+   "confidence": null
+  },
+  {
+   "id": "S780",
+   "type": "article",
+   "kind": "reference",
+   "title": "Wikipedia: Old Lone Star Brewery",
+   "detail": "The history of the brewery in San Antonio. Its later buildings are now the San Antonio Museum of Art. Background only; it does not mention our family.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Old_Lone_Star_Brewery",
+    "https://en.wikipedia.org/wiki/Lone_Star_Brewing_Company"
+   ],
+   "confidence": null
   }
  ]
 }

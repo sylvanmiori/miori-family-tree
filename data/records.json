@@ -2604,7 +2604,8 @@
     "juanita-outterside",
     "edwina-rudwick",
     "edgar-swindler-sr",
-    "thomas-rudwick"
+    "thomas-rudwick",
+    "edward-outterside"
    ],
    "lines": [
     {
@@ -2616,6 +2617,16 @@
      ],
      "title": "The Alamo",
      "text": "The old mission church, facing Alamo Plaza. It is number 56 in the key."
+    },
+    {
+     "box": [
+      0.551,
+      0.189,
+      0.03,
+      0.037
+     ],
+     "title": "The Lone Star Brewery",
+     "text": "Number 57 in the key, with a flag on the roof. Juanita's father, Edward Outterside, was very likely its agent in Corpus Christi the next year."
     },
     {
      "box": [
@@ -2655,7 +2666,8 @@
    "sources": [
     "S602",
     "S400",
-    "S419"
+    "S419",
+    "S776"
    ],
    "story": "rudwicks-galveston-storm"
   },
@@ -6281,7 +6293,8 @@
     "S765",
     "S766",
     "S54"
-   ]
+   ],
+   "story": "outterside-family"
   },
   {
    "id": "boesswetter-fair-1914",
@@ -6463,7 +6476,99 @@
     "S776",
     "S50",
     "S51"
-   ]
+   ],
+   "story": "outterside-family"
+  },
+  {
+   "id": "map-1887-corpus-christi",
+   "kind": "map",
+   "title": "Corpus Christi in 1887",
+   "date": "1887",
+   "place": "Corpus Christi, Texas",
+   "intro": "Drawn by hand, as if from the air over the bay. That July a visitor wrote that the Lone Star Brewery was doing a splendid business here through its agent, E. S. Outterside. He was very likely Edward, Juanita Rudwick's father.",
+   "pages": [
+    {
+     "src": "media/history/map-1887-corpus-christi.jpg",
+     "width": 3400,
+     "height": 2600
+    }
+   ],
+   "people": [
+    "edward-outterside",
+    "juanita-outterside",
+    "carrie-michau"
+   ],
+   "lines": [
+    {
+     "box": [
+      0.27,
+      0.725,
+      0.262,
+      0.178
+     ],
+     "title": "Trains over the water",
+     "text": "The tracks run right out to the ships. The one on the right is a steamship named the Aransas."
+    },
+    {
+     "box": [
+      0.697,
+      0.37,
+      0.15,
+      0.082
+     ],
+     "title": "The Aransas Pass depot",
+     "text": "A train is leaving. This railroad ran to San Antonio, where Lone Star beer was made."
+    },
+    {
+     "box": [
+      0.295,
+      0.655,
+      0.034,
+      0.052
+     ],
+     "title": "The ice factory",
+     "text": "Number 15 in the key."
+    },
+    {
+     "box": [
+      0.004,
+      0.168,
+      0.078,
+      0.155
+     ],
+     "title": "The railroad shops",
+     "text": "The round house of the Mexican National Railroad. Its line ran west to Laredo."
+    },
+    {
+     "box": [
+      0.565,
+      0.7,
+      0.225,
+      0.225
+     ],
+     "title": "Sailboats",
+     "text": "The letter says some ten sloops and schooners worked in the fishing trade. The fishermen had just gone on strike for more pay."
+    },
+    {
+     "box": [
+      0.08,
+      0.955,
+      0.88,
+      0.042
+     ],
+     "title": "The key",
+     "text": "It numbers 17 places, among them the court house, the churches and the depots."
+    }
+   ],
+   "credit": "Augustus Koch; Corpus Christi Public Library, via Wikimedia Commons",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Old_map-Corpus_Christi-1887.jpg",
+   "sources": [
+    "S779",
+    "S776",
+    "S51"
+   ],
+   "story": "outterside-family"
   }
  ]
 }

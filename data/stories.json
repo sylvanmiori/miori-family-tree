@@ -3494,6 +3494,93 @@
      "after": 4
     }
    ]
+  },
+  {
+   "id": "outterside-family",
+   "title": "The Outtersides: tin, pipes and beer",
+   "side": "swindler",
+   "people": [
+    "william-t-outterside",
+    "anna-vabel",
+    "edward-outterside",
+    "carrie-michau",
+    "juanita-outterside"
+   ],
+   "confidence": "probable",
+   "summary": "Juanita Rudwick's father sold Lone Star beer in Corpus Christi, and his family worked with tin and pipes.",
+   "paragraphs": [
+    "Juanita Rudwick was born an Outterside. Her grandfather, William T. Outterside, came to Texas from Pennsylvania. He married Anna Vabel in Galveston on 12 June 1847, and in 1870 he was a tinsmith there. (S55, S56) He died that November and left at least four sons: Edward, Thomas Ralph, Andrew Jackson and George. (S54)",
+    "Tin led to pipes. In 1884 a company called W. H. Outterside & Co. was selling bath tubs, pumps and pipe in San Antonio. (S765) By 1897 there was an A. J. Outterside & Co. too, which advertised in the city's German newspaper. (S766) A. J. was very likely Andrew Jackson, Juanita's uncle. Both advertisements are [here](#/records/outterside-plumbers-1884).",
+    "Edward, Juanita's father, went into beer. In July 1887 a man visiting Corpus Christi wrote a letter about the town to a San Antonio newspaper. He told about a fishermen's strike, a new artesian well and a vineyard that was starting to make wine. Then he came to the Lone Star Brewery. It was doing \"a splendid business\" there, he wrote, through its agent, Mr. E. S. Outterside, who \"deserves a new wagon, harness and horse for his energetic work.\" (S776) The letter gives only the initials, but they fit Edward S. Outterside.",
+    "An artist named Augustus Koch drew both ends of that job. His [San Antonio map of 1886](#/records/map-1886-san-antonio) shows the brewery beside the river with a flag on its roof. (S602) His [Corpus Christi map](#/records/map-1887-corpus-christi) is from 1887, the same year as the letter. The brewery was only about three years old then. The buildings that later took its place are now the San Antonio Museum of Art. (S779, S780)",
+    "Edward died in October 1891, when he was about 44. His cemetery record says he was moved from Laredo to Galveston the next March, but what took him to Laredo is not known. (S51) Juanita was 12. She grew up, married a carpenter named Arthur Rudwick, and by 1920 she was running a grocery store of her own. (S411)"
+   ],
+   "sources": [
+    "S51",
+    "S54",
+    "S55",
+    "S56",
+    "S411",
+    "S602",
+    "S765",
+    "S766",
+    "S776",
+    "S779",
+    "S780"
+   ],
+   "images": [
+    {
+     "id": "map-1887-corpus-christi",
+     "src": "media/history/map-1887-corpus-christi.jpg",
+     "width": 3400,
+     "height": 2600,
+     "caption": "Corpus Christi in 1887, the year Edward was very likely selling Lone Star beer there.",
+     "credit": "Augustus Koch; Corpus Christi Public Library, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Old_map-Corpus_Christi-1887.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1887"
+    },
+    {
+     "id": "outterside-lone-star-1887",
+     "src": "media/history/outterside-lone-star-1887.jpg",
+     "width": 1312,
+     "height": 378,
+     "caption": "The part of the letter about Mr. E. S. Outterside.",
+     "credit": "San Antonio Daily Light, 29 July 1887; Library of Congress, Chronicling America",
+     "source": "https://www.loc.gov/resource/sn86090439/1887-07-29/ed-1/?sp=1",
+     "license": "Public domain",
+     "scope": "actual-record",
+     "date": "29 July 1887",
+     "after": 3
+    },
+    {
+     "id": "lone-star-brewery-1886",
+     "src": "media/history/lone-star-brewery-1886.jpg",
+     "width": 1300,
+     "height": 975,
+     "caption": "The Lone Star Brewery in San Antonio in 1886, number 57 on the map. This is one part of it.",
+     "credit": "Augustus Koch; Witte Museum, San Antonio, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:San_Antonio,_Texas_in_1886.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1886",
+     "after": 4
+    },
+    {
+     "id": "corpus-christi-wharves-1887",
+     "src": "media/history/corpus-christi-wharves-1887.jpg",
+     "width": 1305,
+     "height": 979,
+     "caption": "Trains running out to the ships at Corpus Christi in 1887. This is one part of the map.",
+     "credit": "Augustus Koch; Corpus Christi Public Library, via Wikimedia Commons",
+     "source": "https://commons.wikimedia.org/wiki/File:Old_map-Corpus_Christi-1887.jpg",
+     "license": "Public domain",
+     "scope": "actual-place",
+     "date": "1887",
+     "after": 4
+    }
+   ]
   }
  ]
 }
