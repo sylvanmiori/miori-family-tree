@@ -7551,7 +7551,16 @@
     "S245",
     "S468",
     "S631"
-   ]
+   ],
+   "cameFrom": {
+    "flag": "it",
+    "text": "Came from Mori in Trentino, then part of Austria-Hungary, in 1903.",
+    "confidence": "confirmed",
+    "sources": [
+     "S29",
+     "S32"
+    ]
+   }
   },
   {
    "id": "angela-dallabona",
@@ -7596,7 +7605,16 @@
     "S469",
     "S472",
     "S631"
-   ]
+   ],
+   "cameFrom": {
+    "flag": "it",
+    "text": "Came from Trentino, then part of Austria-Hungary, in 1906.",
+    "confidence": "confirmed",
+    "sources": [
+     "S242",
+     "S468"
+    ]
+   }
   },
   {
    "id": "joe-miori",
@@ -7719,7 +7737,17 @@
     "S503",
     "S504"
    ],
-   "notes": "The 1910 census says he came from Italy in 1881 (S433). That does not fit easily with a daughter born in Italy in 1885, unless he came first and went back. It also gives his age as 62, which would make him about two years older than his grave and death notice say."
+   "notes": "The 1910 census says he came from Italy in 1881 (S433). That does not fit easily with a daughter born in Italy in 1885, unless he came first and went back. It also gives his age as 62, which would make him about two years older than his grave and death notice say.",
+   "cameFrom": {
+    "flag": "it",
+    "text": "Came from Italy in the 1880s.",
+    "confidence": "confirmed",
+    "sources": [
+     "S433",
+     "S503",
+     "S504"
+    ]
+   }
   },
   {
    "id": "pauline-chiodini",
@@ -7755,7 +7783,16 @@
     "S503",
     "S504"
    ],
-   "notes": "Her grave gives her birth year as 1866 (S12). Her death notice, the registration and her age in 1910 all fit 1865, which is used here (S504, S486, S433). Her notice also names Antonio and August Chiodini, who were probably her brothers (S504, S505)."
+   "notes": "Her grave gives her birth year as 1866 (S12). Her death notice, the registration and her age in 1910 all fit 1865, which is used here (S504, S486, S433). Her notice also names Antonio and August Chiodini, who were probably her brothers (S504, S505).",
+   "cameFrom": {
+    "flag": "it",
+    "text": "Came from Magenta, near Milan in Italy, in the 1880s.",
+    "confidence": "confirmed",
+    "sources": [
+     "S504",
+     "S503"
+    ]
+   }
   },
   {
    "id": "john-w-brown",
@@ -8069,7 +8106,16 @@
      "license": "Public domain",
      "date": "1967"
     }
-   ]
+   ],
+   "cameFrom": {
+    "flag": "ie",
+    "text": "Came from Ireland by 1897.",
+    "confidence": "confirmed",
+    "sources": [
+     "S113",
+     "S55"
+    ]
+   }
   },
   {
    "id": "juanita-outterside",
@@ -8989,7 +9035,16 @@
     "y": 4,
     "size": 369
    },
-   "siblingOrder": 1
+   "siblingOrder": 1,
+   "cameFrom": {
+    "flag": "de",
+    "text": "Came from Württemberg, now part of Germany, about 1864.",
+    "confidence": "confirmed",
+    "sources": [
+     "S578",
+     "S579"
+    ]
+   }
   },
   {
    "id": "frederick-bauer-1817",
@@ -9251,6 +9306,16 @@
      "S584",
      "S94"
     ]
+   },
+   "cameFrom": {
+    "flag": "de",
+    "text": "Came from Saxony in Germany in 1882.",
+    "confidence": "confirmed",
+    "sources": [
+     "S584",
+     "S585",
+     "S587"
+    ]
    }
   },
   {
@@ -9311,7 +9376,16 @@
     "y": 145,
     "size": 200
    },
-   "notes": "Her marriage record gives her birthplace as \"Friedburg in Jacksen\" in the index, which reads like Freiberg in Sachsen, the German name for Saxony (S584). A handwritten family note calls her Ida Selma Johns (S354); it is the only source for the name Selma."
+   "notes": "Her marriage record gives her birthplace as \"Friedburg in Jacksen\" in the index, which reads like Freiberg in Sachsen, the German name for Saxony (S584). A handwritten family note calls her Ida Selma Johns (S354); it is the only source for the name Selma.",
+   "cameFrom": {
+    "flag": "de",
+    "text": "Came from Saxony in Germany by 1883.",
+    "confidence": "confirmed",
+    "sources": [
+     "S584",
+     "S586"
+    ]
+   }
   },
   {
    "id": "giacomo-miori",
@@ -9876,7 +9950,15 @@
    "spouseIds": [
     "saunders-glover"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "fr",
+    "text": "Came from France.",
+    "confidence": "probable",
+    "sources": [
+     "S735"
+    ]
+   }
   },
   {
    "id": "henry-felder-captain",
@@ -9982,7 +10064,15 @@
    "spouseIds": [
     "ursula-zuber"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "ch",
+    "text": "Came from Wattwil in Switzerland in 1735.",
+    "confidence": "probable",
+    "sources": [
+     "S737"
+    ]
+   }
   },
   {
    "id": "ursula-zuber",
@@ -10017,7 +10107,15 @@
    "spouseIds": [
     "hans-heinrich-felder"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "ch",
+    "text": "Came from Wattwil in Switzerland in 1735.",
+    "confidence": "probable",
+    "sources": [
+     "S737"
+    ]
+   }
   },
   {
    "id": "john-shaumloffel",
@@ -11755,7 +11853,15 @@
    "sources": [
     "S787",
     "S788"
-   ]
+   ],
+   "cameFrom": {
+    "flag": "sct",
+    "text": "Came from Scotland about 1812, by a grandson's account.",
+    "confidence": "probable",
+    "sources": [
+     "S787"
+    ]
+   }
   },
   {
    "id": "anna-vabel",
@@ -12730,7 +12836,16 @@
      "license": "CC BY 3.0",
      "date": "2009-10-10"
     }
-   ]
+   ],
+   "cameFrom": {
+    "flag": "ie",
+    "text": "Came from County Antrim in Ireland as a small child, about 1717.",
+    "confidence": "unproven",
+    "sources": [
+     "S302",
+     "S98"
+    ]
+   }
   },
   {
    "id": "rebecca-carrell",
@@ -12861,7 +12976,16 @@
    "spouseIds": [
     "ann-neave"
    ],
-   "notes": "Wills and court papers carry the family from him down to his great-grandson Nathaniel, born in 1712. The next step, from Nathaniel to Simon Gates, is only in online family trees (S101)."
+   "notes": "Wills and court papers carry the family from him down to his great-grandson Nathaniel, born in 1712. The next step, from Nathaniel to Simon Gates, is only in online family trees (S101).",
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England in 1638.",
+    "confidence": "unproven",
+    "sources": [
+     "S101",
+     "S722"
+    ]
+   }
   },
   {
    "id": "ann-neave",
@@ -12898,7 +13022,16 @@
     "stephen-gates-sr",
     "richard-woodward"
    ],
-   "notes": "WikiTree gives her last name as Neave (S101). An older family history says it was Hill (S724)."
+   "notes": "WikiTree gives her last name as Neave (S101). An older family history says it was Hill (S724).",
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England in 1638.",
+    "confidence": "unproven",
+    "sources": [
+     "S722",
+     "S724"
+    ]
+   }
   },
   {
    "id": "eustace-gates",
@@ -17127,7 +17260,15 @@
    "spouseIds": [
     "ann-clay"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England by 1624.",
+    "confidence": "unproven",
+    "sources": [
+     "S741"
+    ]
+   }
   },
   {
    "id": "ann-clay",
@@ -17159,7 +17300,15 @@
    "spouseIds": [
     "john-clay-grenadier"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England, after her husband.",
+    "confidence": "unproven",
+    "sources": [
+     "S741"
+    ]
+   }
   },
   {
    "id": "john-wilson-henrico",
@@ -17216,7 +17365,15 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England by 1642.",
+    "confidence": "unproven",
+    "sources": [
+     "S741"
+    ]
+   }
   },
   {
    "id": "tacitus-m-clay",
@@ -17521,7 +17678,15 @@
    "spouseIds": [
     "mary-fisher-kornegay"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "?",
+    "text": "Came from Germany or Switzerland in 1710. The records do not say which.",
+    "confidence": "probable",
+    "sources": [
+     "S733"
+    ]
+   }
   },
   {
    "id": "mary-fisher-kornegay",
@@ -23209,7 +23374,15 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England in 1629.",
+    "confidence": "probable",
+    "sources": [
+     "S695"
+    ]
+   }
   },
   {
    "id": "robert-moulton-1640",
@@ -25016,7 +25189,15 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from Coventry in England in 1630.",
+    "confidence": "probable",
+    "sources": [
+     "S721"
+    ]
+   }
   },
   {
    "id": "john-gibson-jr",
@@ -25133,7 +25314,15 @@
    "spouseIds": [
     "rebecca-gibson"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England by 1634.",
+    "confidence": "unproven",
+    "sources": [
+     "S722"
+    ]
+   }
   },
   {
    "id": "rebecca-gibson",
@@ -25269,7 +25458,15 @@
    ],
    "siblingOrder": null,
    "spouseIds": null,
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from Newcastle in the north of England.",
+    "confidence": "unproven",
+    "sources": [
+     "S722"
+    ]
+   }
   },
   {
    "id": "robert-cutler",
@@ -25304,7 +25501,15 @@
    "spouseIds": [
     "rebecca-cutler-sr"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from England by 1637.",
+    "confidence": "unproven",
+    "sources": [
+     "S722"
+    ]
+   }
   },
   {
    "id": "rebecca-cutler-sr",
@@ -25438,7 +25643,16 @@
     "rose-woodward",
     "ann-neave"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from Ipswich in England in 1634.",
+    "confidence": "unproven",
+    "sources": [
+     "S722",
+     "S726"
+    ]
+   }
   },
   {
    "id": "rose-woodward",
@@ -25474,7 +25688,16 @@
    "spouseIds": [
     "richard-woodward"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from Ipswich in England in 1634.",
+    "confidence": "unproven",
+    "sources": [
+     "S722",
+     "S726"
+    ]
+   }
   },
   {
    "id": "rebecca-gibson-stearns",
@@ -26851,7 +27074,15 @@
    "spouseIds": [
     "joanna-munson"
    ],
-   "photos": null
+   "photos": null,
+   "cameFrom": {
+    "flag": "eng",
+    "text": "Came from Rattlesden in England by 1642.",
+    "confidence": "probable",
+    "sources": [
+     "S772"
+    ]
+   }
   },
   {
    "id": "joanna-munson",
