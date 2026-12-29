@@ -8834,6 +8834,28 @@
     "https://texashistory.unt.edu/ark:/67531/metapth1121099/m1/3/"
    ],
    "confidence": "confirmed"
+  },
+  {
+   "id": "S801",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "Cuero Daily Record, 12 March 1923: raids in Victoria County",
+   "detail": "Page 1, citing the Victoria Advocate. Federal Prohibition agents and a deputy sheriff seized seven stills. \"One man, Joe Miori, a farmer residing west of Victoria, about 35 years old, was arrested late Saturday and corn whiskey worth about $1500 at bootlegger prices confiscated.\" The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1130221/m1/1/"
+   ],
+   "confidence": "probable"
+  },
+  {
+   "id": "S802",
+   "type": "newspaper",
+   "kind": "record",
+   "title": "El Campo Leader-News, 10 March 1984: Phil Gramm's committee in Wharton County",
+   "detail": "Page 3. Phil Gramm, a congressman running for the U.S. Senate, announced an 11-member steering committee for Wharton County, with Sylvan Miori as chairman. The Portal to Texas History, University of North Texas Libraries.",
+   "urls": [
+    "https://texashistory.unt.edu/ark:/67531/metapth1017620/m1/3/"
+   ],
+   "confidence": "confirmed"
   }
  ]
 }
