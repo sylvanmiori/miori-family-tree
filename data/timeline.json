@@ -2125,6 +2125,20 @@
    ]
   },
   {
+   "date": "1940s",
+   "year": 1940,
+   "title": "Jerry Swindler serves in World War II",
+   "detail": "E.J.'s older brother was in both the Merchant Marine and the Marine Corps.",
+   "side": "swindler",
+   "people": [
+    "gerald-swindler"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S804"
+   ]
+  },
+  {
    "date": "1940-04-27",
    "year": 1940,
    "title": "The census finds two Miori households side by side",
@@ -2155,6 +2169,20 @@
    "sources": [
     "S152",
     "S269"
+   ]
+  },
+  {
+   "date": "1942-07-25",
+   "year": 1942,
+   "title": "Reynold Miori enters the Navy",
+   "detail": "Sylvan's older brother served until 3 November 1945, two months after the war ended.",
+   "side": "miori",
+   "people": [
+    "reynold-miori"
+   ],
+   "confidence": "probable",
+   "sources": [
+    "S803"
    ]
   },
   {

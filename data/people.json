@@ -4596,7 +4596,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370)\n\nAs a freshman in 1948 he was the only Bobcat to score more than one touchdown, on the team that won the college's first Lone Star Conference championship (S376), and in 1949 to 1950 he was chosen a Gaillardian Escort, presented at the homecoming dance for the Charles Craddock Literary Society (S377).\n\nHe coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004.\n\nFamous for singing \"Your Feet's Too Big\": the 1974 Clear Lake yearbook shows him singing it at the Falcon Follies talent show and at the spring sports banquet, where it calls the song his \"now-famous act.\" The 1977 yearbook lists him as teacher of art, coach and FCA sponsor. (S374, S375) His grandchildren called him Poppa.",
+   "bio": "A star football player at Fox Tech High School and Southwest Texas State, named to the 1951 All-Texas College Defensive Team. At Southwest Texas State Teachers College in San Marcos he played fullback for the Bobcats, ran track, sang tenor in the Baptist Student Union choir and was named to Who's Who; the 1952 yearbook lists him as a senior in art. (S369, S370)\n\nAs a freshman in 1948 he was the only Bobcat to score more than one touchdown, on the team that won the college's first Lone Star Conference championship (S376), and in 1949 to 1950 he was chosen a Gaillardian Escort, presented at the homecoming dance for the Charles Craddock Literary Society (S377).\n\nHe served in the Texas National Guard, where he was a Sergeant First Class. (S34)\n\nHe coached football and track and taught art for decades. At Clear Lake High, his boys cross-country team won the 1978 state championship; the Clear Lake High School track meet was renamed for him and he joined the Gulf Coast Track Coaches Hall of Fame in 2004.\n\nFamous for singing \"Your Feet's Too Big\": the 1974 Clear Lake yearbook shows him singing it at the Falcon Follies talent show and at the spring sports banquet, where it calls the song his \"now-famous act.\" The 1977 yearbook lists him as teacher of art, coach and FCA sponsor. (S374, S375) His grandchildren called him Poppa.",
    "notes": "His grandchildren called him Poppa (family-provided, S254).",
    "sources": [
     "S34",
@@ -6474,7 +6474,7 @@
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
    "bio": "A teacher. The 1910 census shows him at age 9 in James Merrill and Ella Swindler's home, which settled who his parents were. He married Edwina Rudwick in Bexar County on 8 August 1923 (S419). Buried at Mission Burial Park, San Antonio.",
-   "notes": "A family photo from about the mid-1930s names the children Dot, Jerry and E.J. Dot is Dorothy Mae (Swindler) Tidwell (1924-2003); Jerry is Gerald Arthur Swindler Sr. (1926-2010). Both are deceased.",
+   "notes": "A family photo from about the mid-1930s names the children Dot, Jerry and E.J. Dot is Dorothy Mae (Swindler) Tidwell (1924 to 2003); Jerry is [Gerald Arthur Swindler Sr.](#/person/gerald-swindler) (1926 to 2010). Both are deceased.",
    "sources": [
     "S37",
     "S109",
@@ -17991,7 +17991,7 @@
    "parentLinkConfidence": "confirmed",
    "siblingOrder": 1,
    "spouseIds": null,
-   "bio": "Sylvan's oldest brother, called Jimmy. In April 1940 he was 21, living at home and already working for himself as a plumber. (S244) He married in Victoria that June. In April 1950 he and Reynold were next-door neighbors near Victoria, both plumbers, each with his own business. (S455) (S507)",
+   "bio": "Sylvan's oldest brother, called Jimmy. In April 1940 he was 21, living at home and already working for himself as a plumber. (S244) He married in Victoria that June, and on 16 October he registered for the draft. (S507) In April 1950 he and Reynold were next-door neighbors near Victoria, both plumbers, each with his own business. (S455) (S507)",
    "notes": "His birth certificate says 7 July 1918. His draft card, grave and death index say 7 August, which is used here (S507).",
    "sources": [
     "S507",
@@ -18055,7 +18055,7 @@
    "parentLinkConfidence": "confirmed",
    "siblingOrder": 2,
    "spouseIds": null,
-   "bio": "Sylvan's older brother. In March 1938, when he was 17, he played for Victoria in the Texas Catholic high school basketball tournament in San Antonio and was one of ten players named to the all-tournament team. (S799) In April 1940 he was 19, had finished a year of college and was driving a truck for a bakery. (S244) In April 1950 he was a plumber with his own business in Victoria, next door to his brother Jimmy. (S455) He is buried at Resurrection Catholic Cemetery. (S12)",
+   "bio": "Sylvan's older brother. In March 1938, when he was 17, he played for Victoria in the Texas Catholic high school basketball tournament in San Antonio and was one of ten players named to the all-tournament team. (S799) In April 1940 he was 19, had finished a year of college and was driving a truck for a bakery. (S244) During World War II he served in the Navy, from 25 July 1942 to 3 November 1945. (S803) In April 1950 he was a plumber with his own business in Victoria, next door to his brother Jimmy. (S455) He is buried at Resurrection Catholic Cemetery. (S12)",
    "notes": null,
    "sources": [
     "S507",
@@ -18068,7 +18068,8 @@
     "S312",
     "S455",
     "S244",
-    "S799"
+    "S799",
+    "S803"
    ],
    "photos": [
     {
@@ -18092,6 +18093,64 @@
     "x": 832,
     "y": 446,
     "size": 172
+   }
+  },
+  {
+   "id": "gerald-swindler",
+   "name": "Gerald Arthur \"Jerry\" Swindler Sr.",
+   "knownAs": "Jerry",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1926-11-18",
+    "place": "San Antonio, Texas"
+   },
+   "death": {
+    "date": "2010-03-19",
+    "place": null
+   },
+   "fatherId": "edgar-swindler-sr",
+   "motherId": "edwina-rudwick",
+   "generation": 4,
+   "ahnentafel": null,
+   "relationToKids": "great-granduncle",
+   "side": "swindler",
+   "line": "swindler",
+   "directAncestor": false,
+   "confidence": "confirmed",
+   "parentLinkConfidence": "confirmed",
+   "spouseIds": null,
+   "bio": "Jerry was E.J.'s older brother. He grew up in San Antonio and played football for four years at Tech High School. During World War II he served in both the Merchant Marine and the Marine Corps. (S804)\n\nHe graduated from Hardin-Simmons University. Like E.J., he became a coach and a teacher, and he worked at several San Antonio area high schools and middle schools. He enjoyed fishing with E.J. on \"Swindler Island.\" His grandchildren called him \"Poppe.\" (S804)\n\nHe belonged to the San Antonio Optimist Club and to First Baptist Church in Castroville, west of San Antonio. (S804)",
+   "notes": null,
+   "sources": [
+    "S804",
+    "S37",
+    "S38",
+    "S132",
+    "S247"
+   ],
+   "photos": [
+    {
+     "id": "ej-family-078",
+     "src": "media/people/ej-family-078-1200.jpg",
+     "width": 1200,
+     "height": 900,
+     "mime": "image/jpeg",
+     "caption": "E.J.'s family, about the mid-1930s. From top to bottom: Edgar, Edwina, Dot, Jerry and E.J. Family photo; names from the note on the back.",
+     "credit": "Family photograph",
+     "source": "S247",
+     "date": "about 1935 to 1938",
+     "dateConfidence": "inference",
+     "dateNote": "The print is not dated. E.J. Jr. (born 1929) looks about 6 to 9 years old. The place is not identified.",
+     "role": "family",
+     "added": "2026-12-04"
+    }
+   ],
+   "avatar": {
+    "photo": "ej-family-078",
+    "x": 526,
+    "y": 334,
+    "size": 64
    }
   },
   {

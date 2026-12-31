@@ -359,7 +359,7 @@
    "type": "family research",
    "kind": "obituary",
    "title": "Obituary of E.J. Swindler, 2023",
-   "detail": "\"E.J. Swindler\" (Edgar Joseph Swindler Jr., 26 Jul 1929 to 3 Mar 2023) obituary, Allen Dave Funeral Homes. Names parents Edgar Joseph and Edwina Swindler; wife Marilyn Dulin (married San Antonio 1952); daughter \"Michelle Miori and husband Louis\". https://www.allendave.com/obituaries/ej-swindler (also https://www.allendave.com/obituary/edgar-swindler)",
+   "detail": "\"E.J. Swindler\" (Edgar Joseph Swindler Jr., 26 Jul 1929 to 3 Mar 2023) obituary, Allen Dave Funeral Homes. Names parents Edgar Joseph and Edwina Swindler; wife Marilyn Dulin (married San Antonio 1952); daughter \"Michelle Miori and husband Louis\". Says he \"served his country as a Sergeant First Class in the National Guard of Texas,\" without dates. https://www.allendave.com/obituaries/ej-swindler (also https://www.allendave.com/obituary/edgar-swindler)",
    "urls": [
     "https://www.allendave.com/obituaries/ej-swindler",
     "https://www.allendave.com/obituary/edgar-swindler"
@@ -5224,7 +5224,7 @@
    "type": "birth, marriage and death records",
    "kind": "record",
    "title": "James Michael and Reynold Miori: birth, marriage, draft and death indexes, 1918 to 1986",
-   "detail": "Both named James Louis Miori and Victorina Magnia as their parents. James: birth certificate 7 July 1918, but his draft card, grave and death index all say 7 August; married in Victoria on 5 June 1940; died 6 September 1982. Reynold: born 10 November 1920; died 6 May 1986. The 1940 census has both at home on their parents' farm. Read from the FamilySearch index, 25 and 26 Dec 2026.",
+   "detail": "Both named James Louis Miori and Victorina Magnia as their parents. James: birth certificate 7 July 1918, but his draft card, grave and death index all say 7 August; married in Victoria on 5 June 1940; died 6 September 1982. James registered for the draft on 16 October 1940 and Reynold on 16 February 1942, both in Victoria. Reynold: born 10 November 1920; died 6 May 1986. The 1940 census has both at home on their parents' farm. Read from the FamilySearch index, 25 and 26 Dec 2026.",
    "urls": [
     "https://www.familysearch.org/ark:/61903/1:1:X22G-XBD",
     "https://www.familysearch.org/ark:/61903/1:1:QL3X-5639",
@@ -8854,6 +8854,26 @@
    "detail": "Page 3. Phil Gramm, a congressman running for the U.S. Senate, announced an 11-member steering committee for Wharton County, with Sylvan Miori as chairman. The Portal to Texas History, University of North Texas Libraries.",
    "urls": [
     "https://texashistory.unt.edu/ark:/67531/metapth1017620/m1/3/"
+   ],
+   "confidence": "confirmed"
+  },
+  {
+   "id": "S803",
+   "type": "military",
+   "kind": "record",
+   "title": "Navy service dates for Reynold Samuel Miori, 1942 to 1945, in the VA's index of deceased veterans",
+   "detail": "The Department of Veterans Affairs index known as BIRLS, published by the nonprofit Reclaim The Records. His entry has the same full name, birth date (10 November 1920) and death date (6 May 1986) as his other records. It says he entered the Navy on 25 July 1942 and was released from active duty on 3 November 1945. It does not name a ship or station. There is no link here because the entries show private numbers.",
+   "urls": [],
+   "confidence": "probable"
+  },
+  {
+   "id": "S804",
+   "type": "obituary",
+   "kind": "obituary",
+   "title": "Obituary of Gerald Arthur \"Jerry\" Swindler Sr., 2010",
+   "detail": "Tondre-Guinn Funeral Home, Castroville, Texas. Born 18 November 1926 in San Antonio; died 19 March 2010. Names his parents, Edgar and Edwina Swindler, his sister, Dorothy Tidwell, and his brother, E.J. Swindler. Says that during World War II he served in the Merchant Marine and the Marine Corps, without dates or units.",
+   "urls": [
+    "https://www.tondre-guinn.com/obituary/828681"
    ],
    "confidence": "confirmed"
   }
