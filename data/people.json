@@ -13923,13 +13923,13 @@
     "place": "Alabama",
     "note": "Buried at Ada Chapel Bible Methodist Church Cemetery, Bibb County."
    },
-   "notes": "Marriage to Pearl Stewart is indexed as 2 Jan 1901, with a related entry of 31 Dec 1900.",
+   "notes": "Marriage to Pearl Stewart is indexed as 2 Jan 1901, with a related entry of 31 Dec 1900. His great-granddaughter Rebecca gives his middle initial as C (S805). The 1930 census has it too, as \"Oscar C.\" (S157), while the indexes of his 1901 marriage read it as O and as P (S232).",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "confirmed",
    "bio": "Earnest's father, also called Oscar. He married Pearl Stewart in 1901, and two of his brothers later married two of her sisters. He was widowed in 1908 and married again, and he married a third time in 1953, at 76. (S530) In 1930 he and his wife Mary were on their own farm in Vance, next to Earnest's family (S157). He is buried at Ada Chapel in Bibb County, Alabama.",
    "id": "osco-reach",
-   "name": "Osco Reach",
+   "name": "Osco C. Reach",
    "sex": "M",
    "birth": {
     "date": "1877-05-22",
@@ -13954,7 +13954,8 @@
     "S234",
     "S157",
     "S529",
-    "S530"
+    "S530",
+    "S805"
    ],
    "siblingOrder": 3
   },
