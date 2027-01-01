@@ -3828,7 +3828,7 @@
   },
   {
    "id": "rebecca-thomas",
-   "name": "Rebecca (Thomas) Patterson",
+   "name": "Rebecca Naomi (Thomas) Patterson",
    "knownAs": null,
    "sex": "F",
    "living": true,
@@ -3844,7 +3844,7 @@
    "directAncestor": true,
    "confidence": "confirmed",
    "parentLinkConfidence": "confirmed",
-   "bio": "Emmalie's mother, from Alabama. Her parents were Robert Houston Thomas, a World War II Army veteran, and Pearl Pauline Reach of Vance, Alabama.",
+   "bio": "Emmalie's mother, from Alabama. Her parents were Robert Houston Thomas, a World War II Army veteran, and Pearl Pauline Reach of Vance, Alabama. She shares her middle name with her grandmother, Jessie Naomi LaGrone. (S805)",
    "sources": [
     "S0",
     "S78",
@@ -3859,7 +3859,8 @@
     "S325",
     "S333",
     "S356",
-    "S357"
+    "S357",
+    "S805"
    ],
    "spouseIds": [
     "jim-patterson"
@@ -13579,13 +13580,13 @@
     "date": "1982-04-11",
     "place": null
    },
-   "notes": "His middle name comes from his 1942 draft registration, which also gives his birth as 27 October 1901 (S565). A FamilySearch tree gives 1907, which does not fit the records.",
+   "notes": "His granddaughter Rebecca gives his full name as Earnest Theodore Reach (S805). His 1942 draft registration says the same, and gives his birth as 27 October 1901 (S565). A FamilySearch tree gives 1907, which does not fit the records.",
    "living": false,
    "directAncestor": true,
    "parentLinkConfidence": "probable",
-   "bio": "Pauline's father. His full name was Earnest Theodore Reach. (S565) He was born in Bibb County and lived in Vance, Alabama. In 1930 he was renting a home there and working odd jobs, next to his father's farm (S157). The 1950 census writes his middle initial as I, but other records say T.",
+   "bio": "Pauline's father. He was born in Bibb County and lived in Vance, Alabama. In 1930 he was renting a home there and working odd jobs, next to his father's farm (S157). The 1950 census writes his middle initial as I, but other records say T.",
    "id": "earnest-t-reach",
-   "name": "Earnest T. Reach",
+   "name": "Earnest Theodore Reach",
    "sex": "M",
    "birth": {
     "date": "1901-10-27",
@@ -13608,7 +13609,8 @@
     "S163",
     "S229",
     "S543",
-    "S565"
+    "S565",
+    "S805"
    ]
   },
   {
